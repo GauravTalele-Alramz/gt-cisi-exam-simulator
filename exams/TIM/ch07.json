@@ -1,0 +1,1406 @@
+{
+  "chapter": 7,
+  "title": "The Impact of Technology on Financial Control",
+  "questions": [
+    {
+      "id": "C07-001",
+      "level": "intermediate",
+      "section": "1. The Role of the Financial Control Department (FCD)",
+      "question": "What is the core function of the financial control department (FCD) of a securities firm?",
+      "options": [
+        "To manage the financial resources of the business",
+        "To capture and execute client orders across all asset classes",
+        "To send settlement instructions to clearing houses and custodians",
+        "To maintain the firm's technology infrastructure and help desks"
+      ],
+      "answer": 0,
+      "explanation": "The workbook states that the core function of the FCD is to manage the financial resources of the business. Trade capture and settlement are performed by other departments."
+    },
+    {
+      "id": "C07-002",
+      "level": "intermediate",
+      "section": "1. The Role of the Financial Control Department (FCD)",
+      "question": "Within the FCD, which section is also known as 'product control'?",
+      "options": [
+        "Statutory reporting",
+        "Management accounting",
+        "Regulatory reporting",
+        "Financial operations"
+      ],
+      "answer": 1,
+      "explanation": "Management accounting is also known as product control; it produces P&L accounts and balance sheets for individual business units and their products."
+    },
+    {
+      "id": "C07-003",
+      "level": "intermediate",
+      "section": "1. The Role of the Financial Control Department (FCD)",
+      "question": "Which FCD section produces the financial and statistical returns demanded by the firm's regulator?",
+      "options": [
+        "Regulatory reporting",
+        "Statutory reporting",
+        "Management accounting",
+        "Tax management"
+      ],
+      "answer": 0,
+      "explanation": "Regulatory reporting produces the returns demanded by the regulator. Statutory reporting produces the firm's own balance sheet and P&L, which are audited."
+    },
+    {
+      "id": "C07-004",
+      "level": "intermediate",
+      "section": "1. The Role of the Financial Control Department (FCD)",
+      "question": "What is the main concern of the tax management section of the FCD?",
+      "options": [
+        "Paying suppliers' invoices and staff expenses",
+        "Producing the firm's audited balance sheet and P&L account",
+        "Organising the firm's activities so that its tax liabilities are legally minimised",
+        "Calculating fees levied by stock exchanges and regulators"
+      ],
+      "answer": 2,
+      "explanation": "Tax management organises the firm's activities so that its tax liabilities are (legally) minimised. Paying invoices and expenses is the job of financial operations."
+    },
+    {
+      "id": "C07-005",
+      "level": "intermediate",
+      "section": "1. The Role of the Financial Control Department (FCD)",
+      "question": "The FCD section sometimes called 'accounts' or 'accounts payable/receivable' is responsible for which activity?",
+      "options": [
+        "Producing P&L accounts for individual business units",
+        "Making payments for costs such as suppliers' invoices and staff expenses",
+        "Producing financial and statistical returns for the regulator",
+        "Producing the firm's balance sheet for external audit"
+      ],
+      "answer": 1,
+      "explanation": "Financial operations (accounts or accounts payable/receivable) makes payments for costs such as suppliers' invoices and staff expenses."
+    },
+    {
+      "id": "C07-006",
+      "level": "advanced",
+      "section": "1. The Role of the Financial Control Department (FCD)",
+      "question": "An FCD team works closely with the head of the equity derivatives desk to make sure the desk's income and expenditure are correctly recorded and that its financial risks are measured and contained. Which FCD section is this?",
+      "options": [
+        "Statutory reporting",
+        "Regulatory reporting",
+        "Management accounting",
+        "Financial operations"
+      ],
+      "answer": 2,
+      "explanation": "Management accounting (product control) works closely with business unit managers on their P&L and on measuring and containing financial risks. Statutory reporting works at whole-firm level."
+    },
+    {
+      "id": "C07-007",
+      "level": "advanced",
+      "section": "1. The Role of the Financial Control Department (FCD)",
+      "question": "Which of the following most accurately distinguishes statutory reporting from management accounting within the FCD?",
+      "options": [
+        "Statutory reporting produces returns for the regulator; management accounting produces the firm-wide audited accounts",
+        "Statutory reporting minimises tax liabilities; management accounting pays suppliers' invoices",
+        "Statutory reporting produces business unit P&Ls; management accounting produces the firm-wide audited accounts",
+        "Statutory reporting produces the firm-wide balance sheet and P&L that are subject to internal and external audit; management accounting produces P&L and balance sheets for individual business units"
+      ],
+      "answer": 3,
+      "explanation": "Statutory reporting produces the firm's balance sheet and P&L, subject to internal and external audit. Management accounting (product control) works at business unit and product level."
+    },
+    {
+      "id": "C07-008",
+      "level": "advanced",
+      "section": "1. The Role of the Financial Control Department (FCD)",
+      "question": "Which of the following are sub-departments or sections that are likely to exist within the FCD?\nI. Management accounting\nII. Statutory reporting\nIII. Reconciliation\nIV. Tax management",
+      "options": [
+        "I, II and IV",
+        "I, II and III",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "The workbook lists management accounting, statutory reporting, regulatory reporting, tax management and financial operations. Reconciliation is performed by a separate reconciliation system, not listed as an FCD section."
+    },
+    {
+      "id": "C07-009",
+      "level": "advanced",
+      "section": "1. The Role of the Financial Control Department (FCD)",
+      "question": "A firm receives an invoice from its office cleaning contractor. Which FCD section would normally make the payment?",
+      "options": [
+        "Financial operations",
+        "Management accounting",
+        "Tax management",
+        "Statutory reporting"
+      ],
+      "answer": 0,
+      "explanation": "Financial operations makes payments for costs such as suppliers' invoices and staff expenses."
+    },
+    {
+      "id": "C07-010",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "What does the corporate general ledger system record?",
+      "options": [
+        "All the assets, liabilities, income and expenditure of the firm",
+        "Only the firm's securities positions and their locations",
+        "Only the financial and statistical returns sent to the regulator",
+        "Only the trades that have failed to settle"
+      ],
+      "answer": 0,
+      "explanation": "The corporate general ledger records all the assets, liabilities, income and expenditure of the firm. Stock positions and locations are recorded in the stock record."
+    },
+    {
+      "id": "C07-011",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "What is the purpose of the regulatory accounting system used by the FCD?",
+      "options": [
+        "To allocate expenses across departments",
+        "To report trade details to regulators in real time",
+        "To compare this year's P&L with the budgeted P&L",
+        "To calculate the financial and statistical information the firm must send to its regulator"
+      ],
+      "answer": 3,
+      "explanation": "The regulatory accounting system calculates the financial and statistical information the firm sends to its regulator. Real-time trade reporting is done by the main settlement system."
+    },
+    {
+      "id": "C07-012",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "A firm occupies a single building. The settlements department occupies 25% of the space. The annual rent is £400,000. Using the allocation approach described in the workbook, how much rent should be charged to settlements?",
+      "options": [
+        "£40,000",
+        "£140,000",
+        "£300,000",
+        "£100,000"
+      ],
+      "answer": 3,
+      "explanation": "Space-based allocation charges settlements 25% of the rent, so 25% x £400,000 = £100,000. The same basis applies to electricity, gas, water and property taxes."
+    },
+    {
+      "id": "C07-013",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "The settlements department employs 35% of all the firm's staff. 'General' technology costs for help desks, networks and desktop installations total £2,000,000. If these costs are re-charged by headcount, how much is charged to settlements?",
+      "options": [
+        "£350,000",
+        "£700,000",
+        "£500,000",
+        "£1,300,000"
+      ],
+      "answer": 1,
+      "explanation": "General technology costs that benefit all units may be re-charged by headcount: 35% x £2,000,000 = £700,000."
+    },
+    {
+      "id": "C07-014",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Five developers work full time on an application used only by the settlements department. According to the workbook, how would the FCD most likely re-charge their cost?",
+      "options": [
+        "Their costs would be spread across all units by headcount",
+        "Their costs would be spread across all units by floor space",
+        "Their direct costs would be recharged directly to settlements",
+        "Their costs would stay with the technology department as an overhead"
+      ],
+      "answer": 2,
+      "explanation": "Where staff work only on one department's application, their direct costs may be recharged directly to that department. Headcount is used for general resources such as help desks and networks."
+    },
+    {
+      "id": "C07-015",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which of the following are described as specialist modules that a corporate general ledger system is likely to include?\nI. Comparing this year's P&L with the previous year's and the budgeted P&L\nII. Allocating expenses across departments\nIII. Managing the firm's purchase ledger\nIV. Sending settlement instructions to custodians",
+      "options": [
+        "I and II only",
+        "I, II and III",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "The GL modules listed are P&L comparison, expense allocation and purchase ledger management. Sending settlement instructions is a function of the main settlement system."
+    },
+    {
+      "id": "C07-016",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Most individual amounts posted to the general ledger are 'computed' by other systems. In this context, what does 'computed' mean?",
+      "options": [
+        "Only calculating the money amount; the GL decides the account",
+        "Only deciding the account; the FCD calculates the amount manually",
+        "Reconciling the amount against the records of external agents",
+        "Both calculating the money amount and deciding which general ledger account it is posted to"
+      ],
+      "answer": 3,
+      "explanation": "The workbook defines 'computed' as both the calculation of the money amount and the decision as to which GL account the amount is posted to."
+    },
+    {
+      "id": "C07-017",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Where are most of the individual amounts posted to the general ledger likely to be computed?",
+      "options": [
+        "In the general ledger system itself",
+        "In the regulatory accounting system",
+        "Manually by the statutory reporting section",
+        "In other systems used by other business units"
+      ],
+      "answer": 3,
+      "explanation": "Most amounts posted to the GL are computed by other systems used by other business units, such as trading and settlement systems."
+    },
+    {
+      "id": "C07-018",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "A technical problem occurs in a system upstream of the general ledger that the technology department supports. What is the most likely impact on financial control?",
+      "options": [
+        "There is no impact, because the GL recalculates all amounts independently",
+        "The quality or timeliness of the figures posted to the general ledger may be affected",
+        "Only the regulator's real-time trade reports are affected",
+        "Only the stock record is affected, not the general ledger"
+      ],
+      "answer": 1,
+      "explanation": "The workbook states that problems in the systems that compute GL amounts may affect the quality or timeliness of the figures posted to the general ledger."
+    },
+    {
+      "id": "C07-019",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Why are the trading systems linked to sources of market data?",
+      "options": [
+        "To send trade confirmations to counterparties",
+        "To reconcile positions with custodians",
+        "To allocate technology costs across departments",
+        "To enable the dealer to 'see the market', ie current prices, rates and relevant news"
+      ],
+      "answer": 3,
+      "explanation": "Market data links let the dealer 'see the market': current prices, interest rates, exchange rates, news and corporate announcements."
+    },
+    {
+      "id": "C07-020",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which of the following is cited in the workbook as a supplier of market data?",
+      "options": [
+        "Euroclear",
+        "Bloomberg",
+        "A correspondent bank",
+        "A central securities depository"
+      ],
+      "answer": 1,
+      "explanation": "The workbook names Refinitiv, Bloomberg and the major stock exchanges as market data suppliers. Euroclear and CSDs are settlement agents."
+    },
+    {
+      "id": "C07-021",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Besides processing orders, which calculation may the equities trading system be responsible for?",
+      "options": [
+        "The interest due to the holder of the security",
+        "End-of-day revaluation of derivative positions using what-if analysis",
+        "Daily interest accruals on bond positions",
+        "Commissions paid by clients and fees levied by stock exchanges and regulators that are passed on to the client"
+      ],
+      "answer": 3,
+      "explanation": "The equities trading system may calculate client commissions and exchange/regulatory fees passed on to the client. Interest due to the holder is calculated by the bond trading system."
+    },
+    {
+      "id": "C07-022",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "A client asks the dealer to buy shares in a company, but the dealer buys shares in a different company with a similar name. How does the workbook classify this error?",
+      "options": [
+        "A technical error in the system interface",
+        "A human error in trade processing",
+        "A reference data error",
+        "A system limitation error"
+      ],
+      "answer": 1,
+      "explanation": "Buying the wrong stock, eg one with a similar name, is given as a common human error in trade processing."
+    },
+    {
+      "id": "C07-023",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Because of a fault, the interface between the equities trading system and the settlement system sends the same trade twice. What type of error is this?",
+      "options": [
+        "A human error",
+        "A technical error",
+        "A reference data error",
+        "A corporate action processing error"
+      ],
+      "answer": 1,
+      "explanation": "Technical errors include interface problems that cause trades to be forwarded late, not at all, more than once, or with incorrect details."
+    },
+    {
+      "id": "C07-024",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Problems with the interface between a trading system and the settlement system might cause trades to be forwarded in which of the following ways?\nI. Later than required\nII. Not at all\nIII. More than once\nIV. With incorrect details",
+      "options": [
+        "I and II only",
+        "I, III and IV",
+        "I, II, III and IV",
+        "II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The workbook lists all four outcomes of a technical interface error: trades forwarded later than required, not at all, more than once, or with incorrect details."
+    },
+    {
+      "id": "C07-025",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which calculation is the bond trading system usually responsible for?",
+      "options": [
+        "The commission charged to clients for equity trades",
+        "The end-of-day revaluation of derivative contracts",
+        "The re-charge of technology costs by headcount",
+        "The interest due to the holder of the bond"
+      ],
+      "answer": 3,
+      "explanation": "The bond trading system is usually responsible for calculating the interest due to the holder, as bonds pay interest."
+    },
+    {
+      "id": "C07-026",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "The interest rate on a bond should be 5%, but it has been set up in the bond trading system as 5.5%. Which of the following best describes this and its consequence?",
+      "options": [
+        "A human trade processing error; it is corrected automatically by the settlement system",
+        "A reference data error; incorrect data is sent to the main settlement system and then fed to the general ledger",
+        "A technical interface error; the trade is forwarded more than once",
+        "A reference data error; it affects only the bond trading system and not the general ledger"
+      ],
+      "answer": 1,
+      "explanation": "Setting up the wrong coupon is the workbook's example of a reference data error. The incorrect data flows to the main settlement system, which feeds the same incorrect data to the GL."
+    },
+    {
+      "id": "C07-027",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which calculations is the foreign exchange (FX) and money market trading system usually responsible for?",
+      "options": [
+        "Client commission and stock exchange fees",
+        "Interest and trade proceeds",
+        "What-if scenario analysis and revaluation",
+        "Expense allocation and purchase ledger management"
+      ],
+      "answer": 1,
+      "explanation": "The FX and money market system processes FX and money market loans and deposits and is usually responsible for calculating interest and trade proceeds."
+    },
+    {
+      "id": "C07-028",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which of the following pairings of trading system and calculation responsibility is INCORRECT?",
+      "options": [
+        "Bond trading system: interest due to the holder",
+        "Equities trading system: interest due to the holder",
+        "FX and money market trading system: interest and trade proceeds",
+        "Derivatives trading system: most money values posted to the GL for derivative transactions and positions"
+      ],
+      "answer": 1,
+      "explanation": "Interest due to the holder is calculated by the bond trading system. The equities trading system may calculate commissions and exchange/regulatory fees."
+    },
+    {
+      "id": "C07-029",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which type of analysis does the workbook say the derivatives trading system includes modules for?",
+      "options": [
+        "Account selection explosion tables",
+        "Trial balance preparation",
+        "Headcount-based cost allocation",
+        "'What-if' scenario analysis"
+      ],
+      "answer": 3,
+      "explanation": "Because derivative pricing is complex, the derivatives system includes modules for highly sophisticated financial analysis, including 'what-if' scenario analysis."
+    },
+    {
+      "id": "C07-030",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Why do positions in derivative contracts need to be revalued at the end of each business day?",
+      "options": [
+        "So that the trial balance can be prepared",
+        "So that clients can be charged commission",
+        "So that the bank can measure the market risk it is exposed to by holding the position",
+        "So that settlement instructions can be sent to the clearing house"
+      ],
+      "answer": 2,
+      "explanation": "Derivative positions are revalued at the end of each business day so the bank can measure the market risk it is exposed to by holding them."
+    },
+    {
+      "id": "C07-031",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "The accuracy of the calculations made by the derivatives trading system may be affected by which of the following?\nI. The accuracy of the market data sources available to the system\nII. The accuracy of reference data for the derivative and the underlying instrument\nIII. Human error\nIV. The account selection explosion table in the general ledger",
+      "options": [
+        "I and II only",
+        "I, II and III",
+        "I, III and IV",
+        "II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "The workbook lists four factors: market data accuracy, reference data for the derivative and underlying, human error and technical error. The explosion table is not one of them."
+    },
+    {
+      "id": "C07-032",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which of the following instruments would LEAST likely be processed by the derivatives trading system described in the workbook?",
+      "options": [
+        "Financial futures",
+        "Traded options",
+        "Money market loans and deposits",
+        "Interest rate swaps"
+      ],
+      "answer": 2,
+      "explanation": "The derivatives system processes futures, traded options, interest rate swaps and currency swaps. Money market loans and deposits go through the FX and money market system."
+    },
+    {
+      "id": "C07-033",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "On receiving real-time trade details from the trade capture systems, what does the main settlement system enrich them with?",
+      "options": [
+        "Client-specific and instrument-specific settlement instructions",
+        "Market data from Bloomberg and Refinitiv",
+        "What-if scenario analysis results",
+        "Configuration origin codes from the general ledger"
+      ],
+      "answer": 0,
+      "explanation": "The first function listed for the main settlement system is receiving trade details and enriching them with client-specific/instrument-specific settlement instructions."
+    },
+    {
+      "id": "C07-034",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which of the following are usual functions of the main settlement system?\nI. Sending trade confirmations and matching counterparty confirmations\nII. Reporting trade details to regulators within the maximum allowed period\nIII. Sending settlement instructions to clearing houses, custodians and correspondent banks\nIV. Calculating commissions and exchange fees payable by clients",
+      "options": [
+        "I and III only",
+        "II, III and IV",
+        "I, II and III",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Statements I to III are listed functions of the main settlement system. Commission and exchange fee calculation is attributed to the equities trading system."
+    },
+    {
+      "id": "C07-035",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which system usually performs position management for derivative instruments?",
+      "options": [
+        "The main settlement system",
+        "The derivative clearing system",
+        "The reconciliation system",
+        "The corporate general ledger system"
+      ],
+      "answer": 1,
+      "explanation": "The settlement system does not usually perform position management for derivatives; this is usually done by the derivative clearing system because of its specialised and complex nature."
+    },
+    {
+      "id": "C07-036",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "A bank holds a position in a corporate bond overnight. Which position management activity does the main settlement system perform as a result?",
+      "options": [
+        "It sends a new settlement instruction to the custodian",
+        "It reverses the trade and re-books it the next day",
+        "It calculates and accrues one day's interest and posts it to the general ledger",
+        "It forwards the position to the derivative clearing system for revaluation"
+      ],
+      "answer": 2,
+      "explanation": "For each day a bond position is held the bank earns one day's interest, which is calculated, accrued and posted to the GL by the main settlement system."
+    },
+    {
+      "id": "C07-037",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "At the close of business, equity positions must be revalued because market prices have changed and the resulting gain or loss posted to the general ledger. Which system usually does this?",
+      "options": [
+        "The equities trading system",
+        "The reconciliation system",
+        "The main settlement system",
+        "The regulatory accounting system"
+      ],
+      "answer": 2,
+      "explanation": "Revaluing bond and equity positions at the close of business and posting the gain or loss is part of the main settlement system's position management activity."
+    },
+    {
+      "id": "C07-038",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "When does the main settlement system usually forward the results of its activities to the general ledger system?",
+      "options": [
+        "In real time, as each trade is received from the trade capture systems",
+        "At the start of the day, before any trades are received",
+        "Only at month end, when the trial balance is produced",
+        "At the end of the day, after processing the position management activity"
+      ],
+      "answer": 3,
+      "explanation": "The workbook states the settlement system usually forwards its results to the GL after processing position management, at the end of the day."
+    },
+    {
+      "id": "C07-039",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which sequence of main settlement system functions most accurately reflects the order in which a trade is processed?",
+      "options": [
+        "Send settlement instructions; receive and enrich trade details; receive settlement reports; send and match confirmations",
+        "Receive and enrich trade details; send and match confirmations; send settlement instructions; receive settlement reports and update records",
+        "Send and match confirmations; receive and enrich trade details; receive settlement reports; send settlement instructions",
+        "Receive settlement reports; send settlement instructions; send and match confirmations; receive and enrich trade details"
+      ],
+      "answer": 1,
+      "explanation": "Trade details are first received and enriched, then confirmed and matched, settlement instructions are sent, and finally settlement reports are received and records updated."
+    },
+    {
+      "id": "C07-040",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "A client's standing settlement instructions are held incorrectly in the main settlement system's reference data. What is the most likely impact on the general ledger?",
+      "options": [
+        "The end-of-day bond interest accruals will be miscalculated",
+        "The trial balance will no longer balance",
+        "The amount receivable from or payable to the client may be posted to the wrong general ledger account",
+        "The derivative revaluation will be wrong"
+      ],
+      "answer": 2,
+      "explanation": "Inaccurate SSI reference data affects which GL account the amount receivable by or payable to the client is posted to."
+    },
+    {
+      "id": "C07-041",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Inaccurate exchange rates and bond interest payment details in the main settlement system would most directly affect which of the following?",
+      "options": [
+        "The accuracy of the position management entries",
+        "Which GL account client amounts are posted to",
+        "The matching of confirmations with counterparties",
+        "The headcount-based allocation of technology costs"
+      ],
+      "answer": 0,
+      "explanation": "Inaccurate market prices, exchange rates and bond interest details affect the accuracy of position management entries. SSI errors affect the choice of client account."
+    },
+    {
+      "id": "C07-042",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "A firm starts trading a new type of bond with a novel interest calculation method, but its settlement system has not been enhanced to handle it. Which impact on financial control does this illustrate?",
+      "options": [
+        "A human error in order entry",
+        "A system limitation that may impair the accuracy of the settlement system's calculations",
+        "A reference data error in client SSIs",
+        "A corporate action processing problem"
+      ],
+      "answer": 1,
+      "explanation": "The workbook describes 'system limitations': if the settlement system is not enhanced to deal with product innovation, the accuracy of its calculations may be impaired."
+    },
+    {
+      "id": "C07-043",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which of the following problems might cause data forwarded by the main settlement system to the general ledger to be late, duplicated, incomplete or inaccurate?\nI. Problems receiving data from the trade capture systems\nII. Problems receiving data from clearing houses, custodians and correspondent banks\nIII. Problems in the interface between the settlement system and the corporate general ledger\nIV. Problems with market data received by the dealer's screen",
+      "options": [
+        "I and III only",
+        "II, III and IV",
+        "I, II and III",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The workbook lists problems with data from the trade capture systems, from external agents and in the interface to the GL as causing late, duplicated, incomplete or inaccurate GL data."
+    },
+    {
+      "id": "C07-044",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "What does the reconciliation system compare the main settlement system's data with?",
+      "options": [
+        "Budgeted P&L figures prepared by management accounting",
+        "Data received from external agents such as payment banks, custodians, clearing houses and CSDs",
+        "Market data received from Bloomberg and Refinitiv",
+        "The firm's regulatory returns"
+      ],
+      "answer": 1,
+      "explanation": "The reconciliation system compares transactions, balances and positions from the settlement system with data from external agents including payment banks, custodians, clearing houses and CSDs."
+    },
+    {
+      "id": "C07-045",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "A firm's reconciliations have not been performed for several weeks. According to the workbook, what is the main consequence for financial control?",
+      "options": [
+        "The general ledger will stop accepting postings from the settlement system",
+        "The trial balance will automatically show a difference",
+        "The firm can have no confidence that the figures reported in its general ledger are accurate",
+        "The derivative clearing system will stop revaluing positions"
+      ],
+      "answer": 2,
+      "explanation": "Reconciliation proves the GL is consistent with the settlement system and external parties. If not done on a timely basis, the firm can have no confidence that GL figures are accurate."
+    },
+    {
+      "id": "C07-046",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which statement about reconciliation in the workbook's typical investment firm is most accurate?",
+      "options": [
+        "Reconciliation is only performed against external agents, never between internal systems",
+        "Reconciliation is performed by the derivatives trading system as part of its what-if analysis",
+        "Besides external reconciliations, many firms use a specialist reconciliation system to check that settlement system records agree with the trade capture systems and the general ledger",
+        "Reconciliation is only needed for trades that have not yet reached value date"
+      ],
+      "answer": 2,
+      "explanation": "The workbook says many firms also use a specialist reconciliation system to check that settlement records agree with those of the trade capture systems and the GL."
+    },
+    {
+      "id": "C07-047",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "According to the workbook, which of the following is a development impact on the technology department of supporting the financial control function?\nI. All systems must be continually enhanced to deal with innovations in traded products\nII. Interfaces between systems must be robust, automated and valid\nIII. Support issues may be complex because the cause may lie in any upstream system\nIV. The FCD must use several bases for re-charging technology costs",
+      "options": [
+        "I, II and III",
+        "II and III only",
+        "I, II and IV",
+        "I and II only"
+      ],
+      "answer": 3,
+      "explanation": "The development impacts are continual enhancement for product innovation and robust, automated and valid interfaces. Statement III is the support impact."
+    },
+    {
+      "id": "C07-048",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "A user complains that an accounting entry in the general ledger is duplicated. Why does the workbook describe resolving such support issues as potentially complex?",
+      "options": [
+        "The general ledger cannot be corrected once an entry is posted",
+        "The cause may lie within the general ledger system itself or in any system upstream of it",
+        "Only the external auditors may investigate general ledger entries",
+        "Duplicated entries are always caused by human error in the FCD"
+      ],
+      "answer": 1,
+      "explanation": "Because of the complex and dispersed configuration, the cause of a missing, duplicated or erroneous entry may lie in the GL itself or in any upstream system."
+    },
+    {
+      "id": "C07-049",
+      "level": "intermediate",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "To avoid missing, duplicated, erroneous or late entries in the general ledger, the workbook says interfaces between systems need to be:",
+      "options": [
+        "Robust, automated and valid",
+        "Manual, batch-based and reviewed",
+        "Real-time, encrypted and outsourced",
+        "Flexible, temporary and user-maintained"
+      ],
+      "answer": 0,
+      "explanation": "The development impact section states that interfaces between systems need to be robust, automated and valid to avoid such GL problems."
+    },
+    {
+      "id": "C07-050",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which of the following most accurately describes the typical flow of trade data in the workbook's system configuration?",
+      "options": [
+        "Trade capture systems forward trades to the main settlement system, which forwards GL-affecting activity to the corporate general ledger and regulatory accounting systems",
+        "The general ledger forwards trades to the settlement system, which forwards them to the trade capture systems",
+        "Trade capture systems post directly to the regulatory accounting system, bypassing the settlement system",
+        "The reconciliation system forwards trades to the trade capture systems, which post them to the general ledger"
+      ],
+      "answer": 0,
+      "explanation": "Trades flow from the trade capture systems to the main settlement system, which forwards details of activities affecting the GL to the corporate GL and regulatory accounting systems."
+    },
+    {
+      "id": "C07-051",
+      "level": "advanced",
+      "section": "2. The Technology Impact of the Financial Control Function",
+      "question": "Which of the following is NOT listed in the workbook as a factor that may affect the accuracy of what the main settlement system reports to the general ledger?",
+      "options": [
+        "The basis used by the FCD to re-charge technology costs to business units",
+        "Corporate action processing problems",
+        "Uncorrected human errors in order or trade entry in the trade capture systems",
+        "System limitations in handling newly invented types of instrument"
+      ],
+      "answer": 0,
+      "explanation": "Corporate action problems, uncorrected order/trade entry errors and system limitations are all listed accuracy factors. Technology cost re-charging is a GL expense allocation matter, not a settlement system accuracy factor."
+    },
+    {
+      "id": "C07-052",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "By what other name is the general ledger sometimes known?",
+      "options": [
+        "The stock record",
+        "The purchase ledger",
+        "The trial balance",
+        "The nominal ledger"
+      ],
+      "answer": 3,
+      "explanation": "The general ledger, sometimes known as the nominal ledger, is the main accounting record of a business using double-entry bookkeeping."
+    },
+    {
+      "id": "C07-053",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "What is the double-entry bookkeeping principle?",
+      "options": [
+        "Each transaction is recorded twice in the same account to provide a backup",
+        "Each transaction is recorded once on trade date and once on settlement date",
+        "Each transaction is recorded in the general ledger and in the regulatory return",
+        "Each transaction is recorded in at least two ledger accounts, with total debits equal to total credits"
+      ],
+      "answer": 3,
+      "explanation": "Under double entry each transaction debits at least one account and credits at least one account, with total debits equal to total credits."
+    },
+    {
+      "id": "C07-054",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "A new business is set up with £1,000 cash from a shareholder. It then buys office equipment for £500. What does its general ledger now show?",
+      "options": [
+        "Cash £500, office equipment £500, shareholders' funds £1,000; total assets £1,000",
+        "Cash £1,000, office equipment £500, shareholders' funds £1,500; total assets £1,500",
+        "Cash £500, office equipment £500, shareholders' funds £500; total assets £1,000",
+        "Cash £1,000, office equipment £500, shareholders' funds £1,000; total assets £1,500"
+      ],
+      "answer": 0,
+      "explanation": "Equipment rises by £500 so cash must fall by the same amount. Total assets and total liabilities (shareholders' funds) stay at £1,000."
+    },
+    {
+      "id": "C07-055",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "According to the workbook, what is the main practical benefit of the double-entry convention?",
+      "options": [
+        "It removes the need for reconciliations with external agents",
+        "It allows each transaction to be posted to a single account only",
+        "It ensures that the firm always makes a profit on its trades",
+        "The accuracy of the accounts can be checked quickly because the sum of debit balances should equal the sum of credit balances"
+      ],
+      "answer": 3,
+      "explanation": "Double entry means accuracy can be checked quickly: debit balances summed should equal credit balances summed. Without it there would be no quick way to check accuracy."
+    },
+    {
+      "id": "C07-056",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "What is a trial balance?",
+      "options": [
+        "A listing of the account names and the sum of the account balances, used to check that total debits equal total credits",
+        "A report of trades that have not yet settled",
+        "A comparison of this year's P&L with the budgeted P&L",
+        "A reconciliation of the settlement system with the custodian's records"
+      ],
+      "answer": 0,
+      "explanation": "The trial balance lists account names and the sum of balances; its purpose, at a preliminary stage of preparing financial statements, is to ensure total debits equal total credits."
+    },
+    {
+      "id": "C07-057",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "How is the accounting equation normally expressed?",
+      "options": [
+        "Assets = Liabilities - Shareholders' Equity",
+        "Assets = Liabilities + Shareholders' Equity",
+        "Revenue = Expenses + Shareholders' Equity",
+        "Assets + Liabilities = Shareholders' Equity"
+      ],
+      "answer": 1,
+      "explanation": "The accounting equation is Assets = Liabilities + Shareholders' Equity, which is the mathematical structure of the balance sheet."
+    },
+    {
+      "id": "C07-058",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "A firm's general ledger shows total assets of £800 million and total liabilities of £650 million. What is its shareholders' equity and its normal accounting convention?",
+      "options": [
+        "£150 million, debit",
+        "£1,450 million, credit",
+        "£150 million, credit",
+        "£1,450 million, debit"
+      ],
+      "answer": 2,
+      "explanation": "Assets - Liabilities = Shareholders' equity, so £800m - £650m = £150m. It is a credit because assets are greater than liabilities."
+    },
+    {
+      "id": "C07-059",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Which of the following general ledger account categories normally carry a debit balance?\nI. Assets\nII. Revenue\nIII. Expenses\nIV. Losses",
+      "options": [
+        "I, III and IV",
+        "I and II only",
+        "I, II and III",
+        "II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Assets, expenses and losses follow the debit convention. Revenue, liabilities, gains and shareholders' equity follow the credit convention."
+    },
+    {
+      "id": "C07-060",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Which of the following general ledger account categories normally follows the credit convention?",
+      "options": [
+        "Assets",
+        "Expenses",
+        "Gains",
+        "Losses"
+      ],
+      "answer": 2,
+      "explanation": "Gains follow the credit convention, along with liabilities, revenue and shareholders' equity. Assets, expenses and losses are debits."
+    },
+    {
+      "id": "C07-061",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Which of the following is NOT one of the seven basic categories into which all general ledger accounts are grouped?",
+      "options": [
+        "Revenue",
+        "Contingent liabilities",
+        "Gains",
+        "Shareholders' equity"
+      ],
+      "answer": 1,
+      "explanation": "The seven categories are assets, liabilities, revenue, expenses, gains, losses and shareholders' equity. Contingent liabilities is not one of them."
+    },
+    {
+      "id": "C07-062",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Which of the following are given in the workbook as finance sector examples of liabilities?\nI. Market value of securities sold\nII. Interest receivable\nIII. Overdrawn bank accounts\nIV. Money due to counterparties and clients",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Securities sold, interest payable, money due to counterparties and clients, and overdrawn bank accounts are liabilities. Interest receivable is an asset."
+    },
+    {
+      "id": "C07-063",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "A firm earns fees for providing advice to clients. In which general ledger category would these be recorded?",
+      "options": [
+        "Gains",
+        "Assets",
+        "Revenue",
+        "Shareholders' equity"
+      ],
+      "answer": 2,
+      "explanation": "Fees for client advice and net interest income are examples of revenue, which follows the credit convention."
+    },
+    {
+      "id": "C07-064",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "A firm holds a bond whose fair market value has risen above its purchase price, but it has not sold the bond. How does the workbook describe this gain?",
+      "options": [
+        "An unrealised gain",
+        "A realised gain",
+        "Revenue",
+        "Net interest income"
+      ],
+      "answer": 0,
+      "explanation": "If the investment is not converted into cash or another asset, the gain is called an unrealised gain."
+    },
+    {
+      "id": "C07-065",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "A firm buys shares for £10,000 and pays £200 in associated costs. It later sells them for £11,000. Using the workbook's definition, what is the gain?",
+      "options": [
+        "£1,000",
+        "£1,200",
+        "£800",
+        "£10,800"
+      ],
+      "answer": 2,
+      "explanation": "Gain = proceeds of sale minus the sum of the purchase price and all associated costs: £11,000 - (£10,000 + £200) = £800."
+    },
+    {
+      "id": "C07-066",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "In which circumstances would shareholders' equity be a debit balance?",
+      "options": [
+        "When liabilities are greater than assets",
+        "When assets are greater than liabilities",
+        "When revenue is greater than expenses",
+        "When the firm holds a long position in securities"
+      ],
+      "answer": 0,
+      "explanation": "Shareholders' equity is a credit if assets exceed liabilities and a debit if liabilities exceed assets."
+    },
+    {
+      "id": "C07-067",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "From which accounting record are both the balance sheet and the income statement derived?",
+      "options": [
+        "The stock record",
+        "The account selection explosion table",
+        "The regulatory accounting system",
+        "The general ledger"
+      ],
+      "answer": 3,
+      "explanation": "The balance sheet and the income statement are both derived from the general ledger, where posting to the accounts occurs."
+    },
+    {
+      "id": "C07-068",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Which statement about 'posting' in the general ledger is correct?",
+      "options": [
+        "Posting records debits on the right side and credits on the left side of the ledger pages",
+        "Posting records amounts as credits on the right side and debits on the left side of the ledger pages",
+        "Posting is the listing of account names and their balances",
+        "Posting is the comparison of ledger balances with external agents' records"
+      ],
+      "answer": 1,
+      "explanation": "Posting is recording amounts as credits (right side) and debits (left side). Listing account names and balances is the trial balance."
+    },
+    {
+      "id": "C07-069",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Which of the following is a reference data item held for an individual general ledger account?",
+      "options": [
+        "The opening balance of the account",
+        "The value date of a transaction",
+        "A unique transaction reference number",
+        "A unique alphanumeric code to identify the account"
+      ],
+      "answer": 3,
+      "explanation": "Reference data items are the unique alphanumeric code, the account name, the account type code and the posting currency. Opening balance is balance information."
+    },
+    {
+      "id": "C07-070",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Which of the following are balance information items for a general ledger account?\nI. The opening balance of the account\nII. The date of the closing balance\nIII. The value date\nIV. The currency in which postings are made",
+      "options": [
+        "I, II and III",
+        "I, II and IV",
+        "II and III only",
+        "I and II only"
+      ],
+      "answer": 3,
+      "explanation": "Balance information items are the opening balance and its date and the closing balance and its date. Value date is a transaction item; currency is reference data."
+    },
+    {
+      "id": "C07-071",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "In a general ledger account's transaction information, what is the 'value date'?",
+      "options": [
+        "The date the transaction was carried out",
+        "The date the transaction was entered into the GL system",
+        "The date the transaction is expected to settle",
+        "The date the transaction actually settled at the depot"
+      ],
+      "answer": 2,
+      "explanation": "Value date is the date the transaction is expected to settle. The transaction (business) date is when it was carried out; the entry date is when it was entered into the GL."
+    },
+    {
+      "id": "C07-072",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "A trade is carried out on Monday, entered into the general ledger system on Tuesday and is expected to settle on Thursday. What is the entry date?",
+      "options": [
+        "Monday",
+        "Thursday",
+        "Tuesday",
+        "The date of the closing balance"
+      ],
+      "answer": 2,
+      "explanation": "The entry date is the date the transaction was entered into the GL system (Tuesday). Monday is the transaction date and Thursday is the value date."
+    },
+    {
+      "id": "C07-073",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "What does the 'configuration origin code' on a general ledger transaction tell the user?",
+      "options": [
+        "Which currency the account is denominated in",
+        "Which client the trade was carried out with",
+        "Which of the systems in the configuration produced the transaction",
+        "Which external auditor approved the posting"
+      ],
+      "answer": 2,
+      "explanation": "The configuration origin code shows which system in the configuration produced the transaction and is an invaluable aid to resolving support calls."
+    },
+    {
+      "id": "C07-074",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Ideally, how should the unique transaction reference number on a general ledger posting be used?",
+      "options": [
+        "It should be generated separately by each system so that each has its own reference",
+        "It should be used only by the general ledger and never passed to other systems",
+        "It should identify the account type rather than the transaction",
+        "It should be used by all the systems (trade capture, operations and FCD) that have recorded the transaction"
+      ],
+      "answer": 3,
+      "explanation": "Ideally the same unique transaction reference number is used by all the trade capture, operations and FCD systems that recorded the transaction."
+    },
+    {
+      "id": "C07-075",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Which of the following is NOT a transaction information item for a general ledger account?",
+      "options": [
+        "The closing balance of the account",
+        "The money value of the transaction",
+        "A code representing the type of transaction, eg securities purchase",
+        "A description of the transaction"
+      ],
+      "answer": 0,
+      "explanation": "The closing balance is a balance information item. Money value, transaction type code and description are all transaction information items."
+    },
+    {
+      "id": "C07-076",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "A firm has sold more shares in a particular equity than it has bought. How is this position shown in its general ledger?",
+      "options": [
+        "A long position, a debit balance, representing an asset",
+        "A short position, a debit balance, representing an asset",
+        "A long position, a credit balance, representing a liability",
+        "A short position, a credit balance, representing a liability"
+      ],
+      "answer": 3,
+      "explanation": "If the quantity purchased is less than the quantity sold, the firm has a short position: a credit balance in the GL representing a liability."
+    },
+    {
+      "id": "C07-077",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "A long position in a security results in which kind of general ledger balance?",
+      "options": [
+        "A debit balance representing an asset",
+        "A credit balance representing a liability",
+        "A credit balance representing revenue",
+        "A debit balance representing an expense"
+      ],
+      "answer": 0,
+      "explanation": "A long position (more purchased than sold) gives a debit balance in the GL, and the balance represents an asset."
+    },
+    {
+      "id": "C07-078",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "ABC Investment Bank has security position accounts for three exchanges (LSE, NYSE and Deutsche Börse) and trades in three currencies (GBP, USD and EUR). Each account has a sub-account per currency. How many currency sub-accounts are there?",
+      "options": [
+        "9",
+        "3",
+        "6",
+        "27"
+      ],
+      "answer": 0,
+      "explanation": "Each of the three account codes has three currency sub-accounts: 3 x 3 = 9."
+    },
+    {
+      "id": "C07-079",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "In the general ledger posting POS-LSE / GBP / SONY, what does 'GBP' represent?",
+      "options": [
+        "The unique account code",
+        "The instrument sub-sub-account",
+        "The account type",
+        "The currency sub-account"
+      ],
+      "answer": 3,
+      "explanation": "POS-LSE is the unique account code (type SECPOS), GBP is the currency sub-account and SONY is the instrument sub-sub-account."
+    },
+    {
+      "id": "C07-080",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "ABC Investment Bank sells 10,000 SONY shares to Client A at £11.30 per share, charging no commission. What is the consideration payable by Client A?",
+      "options": [
+        "£11,300",
+        "£110,000",
+        "£116,000",
+        "£113,000"
+      ],
+      "answer": 3,
+      "explanation": "With no commission, the consideration equals the principal: 10,000 x £11.30 = £113,000."
+    },
+    {
+      "id": "C07-081",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "In the workbook's example sale of SONY shares to Client A, to which account type is the consideration (the amount to be paid by Client A) debited?",
+      "options": [
+        "Security Client (SECCLT)",
+        "Security Position (SECPOS)",
+        "Security P&L (SECPL)",
+        "Purchase ledger"
+      ],
+      "answer": 0,
+      "explanation": "The consideration of £113,000 is debited to the Security Client (SECCLT) account. The principal is credited to SECPOS."
+    },
+    {
+      "id": "C07-082",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "In the workbook's example, ABC makes a £3,000 profit on its sale of SONY shares. How is this profit posted?",
+      "options": [
+        "Debit Security P&L (SECPL), credit Security Position (SECPOS)",
+        "Debit Security Position (SECPOS), credit Security P&L (SECPL)",
+        "Debit Security Client (SECCLT), credit Security P&L (SECPL)",
+        "Debit Security Position (SECPOS), credit Security Client (SECCLT)"
+      ],
+      "answer": 1,
+      "explanation": "Entries 2 and 3 debit £3,000 to SECPOS and credit £3,000 to SECPL, recognising the profit on the trade."
+    },
+    {
+      "id": "C07-083",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "In the SONY sale example, what does the sub-sub-account represent for the posting to the Security Client (SECCLT) account?",
+      "options": [
+        "The security being traded",
+        "The client the firm is trading with",
+        "The currency of the trade",
+        "The market on which the security is listed"
+      ],
+      "answer": 1,
+      "explanation": "For entries 1 to 3 the sub-sub-account represents the security; for entry 4 (SECCLT) it represents the client the firm is trading with."
+    },
+    {
+      "id": "C07-084",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Which system is usually responsible for selecting the correct general ledger account to post an entry to?",
+      "options": [
+        "The reconciliation system",
+        "The main settlement system",
+        "The equities trading system",
+        "The market data system"
+      ],
+      "answer": 1,
+      "explanation": "Selecting the correct account is usually a function of the main settlement system, though this is not the case for all securities firms."
+    },
+    {
+      "id": "C07-085",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "In an account selection explosion table, which of the following is NOT one of the items Finance Department users specify in the first six columns?",
+      "options": [
+        "Transaction type",
+        "Amount code",
+        "The client identifier",
+        "Market code"
+      ],
+      "answer": 2,
+      "explanation": "The first six columns cover transaction type, operation, amount code, debit/credit, account type and market code. The client is resolved indirectly through '@clientid' in the sub-sub-account column."
+    },
+    {
+      "id": "C07-086",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "In an account selection explosion table, what does the entry '@currencyid' in the sub-account column mean?",
+      "options": [
+        "Always post to the firm's base currency sub-account",
+        "Use the currency in which the client's bank account is held",
+        "Use the unique code representing the currency being debited or credited on each posting event",
+        "Convert all postings to GBP before selecting the account"
+      ],
+      "answer": 2,
+      "explanation": "'@currencyid' is an indirect reference meaning use the unique code representing the currency being debited or credited on each posting event."
+    },
+    {
+      "id": "C07-087",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Why does an account selection explosion table use indirect references such as '@securityid' and '@clientid'?",
+      "options": [
+        "To hide client identities from Finance Department users",
+        "To allow the table to be maintained by the technology department only",
+        "To ensure that every posting is checked against external agents' records",
+        "To prevent the table becoming millions of rows long to cover every combination of clients, securities and currencies"
+      ],
+      "answer": 3,
+      "explanation": "A firm may trade thousands of securities with hundreds of thousands of clients; indirect references stop the table becoming millions of rows long."
+    },
+    {
+      "id": "C07-088",
+      "level": "intermediate",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "Who does the workbook say specifies the combinations and rules held in the account selection explosion table?",
+      "options": [
+        "Finance Department users",
+        "External auditors",
+        "The firm's regulator",
+        "Dealers in the trade capture systems"
+      ],
+      "answer": 0,
+      "explanation": "The explosion table enables Finance Department users to specify the combinations of parameters and the account, sub-account and sub-sub-account rules."
+    },
+    {
+      "id": "C07-089",
+      "level": "advanced",
+      "section": "3. The Technology Requirements of General Ledger Accounts",
+      "question": "In an account selection explosion table, values such as 'buy', 'sell', 'lend', 'borrow', 'profit' and 'loss' belong in which column?",
+      "options": [
+        "Transaction type",
+        "Amount code",
+        "Account type",
+        "Operation"
+      ],
+      "answer": 3,
+      "explanation": "Operation includes buy, sell, lend, borrow, profit and loss. Transaction type is eg equity, bond or FX; account type is eg security position or security client."
+    },
+    {
+      "id": "C07-090",
+      "level": "intermediate",
+      "section": "4. The Stock Record",
+      "question": "What is the purpose of the stock record?",
+      "options": [
+        "To record cash transactions and balances only",
+        "To calculate the firm's regulatory returns",
+        "To allocate technology costs across departments",
+        "To use double-entry bookkeeping to record stock quantities and balances"
+      ],
+      "answer": 3,
+      "explanation": "Just as the GL records cash using double entry, the stock record uses double entry to record stock quantities and balances, including listed futures and options."
+    },
+    {
+      "id": "C07-091",
+      "level": "intermediate",
+      "section": "4. The Stock Record",
+      "question": "Which types of account are usually affected by postings to the stock record?",
+      "options": [
+        "Book, client and depot accounts",
+        "Asset, liability and revenue accounts",
+        "Purchase, sales and nominal accounts",
+        "Security position, security P&L and security client accounts"
+      ],
+      "answer": 0,
+      "explanation": "The usual types of accounts affected by stock record postings are book, client and depot accounts."
+    },
+    {
+      "id": "C07-092",
+      "level": "intermediate",
+      "section": "4. The Stock Record",
+      "question": "What two things does the stock record show about securities?",
+      "options": [
+        "Their ownership and their location",
+        "Their market value and their interest rate",
+        "Their issuer and their credit rating",
+        "Their trading venue and their commission rate"
+      ],
+      "answer": 0,
+      "explanation": "The stock record shows both the ownership of securities and the location of the stock."
+    },
+    {
+      "id": "C07-093",
+      "level": "advanced",
+      "section": "4. The Stock Record",
+      "question": "Why does the workbook use 'long' and 'short' rather than 'debit' and 'credit' when describing the stock record?",
+      "options": [
+        "Because vendors use debit/credit terminology inconsistently for stock, so long/short avoids ambiguity",
+        "Because the stock record does not use double-entry bookkeeping",
+        "Because regulators prohibit debit/credit terminology for stock",
+        "Because long and short refer only to derivative positions"
+      ],
+      "answer": 0,
+      "explanation": "Some applications treat a stock purchase as a credit of stock and others as a debit of stock. To avoid ambiguity the workbook uses long/short."
+    },
+    {
+      "id": "C07-094",
+      "level": "advanced",
+      "section": "4. The Stock Record",
+      "question": "On 3 January, ABC's trading Book 1 buys 20,000 XYZ shares from Client A for value 7 January. What do the stock record balances show on 3 January?",
+      "options": [
+        "Trade-dated and value-dated balances of Book 1 long 20,000 and Client A short 20,000",
+        "Trade-dated balances of Book 1 long 20,000 and Euroclear short 20,000",
+        "No balances at all until the trade settles",
+        "Trade-dated balances of Book 1 long 20,000 and Client A short 20,000, with no value-dated balances"
+      ],
+      "answer": 3,
+      "explanation": "On trade date Book 1 owns the shares and Client A owes them, shown as trade-dated balances. As value date has not been reached there is no value-dated balance."
+    },
+    {
+      "id": "C07-095",
+      "level": "advanced",
+      "section": "4. The Stock Record",
+      "question": "In the workbook example, the XYZ trade reaches its value date of 7 January but has not settled. What changes in the stock record?",
+      "options": [
+        "Value-dated balances now show Book 1 long 20,000 and Client A short 20,000",
+        "The Client A short is replaced by a Euroclear depot short",
+        "All trade-dated balances are reversed",
+        "Nothing changes until the trade settles"
+      ],
+      "answer": 0,
+      "explanation": "On value date, value-dated balances appear showing Book 1 long and Client A short, as the shares are still owed by Client A. The depot is not updated until settlement."
+    },
+    {
+      "id": "C07-096",
+      "level": "advanced",
+      "section": "4. The Stock Record",
+      "question": "The XYZ trade finally settles at Euroclear on 10 January, three days after value date. How do the stock record balances change?",
+      "options": [
+        "The Book 1 long balance is replaced by a long balance on the Client A account",
+        "The Client A short balance is replaced by a short balance on the Euroclear depot account",
+        "Both Book 1 and Client A balances are removed with nothing replacing them",
+        "A new long balance is created on the Client A account"
+      ],
+      "answer": 1,
+      "explanation": "On actual settlement Client A no longer owes the shares; they are held at Euroclear, so the depot account replaces Client A on the short side, while Book 1 stays long."
+    },
+    {
+      "id": "C07-097",
+      "level": "advanced",
+      "section": "4. The Stock Record",
+      "question": "The stock record may be used to identify which of the following?\nI. Trade-dated book positions that need to be marked-to-market\nII. Value-dated book positions in bonds that need interest accruals\nIII. The actual settled position in the depot\nIV. Borrowing and lending opportunities",
+      "options": [
+        "I and III only",
+        "I, II and III",
+        "I, II, III and IV",
+        "II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The workbook lists all four uses: trade-dated positions for marking-to-market, value-dated bond positions for interest accruals, actual settled depot positions, and borrowing and lending opportunities."
+    },
+    {
+      "id": "C07-098",
+      "level": "advanced",
+      "section": "4. The Stock Record",
+      "question": "Which stock record balance would a firm use to identify bond positions that need interest accruals calculated?",
+      "options": [
+        "Value-dated book positions",
+        "Trade-dated book positions",
+        "Actual settled depot positions",
+        "Trade-dated client positions"
+      ],
+      "answer": 0,
+      "explanation": "Value-dated book positions in bonds are used for interest accruals. Trade-dated book positions are used for marking-to-market."
+    },
+    {
+      "id": "C07-099",
+      "level": "advanced",
+      "section": "4. The Stock Record",
+      "question": "Which of the following statements about the stock record are correct?\nI. It is often a component of the main settlement system\nII. It may be a stand-alone application with interfaces to the main settlement system\nIII. It may record listed futures and options as well as securities\nIV. It records only money amounts, not quantities",
+      "options": [
+        "I and II only",
+        "I, II and III",
+        "II, III and IV",
+        "I, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "The stock record is often part of the main settlement system or a stand-alone application, and covers listed futures and options. It records quantities, not money amounts."
+    },
+    {
+      "id": "C07-100",
+      "level": "advanced",
+      "section": "4. The Stock Record",
+      "question": "Which business principles and application structures used for the general ledger does the workbook say can also be used for the stock record?",
+      "options": [
+        "Headcount-based re-charging and space-based expense allocation",
+        "What-if scenario analysis and end-of-day revaluation",
+        "Double-entry bookkeeping, unique accounts and account selection parameter tables",
+        "Statutory reporting and tax management rules"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that double-entry bookkeeping, unique accounts, account selection parameter tables and their underlying data can also be used to record stock quantities."
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CISI Exam Simulator</title>
+  <script>
+    // apply saved theme before the page paints (default: follow the computer's setting)
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("cisiTim.theme"); } catch (e) {}
+      if (t !== "dark" && t !== "light") t = (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+      document.documentElement.setAttribute("data-bs-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="lib/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-dark app-nav sticky-top">
+  <div class="container-xl">
+    <a class="navbar-brand fw-semibold" href="#" id="navHome">CISI Exam Simulator</a>
+    <div class="d-flex align-items-center gap-3">
+      <select class="form-select form-select-sm exam-switch" id="examSwitch" aria-label="Switch exam"></select>
+      <div class="form-check form-switch text-white mb-0" title="Switch between dark and light theme">
+        <input class="form-check-input" type="checkbox" role="switch" id="themeSwitch">
+        <label class="form-check-label small" for="themeSwitch" id="themeLabel">Dark mode</label>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="container-xl py-4">
+
+  <nav aria-label="breadcrumb" id="crumbs" class="d-none">
+    <ol class="breadcrumb mb-3">
+      <li class="breadcrumb-item"><a href="#" id="crumbLibrary">My exams</a></li>
+      <li class="breadcrumb-item" id="crumbExam"></li>
+      <li class="breadcrumb-item active d-none" id="crumbView"></li>
+    </ol>
+  </nav>
+
+  <!-- ================= LIBRARY ================= -->
+  <section id="viewLibrary" class="d-none">
+    <div class="mb-4">
+      <h1 class="h3 mb-1">My exams</h1>
+      <p class="text-secondary mb-0">Choose an exam to practise by chapter or sit a full mock. Progress is saved separately for each exam.</p>
+    </div>
+    <div class="row g-3" id="examGrid"></div>
+  </section>
+
+  <!-- ================= EXAM HOME ================= -->
+
+  <section id="viewHome" class="d-none">
+    <div class="exam-header mb-3">
+      <div class="small text-secondary text-uppercase fw-semibold" id="examKicker"></div>
+      <h1 class="h3 mb-0" id="examTitle"></h1>
+    </div>
+    <div class="row g-3 mb-4">
+      <div class="col-lg-8">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h4 mb-1">Mock Exam</h2>
+            <p class="text-secondary mb-3" id="mockDesc"></p>
+            <div class="d-flex flex-wrap gap-2 align-items-center">
+              <button class="btn btn-primary" id="btnMock">Start Mock</button>
+              <div class="form-check form-switch ms-2">
+                <input class="form-check-input" type="checkbox" id="mockAdvancedOnly">
+                <label class="form-check-label small" for="mockAdvancedOnly">Advanced questions only</label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h2 class="h6 text-uppercase text-secondary mb-3">Your progress</h2>
+            <div class="d-flex justify-content-between"><span>Questions attempted</span><strong id="statAttempted">0</strong></div>
+            <div class="d-flex justify-content-between"><span>Overall accuracy</span><strong id="statAccuracy">–</strong></div>
+            <div class="d-flex justify-content-between"><span>Currently wrong</span><strong id="statWrong">0</strong></div>
+            <div class="d-flex justify-content-between mb-3"><span>Best mock score</span><strong id="statBestMock">–</strong></div>
+            <div class="d-flex flex-wrap gap-2">
+              <button class="btn btn-outline-danger btn-sm" id="btnAllWrong">Practise all wrong answers</button>
+              <button class="btn btn-outline-secondary btn-sm" id="btnReset">Reset progress</button>
+            </div>
+            <div class="form-text mt-2">Pass mark used:
+              <input type="number" min="1" max="100" id="passMark" class="form-control form-control-sm d-inline-block pass-input">%
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-end mb-2">
+      <h2 class="h5 mb-0">Practice by chapter</h2>
+      <span class="small text-secondary">Instant answer and explanation after every question</span>
+    </div>
+    <div class="row g-3" id="chapterGrid"></div>
+  </section>
+
+  <!-- ================= QUIZ ================= -->
+  <section id="viewQuiz" class="d-none">
+    <div class="counter-bar card shadow-sm mb-3">
+      <div class="card-body py-2 d-flex flex-wrap gap-3 align-items-center">
+        <span class="badge text-bg-dark fs-6" id="modeBadge">Practice</span>
+        <div class="counter mock-only timer-box"><span class="lbl">Time left</span><span class="val timer" id="cntTimer">30:00</span></div>
+        <div class="counter"><span class="lbl">Question</span><span class="val" id="cntQ">1 / 1</span></div>
+        <div class="counter"><span class="lbl">Answered</span><span class="val" id="cntAnswered">0</span></div>
+        <div class="counter"><span class="lbl">Unanswered</span><span class="val" id="cntUnanswered">0</span></div>
+        <div class="counter live-only"><span class="lbl">Correct</span><span class="val text-success" id="cntCorrect">0</span></div>
+        <div class="counter live-only"><span class="lbl">Wrong</span><span class="val text-danger" id="cntWrong">0</span></div>
+        <div class="counter live-only"><span class="lbl">Score</span><span class="val" id="cntScore">0%</span></div>
+        <div class="counter mock-only"><span class="lbl">Flagged</span><span class="val text-warning-emphasis" id="cntFlagged">0</span></div>
+        <div class="ms-auto d-flex gap-2">
+          <button class="btn btn-sm btn-outline-secondary" id="btnTogglePalette">Question map</button>
+          <button class="btn btn-sm btn-outline-danger" id="btnQuit">Exit</button>
+        </div>
+      </div>
+      <div class="progress rounded-0" style="height:4px"><div class="progress-bar" id="progressBar" style="width:0%"></div></div>
+    </div>
+
+    <div class="row g-3">
+      <div class="col-lg-9">
+        <div class="card shadow-sm">
+          <div class="card-body p-4">
+            <div class="d-flex flex-wrap gap-2 mb-2 small">
+              <span class="badge bg-body-secondary text-body border" id="qChapter"></span>
+              <span class="badge" id="qLevel"></span>
+              <span class="badge bg-body-secondary text-secondary border" id="qId"></span>
+            </div>
+            <div class="question-text mb-4" id="qText"></div>
+            <div class="list-group options" id="qOptions"></div>
+
+            <div class="feedback mt-4 d-none" id="feedback">
+              <div class="fw-semibold mb-1" id="fbTitle"></div>
+              <div id="fbAnswer" class="mb-2"></div>
+              <div id="fbExplain" class="mb-1"></div>
+              <div class="small text-secondary" id="fbRef"></div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mt-4">
+              <button class="btn btn-outline-secondary" id="btnPrev">&larr; Previous</button>
+              <button class="btn btn-outline-warning mock-only" id="btnFlag">Flag for review</button>
+              <button class="btn btn-primary ms-auto" id="btnNext">Next &rarr;</button>
+              <button class="btn btn-success" id="btnSubmit">Submit exam</button>
+            </div>
+            <div class="small text-secondary mt-3 kbd-hint">Keys: <kbd>A</kbd>–<kbd>D</kbd> or <kbd>1</kbd>–<kbd>4</kbd> to answer · <strong>Right-click</strong> an option to strike it out · <kbd>&larr;</kbd> <kbd>&rarr;</kbd> to move between questions</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3" id="paletteCol">
+        <div class="card shadow-sm palette-card">
+          <div class="card-body">
+            <h3 class="h6 text-secondary text-uppercase">Question map</h3>
+            <div class="palette" id="palette"></div>
+            <div class="legend small mt-3">
+              <span><i class="sw sw-cur"></i>Current</span>
+              <span><i class="sw sw-ans"></i>Answered</span>
+              <span class="live-only"><i class="sw sw-ok"></i>Correct</span>
+              <span class="live-only"><i class="sw sw-bad"></i>Wrong</span>
+              <span class="mock-only"><i class="sw sw-flag"></i>Flagged</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESULTS ================= -->
+  <section id="viewResults" class="d-none">
+    <div class="card shadow-sm mb-3">
+      <div class="card-body p-4">
+        <div class="row align-items-center g-3">
+          <div class="col-md-4 text-center">
+            <div class="score-big" id="resScore">0%</div>
+            <div class="fs-5 fw-semibold" id="resVerdict"></div>
+            <div class="text-secondary small" id="resDetail"></div>
+          </div>
+          <div class="col-md-8">
+            <h2 class="h6 text-uppercase text-secondary">Breakdown by chapter</h2>
+            <div class="table-responsive">
+              <table class="table table-sm align-middle mb-0">
+                <thead><tr><th>Chapter</th><th class="text-end">Correct</th><th class="text-end">%</th><th style="width:35%"></th></tr></thead>
+                <tbody id="resTable"></tbody>
+              </table>
+            </div>
+            <div class="small text-secondary mt-2" id="resLevels"></div>
+          </div>
+        </div>
+        <div class="d-flex flex-wrap gap-2 mt-4">
+          <button class="btn btn-danger" id="btnRetryWrong">Practise the ones I got wrong</button>
+          <button class="btn btn-outline-primary" id="btnHome2">Back to home</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+      <h2 class="h5 mb-0">Answer review</h2>
+      <div class="btn-group btn-group-sm" role="group">
+        <input type="radio" class="btn-check" name="revFilter" id="revAll" value="all" checked>
+        <label class="btn btn-outline-secondary" for="revAll">All</label>
+        <input type="radio" class="btn-check" name="revFilter" id="revWrong" value="wrong">
+        <label class="btn btn-outline-secondary" for="revWrong">Wrong / unanswered</label>
+      </div>
+    </div>
+    <div id="review"></div>
+  </section>
+
+</main>
+
+<!-- Practice options modal -->
+<div class="modal fade" id="practiceModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" id="pmTitle">Practice</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body">
+        <label class="form-label fw-semibold">Questions</label>
+        <select class="form-select mb-3" id="pmSet">
+          <option value="all" id="pmAllOpt">All questions</option>
+          <option value="unseen">Only questions I haven't attempted</option>
+          <option value="wrong">Only questions I got wrong</option>
+          <option value="r25">Random 25</option>
+          <option value="r50">Random 50</option>
+        </select>
+        <label class="form-label fw-semibold">Level</label>
+        <select class="form-select mb-3" id="pmLevel">
+          <option value="all">Intermediate + Advanced</option>
+          <option value="intermediate" id="pmIntOpt">Intermediate only</option>
+          <option value="advanced" id="pmAdvOpt">Advanced only</option>
+        </select>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="pmShuffle" checked>
+          <label class="form-check-label" for="pmShuffle">Shuffle question order</label>
+        </div>
+        <div class="small text-danger mt-2 d-none" id="pmEmpty">No questions match. Choose a different set.</div>
+      </div>
+      <div class="modal-footer"><button class="btn btn-primary" id="pmStart">Start</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- Confirm modal (no browser alerts) -->
+<div class="modal fade" id="confirmModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" id="cmTitle">Confirm</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body" id="cmBody"></div>
+      <div class="modal-footer">
+        <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button class="btn btn-primary" id="cmOk">OK</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- How to add an exam -->
+<div class="modal fade" id="addExamModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Add another exam</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body">
+        <p>Each exam lives in its own folder inside <code>ExamSimulator/exams/</code>:</p>
+<pre class="small bg-body-secondary p-3 rounded mb-3">exams/
+  TIM/                 &larr; Technology in Investment Management
+    exam.json          &larr; name, level, edition, pass mark, chapters + exam weights
+    ch01.json &hellip; ch10.json
+  &lt;NEW CODE&gt;/        &larr; e.g. IAD, IOR
+    exam.json
+    ch01.json &hellip;</pre>
+        <ol class="mb-2">
+          <li>Give Claude the new workbook PDF. It will generate the chapter banks (100 questions per chapter, 30% intermediate / 70% advanced) and the <code>exam.json</code>.</li>
+          <li>Run <code>python build.py</code> in the <code>ExamSimulator</code> folder.</li>
+          <li>Reload this page and the new exam appears here.</li>
+        </ol>
+      </div>
+      <div class="modal-footer"><button class="btn btn-primary" data-bs-dismiss="modal">Got it</button></div>
+    </div>
+  </div>
+</div>
+
+<script src="lib/bootstrap.bundle.min.js"></script>
+<script src="js/exams.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

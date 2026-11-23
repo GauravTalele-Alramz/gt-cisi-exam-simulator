@@ -1,0 +1,1406 @@
+{
+  "chapter": 2,
+  "title": "The Regulatory Framework",
+  "questions": [
+    {
+      "id": "C02-001",
+      "level": "intermediate",
+      "section": "1. UK and European Regulation",
+      "question": "Which of the following is one of the main purposes and aims of regulation in markets globally, as set out in the workbook?",
+      "options": [
+        "To guarantee that investors in financial products never suffer losses",
+        "To maximise the profitability of regulated securities firms",
+        "To reduce systemic risks in the securities and futures industry",
+        "To allow stock exchanges to set and police their own members' rules"
+      ],
+      "answer": 2,
+      "explanation": "The workbook lists reducing systemic risks in the securities and futures industry as an aim of regulation. Regulation protects investors but does not guarantee against losses, and exchange self-regulation is what statutory regulation replaced."
+    },
+    {
+      "id": "C02-002",
+      "level": "intermediate",
+      "section": "1. UK and European Regulation",
+      "question": "Prudential regulation is mainly concerned with:",
+      "options": [
+        "the way investment and savings products are marketed and sold",
+        "the financial soundness of regulated firms, so that they do not become bankrupt",
+        "the publication of trade prices after execution",
+        "the protection of personal data held by firms"
+      ],
+      "answer": 1,
+      "explanation": "Prudential regulation focuses on firms' financial soundness. The way products are marketed and sold is business conduct regulation."
+    },
+    {
+      "id": "C02-003",
+      "level": "intermediate",
+      "section": "1. UK and European Regulation",
+      "question": "Which single UK regulator was established by the Financial Services and Markets Act 2000 (FSMA)?",
+      "options": [
+        "The Financial Services Authority (FSA)",
+        "The Financial Conduct Authority (FCA)",
+        "The Prudential Regulation Authority (PRA)",
+        "The Financial Policy Committee (FPC)"
+      ],
+      "answer": 0,
+      "explanation": "FSMA set up the FSA as a single regulator with both prudential and business conduct responsibility. The FCA, PRA and FPC were created later by the Financial Services Act 2012."
+    },
+    {
+      "id": "C02-004",
+      "level": "intermediate",
+      "section": "1. UK and European Regulation",
+      "question": "How many principles are all regulated firms expected to adhere to under the UK regulatory framework?",
+      "options": [
+        "15",
+        "11",
+        "21",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "All regulated firms must follow the 11 principles. FSMA has 15 regulated activities, SYSC has 21 rules and Basel identifies 7 operational risk events."
+    },
+    {
+      "id": "C02-005",
+      "level": "intermediate",
+      "section": "1. UK and European Regulation",
+      "question": "The Financial Policy Committee (FPC), established within the Bank of England, is responsible for:",
+      "options": [
+        "macro-prudential regulation of the stability and resilience of the financial system as a whole",
+        "the prudential supervision of individual deposit-takers and insurers",
+        "the conduct regulation of approximately 60,000 firms",
+        "overseeing the Financial Ombudsman Service"
+      ],
+      "answer": 0,
+      "explanation": "The FPC handles macro-prudential regulation, which means identifying and reducing systemic risks to the whole system. Supervising individual significant firms is the PRA's job, and the conduct and FOS roles belong to the FCA."
+    },
+    {
+      "id": "C02-006",
+      "level": "intermediate",
+      "section": "1. UK and European Regulation",
+      "question": "According to the workbook, ESMA achieves its mission of protecting investors and promoting stable EU markets mainly by:",
+      "options": [
+        "acting as the sole prudential regulator of all EU banks",
+        "operating the central securities depositories of each member state",
+        "building a single rulebook for EU financial markets and ensuring its consistent application and supervision",
+        "setting the capital ratios used under the Basel Accords"
+      ],
+      "answer": 2,
+      "explanation": "ESMA builds a single rulebook for EU financial markets and makes sure it is applied and supervised consistently across the EU. Its nickname is the 'EU-wide financial markets watchdog'."
+    },
+    {
+      "id": "C02-007",
+      "level": "intermediate",
+      "section": "1. UK and European Regulation",
+      "question": "From which date did MiFID II apply to firms in the European Economic Area?",
+      "options": [
+        "1 November 2007",
+        "2 July 2014",
+        "3 January 2018",
+        "3 July 2017"
+      ],
+      "answer": 2,
+      "explanation": "MiFID II commenced on 3 January 2018. MiFID I came into force on 1 November 2007, MiFID II entered into force on 2 July 2014, and 3 July 2017 was the deadline for transposing it into national law."
+    },
+    {
+      "id": "C02-008",
+      "level": "intermediate",
+      "section": "1. UK and European Regulation",
+      "question": "Under MiFID II, a firm that deals on its own account on a frequent and systematic basis by executing client orders outside an MTF or regulated market is known as:",
+      "options": [
+        "an organised trading facility (OTF)",
+        "an approved publication arrangement (APA)",
+        "an approved reporting mechanism (ARM)",
+        "a systematic internaliser (SI)"
+      ],
+      "answer": 3,
+      "explanation": "This is the workbook's definition of a systematic internaliser. An OTF is a type of trading venue, and APAs and ARMs are reporting arrangements."
+    },
+    {
+      "id": "C02-009",
+      "level": "intermediate",
+      "section": "1. UK and European Regulation",
+      "question": "Under MiFID II, by when must transaction reports be submitted to the regulator?",
+      "options": [
+        "In near real time, within 15 minutes",
+        "T+3",
+        "Quarterly",
+        "T+1"
+      ],
+      "answer": 3,
+      "explanation": "Transaction reporting is done on T+1, usually through an ARM. Near real-time publication within 15 minutes applies to trade publication through an APA."
+    },
+    {
+      "id": "C02-010",
+      "level": "intermediate",
+      "section": "1. UK and European Regulation",
+      "question": "MiFID II product governance rules require firms to ensure that the products and services they sell are:",
+      "options": [
+        "approved in advance by ESMA",
+        "compatible with the needs, aims and characteristics of their target market",
+        "classified as non-complex instruments",
+        "traded only on regulated markets or MTFs"
+      ],
+      "answer": 1,
+      "explanation": "Under product governance, firms must have arrangements that keep their products compatible with the target market. Distributors must also gather enough information to prevent mis-selling."
+    },
+    {
+      "id": "C02-011",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "A firm sends retail clients a product brochure that gives a misleading impression of the risks. Which of the 11 principles is MOST directly breached?",
+      "options": [
+        "Managing conflicts of interest fairly between itself and its customers",
+        "Paying due regard to the information needs of clients and communicating in a way that is clear, fair and not misleading",
+        "Observing proper standards of market conduct",
+        "Maintaining adequate financial resources"
+      ],
+      "answer": 1,
+      "explanation": "Principle 7 requires communications to be clear, fair and not misleading. The other principles deal with conflicts, market conduct and financial resources."
+    },
+    {
+      "id": "C02-012",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Which of the following are among the 11 principles that regulated firms must follow?\nI. Maintain adequate financial resources\nII. Arrange adequate protection for clients' assets when responsible for them\nIII. Achieve the best possible price for every client order\nIV. Deal with its regulators in an open and cooperative way",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, II, III and IV",
+        "I, II and IV"
+      ],
+      "answer": 3,
+      "explanation": "Principles 4, 10 and 11 cover statements I, II and IV. Best execution (III) is a MiFID II requirement and is not one of the 11 principles."
+    },
+    {
+      "id": "C02-013",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "In the EU legislative process described in the workbook, which statement about Level 2 legislation is accurate?",
+      "options": [
+        "It contains the detailed instructions to be complied with, found in the individual legislation of member states",
+        "It is high-level legislation enacted by the EU for Europe as a whole",
+        "It consists of rules set by stock exchanges for their own members",
+        "It applies only to firms outside the EEA"
+      ],
+      "answer": 0,
+      "explanation": "Level 1 is high-level EU legislation. Level 2 holds the detailed instructions in member states' own legislation, and in the UK the government and regulators enacted and enforced it."
+    },
+    {
+      "id": "C02-014",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Which UK body regulates around 1,500 'prudentially significant' firms, including all deposit-takers and insurers, and takes an intrusive approach to supervision?",
+      "options": [
+        "The Financial Conduct Authority (FCA)",
+        "The Prudential Regulation Authority (PRA)",
+        "The Financial Policy Committee (FPC)",
+        "The Financial Services Compensation Scheme (FSCS)"
+      ],
+      "answer": 1,
+      "explanation": "The PRA, part of the Bank of England, supervises about 1,500 significant firms and takes an intrusive approach. The FCA covers about 60,000 firms that fall outside the PRA's scope."
+    },
+    {
+      "id": "C02-015",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Which of the following fall within the role of the Financial Conduct Authority (FCA)?\nI. Supervising investment exchanges and monitoring compliance with the Market Abuse Directive\nII. Investigating and prosecuting insider dealing\nIII. Overseeing the FOS, the CFEB and the FSCS\nIV. Macro-prudential regulation of the stability of the financial system as a whole",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "Statements I to III are listed as parts of the FCA's role. Macro-prudential regulation (IV) belongs to the FPC within the Bank of England."
+    },
+    {
+      "id": "C02-016",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Whose statutory objective is 'to promote the safety and soundness of these firms and, specifically for insurers, to contribute to the securing of an appropriate degree of protection for policyholders'?",
+      "options": [
+        "The PRA",
+        "The FCA",
+        "The FPC",
+        "ESMA"
+      ],
+      "answer": 0,
+      "explanation": "This is the PRA's statutory objective. The FCA's objective is to make sure the relevant markets function well."
+    },
+    {
+      "id": "C02-017",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Which statement MOST accurately explains why most countries moved from self-regulation to a statutory approach?",
+      "options": [
+        "Stock exchanges stopped providing secondary markets for shares",
+        "EU legislation required all stock exchanges to give up their rule books",
+        "As markets and institutions grew, their potential impact on the economy and society made self-regulation increasingly untenable",
+        "Self-regulation had been shown to work only for derivatives markets"
+      ],
+      "answer": 2,
+      "explanation": "The workbook says self-regulation became increasingly untenable as the potential impact of markets and institutions on the economy and society grew. That led to statutory regulators."
+    },
+    {
+      "id": "C02-018",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Which of the following statements about the UK regulatory structure is accurate?",
+      "options": [
+        "The Financial Services Act 2012 merged the FCA and PRA into the FSA",
+        "The FCA and PRA began work in April 2013 and both still use the principles originally laid down by the FSA",
+        "The PRA is responsible for about 60,000 firms that fall outside the FCA's scope",
+        "The FPC is a committee within the FCA responsible for conduct regulation"
+      ],
+      "answer": 1,
+      "explanation": "The FCA and PRA began work in April 2013 and still apply the FSA's original principles. The 2012 Act abolished the FSA, and the 60,000-firm figure belongs to the FCA."
+    },
+    {
+      "id": "C02-019",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Some EU member states did not transpose MiFID II into local law in time. What was the position in those states on 3 January 2018?",
+      "options": [
+        "MiFIR was law because it is a regulation, but MiFID II was not law because it is a directive needing transposition",
+        "MiFID II was law because it is a regulation, but MiFIR was not because it is a directive",
+        "Neither MiFID II nor MiFIR applied until each was transposed",
+        "The original 1993 Investment Services Directive automatically applied again"
+      ],
+      "answer": 0,
+      "explanation": "MiFIR is a regulation, so it became law automatically. MiFID II is a directive, so it had to be transposed into each member state's legislation. This split is the issue the workbook describes."
+    },
+    {
+      "id": "C02-020",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Under MiFID II, a firm's conflict management policy must require it to:\nI. take steps to prevent conflicts giving rise to a material risk of damaging clients' interests\nII. proactively identify business areas where conflicts are likely to arise\nIII. document each potential conflict and describe how its effect should be mitigated\nIV. publish its conflicts policy to all clients annually without request",
+      "options": [
+        "I, II and III",
+        "I and III only",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Statements I to III are requirements. The policy has to be disclosed to clients on request, not published annually to everyone, so IV is wrong."
+    },
+    {
+      "id": "C02-021",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Under MiFID II pre-trade transparency, investment exchanges, MTFs and systematic internalisers that operate continuous order-matching systems must make available:",
+      "options": [
+        "the best bid and offer of every market maker only",
+        "individual orders with the identity of each client",
+        "aggregated order information at the ten best price levels on the buy side only",
+        "aggregated order information at the five best price levels on the buy and sell side"
+      ],
+      "answer": 3,
+      "explanation": "Continuous order-matching systems must show aggregated order information at the five best price levels on each side. Publishing all market makers' best bids and offers is the rule for quote-driven markets."
+    },
+    {
+      "id": "C02-022",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "What 'public market-making obligation' does MiFID II place on a systematic internaliser?",
+      "options": [
+        "It must provide definite bid and offer quotes in liquid shares for orders below 'standard market size'",
+        "It must guarantee to fill any client order of any size at the best price on any venue",
+        "It must publish its execution policy on a public website daily",
+        "It must report all its trades to an ARM within 15 minutes"
+      ],
+      "answer": 0,
+      "explanation": "An SI must provide definite bid and offer quotes in liquid shares for orders below standard market size. This is effectively a public market-making obligation."
+    },
+    {
+      "id": "C02-023",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "A firm executes an equity trade and must publish the trade details to the market on a near real-time basis. Which arrangement and timescale apply under MiFID II?",
+      "options": [
+        "An Approved Publication Arrangement (APA), within 15 minutes depending on asset class",
+        "An Approved Reporting Mechanism (ARM), on T+1",
+        "An Approved Publication Arrangement (APA), on T+1",
+        "An Approved Reporting Mechanism (ARM), within 15 minutes"
+      ],
+      "answer": 0,
+      "explanation": "Trade publication goes to an APA in near real time, within 15 minutes depending on asset class. Transaction reporting goes to the regulator on T+1, usually through an ARM."
+    },
+    {
+      "id": "C02-024",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Which of the following statements about legal entity identifiers (LEIs) under MiFID II are correct?\nI. Firms must report, where appropriate, the LEIs of clients, counterparties and other parties to a transaction\nII. An investment firm's own LEI has to be renewed and paid for annually\nIII. LEIs are only required for retail clients\nIV. An entity without an LEI by 3 January 2018 would not be able to undertake any trading",
+      "options": [
+        "I and II only",
+        "I, II and IV",
+        "II and III",
+        "I, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "'No LEI, no trade' means statements I, II and IV are correct. Nothing in the workbook limits LEIs to retail clients."
+    },
+    {
+      "id": "C02-025",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Under Article 21 of MiFID II, which of the following is NOT a requirement for firms executing orders on behalf of clients?",
+      "options": [
+        "Reviewing the appropriateness of the venues in its execution policy at least monthly",
+        "Establishing an execution policy containing information on the venues used",
+        "Disclosing the policy to clients and obtaining their consent",
+        "Being ready, on client request, to show that an order was executed in line with the policy"
+      ],
+      "answer": 0,
+      "explanation": "Venues must be reviewed at least yearly, not monthly. The other three are Article 21 requirements."
+    },
+    {
+      "id": "C02-026",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "An investment firm operates a system, which is neither an MTF nor a regulated market, in which multiple third-party buying and selling interests interact and result in contracts. Under MiFID II this is:",
+      "options": [
+        "a systematic internaliser, as it trades on its own account",
+        "a central securities depository",
+        "an approved publication arrangement",
+        "an organised trading facility (OTF), which requires a separate permission"
+      ],
+      "answer": 3,
+      "explanation": "MiFID II created the OTF as a new kind of trading venue, operating it needs a separate permission. An SI deals on its own account and does not bring together third-party interests."
+    },
+    {
+      "id": "C02-027",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "A firm from a non-EU jurisdiction wishes to provide investment services in the EU under MiFID II. Which statement is accurate?",
+      "options": [
+        "The EC must make an equivalence decision for its jurisdiction, and the firm must at minimum establish a branch in the countries where it offers services",
+        "The firm can passport its services automatically once it obtains an LEI",
+        "The firm need only register with ESMA, and no branch is required",
+        "Third-country rules do not apply to UK firms since Brexit"
+      ],
+      "answer": 0,
+      "explanation": "Third-country firms need an EC equivalence decision and, at minimum, a branch in each country where they offer services. Since Brexit the UK counts as a third country."
+    },
+    {
+      "id": "C02-028",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "A portfolio manager wants third-party investment research. Under the MiFID II inducement rules, how may this research be paid for?",
+      "options": [
+        "By the broker as a free, bundled service with execution",
+        "Through monetary inducements received from product providers",
+        "From the client's general cash account without disclosure",
+        "By the business itself or from a separate client research payment account"
+      ],
+      "answer": 3,
+      "explanation": "Research must be paid for by the firm itself or from a separate research payment account. Monetary benefits are banned, and only minor non-monetary benefits are allowed."
+    },
+    {
+      "id": "C02-029",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "A client's portfolio has fallen 12% in value since the last periodic report. Under MiFID II, what must the firm do?",
+      "options": [
+        "Include the fall in the next quarterly report",
+        "Report the fall to the investor within 24 hours",
+        "Report the fall to the regulator on T+1",
+        "Do nothing, because the reporting threshold is a 20% fall"
+      ],
+      "answer": 1,
+      "explanation": "Any fall of 10% or more since the last periodic report must be reported to the investor within 24 hours. Periodic reporting itself must happen at least quarterly."
+    },
+    {
+      "id": "C02-030",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Under MiFID II telephone recording rules, for how long must relevant communications be kept?",
+      "options": [
+        "Three years, and up to five years where requested by the FCA",
+        "Seven years in all cases",
+        "Until the client relationship ends",
+        "Five years, and up to seven years where requested by the FCA"
+      ],
+      "answer": 3,
+      "explanation": "Communications must be kept for five years, and for up to seven years where the FCA asks."
+    },
+    {
+      "id": "C02-031",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Under MiFID II costs and charges reporting, what is the difference between ex ante and ex post reporting?",
+      "options": [
+        "Ex ante shows actual costs incurred, while ex post shows predicted costs",
+        "Ex ante shows the costs predicted before the sale, while ex post shows the actual costs incurred during the period",
+        "Ex ante is for retail clients, while ex post is for professional clients",
+        "Ex ante covers research costs, while ex post covers execution costs"
+      ],
+      "answer": 1,
+      "explanation": "Ex ante (pre-sales) reporting shows predicted costs. Ex post (post-sales) reporting shows the actual costs incurred in the period."
+    },
+    {
+      "id": "C02-032",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Which of the following is LEAST likely to be part of the content of a MiFID II client agreement?",
+      "options": [
+        "Execution venues (best execution)",
+        "Client money and assets",
+        "Conflicts of interest",
+        "The remuneration of the firm's portfolio managers"
+      ],
+      "answer": 3,
+      "explanation": "The listed contents include the firm and its services, instruments and strategies, execution venues, costs and charges, order handling, client money and assets, and conflicts of interest. Staff pay is not on the list."
+    },
+    {
+      "id": "C02-033",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Since Brexit, UK firms lost their passporting rights into the EU. Which statement about relying on equivalence decisions is accurate?",
+      "options": [
+        "Equivalence decisions were granted for all financial services under the Trade and Cooperation Agreement",
+        "Equivalence decisions are political and unilateral, and either side can withdraw them with only 30 days' notice",
+        "Equivalence decisions are permanent once granted",
+        "Equivalence decisions remove the need for UK firms to comply with any EU rules"
+      ],
+      "answer": 1,
+      "explanation": "Some equivalence decisions have been granted, such as for CCPs and CSDs. They are political and unilateral and can be withdrawn on 30 days' notice. The TCA did not cover financial services."
+    },
+    {
+      "id": "C02-034",
+      "level": "advanced",
+      "section": "1. UK and European Regulation",
+      "question": "Which of the following was NOT listed in the workbook as a new or upgraded system that MiFID II required?",
+      "options": [
+        "Tracking research consumption",
+        "Cash penalty levy processing for settlement fails",
+        "Telephone recording",
+        "Best execution reporting and oversight"
+      ],
+      "answer": 1,
+      "explanation": "Cash penalty processing for settlement fails comes from CSDR's Settlement Discipline Regime. The other three appear in the workbook's list of MiFID II technology needs."
+    },
+    {
+      "id": "C02-035",
+      "level": "intermediate",
+      "section": "2. Data Protection",
+      "question": "Which body regulates UK GDPR?",
+      "options": [
+        "The Financial Conduct Authority (FCA)",
+        "The Personal Information Protection Commission (PPC)",
+        "The Information Commissioner's Office (ICO)",
+        "The European Securities and Markets Authority (ESMA)"
+      ],
+      "answer": 2,
+      "explanation": "UK GDPR is regulated by the ICO. The PPC oversees Japan's APPI."
+    },
+    {
+      "id": "C02-036",
+      "level": "intermediate",
+      "section": "2. Data Protection",
+      "question": "Which GDPR principle requires firms to process only the personal data they need to achieve their processing purposes?",
+      "options": [
+        "Purpose limitation",
+        "Storage limitation",
+        "Data minimisation",
+        "Integrity and confidentiality"
+      ],
+      "answer": 2,
+      "explanation": "Data minimisation limits processing to the data needed. Purpose limitation is about collecting data only for clearly stated purposes."
+    },
+    {
+      "id": "C02-037",
+      "level": "intermediate",
+      "section": "2. Data Protection",
+      "question": "Japan's 'Act on the Protection of Personal Information' (APPI) is overseen by:",
+      "options": [
+        "the Information Commissioner's Office (ICO)",
+        "the Financial Services Agency (FSA)",
+        "the Personal Information Protection Commission (PPC)",
+        "the Office of Financial Research (OFR)"
+      ],
+      "answer": 2,
+      "explanation": "The APPI came into force in 2003 and is overseen by the PPC."
+    },
+    {
+      "id": "C02-038",
+      "level": "intermediate",
+      "section": "2. Data Protection",
+      "question": "Which statement best describes the current position on consumer data protection law in the USA?",
+      "options": [
+        "The American Data and Privacy Protection Act is in force at federal level",
+        "There is no single overarching law like GDPR; instead there are sector-specific laws and individual state privacy laws",
+        "The USA has adopted the EU GDPR in full",
+        "All US data protection is regulated by the CFTC"
+      ],
+      "answer": 1,
+      "explanation": "The US has no single overarching consumer data protection law. Privacy is covered by sector-specific laws and state laws. The ADPPA had only been voted through by a committee in June 2022."
+    },
+    {
+      "id": "C02-039",
+      "level": "advanced",
+      "section": "2. Data Protection",
+      "question": "Which of the following correctly compares the maximum fines for non-compliance under UK GDPR and EU GDPR?",
+      "options": [
+        "UK GDPR: up to GBP 20 million or 2% of turnover; EU GDPR: up to 17.5 million or 4% of turnover",
+        "Both: up to 10 million or 2% of turnover, whichever is lower",
+        "UK GDPR: up to GBP 17.5 million only; EU GDPR: 4% of turnover only",
+        "UK GDPR: up to GBP 17.5 million or 4% of global annual turnover; EU GDPR: up to 20 million or 4% of group worldwide turnover, whichever is higher in each case"
+      ],
+      "answer": 3,
+      "explanation": "UK GDPR fines go up to GBP 17.5 million or 4% of global annual turnover. EU GDPR fines go up to 20 million or 4% of group worldwide turnover. In both cases the higher figure applies."
+    },
+    {
+      "id": "C02-040",
+      "level": "advanced",
+      "section": "2. Data Protection",
+      "question": "In which of the following situations does the EU GDPR apply?\nI. The data controller is based in the EU\nII. The data processor is based in the EU\nIII. The data subject is based in the EU\nIV. An organisation based outside the EU collects personal data of EU residents",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 3,
+      "explanation": "The Regulation applies if the controller, processor or data subject is in the EU. It also applies to organisations outside the EU that collect or process EU residents' personal data."
+    },
+    {
+      "id": "C02-041",
+      "level": "advanced",
+      "section": "2. Data Protection",
+      "question": "A client finds that a firm holds an incorrect address for them. Under the GDPR accuracy principle, what right does the client have?",
+      "options": [
+        "To request correction within 24 hours",
+        "To request correction only at the firm's next annual data review",
+        "To ask the ICO to amend the firm's records directly",
+        "To request that the inaccurate data be erased or rectified within 30 days"
+      ],
+      "answer": 3,
+      "explanation": "Under the accuracy principle, every reasonable step must be taken to fix inaccurate data. Individuals can ask for inaccurate or incomplete data to be erased or rectified within 30 days."
+    },
+    {
+      "id": "C02-042",
+      "level": "advanced",
+      "section": "2. Data Protection",
+      "question": "A firm keeps marketing data on former clients indefinitely 'in case it is useful one day', long after the original purpose has been met. Which GDPR principles is it MOST clearly breaching?",
+      "options": [
+        "Accuracy and integrity and confidentiality",
+        "Lawfulness and accuracy",
+        "Data minimisation and accuracy",
+        "Purpose limitation and storage limitation"
+      ],
+      "answer": 3,
+      "explanation": "Purpose limitation means keeping data only as long as the stated purpose needs it. Storage limitation means deleting data once it is no longer necessary."
+    },
+    {
+      "id": "C02-043",
+      "level": "advanced",
+      "section": "2. Data Protection",
+      "question": "Why is the GDPR 'right to be forgotten' (data erasure) a particularly challenging area for technology?",
+      "options": [
+        "It requires all personal data to be encrypted with quantum-safe algorithms",
+        "It requires data to be moved to a cloud provider in the EU",
+        "It obliges firms to delete all client data after five years",
+        "Most systems and databases are designed on the assumption that data cannot be physically deleted or erased"
+      ],
+      "answer": 3,
+      "explanation": "Under data erasure, a data subject can make the controller stop holding or distributing their data. This is hard because most systems assume data cannot be physically deleted."
+    },
+    {
+      "id": "C02-044",
+      "level": "advanced",
+      "section": "2. Data Protection",
+      "question": "A data subject asks a data controller for a report of all the personal data it holds about them. In what form must the controller provide it?",
+      "options": [
+        "As a signed paper printout only",
+        "In the firm's proprietary internal format",
+        "In a commonly used and machine-readable format",
+        "In a format specified by the ICO for each request"
+      ],
+      "answer": 2,
+      "explanation": "Data subjects have a right to receive their personal data in a commonly used, machine-readable format. Systems need to be enhanced to provide this."
+    },
+    {
+      "id": "C02-045",
+      "level": "advanced",
+      "section": "2. Data Protection",
+      "question": "Which of the following organisations falls within the scope of Australia's Privacy Act 1998, as described in the workbook?",
+      "options": [
+        "A private organisation with an annual turnover of more than AUS $3 million",
+        "Only Australian Government agencies",
+        "Only organisations listed on the Australian stock exchange",
+        "Any organisation with more than 3,000 clients"
+      ],
+      "answer": 0,
+      "explanation": "The Act covers Australian Government agencies, organisations with annual turnover above AUS $3 million, and some other organisations that handle personal information."
+    },
+    {
+      "id": "C02-046",
+      "level": "advanced",
+      "section": "2. Data Protection",
+      "question": "Which statement about UK GDPR is accurate?",
+      "options": [
+        "It replaced the Data Protection Act 2018 completely",
+        "It applies only to organisations physically located in the UK",
+        "It sits alongside the Data Protection Act 2018 and also applies to organisations outside the UK that offer goods or services to, or monitor, people in the UK",
+        "It differs substantially from EU GDPR in its key principles"
+      ],
+      "answer": 2,
+      "explanation": "UK GDPR is supplemented by the DPA 2018 and reaches organisations outside the UK that target or monitor people in the UK. It mirrors EU GDPR very closely."
+    },
+    {
+      "id": "C02-047",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "According to Rule 2.1 of the Conduct of Business Sourcebook (COBS), what is the purpose of the rule set as a whole?",
+      "options": [
+        "To ensure client assets are segregated and regularly reconciled",
+        "To encourage firms to vest responsibility for effective organisation in specific directors",
+        "To ensure firms always act honestly, fairly and professionally in accordance with the best interests of their clients",
+        "To set minimum capital requirements for operational risk"
+      ],
+      "answer": 2,
+      "explanation": "COBS Rule 2.1 says firms must act honestly, fairly and professionally in clients' best interests. Segregation and reconciliation fall under CASS, and vesting responsibility falls under SYSC."
+    },
+    {
+      "id": "C02-048",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "When did the Senior Managers Regime (SMR) come into force for UK banks, building societies, credit unions and PRA-regulated investment firms?",
+      "options": [
+        "7 March 2016",
+        "9 December 2019",
+        "3 January 2018",
+        "1 April 2013"
+      ],
+      "answer": 0,
+      "explanation": "SMR started on 7 March 2016 and was extended to all FSMA-regulated firms by 2018. SMCR replaced APER for most solo-regulated firms on 9 December 2019."
+    },
+    {
+      "id": "C02-049",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under SM&CR, to whom does the Certification Regime apply?",
+      "options": [
+        "Only board directors who hold senior management functions",
+        "'Material risk-takers' and other staff who pose a risk of significant harm to the firm or its customers",
+        "Only staff who deal directly with retail clients",
+        "All external contractors and outsourced service providers"
+      ],
+      "answer": 1,
+      "explanation": "The Certification Regime covers material risk-takers and other staff who could cause significant harm. The most senior individuals fall under the Senior Managers Regime."
+    },
+    {
+      "id": "C02-050",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "On what date did SMCR replace the Approved Persons Regime (APER) for the majority of solo-regulated firms?",
+      "options": [
+        "7 March 2016",
+        "25 May 2018",
+        "9 December 2019",
+        "17 January 2025"
+      ],
+      "answer": 2,
+      "explanation": "SMCR replaced APER for most solo-regulated firms on 9 December 2019."
+    },
+    {
+      "id": "C02-051",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "The Basel Committee on Banking Supervision was formed in response to which event?",
+      "options": [
+        "The liquidation of Bankhaus Herstatt in 1974",
+        "The collapse of Barings Bank",
+        "The bankruptcy of Lehman Brothers in 2008",
+        "The failures of Enron and WorldCom"
+      ],
+      "answer": 0,
+      "explanation": "The Committee was formed after Bankhaus Herstatt in Cologne was liquidated in 1974, before counterparties had received the dollars owed to them."
+    },
+    {
+      "id": "C02-052",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which of the following is the Basel Committee's definition of operational risk?",
+      "options": [
+        "The risk of loss from movements in market prices of trading positions",
+        "The risk of loss resulting from inadequate or failed internal processes, people and systems or from external events",
+        "The risk that a counterparty fails to meet its obligations",
+        "The risk of being unable to meet cash outflows over a 30-day stress period"
+      ],
+      "answer": 1,
+      "explanation": "This is the Basel Committee's formal and most widely accepted definition of operational risk."
+    },
+    {
+      "id": "C02-053",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "In the Basel II 'three pillars' concept, Pillar 3 is:",
+      "options": [
+        "minimum capital requirements",
+        "market discipline",
+        "supervisory review",
+        "residual risk"
+      ],
+      "answer": 1,
+      "explanation": "Pillar 1 is minimum capital requirements, Pillar 2 is supervisory review and Pillar 3 is market discipline."
+    },
+    {
+      "id": "C02-054",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under the Basel II Basic Indicator Approach, what fixed percentage ('alpha') of gross income must a bank hold as operational risk capital?",
+      "options": [
+        "8%",
+        "12%",
+        "15%",
+        "18%"
+      ],
+      "answer": 2,
+      "explanation": "The Basel Committee sets alpha at 15% of gross income. The 12% to 18% range applies to the beta factors used in the Standardised Approach."
+    },
+    {
+      "id": "C02-055",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "What was the main aim of the Foreign Account Tax Compliance Act (FATCA)?",
+      "options": [
+        "To improve transparency in OTC derivatives markets",
+        "To harmonise the regulation of central securities depositories",
+        "To combat tax evasion by US persons holding investments in offshore accounts",
+        "To protect the personal data of US consumers"
+      ],
+      "answer": 2,
+      "explanation": "FATCA is part of US efforts against tax evasion by US persons with offshore investments. It requires reporting of foreign account holdings."
+    },
+    {
+      "id": "C02-056",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under FATCA, which form will an FFI obtain from individual holders of new accounts identified as held by US persons?",
+      "options": [
+        "Form W-8BEN",
+        "Form 1099",
+        "Form W-9",
+        "Form P60"
+      ],
+      "answer": 2,
+      "explanation": "The workbook says FFIs obtain Form W-9 from individual holders of new accounts identified as held by US persons."
+    },
+    {
+      "id": "C02-057",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which event in particular led to the passing of the Dodd-Frank Act?",
+      "options": [
+        "The bankruptcy of Lehman Brothers in September 2008",
+        "The liquidation of Bankhaus Herstatt in 1974",
+        "The collapse of Barings Bank",
+        "The introduction of the euro"
+      ],
+      "answer": 0,
+      "explanation": "Dodd-Frank followed the credit crunch of 2007-08, and in particular the Lehman Brothers bankruptcy, where unwinding OTC derivative positions proved very difficult."
+    },
+    {
+      "id": "C02-058",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "What is the main purpose of the European Market Infrastructure Regulation (EMIR)?",
+      "options": [
+        "To harmonise the authorisation of central securities depositories",
+        "To ensure AI systems used in the EU are safe and transparent",
+        "To regulate the use of personal data",
+        "To improve transparency and reduce the risks associated with the derivatives market"
+      ],
+      "answer": 3,
+      "explanation": "EMIR aims to improve transparency and reduce risk in the derivatives market. It also set common standards for CCPs and trade repositories."
+    },
+    {
+      "id": "C02-059",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under CSDR Phase 4 (Electronic Book Entry), from January 2025:",
+      "options": [
+        "only new share issues need to be in electronic book-entry form",
+        "cash penalties will apply to all late settlements",
+        "CSDs must offer omnibus and individual client segregation",
+        "all transferable securities should be held in electronic book-entry form, and share certificates will be phased out"
+      ],
+      "answer": 3,
+      "explanation": "From January 2023 new share issues had to be in book-entry form. From January 2025 this extends to all transferable securities and certificates are phased out."
+    },
+    {
+      "id": "C02-060",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "What is the prime purpose of the EU Digital Operational Resilience Act (DORA), which took effect on 17 January 2025?",
+      "options": [
+        "To regulate the use of artificial intelligence in financial services",
+        "To ensure financial institutions can withstand, respond to and recover from ICT-related disruptions",
+        "To harmonise settlement discipline across EU CSDs",
+        "To protect the personal data of EU residents"
+      ],
+      "answer": 1,
+      "explanation": "DORA's prime purpose is to make sure financial institutions can withstand, respond to and recover from ICT-related disruptions such as cyberattacks, system failures and third-party risks."
+    },
+    {
+      "id": "C02-061",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under the EU AI Act, what is the treatment of AI systems in the 'unacceptable risk' category, such as government social scoring systems?",
+      "options": [
+        "They are allowed subject to transparency obligations",
+        "They are allowed subject to strict obligations such as risk assessments and human oversight",
+        "They have no specific compliance rules",
+        "They are completely banned"
+      ],
+      "answer": 3,
+      "explanation": "Unacceptable-risk AI is banned outright. Transparency obligations apply to limited risk, and strict obligations apply to high risk."
+    },
+    {
+      "id": "C02-062",
+      "level": "intermediate",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "In the context of KYC, what role do customer relationship management (CRM) systems typically play?",
+      "options": [
+        "They calculate operational risk capital under Basel II",
+        "They report swap trades to trade repositories within 15 minutes",
+        "They act as a central repository for client information, including verification records and a history of client contact",
+        "They generate MiFID II transaction reports"
+      ],
+      "answer": 2,
+      "explanation": "CRM systems hold client information in one place, including KYC verification records and scanned ID. A full system also keeps a history of all client contact."
+    },
+    {
+      "id": "C02-063",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which set of FCA/PRA rules requires regulated firms to vest responsibility for effective and responsible organisation in specific directors and senior managers, and amplifies Principle 3?",
+      "options": [
+        "Conduct of Business Sourcebook (COBS)",
+        "Senior Management Arrangements, Systems and Controls (SYSC)",
+        "Client Asset Sourcebook (CASS)",
+        "Approved Persons Regime (APER)"
+      ],
+      "answer": 1,
+      "explanation": "SYSC's purposes include amplifying Principle 3 and vesting responsibility in specific directors and senior managers. COBS covers conduct of business and CASS covers client assets."
+    },
+    {
+      "id": "C02-064",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "A broker uses securities it holds on behalf of clients to deliver a trade carried out for its own account. Which rule set is MOST directly breached?",
+      "options": [
+        "COBS, because the firm did not act in the client's best interests",
+        "SYSC, because senior managers did not vest responsibility",
+        "CASS, because client assets must be segregated from the firm's own assets",
+        "SM&CR, because no statement of responsibilities was produced"
+      ],
+      "answer": 2,
+      "explanation": "CASS requires client assets to be segregated from the firm's own, so they cannot be used to deliver the firm's trades. They must also be regularly reconciled and any shortfall put right."
+    },
+    {
+      "id": "C02-065",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under the Senior Managers Regime (SMR), firms need to:\nI. ensure each senior manager has a statement of responsibilities\nII. produce a firm responsibilities map\nIII. ensure all senior managers are pre-approved by the regulators before carrying out their roles\nIV. reassess the fitness and propriety of certified staff annually",
+      "options": [
+        "I and II only",
+        "I, II and III",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Statements I to III are SMR requirements. Annual reassessment of certified staff (IV) belongs to the Certification Regime."
+    },
+    {
+      "id": "C02-066",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which of the following is NOT among the data that firms must keep to comply with SM&CR?",
+      "options": [
+        "All senior managers' statements of responsibilities",
+        "The firm's responsibilities map",
+        "A log of the firm's operational risk loss events for Basel II",
+        "Details of regulatory approvals and whether certified individuals have been assessed as fit and proper"
+      ],
+      "answer": 2,
+      "explanation": "SM&CR data covers statements of responsibilities, the responsibilities map, and approval and fit-and-proper details. Operational loss data relates to Basel II."
+    },
+    {
+      "id": "C02-067",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which of the following is NOT one of the three requirements an individual must meet to be an approved person?",
+      "options": [
+        "Meet the requirements of the FCA's 'fit and proper' test and follow its principles",
+        "Comply with the Statements of Principle and Code of Practice",
+        "Report anything that could affect their ongoing suitability to the FCA and the authorised firm",
+        "Hold a statement of responsibilities mapped to the firm's responsibilities map"
+      ],
+      "answer": 3,
+      "explanation": "The three APER requirements are being fit and proper, following the Statements of Principle and Code of Practice, and reporting matters affecting suitability. Statements of responsibilities and responsibilities maps are SMR requirements."
+    },
+    {
+      "id": "C02-068",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "According to the workbook, the technology implications of the Approved Persons Regime mainly concern:",
+      "options": [
+        "monitoring staff capability and managing system access",
+        "reporting swap trades to trade repositories",
+        "calculating capital ratios",
+        "producing ex ante cost disclosures"
+      ],
+      "answer": 0,
+      "explanation": "Firms use systems to record staff skills and suitability for controlled functions. They also restrict system access to approved or suitably skilled people."
+    },
+    {
+      "id": "C02-069",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Firms need technology to collect data at the right level of accuracy and timeliness for regulation. Which pairing of data and regulatory purpose is correct?",
+      "options": [
+        "Near real-time data for MiFID II transaction reporting",
+        "T+1 data for MiFID II trade publication",
+        "Settlement positions for MiFID II best execution tracking",
+        "Accurate settlement positions for CSDR cash levy processing"
+      ],
+      "answer": 3,
+      "explanation": "The workbook pairs T+1 data with transaction reporting, near real-time data with trade publication, trade data with best execution tracking, and settlement positions with CSDR cash levies."
+    },
+    {
+      "id": "C02-070",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under the Basel I Accord, how were the three key Pillar 1 risks treated?\nI. Credit risk was dealt with in a simple manner\nII. Market risk was an afterthought\nIII. Operational risk was not dealt with at all\nIV. Operational risk was measured using the Advanced Measurement Approach",
+      "options": [
+        "I and III only",
+        "II and IV",
+        "I, II and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "Basel I handled credit risk simply, treated market risk as an afterthought and left out operational risk entirely. Operational risk was first addressed in Basel II."
+    },
+    {
+      "id": "C02-071",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under Basel II, Pillar 2 provides a framework for dealing with risks such as reputational, liquidity and legal risk. What title does the Accord give to these risks combined?",
+      "options": [
+        "Residual risk",
+        "Systemic risk",
+        "Operational risk",
+        "Settlement risk"
+      ],
+      "answer": 0,
+      "explanation": "Pillar 2 groups reputational, liquidity and legal risk together as residual risk."
+    },
+    {
+      "id": "C02-072",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which statement MOST accurately describes the Standardised Approach to operational risk under Basel II?",
+      "options": [
+        "A single fixed 15% of total gross income is held as capital",
+        "The bank uses its own internal measurement system and loss data",
+        "Capital is based on a 99% VaR over a ten-day holding period",
+        "Gross income is split across defined business lines and multiplied by a business-line factor (beta) of 12-18%, and the results are summed"
+      ],
+      "answer": 3,
+      "explanation": "The Standardised Approach applies beta factors of 12% to 18% to gross income by business line and adds up the results. A single 15% alpha is the Basic Indicator Approach, and own internal models are the AMA."
+    },
+    {
+      "id": "C02-073",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "What is the primary motive for a firm to move from the Standardised Approach to the Advanced Measurement Approach (AMA)?",
+      "options": [
+        "To avoid the need for regulatory approval",
+        "To reduce its capital allocation requirement, which rewards more sophisticated risk management",
+        "To be able to use a fixed alpha factor",
+        "To avoid having to disclose information under Pillar 3"
+      ],
+      "answer": 1,
+      "explanation": "The AMA lets banks use their own internal measurement and loss data. The main motive is a lower capital allocation, although regulator approval and stricter criteria are needed."
+    },
+    {
+      "id": "C02-074",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Banks that adopt AMA may use their own value-at-risk (VaR) models for market risk if they pass a review. Which of the following is NOT one of the basic standards?",
+      "options": [
+        "Historic data must cover a minimum period of 100 days",
+        "The VaR estimate must be to a 99% confidence level",
+        "Losses must be calculated on the basis of a ten-day holding period",
+        "Historic data must cover a minimum period of 250 days"
+      ],
+      "answer": 0,
+      "explanation": "The standards are a 99% confidence level, a ten-day holding period and at least 250 days of historic data. 100 days is wrong."
+    },
+    {
+      "id": "C02-075",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "A small domestic bank with gross income of GBP 200 million uses the Basel II Basic Indicator Approach. How much operational risk capital must it hold?",
+      "options": [
+        "GBP 30 million",
+        "GBP 16 million",
+        "GBP 24 million",
+        "GBP 36 million"
+      ],
+      "answer": 0,
+      "explanation": "The Basic Indicator Approach requires a fixed alpha of 15% of gross income: 15% x GBP 200m = GBP 30m. The other figures use 8%, 12% and 18%."
+    },
+    {
+      "id": "C02-076",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which option lists the three Basel II approaches for calculating operational risk exposure in order of INCREASING complexity and risk-sensitivity?",
+      "options": [
+        "Basic Indicator Approach, Standardised Approach, Advanced Measurement Approach",
+        "Standardised Approach, Basic Indicator Approach, Advanced Measurement Approach",
+        "Advanced Measurement Approach, Standardised Approach, Basic Indicator Approach",
+        "Basic Indicator Approach, Advanced Measurement Approach, Standardised Approach"
+      ],
+      "answer": 0,
+      "explanation": "The Basic Indicator Approach is the simplest, the Standardised Approach is more refined, and the AMA is the most risk-sensitive."
+    },
+    {
+      "id": "C02-077",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Hackers break into a firm's network and steal client information. Under which Basel operational risk event type is this classified?",
+      "options": [
+        "Internal fraud",
+        "Business disruption and systems failures",
+        "Clients, products and business practice",
+        "External fraud"
+      ],
+      "answer": 3,
+      "explanation": "External fraud includes theft of information, hacking damage, third-party theft and forgery. Anti-virus, anti-spyware and firewalls can reduce it."
+    },
+    {
+      "id": "C02-078",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "A defect in a newly deployed trading application causes incorrect trades. Under the workbook's description of the Basel event types, 'product defects', including defects in software and hardware, fall under which event type?",
+      "options": [
+        "Clients, products and business practice",
+        "Execution, delivery and process management",
+        "Damage to physical assets",
+        "Internal fraud"
+      ],
+      "answer": 0,
+      "explanation": "The workbook says product defects under 'clients, products and business practice' include software and hardware defects. Good change control and configuration management reduce them."
+    },
+    {
+      "id": "C02-079",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "A clerk keys a trade with the wrong quantity, and as a result the firm fails to submit a mandatory regulatory report. Under which Basel event type do these fall?",
+      "options": [
+        "Clients, products and business practice",
+        "Business disruption and systems failures",
+        "Execution, delivery and process management",
+        "External fraud"
+      ],
+      "answer": 2,
+      "explanation": "Data entry errors, accounting errors, failed mandatory reporting and negligent loss of client assets all belong to execution, delivery and process management."
+    },
+    {
+      "id": "C02-080",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which of the following was NOT listed in the workbook as a type of business application affected by Basel II?",
+      "options": [
+        "Applications that calculate VaR",
+        "Applications that mark positions to market",
+        "Applications that record telephone conversations",
+        "Applications that perform internal and external reconciliations of cash and securities"
+      ],
+      "answer": 2,
+      "explanation": "The Basel II applications listed are VaR, mark-to-market, interest accruals and reconciliations. Telephone recording is a MiFID II requirement."
+    },
+    {
+      "id": "C02-081",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which of the following statements about Basel III are correct?\nI. Banks must hold 4.5% of common equity of risk-weighted assets, up from 2% in Basel II\nII. Banks must hold 6% of Tier 1 capital, up from 4% in Basel II\nIII. A mandatory capital conservation buffer of 2.5% is introduced\nIV. A minimum leverage ratio of 8% is introduced",
+      "options": [
+        "I, II and III",
+        "I and II only",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Statements I to III are correct. The Basel III minimum leverage ratio is 3%, not 8%."
+    },
+    {
+      "id": "C02-082",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which statement correctly distinguishes the two Basel III liquidity ratios?",
+      "options": [
+        "The LCR covers a one-year stress period; the NSFR covers 30 days",
+        "The LCR is a discretionary buffer of up to 2.5%; the NSFR is a 3% leverage ratio",
+        "The LCR applies only to insurers; the NSFR applies only to banks",
+        "The LCR requires enough high-quality liquid assets to cover total net cash outflows over 30 days; the NSFR requires available stable funding to exceed required stable funding over a one-year period of extended stress"
+      ],
+      "answer": 3,
+      "explanation": "The LCR is about high-quality liquid assets against 30-day net outflows. The NSFR is about stable funding over a one-year period of extended stress."
+    },
+    {
+      "id": "C02-083",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under FATCA due diligence on existing accounts, which of the following could be treated as a non-US account without further search?",
+      "options": [
+        "An individual account of $75,000",
+        "An entity account of $300,000",
+        "An entity account of $200,000",
+        "An individual account of $1.2 million"
+      ],
+      "answer": 2,
+      "explanation": "Accounts under $50,000 for individuals and under $250,000 for entities can be treated as non-US. Accounts over $1 million get special, more onerous due diligence."
+    },
+    {
+      "id": "C02-084",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "A UK FFI fails to receive requested FATCA documentation from a client. Which statement is accurate?",
+      "options": [
+        "The client is a 'politically exposed person' and requires enhanced due diligence",
+        "The client is a 'recalcitrant account holder', and the UK FFI reports to HMRC rather than directly to the IRS",
+        "The UK FFI must apply 30% withholding and report directly to the IRS",
+        "The account must be closed immediately under the Money Laundering Regulations"
+      ],
+      "answer": 1,
+      "explanation": "A client who does not provide documents is a recalcitrant account holder. This would normally mean 30% withholding and reporting to the IRS, but under the IGA UK FFIs report to HMRC."
+    },
+    {
+      "id": "C02-085",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which of the following would NOT, on its own, be listed in the workbook as an indication requiring a new account to be scrutinised for potential US status under FATCA?",
+      "options": [
+        "A US place of birth for the account holder",
+        "The client holds shares in a US-listed company",
+        "Standing instructions to transfer funds to an account maintained in the US",
+        "A power of attorney granted to a person with a US address"
+      ],
+      "answer": 1,
+      "explanation": "The listed indicators include US residence or citizenship documents, a US address, a US place of birth, care-of or PO box addresses, a power of attorney to a US-addressed person, standing instructions to US accounts and a US telephone number. Holding US shares is not on the list."
+    },
+    {
+      "id": "C02-086",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which Dodd-Frank provision created a new Office of Financial Research (OFR) within the Treasury to collect financial data and conduct economic analysis?",
+      "options": [
+        "Consumer protection",
+        "Executive compensation and corporate governance",
+        "Investor protection",
+        "Technical expertise"
+      ],
+      "answer": 3,
+      "explanation": "The 'technical expertise' provision created the OFR to support the council's work. Consumer protection created a watchdog within the Fed."
+    },
+    {
+      "id": "C02-087",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "The Lehman Brothers liquidators found it very hard to unwind the firm's OTC derivative positions. Which Dodd-Frank-driven requirement directly addresses the fact that there was no single database of these trades?",
+      "options": [
+        "All OTC derivative trades must be entered into a trade repository maintained by an independent third party",
+        "Swap counterparties must be identified by a legal entity identifier",
+        "Shareholders must have a non-binding vote on executive pay",
+        "Credit rating agencies must meet new transparency rules"
+      ],
+      "answer": 0,
+      "explanation": "Because there was no single database of Lehman's OTC derivative trades, the CFTC now requires them to be recorded in an independent trade repository. EMIR has an almost identical requirement."
+    },
+    {
+      "id": "C02-088",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which of the following is NOT introduced by EMIR?",
+      "options": [
+        "A reporting obligation for OTC and ETD derivatives",
+        "Mandatory buy-ins for late settlement of securities",
+        "A clearing obligation for eligible OTC derivatives",
+        "Rules on the establishment of interoperability between CCPs"
+      ],
+      "answer": 1,
+      "explanation": "EMIR covers derivatives reporting, clearing, risk mitigation for bilaterally cleared OTC derivatives, rules for CCPs and trade repositories, and CCP interoperability. Mandatory buy-ins come from CSDR."
+    },
+    {
+      "id": "C02-089",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under CSDR Phase 2 (Internalised Settlement Reporting), what must a settlement internaliser report to its local competent authority?",
+      "options": [
+        "Quarterly, the volume and value of all transactions settled outside a securities settlement system",
+        "Daily, the cash penalties accrued on late settlements",
+        "Annually, the choice of omnibus or segregated accounts offered to clients",
+        "On T+1, all trades executed outside an MTF"
+      ],
+      "answer": 0,
+      "explanation": "Phase 2 requires quarterly reporting of the volume and value of transactions settled outside a securities settlement system. It went live in the UK in July 2019."
+    },
+    {
+      "id": "C02-090",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which statement about the CSDR Settlement Discipline Regime (Phase 3) is accurate?",
+      "options": [
+        "Cash penalties are payable daily, and mandatory buy-ins went live on 1 February 2022",
+        "It requires CSDs to offer individual client segregation",
+        "Cash penalty fines accrue daily but are payable monthly, while mandatory buy-ins were delayed by ESMA",
+        "It requires all new share issues to be in electronic book-entry form"
+      ],
+      "answer": 2,
+      "explanation": "From 1 February 2022 Phase 3 brought daily-accruing, monthly-payable cash penalties. ESMA delayed mandatory buy-ins in November 2021."
+    },
+    {
+      "id": "C02-091",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under MiFID II client classification, used as part of KYC, a pension fund would normally be classified as a(n):",
+      "options": [
+        "eligible counterparty",
+        "retail client",
+        "politically exposed person",
+        "professional client"
+      ],
+      "answer": 3,
+      "explanation": "The workbook gives a pension fund as its example of a professional client. A regulated bank is an eligible counterparty and a private individual is a retail client."
+    },
+    {
+      "id": "C02-092",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Under the Money Laundering Regulations, Client Due Diligence (CDD) must be carried out when the regulated firm:\nI. establishes a business relationship\nII. carries out an occasional transaction\nIII. suspects money laundering or terrorist financing\nIV. doubts the integrity of information previously obtained for CDD purposes",
+      "options": [
+        "I and II only",
+        "I, III and IV only",
+        "I, II, III and IV",
+        "II and III only"
+      ],
+      "answer": 2,
+      "explanation": "All four situations trigger CDD under the Money Laundering Regulations."
+    },
+    {
+      "id": "C02-093",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which of the following clients would require Enhanced Due Diligence (EDD) under the Money Laundering Regulations?",
+      "options": [
+        "A UK pension fund classified as a professional client",
+        "A regulated bank classified as an eligible counterparty",
+        "A person who was not personally present when the CDD identity checks were carried out",
+        "Any client holding an account worth more than $50,000"
+      ],
+      "answer": 2,
+      "explanation": "EDD is required for clients not personally present at CDD checks and for politically exposed persons."
+    },
+    {
+      "id": "C02-094",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which documentary evidence is appropriate under CDD to prove the identity and existence of a new corporate client?",
+      "options": [
+        "A utilities bill in the company's name only",
+        "A passport of any one employee",
+        "Its constitutional documents (Articles and Memorandum of Association) and sets of accounts",
+        "A copy of a trust deed"
+      ],
+      "answer": 2,
+      "explanation": "Corporate identity is proved from constitutional documents and accounts. For smaller companies, key individuals such as directors and shareholders must also be verified."
+    },
+    {
+      "id": "C02-095",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "In March 2012, Coutts & Co was fined GBP 8.75 million for AML failings after settling early. What would the penalty have been without the early settlement discount, and what was the discount?",
+      "options": [
+        "GBP 12.5 million, with a 20% discount",
+        "GBP 12.5 million, with a 30% discount",
+        "GBP 17.5 million, with a 30% discount",
+        "GBP 10.0 million, with a 20% discount"
+      ],
+      "answer": 1,
+      "explanation": "The workbook says Coutts got a 30% discount for settling early, and the fine would otherwise have been GBP 12.5 million (12.5m x 70% = 8.75m)."
+    },
+    {
+      "id": "C02-096",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "A technology team supports a system used by external clients. Which request would require the MOST rigorous authentication of the caller?",
+      "options": [
+        "A request for system access or password administration",
+        "A report of a bug in a piece of code",
+        "A suggestion for a new screen layout",
+        "A query about planned system maintenance times"
+      ],
+      "answer": 0,
+      "explanation": "The workbook says the information needed to validate a client depends on the request. Someone reporting a bug may not need full authentication, but someone asking for system access or password administration does."
+    },
+    {
+      "id": "C02-097",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which of the following is NOT one of DORA's five pillars?",
+      "options": [
+        "Mapping important business services and setting impact tolerances",
+        "ICT risk management",
+        "Digital operational resilience testing, including threat-led penetration testing",
+        "Third-party risk management"
+      ],
+      "answer": 0,
+      "explanation": "DORA's pillars are ICT risk management, incident reporting, resilience testing, third-party risk management and information sharing. Mapping important business services and setting impact tolerances comes from the UK's PS21/3 framework."
+    },
+    {
+      "id": "C02-098",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which statement MOST accurately compares DORA with the UK's approach?",
+      "options": [
+        "The UK adopted DORA in full on 17 January 2025",
+        "The UK framework is narrower than DORA, covering only cyberattacks",
+        "The UK has not adopted DORA but has a parallel framework (Operational Resilience Rules plus the Critical Third-Party regime) covering wider operational resilience, while DORA is very much ICT-focused",
+        "The UK has no rules on operational resilience or critical third parties"
+      ],
+      "answer": 2,
+      "explanation": "The UK has a parallel framework: PS21/3, with full compliance due by 31 March 2025, and the CTP regime from 1 January 2025. It covers wider operational resilience, whereas DORA focuses on ICT."
+    },
+    {
+      "id": "C02-099",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "A firm deploys a customer-service chatbot in the EU. Under the EU AI Act, how is this classified and treated?",
+      "options": [
+        "Unacceptable risk, completely banned",
+        "Limited risk, allowed subject to transparency obligations",
+        "High risk, subject to strict obligations before use",
+        "Minimal risk, with no specific compliance rules"
+      ],
+      "answer": 1,
+      "explanation": "Chatbots and deep fakes are limited risk and are allowed subject to transparency obligations. Spam filters are an example of minimal risk."
+    },
+    {
+      "id": "C02-100",
+      "level": "advanced",
+      "section": "3. The Impact of Regulation on Technology",
+      "question": "Which statement MOST accurately describes the UK approach to regulating AI at the time of writing (August 2025)?",
+      "options": [
+        "A single UK AI Act mirroring the EU's four risk levels",
+        "A pro-innovation, sector-based approach in which existing regulators apply existing laws, with no risk allocation",
+        "A complete ban on AI in financial services",
+        "Direct application of the EU AI Act through equivalence"
+      ],
+      "answer": 1,
+      "explanation": "The UK has no single AI law. Regulators such as the ICO, CMA and FCA apply existing laws within their own areas, and unlike the EU Act there is no risk allocation."
+    }
+  ]
+}

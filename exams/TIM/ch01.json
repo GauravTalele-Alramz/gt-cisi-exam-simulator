@@ -1,0 +1,1406 @@
+{
+  "chapter": 1,
+  "title": "Technology in Investment Management",
+  "questions": [
+    {
+      "id": "C01-001",
+      "level": "intermediate",
+      "section": "1. Introduction",
+      "question": "According to the workbook, what is one of the goals of the technology department in most investment firms?",
+      "options": [
+        "The replacement of custodians with in-house safekeeping",
+        "The elimination of all regulatory reporting",
+        "The removal of the need for trading venues",
+        "The achievement of automation"
+      ],
+      "answer": 3,
+      "explanation": "Chapter 1 explains the concept of automation and states that achieving automation is one of the goals of the technology department in most investment firms."
+    },
+    {
+      "id": "C01-002",
+      "level": "intermediate",
+      "section": "1. Introduction",
+      "question": "According to the workbook, which two things must an asset management firm have in relation to its technology?",
+      "options": [
+        "Cloud-hosted applications and a dedicated data science team",
+        "Bespoke in-house systems and an offshore support team",
+        "Open-source software and an outsourced administration function",
+        "A robust technology infrastructure and the relevant capabilities and controls to manage it"
+      ],
+      "answer": 3,
+      "explanation": "The introduction states that firms must have both a robust technology infrastructure and the relevant capabilities and controls to manage it, as they could not operate without technology."
+    },
+    {
+      "id": "C01-003",
+      "level": "advanced",
+      "section": "1. Introduction",
+      "question": "A candidate wants to study how a securities trade is processed, from the order through to the position that results from the settled trade. Which chapters of the workbook cover this?",
+      "options": [
+        "Chapters 4 to 7 inclusive",
+        "Chapters 1 to 3 inclusive",
+        "Chapters 8 to 10 inclusive",
+        "Chapters 3 to 6 inclusive"
+      ],
+      "answer": 0,
+      "explanation": "Chapters 4 to 7 take the reader through trade processing from the order to the settled position; chapters 8 to 10 deal with technology management issues."
+    },
+    {
+      "id": "C01-004",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Why are UK building societies often described as mutual societies?",
+      "options": [
+        "They are owned and guaranteed by the government",
+        "They are subsidiaries of insurance companies",
+        "They are owned by shareholders whose shares are listed on a stock exchange",
+        "They are jointly owned by the individuals who have deposited or borrowed money from them"
+      ],
+      "answer": 3,
+      "explanation": "Building societies are jointly owned by their members, ie, the individuals that have deposited or borrowed money from them, which is why they are called mutual societies."
+    },
+    {
+      "id": "C01-005",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Legislation introduced in the late 1980s allowed building societies to become companies or banks. What is this process known as?",
+      "options": [
+        "Demutualisation",
+        "Privatisation",
+        "Securitisation",
+        "Consolidation"
+      ],
+      "answer": 0,
+      "explanation": "The workbook calls the conversion of building societies into companies or banks 'demutualisation'."
+    },
+    {
+      "id": "C01-006",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following best describes asset owners?",
+      "options": [
+        "Organisations and individuals that legally own the assets managed by firms",
+        "Firms responsible for the day-to-day decision-making on investment portfolios",
+        "Firms that undertake investment administration on behalf of other firms",
+        "Banks that hold securities in safekeeping on behalf of others"
+      ],
+      "answer": 0,
+      "explanation": "Asset owners are the organisations and individuals that legally own the assets managed by firms; the distractors describe fund managers, custodians and TPAs."
+    },
+    {
+      "id": "C01-007",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "According to a common definition given in the workbook, an ultra-high net worth individual (UHNWI) has investable assets of at least:",
+      "options": [
+        "$10 million",
+        "$100 million",
+        "$1 million",
+        "$30 million"
+      ],
+      "answer": 3,
+      "explanation": "A common definition of a UHNWI is an individual with investable assets of at least $30 million, usually excluding personal assets and property."
+    },
+    {
+      "id": "C01-008",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Fund management is also known as:",
+      "options": [
+        "Wealth management or stockbroking",
+        "Custody or safekeeping",
+        "Asset management or investment management",
+        "Corporate finance or advisory work"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that fund management is also known as asset management or investment management."
+    },
+    {
+      "id": "C01-009",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Wealth managers are also known as:",
+      "options": [
+        "Institutional fund managers",
+        "Private client stockbrokers",
+        "Independent financial advisers",
+        "Third-party administrators"
+      ],
+      "answer": 1,
+      "explanation": "Wealth managers, also known as private client stockbrokers, arrange stock market trades on behalf of private investors and charity clients."
+    },
+    {
+      "id": "C01-010",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following best describes a robo-advisor?",
+      "options": [
+        "An adviser tied to a single fund provider who recommends only that provider's funds",
+        "A custodian that uses automated systems to settle trades",
+        "A trading venue that matches orders automatically without a market maker",
+        "A firm providing online investment services based on computerised rules and/or algorithms with minimal human involvement"
+      ],
+      "answer": 3,
+      "explanation": "Robo-advisors provide investment services online based on computerised rules and/or algorithms with a minimal amount of human involvement."
+    },
+    {
+      "id": "C01-011",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "What is the main role of a custodian?",
+      "options": [
+        "To advise companies wishing to float on the stock market",
+        "To establish a client's investment objectives and attitude to risk",
+        "To provide safe custody services, looking after portfolios of shares and bonds on behalf of others",
+        "To provide a regulated marketplace where financial instruments are traded"
+      ],
+      "answer": 2,
+      "explanation": "Custodians are banks that specialise in safe custody services, looking after portfolios of shares and bonds on behalf of fund managers, pension funds and insurance companies."
+    },
+    {
+      "id": "C01-012",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "What do third-party administrators (TPAs) do?",
+      "options": [
+        "Provide online platforms for retail investors to place orders",
+        "Underwrite initial public offerings",
+        "Legally own the assets managed by fund managers",
+        "Undertake investment administration on behalf of other firms"
+      ],
+      "answer": 3,
+      "explanation": "TPAs specialise in undertaking investment administration on behalf of other firms; their growth has been driven by the increasing use of outsourcing."
+    },
+    {
+      "id": "C01-013",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "How does the workbook define a trading venue?",
+      "options": [
+        "A firm that invests money on behalf of pension funds and insurance companies",
+        "A regulated marketplace where financial instruments such as shares, bonds, derivatives or ETFs are traded",
+        "An online service that lets retail investors view all their investments on one website",
+        "A bank that arranges settlement of purchases and sales of securities"
+      ],
+      "answer": 1,
+      "explanation": "A trading venue is a regulated marketplace where financial instruments such as shares, bonds, derivatives or ETFs are traded."
+    },
+    {
+      "id": "C01-014",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following services is typically provided by a retail (high street) bank?",
+      "options": [
+        "Holding assets in safekeeping for pension funds",
+        "Arranging finance for companies wishing to float on the stock market",
+        "Corporate finance advice on mergers and acquisitions",
+        "Taking deposits from, and lending funds to, retail customers"
+      ],
+      "answer": 3,
+      "explanation": "Retail banks take deposits from, and lend to, retail customers and provide payment and money transmission services; the other options describe investment banks and custodians."
+    },
+    {
+      "id": "C01-015",
+      "level": "intermediate",
+      "section": "2. Financial Services Sector Participants",
+      "question": "How does the workbook describe hedge funds?",
+      "options": [
+        "Actively managed portfolios using advanced strategies such as leveraged, long, short and derivative positions to generate high returns",
+        "Mutual societies owned by their depositors and borrowers",
+        "Passively managed index funds aimed at small retail investors",
+        "State-owned funds set up when governments have a budgetary surplus"
+      ],
+      "answer": 0,
+      "explanation": "Hedge funds are part of the fund management sector and are actively managed portfolios using advanced strategies such as leverage, long, short and derivative positions to generate high returns."
+    },
+    {
+      "id": "C01-016",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following is NOT one of the five most common asset owners within the UK listed in the workbook?",
+      "options": [
+        "Sovereign wealth funds",
+        "Custodians",
+        "Insurance companies",
+        "Retail investors"
+      ],
+      "answer": 1,
+      "explanation": "The five most common UK asset owners are pension funds, SWFs, insurance companies, UHNWIs and retail investors; custodians look after assets but do not own them."
+    },
+    {
+      "id": "C01-017",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following are among the five most common asset owners within the UK?\nI. Pension funds\nII. Sovereign wealth funds\nIII. Fund managers\nIV. Ultra-high net worth individuals",
+      "options": [
+        "II, III and IV",
+        "I and III only",
+        "I, II and III",
+        "I, II and IV"
+      ],
+      "answer": 3,
+      "explanation": "Pension funds, SWFs and UHNWIs are asset owners; fund managers manage assets on behalf of the owners rather than owning them."
+    },
+    {
+      "id": "C01-018",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following most accurately describes the two main purposes of a sovereign wealth fund?",
+      "options": [
+        "To control the money supply and to support the exchange rate",
+        "To finance a government's budget deficit and to repay national debt",
+        "To pay pensioners and to meet insurance claims",
+        "To reduce the volatility of government revenues against the boom-bust cycle, and to develop savings for the future"
+      ],
+      "answer": 3,
+      "explanation": "SWFs are used to reduce the volatility of government revenues and mitigate the boom-bust cycle, and to develop savings for the future; they are typically funded when there is a budgetary surplus."
+    },
+    {
+      "id": "C01-019",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "According to the workbook, why do pension funds invest in derivative instruments?",
+      "options": [
+        "To protect or hedge against market falls",
+        "To speculate on changes in credit spreads",
+        "To gain exposure to private equity and property",
+        "To avoid paying stamp duty on share purchases"
+      ],
+      "answer": 0,
+      "explanation": "Pension funds invest in traditional and alternative assets, and in derivatives to protect or hedge against market falls, so that there is sufficient cash to pay pensioners."
+    },
+    {
+      "id": "C01-020",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following is NOT one of the services typically provided by an investment banking group?",
+      "options": [
+        "Corporate finance and advisory work on mergers and acquisitions",
+        "Treasury dealing in foreign currencies for corporate clients",
+        "Securities trading in equities, bonds and derivatives",
+        "Taking deposits from retail customers through a branch network"
+      ],
+      "answer": 3,
+      "explanation": "Taking retail deposits through branches is a retail bank service; the other three are listed as investment banking services."
+    },
+    {
+      "id": "C01-021",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "A corporate client wants to protect itself from interest rate and exchange rate fluctuations. Which division of an investment banking group would most likely provide this service?",
+      "options": [
+        "Corporate finance and advisory",
+        "Investment management",
+        "Treasury dealing",
+        "Securities broking and distribution"
+      ],
+      "answer": 2,
+      "explanation": "Treasury dealing serves corporate clients in foreign currencies, with financial engineering services to protect them from interest rate and exchange rate fluctuations."
+    },
+    {
+      "id": "C01-022",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "A private company wishes to float on the stock market and raise additional finance by issuing shares. Which type of participant would it most likely approach for advice and to arrange the finance?",
+      "options": [
+        "An investment bank",
+        "A custodian",
+        "A building society",
+        "A third-party administrator"
+      ],
+      "answer": 0,
+      "explanation": "Investment banks provide advice to, and arrange finance for, companies wanting to float on the stock market or raise further finance through shares or bonds."
+    },
+    {
+      "id": "C01-023",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following statements about the investment banks affected by the financial crisis of 2007-10 is accurate according to the workbook?",
+      "options": [
+        "Lehman Brothers was converted into a bank holding company",
+        "Lehman Brothers was taken over by the Bank of America",
+        "Merrill Lynch went bankrupt",
+        "Merrill Lynch was taken over by the Bank of America"
+      ],
+      "answer": 3,
+      "explanation": "The workbook cites Merrill Lynch being taken over by the Bank of America, and Lehman Brothers being completely lost when it went bankrupt."
+    },
+    {
+      "id": "C01-024",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following statements about institutional and private client fund managers is most accurate?",
+      "options": [
+        "Institutional portfolios are usually larger than those of private clients",
+        "Private client fund managers invest money for pension funds and insurance companies",
+        "Private client portfolios are usually larger than institutional portfolios",
+        "Institutional fund managers invest only the money of relatively wealthy individuals"
+      ],
+      "answer": 0,
+      "explanation": "Institutional fund managers work for institutions such as pension funds and insurers, private client managers invest for wealthy individuals, and institutional portfolios are usually larger."
+    },
+    {
+      "id": "C01-025",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "A wealth manager carries out a private client's instructions on an execution-only basis. How is the wealth manager usually paid for this service?",
+      "options": [
+        "An annual oversight fee",
+        "A percentage of the portfolio's value",
+        "A commission on the transaction",
+        "A performance fee based on the portfolio's return"
+      ],
+      "answer": 2,
+      "explanation": "When wealth managers provide execution-only services they usually charge a commission on the transaction; a percentage of portfolio value is charged when acting in an advisory capacity."
+    },
+    {
+      "id": "C01-026",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following statements about charging are correct according to the workbook?\nI. Fund managers charge a small percentage fee based on assets under management, and sometimes on performance\nII. Wealth managers acting in an advisory capacity usually charge a commission on each transaction\nIII. A financial adviser who appoints a discretionary wealth manager charges the client an annual oversight fee\nIV. Some platform providers charge an additional platform fee",
+      "options": [
+        "I, III and IV",
+        "I, II and III",
+        "II and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Statement II is wrong: in an advisory capacity wealth managers usually charge a percentage of the portfolio's value; commission is charged for execution-only services."
+    },
+    {
+      "id": "C01-027",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following is NOT one of the facilities that platforms offer their users?",
+      "options": [
+        "Comparing the portfolio's return with that of a benchmark portfolio",
+        "Underwriting new share issues on behalf of companies",
+        "Performing 'what-if' scenario portfolio modelling",
+        "Monitoring tax liabilities"
+      ],
+      "answer": 1,
+      "explanation": "Platforms let users view investments, research, place orders, track income, monitor tax, model portfolios and compare to a benchmark; underwriting is an investment bank activity."
+    },
+    {
+      "id": "C01-028",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "For which of the following users are platforms designed?\nI. Wealth managers\nII. Financial advisers\nIII. Custodians\nIV. Retail investors",
+      "options": [
+        "III and IV only",
+        "I, II and IV",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": 1,
+      "explanation": "Platforms are online services designed to enable wealth managers, financial advisers and retail investors to manage their investment portfolios."
+    },
+    {
+      "id": "C01-029",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "A financial adviser has a new client with a small portfolio. According to the workbook, what is the adviser most likely to recommend, and why?",
+      "options": [
+        "Appointing a discretionary wealth manager to manage a mixture of equities and bonds",
+        "Investing in contracts for difference to avoid stamp duty",
+        "Investing the majority in collective investment schemes, as these are the easiest way to diversify a small portfolio",
+        "Investing directly in individual corporate bonds to minimise risk"
+      ],
+      "answer": 2,
+      "explanation": "For smaller customers, advisers often recommend that most of the portfolio is invested in CISs such as unit trusts, because these are the easiest way to diversify a small portfolio."
+    },
+    {
+      "id": "C01-030",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "A financial adviser has a large client whose portfolio is to be managed in a mixture of CISs, equities and bonds according to parameters the adviser sets. What does the workbook say the adviser will typically do?",
+      "options": [
+        "Place the client with a robo-advisor and charge a commission on each trade",
+        "Transfer the portfolio to a third-party administrator for management",
+        "Appoint a discretionary wealth manager and charge the client an annual oversight fee",
+        "Appoint a custodian to make the investment decisions"
+      ],
+      "answer": 2,
+      "explanation": "For larger customers, advisers often appoint a discretionary wealth manager to manage the portfolio within the adviser's parameters and charge the client an annual oversight fee."
+    },
+    {
+      "id": "C01-031",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "An adviser explains to a client that he can only offer and recommend funds from the fund provider that owns his firm. How would the workbook describe this adviser?",
+      "options": [
+        "A robo-advisor",
+        "A tied financial adviser",
+        "An independent financial adviser",
+        "A discretionary wealth manager"
+      ],
+      "answer": 1,
+      "explanation": "Tied advisers can only recommend the funds of their owning fund provider, whereas IFAs are independent and can recommend any firm's funds."
+    },
+    {
+      "id": "C01-032",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following statements about robo-advisors is LEAST accurate?",
+      "options": [
+        "Their services are low cost because they need little or no human intervention",
+        "They are mainly aimed at ultra-high net worth individuals who need bespoke advice",
+        "They may use artificial intelligence and machine learning",
+        "A client can set up an account quickly by answering a short set of questions"
+      ],
+      "answer": 1,
+      "explanation": "Robo-advice services are low cost and aimed at small investors investing modest sums; UHNWIs typically employ a wealth manager."
+    },
+    {
+      "id": "C01-033",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "A robo-advisor's algorithms invest a client's money in one of a small number of funds. On which of the following client answers is this allocation based?\nI. Investment objectives\nII. Risk appetite\nIII. Investment time horizon\nIV. The client's current tax liabilities",
+      "options": [
+        "II, III and IV",
+        "I and II only",
+        "I, II and III",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that the allocation is based on the client's answers about their investment objectives, risk appetite and investment time horizon."
+    },
+    {
+      "id": "C01-034",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following is NOT one of the core activities of a custodian?",
+      "options": [
+        "Performing foreign exchange transactions where required",
+        "Providing information about corporate actions such as rights issues",
+        "Managing stock-lending activity on behalf of clients",
+        "Underwriting initial public offerings"
+      ],
+      "answer": 3,
+      "explanation": "Custodian core activities include safekeeping, settlement, income collection, corporate action information, cash, FX, reporting, stock lending and international custody; underwriting is not one of them."
+    },
+    {
+      "id": "C01-035",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following are core activities of a custodian?\nI. Holding assets such as equities and bonds in safekeeping\nII. Arranging settlement of purchases and sales of securities\nIII. Establishing the client's investment objectives and attitude to risk\nIV. Offering international custodian services to enable offshore investing",
+      "options": [
+        "I, II and IV",
+        "II, III and IV",
+        "I, II and III",
+        "I and III only"
+      ],
+      "answer": 0,
+      "explanation": "Statement III describes the role of a financial adviser; the others are listed as core custodian activities."
+    },
+    {
+      "id": "C01-036",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following most accurately describes the current structure of the custody industry according to the workbook?",
+      "options": [
+        "Cost pressures have led to consolidation, and the industry is dominated by a small number of global custodians that are often divisions of investment banks",
+        "Custody services have been taken over by trading venues",
+        "Custody is now mainly provided by building societies following demutualisation",
+        "Rising custody charges have attracted many new small custodians into the market"
+      ],
+      "answer": 0,
+      "explanation": "Cost pressures have driven down custody charges and caused consolidation, leaving a small number of global custodians, often divisions of investment banks."
+    },
+    {
+      "id": "C01-037",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "A fund manager decides to outsource its investment administration to a specialist firm. What type of participant is the specialist firm?",
+      "options": [
+        "A platform",
+        "A third-party administrator (TPA)",
+        "An asset owner",
+        "A custodian"
+      ],
+      "answer": 1,
+      "explanation": "TPAs undertake investment administration on behalf of other firms, and their growth reflects the increasing use of outsourcing."
+    },
+    {
+      "id": "C01-038",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following is NOT one of the types of trading venue named in the workbook?",
+      "options": [
+        "Organised Trading Facility",
+        "Multilateral Trading Facility",
+        "Regulated Market",
+        "Central counterparty"
+      ],
+      "answer": 3,
+      "explanation": "The workbook lists Regulated Markets, Multilateral Trading Facilities and Organised Trading Facilities as types of trading venue; a central counterparty is not a trading venue."
+    },
+    {
+      "id": "C01-039",
+      "level": "advanced",
+      "section": "2. Financial Services Sector Participants",
+      "question": "Which of the following statements about UK building societies is most accurate?",
+      "options": [
+        "Building societies were set up in the 20th century as state-owned savings banks",
+        "Some large building societies, such as Nationwide, remain mutuals and specialise in deposit accounts and mortgages",
+        "All building societies were required to demutualise in the late 1980s",
+        "Building societies are owned by external shareholders rather than their members"
+      ],
+      "answer": 1,
+      "explanation": "Some large societies such as Nationwide remain mutuals and continue to specialise in retail services, especially deposit accounts and mortgages; demutualisation was allowed, not required."
+    },
+    {
+      "id": "C01-040",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Approximately what share of the $6.6 trillion daily global foreign exchange turnover in April 2022 went through the UK?",
+      "options": [
+        "16.5%",
+        "7.6%",
+        "Nearly 43%",
+        "Around 25%"
+      ],
+      "answer": 2,
+      "explanation": "Nearly 43% of global FX turnover went through the UK, making London the largest centre; the US was second with 16.5%."
+    },
+    {
+      "id": "C01-041",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "When a currency pair is quoted, what is the first currency known as?",
+      "options": [
+        "The quote currency",
+        "The counter currency",
+        "The base currency",
+        "The settlement currency"
+      ],
+      "answer": 2,
+      "explanation": "The first currency is the base currency, always equal to one unit; the second is the counter or quote currency."
+    },
+    {
+      "id": "C01-042",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "What is the standard settlement period for a spot foreign exchange trade?",
+      "options": [
+        "T+3",
+        "T+7",
+        "T+2",
+        "T+1"
+      ],
+      "answer": 2,
+      "explanation": "The standard settlement period for a spot trade is T+2, although any settlement between T and T+7 is considered spot."
+    },
+    {
+      "id": "C01-043",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "What is the coupon rate of a bond?",
+      "options": [
+        "The price of the bond as a percentage of face value",
+        "The regular interest rate paid by the issuer",
+        "The date on which the capital is repaid",
+        "The rate at which accrued interest is discounted"
+      ],
+      "answer": 1,
+      "explanation": "The regular interest rate paid by the bond issuer is the coupon rate, and the date it is paid is the coupon date."
+    },
+    {
+      "id": "C01-044",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which bonds are issued by agencies such as the European Investment Bank and the World Bank?",
+      "options": [
+        "Municipal bonds",
+        "Supranational bonds",
+        "Convertible bonds",
+        "Corporate bonds"
+      ],
+      "answer": 1,
+      "explanation": "Supranational bonds are issued by agencies such as the EIB and the World Bank; municipal bonds are issued by local, regional and state governments."
+    },
+    {
+      "id": "C01-045",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "What is meant by 'primary market activity'?",
+      "options": [
+        "The role of stock exchanges and investment firms in the issuance (creation) of securities",
+        "The buying and selling of securities between investors without the issuer's involvement",
+        "The borrowing and lending of securities",
+        "The trading of derivatives on an exchange"
+      ],
+      "answer": 0,
+      "explanation": "Primary market activity is the creation of the security in the first instance, ie, issuance of debt and equity securities."
+    },
+    {
+      "id": "C01-046",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "A company that is already listed later sells newly issued shares to the market. What is this called?",
+      "options": [
+        "Secondary market activity",
+        "A follow-on offering",
+        "A rights-free placing",
+        "An initial public offering"
+      ],
+      "answer": 1,
+      "explanation": "An IPO refers only to the first public issuance of a company's shares; a later sale of newly issued shares is a follow-on offering."
+    },
+    {
+      "id": "C01-047",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "What is 'secondary market activity'?",
+      "options": [
+        "The issue of bonds by local and regional governments",
+        "Investors buying and selling a security after issue without the involvement of the issuer",
+        "The commitment of banks to purchase unsold shares in an offer",
+        "The first sale of a corporation's shares to investors"
+      ],
+      "answer": 1,
+      "explanation": "Once a security has been issued on the primary market, investors may buy and sell it without the issuer's involvement; this is secondary market activity."
+    },
+    {
+      "id": "C01-048",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "What is a derivative?",
+      "options": [
+        "A collective investment scheme that diversifies a small portfolio",
+        "A security that gives the holder an ownership stake in a company",
+        "An IOU on which the issuer pays regular interest",
+        "A financial instrument whose price is derived from the price of another asset"
+      ],
+      "answer": 3,
+      "explanation": "A derivative's price is derived from the price of another asset, such as a bond, equity, index or currency, known as the underlying asset."
+    },
+    {
+      "id": "C01-049",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "What does a call option give its buyer (holder)?",
+      "options": [
+        "The right, but not the obligation, to sell the underlying at a specified price on or before a given date",
+        "The obligation to sell the underlying at a specified price on a specified future date",
+        "The right, but not the obligation, to purchase the underlying at a specified price on or before a given date",
+        "The obligation to purchase the underlying at a specified price on a specified future date"
+      ],
+      "answer": 2,
+      "explanation": "A call option gives the right but not the obligation to buy; a put gives the right to sell, and a future conveys an obligation."
+    },
+    {
+      "id": "C01-050",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "What is the typical term of a credit default swap (CDS) contract?",
+      "options": [
+        "Five years",
+        "One year",
+        "Three months",
+        "Ten years"
+      ],
+      "answer": 0,
+      "explanation": "The typical term of a CDS is five years, although as an OTC derivative almost any maturity can be traded."
+    },
+    {
+      "id": "C01-051",
+      "level": "intermediate",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "What does a contract for difference (CFD) allow an investor to do?",
+      "options": [
+        "Speculate on share price movements without owning the underlying shares",
+        "Take legal ownership of shares without paying the consideration",
+        "Receive a contingent payment upon a credit event",
+        "Exchange fixed and floating interest payments"
+      ],
+      "answer": 0,
+      "explanation": "CFDs allow investors to speculate on share price movements without the need to own the underlying shares."
+    },
+    {
+      "id": "C01-052",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "A dealer quotes EUR/USD at 1.2377/79. How much will an investor need to pay to buy EUR 100,000?",
+      "options": [
+        "$80,782",
+        "$123,770",
+        "$123,780",
+        "$123,790"
+      ],
+      "answer": 3,
+      "explanation": "A buyer pays the higher (ask) price: 100,000 x 1.2379 = $123,790; a seller would receive the lower price, $123,770."
+    },
+    {
+      "id": "C01-053",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "A foreign exchange transaction is agreed for settlement five business days after the trade date. How would it be classified?",
+      "options": [
+        "As a forward transaction, because spot trades must settle on T+2",
+        "As a forward transaction, because it settles later than T+2",
+        "As an FX swap, because it settles beyond the standard period",
+        "As a spot trade, because any settlement period between T and T+7 is considered spot"
+      ],
+      "answer": 3,
+      "explanation": "Although the standard spot period is T+2, a trade is considered spot for any settlement period between T and T+7; forwards settle beyond seven days."
+    },
+    {
+      "id": "C01-054",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which of the following statements about forward FX transactions are correct?\nI. A transaction is forward if the settlement date is beyond seven days from the trade date\nII. If physically settled, the agreed rate is applied regardless of the prevailing spot rate\nIII. Many forwards net settle, with one party paying the difference between the forward rate and the current spot rate\nIV. All forward transactions must be physically settled",
+      "options": [
+        "I, II, III and IV",
+        "II and III only",
+        "I, II and III",
+        "I, II and IV"
+      ],
+      "answer": 2,
+      "explanation": "Statement IV is wrong: the workbook says many forward transactions net settle rather than physically settle."
+    },
+    {
+      "id": "C01-055",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Two parties exchange currencies for a fixed period and agree to reverse the exchange at a later date. What type of FX transaction is this?",
+      "options": [
+        "A net-settled forward",
+        "An FX (currency) swap",
+        "A spot transaction",
+        "A contract for difference"
+      ],
+      "answer": 1,
+      "explanation": "In an FX swap, the most common type of forward transaction, two parties exchange currencies for a certain length of time and agree to reverse it later."
+    },
+    {
+      "id": "C01-056",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which of the following are among the most commonly quoted currency pairs listed in the workbook?\nI. USD/JPY\nII. EUR/USD\nIII. AUD/NZD\nIV. GBP/USD",
+      "options": [
+        "I and III only",
+        "I, II and IV",
+        "II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 1,
+      "explanation": "The workbook lists USD/JPY, EUR/USD, USD/CHF and GBP/USD as the most commonly quoted pairs; AUD/NZD is not listed."
+    },
+    {
+      "id": "C01-057",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "According to the workbook, why are central banks major participants in the foreign exchange markets?",
+      "options": [
+        "They provide continuous bid and offer prices as the main market makers",
+        "They are required to net settle all forward transactions",
+        "They can use them to try to control the money supply, inflation and interest rates",
+        "They act as custodians for spot FX settlement"
+      ],
+      "answer": 2,
+      "explanation": "Central banks use the FX market to try to control the money supply, inflation and interest rates; the main price providers are large international banks."
+    },
+    {
+      "id": "C01-058",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Why have bonds traditionally been regarded as less risky than shares, provided the issuer remains solvent?",
+      "options": [
+        "Bond prices are quoted as a percentage of the trade quantity",
+        "The issuer is obliged to pay the coupon irrespective of market conditions",
+        "Bonds carry no interest rate risk",
+        "Bonds are always issued by governments"
+      ],
+      "answer": 1,
+      "explanation": "Bonds are seen as less risky because the issuer must pay the coupon whatever the market conditions; both government and corporate bonds still carry interest rate risk."
+    },
+    {
+      "id": "C01-059",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "An investor holds a portfolio of government bonds. Interest rates rise sharply. According to the workbook, what is the most likely effect?",
+      "options": [
+        "The price of the bonds will rise",
+        "The price of the bonds could fall substantially",
+        "The bonds will default because the government cannot pay the coupon",
+        "The coupon paid on the bonds will automatically increase"
+      ],
+      "answer": 1,
+      "explanation": "Bonds carry interest rate risk: prices could fall substantially if interest rates rise sharply, and can rise if rates fall."
+    },
+    {
+      "id": "C01-060",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which of the following statements about bond risk is NOT accurate according to the workbook?",
+      "options": [
+        "Corporate bond prices can rise if interest rates fall",
+        "Corporate bonds can face the risk of complete default",
+        "Government bonds are regarded as particularly low risk because governments are less likely to default",
+        "Government bonds carry no interest rate risk"
+      ],
+      "answer": 3,
+      "explanation": "Both government and corporate bonds carry interest rate risk, so the statement that government bonds have none is inaccurate."
+    },
+    {
+      "id": "C01-061",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which of the following is NOT one of the reasons given in the workbook for shares being riskier than bonds?",
+      "options": [
+        "There is a greater chance that the shares may go down in value",
+        "The company could go into liquidation",
+        "A poor trading year may mean a lower dividend or no dividend at all",
+        "The issuer of a share must repay the capital on a specified maturity date"
+      ],
+      "answer": 3,
+      "explanation": "Repayment of capital at maturity is a feature of bonds, not shares; the other three are the reasons listed for shares being riskier."
+    },
+    {
+      "id": "C01-062",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "An IPO is underwritten by a group of banks. Which of the following most accurately describes what the underwriting provides?",
+      "options": [
+        "A guarantee to the issuer that all the shares will be sold, as the banks commit to buy any not bought by investors",
+        "An exemption for the issuer from listing compliance and reporting requirements",
+        "A guarantee to investors that the share price will not fall below the IPO price",
+        "A commitment by the stock exchange to provide liquidity in the shares"
+      ],
+      "answer": 0,
+      "explanation": "Underwriting banks commit, for a fee, to buy any shares not bought by investors at the end of the offer period, guaranteeing the issuer that all shares are sold."
+    },
+    {
+      "id": "C01-063",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "In the workbook's example of the Meta IPO in May 2012, why were the underwriters forced to buy back shares on the first day of trading?",
+      "options": [
+        "Meta had decided to sell 25% fewer shares than planned",
+        "The stock struggled to stay above the IPO price, so they had to support the price",
+        "NASDAQ cancelled all trades because of technical problems",
+        "Regulators required the IPO to be reversed"
+      ],
+      "answer": 1,
+      "explanation": "Trading was delayed by NASDAQ technical problems and the stock struggled to stay above the $38 IPO price, forcing underwriters to buy back shares to support it."
+    },
+    {
+      "id": "C01-064",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which of the following most accurately describes the main purpose and a key drawback of an IPO?",
+      "options": [
+        "It converts a mutual society into a bank, but removes the members' voting rights",
+        "It lets existing investors trade without the issuer, but the shares cannot then be borrowed or lent",
+        "It raises capital for the corporation, but listing imposes heavy regulatory compliance and reporting requirements",
+        "It guarantees a rising share price, but requires stamp duty to be paid by the issuer"
+      ],
+      "answer": 2,
+      "explanation": "The main purpose of an IPO is to raise capital; however, being listed imposes heavy regulatory compliance and reporting requirements."
+    },
+    {
+      "id": "C01-065",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "On 7 April, an investor buys 100 shares at £10.00 per share for value date 9 April, paying commission of £50.00. What is the principal amount of the trade?",
+      "options": [
+        "£50.00",
+        "£950.00",
+        "£1,000.00",
+        "£1,050.00"
+      ],
+      "answer": 2,
+      "explanation": "The principal amount is the number of shares multiplied by the price (100 x £10 = £1,000); the consideration is principal plus fees, £1,050."
+    },
+    {
+      "id": "C01-066",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "An investor buys 500 shares at £4.00 per share and pays commission of £25.00. There are no other charges. What is the consideration of the trade?",
+      "options": [
+        "£2,000.00",
+        "£1,975.00",
+        "£2,025.00",
+        "£2,500.00"
+      ],
+      "answer": 2,
+      "explanation": "Consideration = principal amount (500 x £4 = £2,000) + fees and charges (£25) = £2,025."
+    },
+    {
+      "id": "C01-067",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "An equity trade has a value date of 9 April, but because of a problem in processing, the investor actually pays and takes legal ownership on 11 April. Which of the following is correct?",
+      "options": [
+        "The trade date becomes 11 April",
+        "Both the value date and the settlement date are 11 April",
+        "The value date is 11 April and the settlement date is 9 April",
+        "The value date is 9 April and the settlement date is 11 April"
+      ],
+      "answer": 3,
+      "explanation": "The value date is when the investor should pay and take ownership; the settlement date is when this actually happens, which may be delayed."
+    },
+    {
+      "id": "C01-068",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "A UK investor buys shares priced in US dollars but pays for them in sterling. Which of the following is correct?",
+      "options": [
+        "Both the instrument and settlement currencies are USD",
+        "The settlement currency must always be the same as the instrument currency",
+        "The instrument currency is GBP and the settlement currency is USD",
+        "The instrument currency is USD and the settlement currency is GBP"
+      ],
+      "answer": 3,
+      "explanation": "The instrument (trade) currency is the currency of the trade price; the settlement currency is the one the investor pays in, usually but not necessarily the same."
+    },
+    {
+      "id": "C01-069",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "An investor sells £100,000 face value of a 4% bond at 96%. The last coupon was paid on 16 January and the value date is 7 February (22 days). Using 365 days per year, what is the accrued interest?",
+      "options": [
+        "£241.10",
+        "£263.01",
+        "£4,000.00",
+        "£231.45"
+      ],
+      "answer": 0,
+      "explanation": "Accrued interest = £100,000 x 4% x 22/365 = £241.10."
+    },
+    {
+      "id": "C01-070",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Using the workbook's bond example (£100,000 face value of a 4% bond traded at 96%, 22 days' accrued interest of £241.10, no fees), what is the consideration?",
+      "options": [
+        "£100,241.10",
+        "£96,000.00",
+        "£96,241.10",
+        "£95,758.90"
+      ],
+      "answer": 2,
+      "explanation": "Consideration = principal amount (£100,000 x 96% = £96,000) + accrued interest (£241.10) + fees (nil) = £96,241.10."
+    },
+    {
+      "id": "C01-071",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "An investor buys £50,000 face value of a bond at a trade price of 102%. What is the principal amount of the trade?",
+      "options": [
+        "£49,000.00",
+        "£52,000.00",
+        "£51,000.00",
+        "£50,000.00"
+      ],
+      "answer": 2,
+      "explanation": "Bond prices are quoted as a percentage of the trade quantity, so principal = face value x price = £50,000 x 102% = £51,000."
+    },
+    {
+      "id": "C01-072",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Why is accrued interest exchanged when bonds are bought and sold in the secondary market?",
+      "options": [
+        "The issuer pays coupons to all holders during the period in proportion to days held",
+        "Accrued interest is a fee charged by the broker for arranging the trade",
+        "Accrued interest replaces the coupon when the bond is sold before maturity",
+        "The coupon for the whole period is paid to the holder on the record date, so the earlier holder must be compensated for the interest built up"
+      ],
+      "answer": 3,
+      "explanation": "The issuer pays the full coupon to whoever holds the bond on the record date, so accrued interest is exchanged on each trade to compensate the holder for the earlier part of the period."
+    },
+    {
+      "id": "C01-073",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "In the workbook's bond trade example, the interest days used to calculate accrued interest run from:",
+      "options": [
+        "The issue date to the trade date",
+        "The record date to the next coupon date",
+        "The last coupon date to the value date",
+        "The trade date to the value date"
+      ],
+      "answer": 2,
+      "explanation": "In the example, interest days run from the last coupon on 16 January to the value date of 7 February, ie, 22 days."
+    },
+    {
+      "id": "C01-074",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which of the following statements most accurately distinguishes exchange-traded derivatives (ETDs) from OTC derivatives?",
+      "options": [
+        "OTC derivatives can never be traded on a trading venue",
+        "ETDs have standardised features defined by the exchange, while OTC derivatives are negotiated privately and are customisable",
+        "ETDs are negotiated privately between parties, while OTC derivatives have standardised features set by the exchange",
+        "ETDs are larger than the OTC market in value of contracts traded daily"
+      ],
+      "answer": 1,
+      "explanation": "Futures and options have standardised exchange-defined features, while OTC derivatives are privately negotiated and customisable; the OTC market is the larger of the two."
+    },
+    {
+      "id": "C01-075",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "An investor wants the right, but not the obligation, to sell a share at a specified price on or before a given date. Which instrument should the investor buy?",
+      "options": [
+        "A put option",
+        "A future",
+        "A credit default swap",
+        "A call option"
+      ],
+      "answer": 0,
+      "explanation": "A put gives the holder the right but not the obligation to sell; a future conveys an obligation to deliver or take delivery."
+    },
+    {
+      "id": "C01-076",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which of the following statements about the OTC derivatives market is most accurate?",
+      "options": [
+        "All OTC derivatives must now be traded on a regulated exchange",
+        "It is larger than the exchange-traded market by value of contracts traded daily, although some standard and liquid OTC classes now have to be traded on a trading venue",
+        "It is smaller than the exchange-traded market and is limited to interest rate swaps",
+        "OTC derivatives are less complex than ETDs because they are standardised"
+      ],
+      "answer": 1,
+      "explanation": "The OTC market is larger than the exchange-traded market in daily value traded, and since 2008 some standard, liquid OTC classes must be traded on a trading venue."
+    },
+    {
+      "id": "C01-077",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Company A has borrowed at a variable rate to fund a three-year project and wants to remove the risk of rising interest rates. Using an interest rate swap, what should it do?",
+      "options": [
+        "Pay and receive variable rates in two different currencies",
+        "Pay a periodic fee in exchange for a contingent payment upon a credit event",
+        "Pay a fixed rate to the investment bank and receive a variable rate",
+        "Pay a variable rate to the investment bank and receive a fixed rate"
+      ],
+      "answer": 2,
+      "explanation": "In the workbook example, Company A pays fixed and receives variable, using the variable receipts to pay its variable-rate loan, so it has hedged its interest rate exposure."
+    },
+    {
+      "id": "C01-078",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "In an interest rate swap, the amounts exchanged on each leg are calculated by reference to a notional amount. In the workbook's Company A example, what would the notional amount be?",
+      "options": [
+        "The amount Company A borrowed to fund its project",
+        "The difference between the fixed and variable rates",
+        "The expected returns from the new manufacturing plant",
+        "The fee paid to the investment bank"
+      ],
+      "answer": 0,
+      "explanation": "The notional amount in the example would be the amount that Company A borrowed to fund its project."
+    },
+    {
+      "id": "C01-079",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "LIBOR was phased out at the end of 2021. Which of the following correctly matches a currency with its replacement benchmark rate?",
+      "options": [
+        "GBP: Euro Short-Term Rate (€STR)",
+        "USD: Secured Overnight Financing Rate (SOFR)",
+        "EUR: Sterling Overnight Index Average (SONIA)",
+        "USD: Sterling Overnight Index Average (SONIA)"
+      ],
+      "answer": 1,
+      "explanation": "LIBOR was replaced by SONIA for sterling, SOFR for US dollars and €STR for the euro."
+    },
+    {
+      "id": "C01-080",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Two parties exchange payment streams in different currencies, calculated at different interest rates, and agree to return the original principal amounts at an exchange rate agreed at the start. What is this contract?",
+      "options": [
+        "An equity index swap",
+        "A forward rate agreement",
+        "An interest rate swap",
+        "A currency (cross-currency) swap"
+      ],
+      "answer": 3,
+      "explanation": "A currency swap involves exchanging payment streams in different currencies and returning the original principal at an exchange rate agreed at the start."
+    },
+    {
+      "id": "C01-081",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "A credit event occurs on the reference obligation of a CDS that is cash settled. What happens?",
+      "options": [
+        "The protection seller pays the protection buyer the difference between the par value and the recovery value of the bond",
+        "The protection buyer pays the protection seller the par value of the bond",
+        "The contract is cancelled and the periodic fees are refunded",
+        "The protection seller takes delivery of the defaulted security for its par value"
+      ],
+      "answer": 0,
+      "explanation": "Under cash settlement, the seller pays the difference between par and recovery value; taking delivery of the defaulted security at par is physical settlement."
+    },
+    {
+      "id": "C01-082",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which of the following statements about credit default swaps are correct?\nI. They resemble an insurance policy and can be used by debt owners to hedge against credit events\nII. They are regulated as insurance policies, so investors have the same protection as policyholders\nIII. They can be used to speculate on changes in credit spread, as there is no requirement to hold the asset\nIV. The protection buyer pays a periodic fee to the protection seller",
+      "options": [
+        "I, II, III and IV",
+        "I, II and III",
+        "I, III and IV",
+        "II and IV only"
+      ],
+      "answer": 2,
+      "explanation": "Statement II is wrong: CDSs are not regulated as insurance policies, and investors do not have the same regulatory protection as policyholders."
+    },
+    {
+      "id": "C01-083",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "What is the key difference between spread betting and CFD trading according to the workbook?",
+      "options": [
+        "How they are taxed: spread bets are free from capital gains tax, while CFD profits can be offset against losses",
+        "Only spread bets allow the investor to go short",
+        "Only CFDs require ownership of the underlying shares",
+        "Only CFDs are free of stamp duty"
+      ],
+      "answer": 0,
+      "explanation": "The key difference is taxation; neither attracts stamp duty, both allow long or short positions, and neither involves owning the underlying."
+    },
+    {
+      "id": "C01-084",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which of the following statements about equity CFDs are correct?\nI. They allow investors to take long or short positions\nII. Unlike futures, they have no fixed expiry date or contract size\nIII. They are often used by UK investors to gain exposure to an equity without paying stamp duty\nIV. All CFDs have a fixed expiry date, like spread bets",
+      "options": [
+        "II and III only",
+        "I, II and III",
+        "I, III and IV",
+        "I, II and IV"
+      ],
+      "answer": 1,
+      "explanation": "Statement IV is wrong: all spread bets have a fixed expiry date, while CFDs do not expire (except futures-based ones)."
+    },
+    {
+      "id": "C01-085",
+      "level": "advanced",
+      "section": "3. Financial Instruments Covered by this Workbook",
+      "question": "Which regulation introduced new risk and reporting obligations on firms dealing in and clearing OTC derivatives?",
+      "options": [
+        "The European Market Infrastructure Regulation (EMIR)",
+        "The Basel Capital Accord",
+        "The General Data Protection Regulation (GDPR)",
+        "The Markets in Financial Instruments Directive II (MiFID II)"
+      ],
+      "answer": 0,
+      "explanation": "The workbook states that EMIR introduced new risk and reporting obligations on firms dealing in and clearing OTC derivatives."
+    },
+    {
+      "id": "C01-086",
+      "level": "intermediate",
+      "section": "4. The Concept of Automation",
+      "question": "How does the workbook define automation?",
+      "options": [
+        "The outsourcing of trade processing to a third-party administrator",
+        "The replacement of all operations staff with computer systems",
+        "A set of working practices and systems that enable transactions to move seamlessly through the processing cycle without manual intervention or redundant handling",
+        "The use of spreadsheets to re-align data received from multiple sources"
+      ],
+      "answer": 2,
+      "explanation": "Automation is a set of working practices and systems that let transactions move seamlessly through the processing cycle without manual intervention or redundant handling."
+    },
+    {
+      "id": "C01-087",
+      "level": "intermediate",
+      "section": "4. The Concept of Automation",
+      "question": "In the past, automation has also been called:",
+      "options": [
+        "Net settlement",
+        "Demutualisation",
+        "Management by exception",
+        "Straight-through processing (STP)"
+      ],
+      "answer": 3,
+      "explanation": "The workbook states that automation was previously called straight-through processing (STP)."
+    },
+    {
+      "id": "C01-088",
+      "level": "advanced",
+      "section": "4. The Concept of Automation",
+      "question": "Which of the following is NOT one of the key principles of automation?",
+      "options": [
+        "Each processing stage should depend on the satisfactory conclusion of the previous stage",
+        "A transaction is entered into the firm's systems only once",
+        "Exceptions should be resolved entirely by automated correction routines, with no staff involvement",
+        "There should be automated interfaces between all systems that need to store records of the trade"
+      ],
+      "answer": 2,
+      "explanation": "Clerical intervention should be avoided where possible, but staff should manage by exception, with failures presented to skilled staff to deal with efficiently."
+    },
+    {
+      "id": "C01-089",
+      "level": "advanced",
+      "section": "4. The Concept of Automation",
+      "question": "In a firm, orders are captured in the front-office system and then retyped by operations staff into the settlement system. Which principle of automation is being breached?",
+      "options": [
+        "A transaction should be entered into the firm's systems only once and never rekeyed into another system",
+        "Common message standards should be used for client reporting",
+        "The principles should apply between firms as well as within them",
+        "Trade processing should consist of a set of logical stages"
+      ],
+      "answer": 0,
+      "explanation": "The first principle is that a transaction is entered only once and never rekeyed; automated interfaces should pass it between systems."
+    },
+    {
+      "id": "C01-090",
+      "level": "advanced",
+      "section": "4. The Concept of Automation",
+      "question": "A firm's system starts generating settlement instructions for trades before the confirmation stage for those trades has been completed successfully. Which principle of automation is being breached?",
+      "options": [
+        "No stage should commence until the previous stage has been completed successfully",
+        "The transaction should be entered only once",
+        "The industry should have common message standards",
+        "Clerical staff should be enabled to manage by exception"
+      ],
+      "answer": 0,
+      "explanation": "Trade processing should be a set of logical stages, each dependent on the satisfactory conclusion of the previous one."
+    },
+    {
+      "id": "C01-091",
+      "level": "advanced",
+      "section": "4. The Concept of Automation",
+      "question": "Which of the following most accurately describes 'management by exception' as used in the principles of automation?",
+      "options": [
+        "Only trades above a set value are processed automatically",
+        "When a processing stage fails to complete satisfactorily, this is presented to skilled staff in a form that lets them deal with it efficiently",
+        "Exceptions are left unresolved until the end of the settlement cycle",
+        "Staff manually check every trade before it moves to the next stage"
+      ],
+      "answer": 1,
+      "explanation": "Clerical intervention is avoided as far as possible, but if a stage fails, the exception is presented to skilled staff so they can deal with it in the most efficient manner."
+    },
+    {
+      "id": "C01-092",
+      "level": "advanced",
+      "section": "4. The Concept of Automation",
+      "question": "The workbook states that the principles of automation apply not just within a firm but also between the firms involved in a transaction. What does this require of the industry?",
+      "options": [
+        "All firms to use the same software vendor",
+        "A single shared settlement system for all firms",
+        "Every transaction to be rekeyed by each counterparty",
+        "Common message standards for exchanging information between organisations"
+      ],
+      "answer": 3,
+      "explanation": "Applying the principles between firms means the industry needs common message standards when information is exchanged between organisations."
+    },
+    {
+      "id": "C01-093",
+      "level": "advanced",
+      "section": "4. The Concept of Automation",
+      "question": "Which of the following are aims of applying the concepts of automation, according to the workbook?\nI. Reduce systemic and operational risk\nII. Improve the certainty of settlement\nIII. Lengthen settlement cycles to allow more checking\nIV. Improve customer service",
+      "options": [
+        "I, II and IV",
+        "I and III only",
+        "II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 0,
+      "explanation": "Automation is applied to reduce systemic and operational risk, improve settlement certainty, minimise operational cost and improve customer service; it has helped shorten, not lengthen, settlement cycles."
+    },
+    {
+      "id": "C01-094",
+      "level": "advanced",
+      "section": "4. The Concept of Automation",
+      "question": "According to the workbook, what relationship has been observed between the complexity of a financial instrument and its automation rate?",
+      "options": [
+        "The more complex the instrument, the lower the automation rate",
+        "Only OTC derivatives can be fully automated",
+        "The more complex the instrument, the higher the automation rate",
+        "Automation rates are the same for all instruments"
+      ],
+      "answer": 0,
+      "explanation": "Full automation is not achieved for all instruments, and there is evidence that the more complex the instrument, the lower the automation rate."
+    },
+    {
+      "id": "C01-095",
+      "level": "advanced",
+      "section": "4. The Concept of Automation",
+      "question": "In the ISDA Operations Benchmarking Survey results for large firms, credit derivative outstanding confirmations fell from 3.5 business days in 2009 to 0.3 in 2013, while equity derivatives fell from 9.7 to 5.0. Which of the following is correct?",
+      "options": [
+        "Credit derivatives improved by about 9%, while equity derivatives improved by about 52%",
+        "Equity derivatives improved by about 91%, while credit derivatives improved by about 48%",
+        "Credit derivatives improved by about 91%, while equity derivatives improved by about 48%",
+        "Both improved by about 75%"
+      ],
+      "answer": 2,
+      "explanation": "Credit: (3.5 - 0.3)/3.5 = 91.43%; equity: (9.7 - 5.0)/9.7 = 48.45%, consistent with more complex instruments having lower automation."
+    },
+    {
+      "id": "C01-096",
+      "level": "intermediate",
+      "section": "5. The Criticality of Data Management",
+      "question": "According to the workbook, some commentators have described data as:",
+      "options": [
+        "The responsibility of the custodian alone",
+        "A by-product of trade processing",
+        "The backbone of the regulator",
+        "The blood of the industry"
+      ],
+      "answer": 3,
+      "explanation": "The workbook notes that some commentators have said data is the blood of the asset management industry."
+    },
+    {
+      "id": "C01-097",
+      "level": "intermediate",
+      "section": "5. The Criticality of Data Management",
+      "question": "According to the workbook, data needs to be:",
+      "options": [
+        "Held only in spreadsheets for flexibility",
+        "Accurate, complete, timely and securely delivered",
+        "Provided by a single vendor in a single format",
+        "Approximate, summarised and delivered at month end"
+      ],
+      "answer": 1,
+      "explanation": "Data needs to be accurate, complete, timely and securely delivered, which is a challenge for many firms."
+    },
+    {
+      "id": "C01-098",
+      "level": "advanced",
+      "section": "5. The Criticality of Data Management",
+      "question": "For which of the following does the workbook say data is required?\nI. Completing regulatory returns\nII. Cost/profit management\nIII. Managing cash and settling trades\nIV. Fund managers managing their portfolios using portfolio data, price data and market news",
+      "options": [
+        "I, II and III only",
+        "I, II, III and IV",
+        "II, III and IV only",
+        "I and IV only"
+      ],
+      "answer": 1,
+      "explanation": "The workbook lists all four uses: portfolio management, client management, regulatory returns, cost/profit management, managing cash and settling trades."
+    },
+    {
+      "id": "C01-099",
+      "level": "advanced",
+      "section": "5. The Criticality of Data Management",
+      "question": "A fund manager receives price data from several vendors, each in a different format. According to the workbook, what work is often required before the data can be used?",
+      "options": [
+        "Re-aligning (scrubbing or cleaning) the data",
+        "Deleting all but one source",
+        "Rekeying the data into each system manually",
+        "Returning the data to the vendors for reformatting"
+      ],
+      "answer": 0,
+      "explanation": "Firms struggle to receive data from multiple sources in a similar and compatible format, so work is often required to re-align, scrub or clean it."
+    },
+    {
+      "id": "C01-100",
+      "level": "advanced",
+      "section": "5. The Criticality of Data Management",
+      "question": "To cope with the complexity of multiple operating and technology platforms, a firm uses spreadsheets and offline processes to massage its data. What problem does the workbook say this can lead to?",
+      "options": [
+        "An increase in the coupon rate payable on bonds",
+        "Breaching the five principles of automation for OTC derivatives",
+        "Difficulty keeping track of changes and maintaining the audit trail",
+        "Loss of legal ownership of the underlying assets"
+      ],
+      "answer": 2,
+      "explanation": "Spreadsheets and offline processes used to massage data can lead to problems with keeping track of changes and maintaining the audit trail."
+    }
+  ]
+}

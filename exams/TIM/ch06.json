@@ -1,0 +1,1406 @@
+{
+  "chapter": 6,
+  "title": "The Role of Technology in the Settlement and Post-Settlement Phases",
+  "questions": [
+    {
+      "id": "C06-001",
+      "level": "intermediate",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "Which of the following most accurately describes a delivery-versus-payment (DvP) settlement instruction?",
+      "options": [
+        "An instruction where the delivery of securities is inextricably linked to the receipt of funds",
+        "An instruction where securities are delivered without any linked payment",
+        "An instruction that the agent may settle within a cash tolerance",
+        "An instruction that consolidates several trades into a single settlement"
+      ],
+      "answer": 0,
+      "explanation": "DvP links delivery of securities inextricably to the receipt of funds; where they are not linked it is a free of payment (FoP) instruction."
+    },
+    {
+      "id": "C06-002",
+      "level": "advanced",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "Why are many systems that automatically generate settlement instructions designed to require a second level of authorisation before a free of payment (FoP) instruction is sent?",
+      "options": [
+        "FoP instructions cannot be transmitted over the SWIFT network",
+        "FoP instructions are always settled outside the CSD",
+        "FoP instructions create credit risk, as one party may not receive its money or its securities",
+        "FoP instructions are only permitted for stock lending transactions"
+      ],
+      "answer": 2,
+      "explanation": "DvP is the norm because FoP creates credit risk; firms therefore impose strict rules and extra authorisation on FoP instructions."
+    },
+    {
+      "id": "C06-003",
+      "level": "intermediate",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "In a settlement instruction, what does the 'value date' field contain?",
+      "options": [
+        "The date and time that the instruction was transmitted",
+        "The date on which the trade was executed",
+        "The earliest date on which the instruction should be carried out",
+        "The latest date by which the counterparty must send a matching instruction"
+      ],
+      "answer": 2,
+      "explanation": "The value date is the earliest date on which the instruction should be carried out; transmission date/time is a separate field."
+    },
+    {
+      "id": "C06-004",
+      "level": "advanced",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "Which of the following fields would normally be found in a settlement instruction sent by a firm to its settlement agent?\nI. Settlement basis\nII. Our depot account\nIII. Counterparty nostro details\nIV. Status code",
+      "options": [
+        "I and IV only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Settlement basis, the firm's depot account and counterparty nostro details are instruction fields; a status code is supplied by the agent in its status messages."
+    },
+    {
+      "id": "C06-005",
+      "level": "intermediate",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "Which method of transmitting settlement instructions is being used less and less because it does not lend itself readily to automation and requires manual controls such as call-backs?",
+      "options": [
+        "SWIFT messages",
+        "Proprietary messages sent through a settlement agent's portal",
+        "Web-based applications supplied by CSDs and ICSDs",
+        "Email, fax and telex"
+      ],
+      "answer": 3,
+      "explanation": "Email, fax and telex carry operational risk requiring cumbersome manual processes such as call-backs, so their use is declining."
+    },
+    {
+      "id": "C06-006",
+      "level": "advanced",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "A settlement agent reports that a trade is matched, but the firm does not have any stock to deliver. According to the workbook's illustrative status codes, what action should the firm take?",
+      "options": [
+        "Ascertain why it has no stock and try to borrow if necessary",
+        "Take up the matter with the trade party as a matter of urgency",
+        "Transfer cash from another bank account or negotiate a line of credit",
+        "No action is needed until the value date"
+      ],
+      "answer": 0,
+      "explanation": "Where the trade is matched but the firm lacks stock, the firm should find out why and borrow stock if necessary."
+    },
+    {
+      "id": "C06-007",
+      "level": "advanced",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "A settlement agent reports that a trade is matched, but the firm does not have sufficient credit in its account with the agent to pay for the stock. What action is the firm expected to take?",
+      "options": [
+        "Ascertain why it has no stock and try to borrow it",
+        "Cancel the instruction and re-issue it as free of payment",
+        "Investigate why and, if the cash is held in a different bank account, transfer it or else negotiate a line of credit",
+        "Take up the matter with the trade party, as the counterparty has no stock"
+      ],
+      "answer": 2,
+      "explanation": "Insufficient credit is resolved by transferring cash from another account or negotiating a line of credit."
+    },
+    {
+      "id": "C06-008",
+      "level": "advanced",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "What distinguishes an 'urgent unmatched' status from an ordinary 'unmatched' status in the workbook's illustrative status codes?",
+      "options": [
+        "The trade is due for settlement tomorrow or earlier",
+        "The counterparty has alleged a trade but the firm has sent no instruction",
+        "The trade is matched but the counterparty has no stock",
+        "The instruction has been cancelled as a result of a processing error"
+      ],
+      "answer": 0,
+      "explanation": "Both mean the firm has instructed but the counterparty has not; urgent unmatched applies where settlement is due tomorrow or earlier, so it must be chased urgently."
+    },
+    {
+      "id": "C06-009",
+      "level": "advanced",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "Under which of the following conditions will a settlement agent settle a trade?\nI. The value date has been reached\nII. The seller has the stock to deliver\nIII. The buyer has the cash or credit to pay for it\nIV. The seller's instructions match the buyer's instructions",
+      "options": [
+        "I, II and III only",
+        "II, III and IV only",
+        "I, II, III and IV",
+        "I and IV only"
+      ],
+      "answer": 2,
+      "explanation": "All four conditions must be met before the agent settles the trade."
+    },
+    {
+      "id": "C06-010",
+      "level": "advanced",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "The buyer's and seller's instructions match in every respect except for a minor difference in the cash consideration that is within the agent's tolerance. Which cash figure will the settlement agent use?",
+      "options": [
+        "The cash figure supplied by the buyer",
+        "The cash figure supplied by the seller",
+        "The average of the two cash figures",
+        "A figure recalculated by the settlement agent"
+      ],
+      "answer": 1,
+      "explanation": "When settling within tolerance, the agent settles the trade using the cash figure supplied by the seller."
+    },
+    {
+      "id": "C06-011",
+      "level": "intermediate",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "For trades settling at Euroclear Bank, what threshold is used to determine a 'minor difference' when settling within tolerance?",
+      "options": [
+        "The equivalent of USD2.50",
+        "The equivalent of USD250.00",
+        "The equivalent of USD100.00",
+        "The equivalent of USD25.00"
+      ],
+      "answer": 3,
+      "explanation": "The workbook gives Euroclear Bank's tolerance threshold as the equivalent of USD25.00; the threshold varies from market to market."
+    },
+    {
+      "id": "C06-012",
+      "level": "intermediate",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "What is the main role of the unique instruction reference number that a firm quotes on its settlement instruction?",
+      "options": [
+        "It identifies the security being delivered or received",
+        "It facilitates automation and the updating of the trade record with the latest status of the instruction",
+        "It identifies the counterparty's settlement account",
+        "It determines whether the instruction is DvP or FoP"
+      ],
+      "answer": 1,
+      "explanation": "The agent quotes the firm's unique reference on all messages about the trade, which facilitates automation and status updates."
+    },
+    {
+      "id": "C06-013",
+      "level": "advanced",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "Which of the following is NOT a reason given in the workbook for avoiding quoting the trade reference as the settlement instruction reference?",
+      "options": [
+        "Some trade types generate two or more instructions",
+        "Settlement agents are prohibited from returning a firm's trade reference on status messages",
+        "Parties may agree to partial delivery in return for partial payment",
+        "Settlement netting may consolidate several trades into a single settlement"
+      ],
+      "answer": 1,
+      "explanation": "Multiple instructions per trade, partial settlement, netting and cancel/re-issue after errors are the stated reasons; there is no such prohibition."
+    },
+    {
+      "id": "C06-014",
+      "level": "advanced",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "When designing a settlement system, what relationship between trades and settlement instructions is generally considered best practice?",
+      "options": [
+        "One trade to one instruction",
+        "Many trades to many instructions",
+        "One trade to many instructions only",
+        "Many trades to one instruction only"
+      ],
+      "answer": 1,
+      "explanation": "Because a trade can generate several instructions and netting can combine several trades, a many-to-many relationship is best practice."
+    },
+    {
+      "id": "C06-015",
+      "level": "advanced",
+      "section": "1. The Technology Requirements of Transaction Instructions",
+      "question": "Which of the following instructions might a single stock loan generate?\nI. An initial DvP instruction to settle the start leg\nII. Cash-only margin payments or refunds as prices move\nIII. Cash-only interim payments of fees if the loan crosses several month ends\nIV. A final FoP instruction returning the stock only, with the cash collateral settled separately",
+      "options": [
+        "I and IV only",
+        "II and III only",
+        "I, II, III and IV",
+        "I, II and III only"
+      ],
+      "answer": 3,
+      "explanation": "The workbook's final leg is a DvP instruction returning the stock and the cash collateral together, not an FoP instruction."
+    },
+    {
+      "id": "C06-016",
+      "level": "intermediate",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "What is the business purpose of a repo?",
+      "options": [
+        "To allow one party to use securities as collateral for its cash borrowing",
+        "To enable one party to lend securities to another in return for a fee",
+        "To allow a short seller to cover a delivery commitment",
+        "To transfer beneficial ownership of securities to the cash lender"
+      ],
+      "answer": 0,
+      "explanation": "A repo lets one party use securities as collateral for cash borrowing; lending securities for a fee is the purpose of a stock loan."
+    },
+    {
+      "id": "C06-017",
+      "level": "intermediate",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "In a stock lending transaction, what is usually the motivation of the borrower of the stock?",
+      "options": [
+        "To borrow cash at a better rate than on an unsecured basis",
+        "To lend cash on a secured basis",
+        "To earn a fee by lending out collateral",
+        "To acquire a specific quantity of a given stock to meet a commitment to deliver"
+      ],
+      "answer": 3,
+      "explanation": "The stock borrower typically has short-sold stock it does not own and needs it to deliver; borrowing cash cheaply is the repo motivation."
+    },
+    {
+      "id": "C06-018",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "Which of the following characteristics are shared by stock loans and repos in processing terms?\nI. Both use collateral to reduce the lender's credit risk\nII. Both use nominal and beneficial ownership to preserve the lender's rights to income\nIII. Both involve a lending fee paid by the stock borrower\nIV. Both are restricted to OECD government bonds",
+      "options": [
+        "I, II and III only",
+        "II and IV only",
+        "I, II, III and IV",
+        "I and II only"
+      ],
+      "answer": 3,
+      "explanation": "Both use collateral and the nominal/beneficial ownership concept; only stock loans carry a lending fee, and only repos are limited to a small number of OECD government bonds."
+    },
+    {
+      "id": "C06-019",
+      "level": "intermediate",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "Which statement most accurately describes the difference in acceptable instruments between stock loans and repos?",
+      "options": [
+        "Only OECD government bonds are acceptable for stock loans, but any equity or bond for repos",
+        "Many individual equities and bonds are acceptable for stock loans, but only a small number of OECD government bonds for repos",
+        "Only equities are acceptable for stock loans and only bonds for repos",
+        "There is no difference; any listed security is acceptable for both"
+      ],
+      "answer": 1,
+      "explanation": "The workbook states that a large number of equities and bonds can be lent, but only a small number of OECD government bonds are acceptable in repos."
+    },
+    {
+      "id": "C06-020",
+      "level": "intermediate",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "In a repo transaction, what is payable in addition to the return of the principal?",
+      "options": [
+        "Only the collateral interest, at the agreed repo rate",
+        "A stock lending fee plus the collateral interest",
+        "Only a stock lending fee",
+        "A fee to the CSD that is passed to the cash lender"
+      ],
+      "answer": 0,
+      "explanation": "Repos carry no stock lending fee; only collateral interest at the repo rate is payable, unlike stock loans which have both."
+    },
+    {
+      "id": "C06-021",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "ABC Investment Bank, rated 'A', could borrow unsecured at 5.5%. It holds AAA-rated government bonds, and a lender will offer it 5% if it provides these bonds as collateral. Which transaction is ABC using and why?",
+      "options": [
+        "A stock loan, because it will earn a lending fee on the bonds",
+        "A repo, because providing government bond collateral lowers its interest expense",
+        "An unsecured money market loan, because collateral would increase its funding cost",
+        "A stock loan, because beneficial ownership of the bonds passes to the cash lender"
+      ],
+      "answer": 1,
+      "explanation": "The business purpose of a repo is to lower the interest expense of the seller of stock (borrower of cash) by offering high-quality collateral."
+    },
+    {
+      "id": "C06-022",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "Which of the following is NOT a reason given in the workbook for borrowing securities?",
+      "options": [
+        "A market maker needing to settle sales where it runs a short position",
+        "A firm needing to cover a delivery failure on stock it has bought but not received",
+        "A hedge fund wishing to vote at a company meeting on an M&A matter",
+        "A long-only fund manager wishing to generate extra fee income on its assets"
+      ],
+      "answer": 3,
+      "explanation": "Earning fee income is the reason long-only fund managers lend securities, not a reason for borrowing."
+    },
+    {
+      "id": "C06-023",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "Under CASS 6.4.1, what is required to obtain the express prior consent of a retail client to the use of its safe custody assets in securities financing transactions?",
+      "options": [
+        "A recorded verbal confirmation from the client",
+        "The signature of the retail client or an equivalent alternative mechanism",
+        "Written confirmation from the firm's auditor",
+        "Prior written notification to the FCA"
+      ],
+      "answer": 1,
+      "explanation": "For retail clients, CASS 6.4.1 requires the client's signature or an equivalent alternative mechanism as evidence of express prior consent."
+    },
+    {
+      "id": "C06-024",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "Under UK law, which of the following are true during the period of a stock loan?\nI. The borrower becomes the nominal (legal) owner of the securities\nII. The borrower receives dividends and coupons but must repay them to the lender\nIII. The lender keeps the right to vote at company meetings\nIV. If the lender wishes to vote, it must recall the securities",
+      "options": [
+        "I and III only",
+        "II, III and IV only",
+        "I, II and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The borrower becomes legal owner and gains the vote, holding income in trust for the beneficial owner; the lender must recall the stock to vote."
+    },
+    {
+      "id": "C06-025",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "Where a stock loan is collateralised with cash, from where does the lender usually obtain the majority of its additional income?",
+      "options": [
+        "From the stock lending fee",
+        "From investing the cash collateral",
+        "From dividends paid during the loan period",
+        "From the interest paid on the collateral by the borrower"
+      ],
+      "answer": 1,
+      "explanation": "The lender is free to invest the cash collateral, and that, more than the lending fee, provides most of its additional income."
+    },
+    {
+      "id": "C06-026",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "A borrower wants a very large quantity of shares for seven months and wishes to give government bonds as collateral. Which of the following would a stock lending intermediary (SLI) NOT typically do?",
+      "options": [
+        "Divide the request into smaller parcels for shorter periods across its fund manager clients",
+        "Reassign part of the loan to another client if one lender needs its stock back",
+        "Repo the government bonds to raise cash collateral for lenders that insist on cash",
+        "Require the borrower to deal directly with each fund manager so that each knows the other's identity"
+      ],
+      "answer": 3,
+      "explanation": "SLIs exist precisely because borrowers and lenders may not know each other; they split, reassign and repo collateral as needed."
+    },
+    {
+      "id": "C06-027",
+      "level": "intermediate",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "In what capacity do stock lending intermediaries (SLIs) usually act, and how do they earn their income?",
+      "options": [
+        "As agent, charging a commission on each loan arranged",
+        "As trustee, earning a fixed custody fee",
+        "As central counterparty, earning a clearing fee",
+        "As principal, making a small margin on collateral interest rates and stock lending fees"
+      ],
+      "answer": 3,
+      "explanation": "The workbook states that SLIs usually act as principal, making a small margin on collateral interest and lending fees."
+    },
+    {
+      "id": "C06-028",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "A UK market maker agrees with an SLI to borrow £10 million overnight using delivery-by-value (DBV), with the SLI requiring £10.5 million of collateral. What does Euroclear do that evening?",
+      "options": [
+        "Transfers securities chosen by the SLI worth £10 million free of payment to the SLI",
+        "Finds £10.5 million of securities in the SLI's account and delivers them to the market maker",
+        "Lends the market maker £10 million from its own resources against a pledge of its whole account",
+        "Finds securities worth £10.5 million in the market maker's account that are not needed for client deliveries and transfers them against payment to the SLI"
+      ],
+      "answer": 3,
+      "explanation": "Under DBV (tri-party repo), Euroclear selects available securities to the collateral value and transfers them against payment; it reverses the next day."
+    },
+    {
+      "id": "C06-029",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "Why must members wishing to participate in a CSD's automated securities borrowing service pledge their holdings at the CSD to that CSD?",
+      "options": [
+        "Because the pledge allows the borrower to vote on the borrowed stock",
+        "Because the lender and borrower do not know each other and, if the borrower defaults, the CSD has to find the stock to return to the lender",
+        "Because the CSD keeps the entire borrowing fee as security",
+        "Because UK rules require all borrowed stock to be held in nominee accounts"
+      ],
+      "answer": 1,
+      "explanation": "In EUI's automated service the members are unaware of each other and EUI bears the risk of finding stock if the borrower defaults, hence the pledge."
+    },
+    {
+      "id": "C06-030",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "A firm holds client safe custody assets in an omnibus account with a third party and wishes to use them in securities financing transactions. Under CASS 6.4.1, which condition must be met in addition to express prior consent on specified terms?",
+      "options": [
+        "A majority of clients in the omnibus account have consented",
+        "Either every client in the omnibus account has consented, or the firm has systems and controls ensuring only consenting clients' assets are used",
+        "The third party holding the omnibus account has consented on behalf of the clients",
+        "The firm has notified the FCA before entering into the transactions"
+      ],
+      "answer": 1,
+      "explanation": "CASS 6.4.1(2) requires all clients in the omnibus account to consent, or controls that ensure only consenting clients' assets are used."
+    },
+    {
+      "id": "C06-031",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "Which of the following are technology requirements for a firm active in the stock lending and repo markets?\nI. Revaluing securities to ensure collateral placed or received is adequate\nII. Calculating collateral interest charges and stock lending fees\nIII. Updating records to show the borrower as the beneficial owner of lent holdings\nIV. Ensuring investment and custody records show which holdings are out on loan",
+      "options": [
+        "I, II and IV only",
+        "I and II only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Beneficial ownership stays with the lender; records must instead show holdings on loan so they are not sold accidentally and client reporting is accurate."
+    },
+    {
+      "id": "C06-032",
+      "level": "advanced",
+      "section": "2. Stock Lending, Stock Borrowing and Repo Transactions",
+      "question": "ABC's depot holds 500,000 Megabank shares. On 5 March it is due to receive 500,000 overdue shares (value 1 March) and 100,000 shares for purchases, and to deliver 400,000 shares for sales. If none of its expected receipts occur, how many shares could it safely lend from 5 March?",
+      "options": [
+        "700,000",
+        "100,000",
+        "500,000",
+        "750,000"
+      ],
+      "answer": 1,
+      "explanation": "Worst case: 500,000 in the depot less 400,000 deliveries, with no receipts, leaves 100,000; the best case is 700,000."
+    },
+    {
+      "id": "C06-033",
+      "level": "intermediate",
+      "section": "3. Cash Funding",
+      "question": "A settlement system's cash flow projection module, which shows the firm how much funding it needs, is sometimes referred to as:",
+      "options": [
+        "A nostro statement",
+        "A maturity ladder or cash ladder",
+        "A collateral schedule",
+        "A position-keeping ledger"
+      ],
+      "answer": 1,
+      "explanation": "The workbook calls the cash flow projection module a maturity ladder or cash ladder."
+    },
+    {
+      "id": "C06-034",
+      "level": "intermediate",
+      "section": "3. Cash Funding",
+      "question": "In practice, for what period would a firm's maturity ladder show expected cash movements for each currency bank account?",
+      "options": [
+        "The next three working days",
+        "The next ten working days",
+        "The next five working days",
+        "The next working day only"
+      ],
+      "answer": 2,
+      "explanation": "Real-world maturity ladders cover all accounts in all currencies for the next five working days; the workbook's example shows three only for simplicity."
+    },
+    {
+      "id": "C06-035",
+      "level": "advanced",
+      "section": "3. Cash Funding",
+      "question": "A treasurer places US$3,000,000 on overnight deposit for one day at 4%, with interest calculated on a 360-day basis. How much will be paid back into the account when the deposit matures?",
+      "options": [
+        "US$3,000,328.77",
+        "US$3,120,000.00",
+        "US$3,001,000.00",
+        "US$3,000,333.33"
+      ],
+      "answer": 3,
+      "explanation": "Interest = 3,000,000 x 4% x 1/360 = 333.33, so 3,000,333.33 is repaid; 328.77 would wrongly use 365 days."
+    },
+    {
+      "id": "C06-036",
+      "level": "advanced",
+      "section": "3. Cash Funding",
+      "question": "A maturity ladder shows a projected shortage of US$8.35 million on a nostro account in two days' time. Which of the following is NOT an option the workbook suggests to fund the account?",
+      "options": [
+        "Transferring excess funds from another nostro account",
+        "Lending client securities from nominee accounts to attract cash collateral without client consent",
+        "Borrowing on the money markets or via a bank overdraft facility",
+        "Using government bonds as collateral in a repo transaction"
+      ],
+      "answer": 1,
+      "explanation": "The workbook lists nostro transfers, money market borrowing/overdraft and repo; client assets may not be used without express consent."
+    },
+    {
+      "id": "C06-037",
+      "level": "advanced",
+      "section": "3. Cash Funding",
+      "question": "In the workbook's maturity ladder example, why is the repo the most attractive way to cover the shortage on 7 and 8 March?",
+      "options": [
+        "It allows the firm to borrow indefinitely against government bonds at 4%, cheaper than 5% on the money markets",
+        "It is the only option that does not require any collateral",
+        "It removes the need to monitor the account for the rest of the period",
+        "It earns the firm a stock lending fee in addition to cheaper funding"
+      ],
+      "answer": 0,
+      "explanation": "The repo provides secured funding at 4% against government bonds versus 5% unsecured money market borrowing, keeping balances between US$0.15m and US$0.65m."
+    },
+    {
+      "id": "C06-038",
+      "level": "intermediate",
+      "section": "4. The Function of Technology within the Settlement Process",
+      "question": "In most firms, which system usually performs interest accruals, controls corporate actions processing and controls mark-to-market activity?",
+      "options": [
+        "The trade capture system",
+        "The corporate general ledger system",
+        "The reconciliation application",
+        "The main settlement system"
+      ],
+      "answer": 3,
+      "explanation": "The workbook lists interest accruals, corporate actions and mark-to-market among the usual functions of the main settlement system."
+    },
+    {
+      "id": "C06-039",
+      "level": "advanced",
+      "section": "4. The Function of Technology within the Settlement Process",
+      "question": "When the main settlement system takes in real-time trade feeds from trade capture systems, with which of the following does it enrich them?\nI. SSIs for trading parties and the firm itself\nII. Rules and parameters used to calculate proceeds, interest, commissions, fees and expenses\nIII. Status update messages received from settlement agents\nIV. Post-trade compliance breach reports",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "II and III only",
+        "I, III and IV only"
+      ],
+      "answer": 0,
+      "explanation": "Enrichment uses reference data: SSIs and calculation rules/parameters. Status messages arrive later, between trade date and settlement date."
+    },
+    {
+      "id": "C06-040",
+      "level": "advanced",
+      "section": "4. The Function of Technology within the Settlement Process",
+      "question": "The settlement system helps operations staff distinguish potential settlement failures from actual settlement failures. What is an actual settlement failure?",
+      "options": [
+        "A trade with missing or incorrect SSIs identified before value date",
+        "A trade where the firm is short of stock to deliver before value date",
+        "A trade that has not settled by the contractual value date",
+        "A trade that has been only partially settled on value date at the agreed tolerance"
+      ],
+      "answer": 2,
+      "explanation": "Before settlement date, missing SSIs or stock shortages are potential failures; actual failures are trades not settled by the contractual value date."
+    },
+    {
+      "id": "C06-041",
+      "level": "advanced",
+      "section": "4. The Function of Technology within the Settlement Process",
+      "question": "Which of the following is LEAST likely to be a function of a firm's main settlement system as described in the workbook?",
+      "options": [
+        "Producing a maturity ladder to help manage funding",
+        "Running the portfolio's post-trade compliance rules against the client mandate",
+        "Feeding the general ledger, regulatory accounting and reconciliation systems",
+        "Providing management information such as statistics on settlement failures and their cost"
+      ],
+      "answer": 1,
+      "explanation": "Maturity ladders, feeds to the GL and reconciliation, and failure MI are settlement system functions; post-trade compliance is typically handled by dedicated (often third-party) applications."
+    },
+    {
+      "id": "C06-042",
+      "level": "intermediate",
+      "section": "4. The Function of Technology within the Settlement Process",
+      "question": "How does the workbook define accrued interest?",
+      "options": [
+        "The interest accumulated since the trade date, up to and including the value date",
+        "The total interest payable on the next coupon date",
+        "The interest accumulated since the last interest payment date, including the value date",
+        "The interest accumulated on a transaction since the last interest payment date or start date, up to but not including the value date"
+      ],
+      "answer": 3,
+      "explanation": "Accrued interest runs from the last interest payment date or start date up to, but not including, the value date."
+    },
+    {
+      "id": "C06-043",
+      "level": "advanced",
+      "section": "4. The Function of Technology within the Settlement Process",
+      "question": "On value date 7 March, ABC borrows £1,000,000 for 30 days at 5% on the actual/actual basis. What is the repayment amount on the maturity date of 6 April?",
+      "options": [
+        "£1,004,166.67",
+        "£1,004,246.58",
+        "£1,050,000.00",
+        "£1,004,109.59"
+      ],
+      "answer": 3,
+      "explanation": "1,000,000 + (1,000,000 x 30/365 x 5%) = £1,004,109.59; £1,004,166.67 would wrongly use a 360-day year."
+    },
+    {
+      "id": "C06-044",
+      "level": "advanced",
+      "section": "4. The Function of Technology within the Settlement Process",
+      "question": "Under the daily accrual convention, a loan is accruing interest across Friday 30 March, and the firm's month-end falls on Saturday 31 March. How many days' interest should the system accrue on Friday 30 March?",
+      "options": [
+        "Three days, covering the whole weekend",
+        "Two days, accruing to the month-end date of Saturday 31 March",
+        "One day, as on any other working day",
+        "Four days, covering the weekend and the following Monday"
+      ],
+      "answer": 1,
+      "explanation": "Fridays normally accrue three days, but if the weekend falls into the next month the system accrues only to the month-end date."
+    },
+    {
+      "id": "C06-045",
+      "level": "advanced",
+      "section": "4. The Function of Technology within the Settlement Process",
+      "question": "Interest is accrued on a loan in the middle of a month. The Monday after a particular Friday is a public holiday and falls in the same calendar month. How many days' interest should be accrued on that Friday?",
+      "options": [
+        "Three days",
+        "Four days",
+        "One day",
+        "Two days"
+      ],
+      "answer": 1,
+      "explanation": "With a Monday public holiday in the same month, four days' interest are accrued on the Friday."
+    },
+    {
+      "id": "C06-046",
+      "level": "advanced",
+      "section": "4. The Function of Technology within the Settlement Process",
+      "question": "Total interest of £4,109.59 on a 30-day loan starting 7 March is split between March (24 days) and April (6 days) for a firm with a month-end of 31 March. How much forms April expenses?",
+      "options": [
+        "£821.92",
+        "£3,287.67",
+        "£958.90",
+        "£684.93"
+      ],
+      "answer": 0,
+      "explanation": "Six days of £136.99 per day gives £821.92 for April; the remaining £3,287.67 forms March expenses."
+    },
+    {
+      "id": "C06-047",
+      "level": "advanced",
+      "section": "4. The Function of Technology within the Settlement Process",
+      "question": "For which of the following transaction types must a firm account for interest accruals?\nI. Purchase or sale of bonds\nII. Stock borrowing, lending and repos\nIII. Money market loans and deposits\nIV. Purchase or sale of equities",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The workbook lists bonds, stock borrowing/lending and repos, and money market loans and deposits as requiring interest accrual."
+    },
+    {
+      "id": "C06-048",
+      "level": "intermediate",
+      "section": "5. Messaging Standards",
+      "question": "In which year was SWIFT founded?",
+      "options": [
+        "1977",
+        "1987",
+        "1992",
+        "1973"
+      ],
+      "answer": 3,
+      "explanation": "SWIFT was founded in 1973; the first message was sent in 1977, securities standards came in 1987 and investment firms joined in 1992."
+    },
+    {
+      "id": "C06-049",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "SWIFT connectivity is based on the presence of which three elements?",
+      "options": [
+        "A secure IP-based network, SWIFTNet Link software and the store and forward principle",
+        "A secure IP-based network, FIX engines and the ACK/NACK protocol",
+        "Leased lines, SWIFTAlliance and the FpML standard",
+        "The public internet, SWIFTNet FileAct and XBRL"
+      ],
+      "answer": 0,
+      "explanation": "The workbook lists a secure IP-based network, SWIFTNet Link software and the store and forward principle."
+    },
+    {
+      "id": "C06-050",
+      "level": "intermediate",
+      "section": "5. Messaging Standards",
+      "question": "A SWIFT member firm outsources the day-to-day operation of its SWIFT connection to a third party. What is this third party called?",
+      "options": [
+        "A shared connection",
+        "A member/concentrator",
+        "A network partner",
+        "A service bureau"
+      ],
+      "answer": 3,
+      "explanation": "A service bureau runs the connection day to day; a shared connection is via another customer, and a member/concentrator also provides business services such as administration and invoicing."
+    },
+    {
+      "id": "C06-051",
+      "level": "intermediate",
+      "section": "5. Messaging Standards",
+      "question": "When SWIFT supplies SWIFTNet Link directly to a member firm, in which packaged software application is it embedded?",
+      "options": [
+        "SWIFTNet FileAct",
+        "SWIFTNet InterAct",
+        "SWIFTAlliance",
+        "SCORE"
+      ],
+      "answer": 2,
+      "explanation": "SWIFT embeds SWIFTNet Link in SWIFTAlliance; it and competing third-party products are known as SWIFT Gateways."
+    },
+    {
+      "id": "C06-052",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "Through SWIFTNet PKI key exchange, a receiving firm verifies the signature and confirms that the message content has not been changed during transmission. Which benefit does this describe?",
+      "options": [
+        "Authenticity",
+        "Non-repudiation",
+        "Integrity",
+        "Confidentiality"
+      ],
+      "answer": 2,
+      "explanation": "Integrity guarantees that data received exactly matches the original; authenticity confirms the identity of the sender."
+    },
+    {
+      "id": "C06-053",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "A SWIFT correspondent can prove that the claimed originator signed a message, because the originator is the sole owner of the unique signing key. Which key-exchange benefit is this?",
+      "options": [
+        "Integrity",
+        "Access control",
+        "Non-repudiation",
+        "Authenticity"
+      ],
+      "answer": 2,
+      "explanation": "Non-repudiation means the originator cannot deny signing, since only it owns the signing key."
+    },
+    {
+      "id": "C06-054",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "Which of the following is NOT a reason given for SWIFT's use of the store and forward principle?",
+      "options": [
+        "Time zone differences between sender and recipient",
+        "To allow the receiving firm to amend the message content before final delivery",
+        "Different working days and public holidays in the sender's and recipient's countries",
+        "Circuits lacking capacity for peak traffic, requiring some messages to be prioritised"
+      ],
+      "answer": 1,
+      "explanation": "Store and forward handles stations not being available at the same time and capacity/prioritisation issues; it does not allow message amendment."
+    },
+    {
+      "id": "C06-055",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "At a London sending firm, a settlement instruction fails SWIFT's network validation rules when checked by the firm's SWIFT Gateway application. What happens next?",
+      "options": [
+        "SWIFT sends a NACK message back to the firm",
+        "The message is stored at SWIFT's European hub until corrected",
+        "The message is forwarded to the receiving firm's repair queue",
+        "The message is sent to a repair queue"
+      ],
+      "answer": 3,
+      "explanation": "The Gateway validates the message against network rules before sending and routes failures to a repair queue; NACKs are issued by SWIFT itself."
+    },
+    {
+      "id": "C06-056",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "A message reaches SWIFT's European hub, is time-stamped and then fails network validation. What does SWIFT send back to the sender?",
+      "options": [
+        "An ACK (acknowledged) message",
+        "An MT950 statement message",
+        "A NACK (not acknowledged) message",
+        "A status message with code UNM0"
+      ],
+      "answer": 2,
+      "explanation": "Under the ACK/NACK protocol SWIFT returns an ACK on successful network validation and a NACK on failure."
+    },
+    {
+      "id": "C06-057",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "A London firm sends a SWIFT message to a Tokyo settlement agent, but the Tokyo firm is not online when the message reaches SWIFT's Asia Pacific hub. What happens to the message?",
+      "options": [
+        "The message is returned to the sender with a NACK",
+        "The message is deleted and must be re-sent the next business day",
+        "The hub stores the message until it detects that the member has come online",
+        "The message is forwarded by fax to the Tokyo firm"
+      ],
+      "answer": 2,
+      "explanation": "Under store and forward, the Asia Pacific hub holds the message until the receiving member is online and then forwards it."
+    },
+    {
+      "id": "C06-058",
+      "level": "intermediate",
+      "section": "5. Messaging Standards",
+      "question": "What role has the International Organization for Standardization (ISO) given SWIFT in relation to financial services messages?",
+      "options": [
+        "Regulator of financial messaging networks",
+        "Registration authority for financial services message standards",
+        "Owner of the FIX protocol",
+        "Manager of the FpML standard"
+      ],
+      "answer": 1,
+      "explanation": "ISO has appointed SWIFT as the registration authority of standards for financial services messages."
+    },
+    {
+      "id": "C06-059",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "A developer is building an interface for MT543 (instruction to deliver against payment) messages. Which ISO standard governs this message series?",
+      "options": [
+        "ISO 7775",
+        "ISO 20022",
+        "ISO 15022",
+        "ISO 15022 2nd Edition (SWIFTML)"
+      ],
+      "answer": 2,
+      "explanation": "The MT500 securities series is governed by ISO 15022; all other MT series are governed by ISO 7775."
+    },
+    {
+      "id": "C06-060",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "Why was the ISO 15022 standard developed in the late 1990s?",
+      "options": [
+        "ISO 7775 messages could not be carried over an IP-based network",
+        "ISO 7775 messages were too restrictive, did not reflect the complexity of modern instruments and were too ambiguous for full automation",
+        "ISO 7775 did not support foreign exchange confirmations",
+        "Regulators required all messages to be in XML form from 1997"
+      ],
+      "answer": 1,
+      "explanation": "SWIFT and its members found ISO 7775 too restrictive and ambiguous, leading to the data-dictionary-based ISO 15022."
+    },
+    {
+      "id": "C06-061",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "In the header line of the workbook's MT950 example, '{1:F01WELAGB2XAXXX...}{2:O950...NWBKGB2LCXXX...}', which code identifies the sender of the message?",
+      "options": [
+        "WELAGB2X",
+        "O950",
+        "NWBKGB2L",
+        "F01"
+      ],
+      "answer": 2,
+      "explanation": "WELAGB2X is the receiver's BIC, 2:O950 identifies the message type and NWBKGB2L is the BIC of the sender, NatWest."
+    },
+    {
+      "id": "C06-062",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "When reading an MT950 statement, which tags, added together, should equal the closing balance shown on the page?",
+      "options": [
+        "Tag 60F and all the Tag 61 entries, giving Tag 62M",
+        "Tag 25 and Tag 28C, giving Tag 62M",
+        "Tag 20 and all the Tag 61 entries, giving Tag 60F",
+        "Tag 28C and all the Tag 61 entries, giving Tag 60F"
+      ],
+      "answer": 0,
+      "explanation": "Tag 60F is the opening balance, Tag 61 the individual entries and Tag 62M the closing balance."
+    },
+    {
+      "id": "C06-063",
+      "level": "intermediate",
+      "section": "5. Messaging Standards",
+      "question": "What are SWIFT messages based on ISO 20022, developed since 2004 and in XML form, known as?",
+      "options": [
+        "MX messages",
+        "MT messages",
+        "FIN messages",
+        "FpML messages"
+      ],
+      "answer": 0,
+      "explanation": "All SWIFT messages developed since 2004 are based on ISO 20022, are in XML form and are known as MX messages."
+    },
+    {
+      "id": "C06-064",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "A corporate that is not listed on a regulated stock exchange in a FATF member country wishes to communicate with its bank over SWIFT. Which route is available to it?",
+      "options": [
+        "The Standardised Corporate Environment (SCORE)",
+        "Direct SWIFT membership as a bank",
+        "A Member-Administered Closed User Group (MA-CUG) managed by its bank",
+        "A shared connection through its bank's FIX engine"
+      ],
+      "answer": 2,
+      "explanation": "SCORE requires listing in a FATF country; ineligible companies can join an MA-CUG administered by their financial institution."
+    },
+    {
+      "id": "C06-065",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "Which SWIFT service is based on the exchange of request and response messages, can be synchronous or asynchronous, and underpins CLS Bank?",
+      "options": [
+        "SWIFTNet InterAct",
+        "SWIFTNet FileAct",
+        "SWIFTNet Link",
+        "SCORE"
+      ],
+      "answer": 0,
+      "explanation": "InterAct is the request/response service used for application-to-application messaging such as CLS Bank; FileAct is for files."
+    },
+    {
+      "id": "C06-066",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "A bank wishes to send a large file of mass payments over SWIFT. The initiator will send a request and wait for a response before sending the file. Which service is being used?",
+      "options": [
+        "SWIFTNet InterAct",
+        "SWIFTNet FileAct",
+        "The FIX protocol",
+        "A Member-Administered Closed User Group"
+      ],
+      "answer": 1,
+      "explanation": "FileAct is SWIFT's service for sending files, such as mass payments or reporting information."
+    },
+    {
+      "id": "C06-067",
+      "level": "intermediate",
+      "section": "5. Messaging Standards",
+      "question": "Which of the following best describes the FIX protocol?",
+      "options": [
+        "A secure store and forward network owned by its member banks",
+        "An XML standard for OTC derivatives managed by ISDA",
+        "An XML standard for exchanging company financial statements",
+        "An open message standard, controlled by no single entity, that can be structured to match each firm's business requirements"
+      ],
+      "answer": 3,
+      "explanation": "FIX, initiated in 1992 by institutions and brokers, is an open standard controlled by no single entity."
+    },
+    {
+      "id": "C06-068",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "Which statement about how FIX communication works is most accurate?",
+      "options": [
+        "FIX messages are routed via SWIFT's store and forward hubs",
+        "FIX requires all users to connect through a single private network",
+        "FIX is not a network; communication is made directly between each broker/institution pair by prior bilateral agreement",
+        "FIX imposes a single security protocol and carrier on all users"
+      ],
+      "answer": 2,
+      "explanation": "FIX does not impose a carrier or security protocol and is not a network; each broker/institution pair connects bilaterally via FIX engines."
+    },
+    {
+      "id": "C06-069",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "The FIX protocol is defined at two levels. Which statement correctly describes them?",
+      "options": [
+        "The session level defines business data content; the application level handles delivery",
+        "The network level handles encryption; the session level handles validation",
+        "The session level is concerned with delivery of data; the application level defines business-related data content",
+        "The transport level defines orders; the application level defines allocations"
+      ],
+      "answer": 2,
+      "explanation": "FIX's session level deals with data delivery and its application level with business data content."
+    },
+    {
+      "id": "C06-070",
+      "level": "intermediate",
+      "section": "5. Messaging Standards",
+      "question": "What is the current version of the FIX protocol according to the workbook?",
+      "options": [
+        "Version 5.0, Service Pack 2, originally released in 2009",
+        "Version 4.2, released in 1992",
+        "Version 5.12, released in 2021",
+        "Version 5.13, released in 2024"
+      ],
+      "answer": 0,
+      "explanation": "The current FIX version is 5.0 SP2, originally released in 2009 with many extension packs since."
+    },
+    {
+      "id": "C06-071",
+      "level": "intermediate",
+      "section": "5. Messaging Standards",
+      "question": "What is FpML?",
+      "options": [
+        "An XML message standard for the OTC derivatives industry",
+        "An XML standard for exchanging corporate balance sheet data",
+        "An open standard for pre-trade and trade messaging in equities",
+        "A SWIFT message series for securities settlement"
+      ],
+      "answer": 0,
+      "explanation": "FpML (Financial products Markup Language) is an XML standard for OTC derivatives; XBRL covers corporate reporting data."
+    },
+    {
+      "id": "C06-072",
+      "level": "intermediate",
+      "section": "5. Messaging Standards",
+      "question": "Which organisation manages the FpML standard on behalf of a community of investment banks that make markets in OTC derivatives?",
+      "options": [
+        "ISDA",
+        "SWIFT",
+        "The International Organization for Standardization",
+        "PricewaterhouseCoopers"
+      ],
+      "answer": 0,
+      "explanation": "FpML was first published by JP Morgan and PwC in 1999 and is managed by ISDA."
+    },
+    {
+      "id": "C06-073",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "Which feature distinguishes FpML from financial standards such as SWIFT?",
+      "options": [
+        "FpML is a proprietary standard requiring a licence fee",
+        "FpML only covers exchange-traded derivatives",
+        "FpML uses tagged data rather than XML",
+        "FpML provides no network or specification of a transport mechanism"
+      ],
+      "answer": 3,
+      "explanation": "The workbook states FpML differs from SWIFT because it provides no network or transport mechanism; it is freely licensed XML."
+    },
+    {
+      "id": "C06-074",
+      "level": "intermediate",
+      "section": "5. Messaging Standards",
+      "question": "For what purpose has XBRL historically been used?",
+      "options": [
+        "Confirming OTC derivatives trades between dealers",
+        "Transmitting orders and fills between brokers and institutions",
+        "Sending settlement instructions to custodians",
+        "Exchanging corporate data such as balance sheets and profit and loss accounts with auditors, regulators and others"
+      ],
+      "answer": 3,
+      "explanation": "XBRL is an XML standard historically used for accounting data; there are moves to use it for corporate action announcements."
+    },
+    {
+      "id": "C06-075",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "Which of the following correctly match a messaging standard to its use?\nI. FIX: orders, fills and allocations between brokers and institutions\nII. FpML: confirmation and valuation of OTC derivatives such as interest rate swaps\nIII. XBRL: confirmation of interest rate swaps between dealers\nIV. SWIFT MT500 series: managing a firm's securities business",
+      "options": [
+        "I, II and IV only",
+        "I and III only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "XBRL is for corporate reporting data such as balance sheets; OTC derivatives confirmations fall under FpML."
+    },
+    {
+      "id": "C06-076",
+      "level": "advanced",
+      "section": "5. Messaging Standards",
+      "question": "Which statement most accurately distinguishes SCORE from a Member-Administered Closed User Group (MA-CUG) in terms of message validation?",
+      "options": [
+        "SCORE participants may only exchange messages conforming to SWIFT standards that can be network-validated, while MA-CUG participants may send any data but SWIFT will not validate it",
+        "MA-CUG participants may only exchange SWIFT-standard messages, while SCORE participants may send any data",
+        "Both SCORE and MA-CUG messages are fully network-validated by SWIFT",
+        "Neither SCORE nor MA-CUG messages are network-validated, as both are closed user groups"
+      ],
+      "answer": 0,
+      "explanation": "SCORE messages must conform to SWIFT standards and are network-validated; MA-CUG members may send any data, which SWIFT cannot validate."
+    },
+    {
+      "id": "C06-077",
+      "level": "intermediate",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "What is external reconciliation?",
+      "options": [
+        "Reconciling data in the settlement system with data held in the firm's other business applications",
+        "Reconciling data such as cash movements on nostro accounts and stock movements on depot accounts with the settlement agents that operate those accounts",
+        "Reconciling the trader's P&L with the general ledger",
+        "Reconciling the portfolio's holdings against the client's investment mandate"
+      ],
+      "answer": 1,
+      "explanation": "External reconciliation is against the settlement agents; reconciling one internal system with another is internal reconciliation."
+    },
+    {
+      "id": "C06-078",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "A firm compares the close-of-business trade-dated positions in its equity trade capture system with those in its main settlement system. What type of reconciliation is this, and what is the main difference from the other type?",
+      "options": [
+        "External reconciliation; it relies on SWIFT MT535 messages",
+        "Internal reconciliation; it requires a different application from external reconciliation",
+        "External reconciliation; it must be performed by an independent person under CASS",
+        "Internal reconciliation; no external feeds are involved"
+      ],
+      "answer": 3,
+      "explanation": "Reconciling one business application with another is internal reconciliation; the same applications support both types, the main difference being no external feeds."
+    },
+    {
+      "id": "C06-079",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "A firm uses the 'rolling stock' method rather than the total count method to reconcile client safe custody assets. Which requirements must it meet?",
+      "options": [
+        "All assets must be counted and reconciled on the same date",
+        "All of a particular asset must be reconciled as at the same date, and all assets must be reconciled within six months",
+        "Each asset must be reconciled at least once every twelve months",
+        "Only assets held in omnibus accounts need be reconciled within three months"
+      ],
+      "answer": 1,
+      "explanation": "Under CASS 6.5.4, alternative methods require each asset to be reconciled at one date and all assets within six months; same-date for all assets is the total count method."
+    },
+    {
+      "id": "C06-080",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "Before a firm may use an alternative reconciliation method for client safe custody assets, what must first happen?",
+      "options": [
+        "The firm's auditor must send written confirmation to the regulator that the firm's systems and controls are adequate to use the method effectively",
+        "The firm must obtain the express written consent of every client",
+        "The firm's compliance officer must notify each custodian in writing",
+        "The FCA must carry out an on-site inspection of the firm's reconciliation system"
+      ],
+      "answer": 0,
+      "explanation": "CASS 6.5.4(4)/6.5.15 require written confirmation from the firm's auditor to the regulator about adequate systems and controls."
+    },
+    {
+      "id": "C06-081",
+      "level": "intermediate",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "Under CASS 6.5.9, whenever possible, who should carry out reconciliations of client safe custody assets?",
+      "options": [
+        "The person who maintains the records, as they understand them best",
+        "The firm's external auditor",
+        "The custodian holding the assets",
+        "A person independent of the production or maintenance of the records being reconciled"
+      ],
+      "answer": 3,
+      "explanation": "Independence of the reconciler from record production is recommended, mainly to guard against fraud."
+    },
+    {
+      "id": "C06-082",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "A reconciliation reveals a shortfall of client securities. The firm has reasonable grounds to conclude that a third party is responsible, although that party disputes it. Under CASS 6.5.12, what is the firm's position?",
+      "options": [
+        "It is not required to make good the shortfall but is expected to take reasonable steps to resolve the position with the other party",
+        "It must make good the shortfall immediately from its own resources",
+        "It must report the matter to the FCA and suspend all reconciliations",
+        "It may treat the item as a suspense item outside the scope of discrepancies"
+      ],
+      "answer": 0,
+      "explanation": "CASS 6.5.12 allows the firm, where justified, to conclude another person is responsible despite a dispute, while taking reasonable steps to resolve it."
+    },
+    {
+      "id": "C06-083",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "An internal client money reconciliation reveals a shortfall. Under CASS 7.6.13, by when must the shortfall be paid into a client bank account?",
+      "options": [
+        "Within five business days of the reconciliation",
+        "Before the next monthly reconciliation",
+        "By the close of business on the day that the reconciliation is performed",
+        "As soon as the cause of the discrepancy has been agreed with the bank"
+      ],
+      "answer": 2,
+      "explanation": "CASS 7.6.13 requires any shortfall to be paid in, or excess withdrawn, by close of business on the day of the reconciliation."
+    },
+    {
+      "id": "C06-084",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "A discrepancy arises between a firm's internal client money records and a third party's statement. Under CASS 7.6.14, when is the firm NOT required to correct it as soon as possible?",
+      "options": [
+        "When the amount is below the settlement agent's tolerance threshold",
+        "When the third party disputes the discrepancy",
+        "When it arises solely from timing differences between the accounting systems of the statement provider and the firm",
+        "When the reconciliation was carried out by an independent person"
+      ],
+      "answer": 2,
+      "explanation": "CASS 7.6.14 exempts discrepancies arising solely from timing differences between the two parties' accounting systems."
+    },
+    {
+      "id": "C06-085",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "A firm cannot resolve a difference with a third party holding client money, and one set of records indicates that more client money should be held than is the case. What must the firm do under CASS 7.6.15?",
+      "options": [
+        "Assume the lower figure is accurate until the third party proves otherwise",
+        "Write off the difference by journal voucher",
+        "Assume that record is accurate until the matter is resolved and pay its own money into a relevant account",
+        "Wait for the next reconciliation before taking any action"
+      ],
+      "answer": 2,
+      "explanation": "CASS 7.6.15 requires the firm to assume the record showing the greater requirement is accurate and pay in its own money."
+    },
+    {
+      "id": "C06-086",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "A client bought 1,000 Maxicorp shares, which were never delivered to ABC's EUI account, although ABC's system shows them as delivered. The client later accepts a takeover offer of £15 per share. If the error is not detected, what loss does ABC suffer on the takeover?",
+      "options": [
+        "£5,000",
+        "£10,000",
+        "£500",
+        "£15,000"
+      ],
+      "answer": 3,
+      "explanation": "ABC does not hold the shares, so it must pay the client the full proceeds of 1,000 x £15 = £15,000."
+    },
+    {
+      "id": "C06-087",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "Even without FCA rules, regular and accurate external reconciliation protects a firm against losses caused by which of the following?\nI. Fraudulent activity by employees or others\nII. Processing errors made within the firm\nIII. Processing errors made by settlement agents and trading parties\nIV. Adverse movements in market interest rates",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II, III and IV",
+        "I, II and III only"
+      ],
+      "answer": 3,
+      "explanation": "The workbook lists fraud, internal processing errors and external processing errors; interest rate movements are market risk, not something reconciliation addresses."
+    },
+    {
+      "id": "C06-088",
+      "level": "intermediate",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "Bank charges and interest on a nostro account are first identified by the reconciliation process. How are they then posted into the general ledger?",
+      "options": [
+        "By means of a journal voucher",
+        "By a SWIFT MT950 message",
+        "By a new settlement instruction",
+        "By an amendment to the maturity ladder"
+      ],
+      "answer": 0,
+      "explanation": "Charges and interest identified on the bank statement are posted to the general ledger using a journal voucher."
+    },
+    {
+      "id": "C06-089",
+      "level": "intermediate",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "Which SWIFT message would a firm use to reconcile the balances of each security held at its depot?",
+      "options": [
+        "MT535 Statement of Holdings",
+        "MT536 Statement of Transactions",
+        "MT950 Statement Message",
+        "MT940 Customer Statement Message"
+      ],
+      "answer": 0,
+      "explanation": "MT535 reconciles security balances at the depot; MT536 reconciles actual stock settlements, and MT940/MT950 reconcile nostro accounts."
+    },
+    {
+      "id": "C06-090",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "What is the difference between the MT940 and MT950 messages when used to reconcile a bank account?",
+      "options": [
+        "The MT940 reconciles security balances while the MT950 reconciles cash",
+        "They fulfil the same purpose, but the MT940 contains additional narrative tags that do not appear on the MT950",
+        "The MT950 includes the instruction reference number but the MT940 does not",
+        "The MT940 is an MX message under ISO 20022 while the MT950 is a FIN message"
+      ],
+      "answer": 1,
+      "explanation": "MT940 and MT950 are alternatives for nostro reconciliation; the MT940 has extra narrative tags."
+    },
+    {
+      "id": "C06-091",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "A firm's reconciliation application finds that the cash paid for a purchase differs by a very small amount from the expected proceeds, because the agent settled within tolerance. How should this be handled?",
+      "options": [
+        "The business rules should allow the match, and the small difference should be written off by a journal voucher",
+        "The trade should be cancelled and re-instructed at the correct amount",
+        "The difference should be reported to the FCA as a client money breach",
+        "The item should be left unmatched until the counterparty refunds the difference"
+      ],
+      "answer": 0,
+      "explanation": "Reconciliation business rules must allow for settling within tolerance, with the small difference written off by journal voucher."
+    },
+    {
+      "id": "C06-092",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "To reconcile trade-dated positions and the trades of the day between the trade capture system and the main settlement system, which feeds must the technology department develop?\nI. Close-of-business trade-dated positions from the trade capture system\nII. Close-of-business trade-dated positions from the settlement system\nIII. Trades of the day, plus previous days' trades cancelled or corrected today, from both systems\nIV. An MT535 statement of holdings from the custodian",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Internal reconciliation uses internal feeds only; an MT535 from the custodian is an external feed."
+    },
+    {
+      "id": "C06-093",
+      "level": "advanced",
+      "section": "6. Post-Settlement Reconciliation Procedures",
+      "question": "ABC buys 1,000 Shell shares as principal at £10.00. The trade settles in full on value date and the position is marked to market at £10.50. Which records are then correct?",
+      "options": [
+        "Bank account balance -£10,500.00 and P&L in trader's book £500.00",
+        "Bank account balance -£10,000.00 and P&L in trader's book £500.00",
+        "Bank account balance -£10,000.00 and P&L in trader's book £0",
+        "Bank account balance £0 and P&L in trader's book £500.00"
+      ],
+      "answer": 1,
+      "explanation": "After settlement the firm has paid £10,000, and marking 1,000 shares to £10.50 gives £10,500 value and £500 P&L."
+    },
+    {
+      "id": "C06-094",
+      "level": "intermediate",
+      "section": "7. Post-Trade Compliance",
+      "question": "What does post-trade compliance involve?",
+      "options": [
+        "Regularly checking the positions held against a predefined set of rules to ensure they comply with the portfolio's investment mandate",
+        "Checking a proposed order against the mandate before it is executed",
+        "Reconciling the firm's positions with those reported by the custodian",
+        "Confirming trade details with the counterparty after execution"
+      ],
+      "answer": 0,
+      "explanation": "Post-trade compliance regularly checks positions held against predefined rules so that the portfolio does not veer from its constraints."
+    },
+    {
+      "id": "C06-095",
+      "level": "advanced",
+      "section": "7. Post-Trade Compliance",
+      "question": "A fund manager must check that a UCITS fund only holds permitted investments and respects limits on cash overdrafts and derivatives. How has this post-trade compliance rule been created?",
+      "options": [
+        "It is driven by regulation",
+        "It was agreed with the client in the client mandate document",
+        "It is a passive breach rule set by the custodian",
+        "It is an internal trading desk limit set by the dealer"
+      ],
+      "answer": 0,
+      "explanation": "Rules are created either with the client in the mandate or driven by regulation; UCITS restrictions are the workbook's regulatory example."
+    },
+    {
+      "id": "C06-096",
+      "level": "advanced",
+      "section": "7. Post-Trade Compliance",
+      "question": "A client's mandate requires a 90% investments / 10% cash split. A market movement shifts the portfolio to 88% / 12%. How is this breach classified?",
+      "options": [
+        "An active breach",
+        "A regulatory breach under UCITS",
+        "A pre-trade compliance failure",
+        "A passive breach"
+      ],
+      "answer": 3,
+      "explanation": "A breach caused by market conditions outside the manager's control is passive; trading into a wrong investment is active."
+    },
+    {
+      "id": "C06-097",
+      "level": "advanced",
+      "section": "7. Post-Trade Compliance",
+      "question": "Which statement most accurately compares the urgency of resolving active and passive breaches?",
+      "options": [
+        "Passive breaches should be resolved before active breaches, as they affect the whole portfolio",
+        "Active breaches should be resolved as soon as possible; passive breaches need resolving quickly but not normally as quickly as active ones",
+        "Both must be resolved immediately regardless of the client's best interests",
+        "Active breaches need only be reported at the next client review, while passive breaches are resolved immediately"
+      ],
+      "answer": 1,
+      "explanation": "Active breaches are resolved as soon as possible and passive ones quickly but usually less urgently, always in the client's best interests."
+    },
+    {
+      "id": "C06-098",
+      "level": "advanced",
+      "section": "7. Post-Trade Compliance",
+      "question": "A post-trade compliance system uses market data in which several stocks have been given the wrong classification. What is the most likely consequence?",
+      "options": [
+        "The rules will run correctly, as classifications are only used for pre-trade checks",
+        "The scheduler will refuse to run the rules until the data is corrected",
+        "The rules will either miss genuine breaches or report invalid breaches",
+        "Only passive breaches will be affected"
+      ],
+      "answer": 2,
+      "explanation": "Good clean data is essential; deficiencies such as wrong classifications cause missed genuine breaches or false breaches."
+    },
+    {
+      "id": "C06-099",
+      "level": "advanced",
+      "section": "7. Post-Trade Compliance",
+      "question": "Which of the following is NOT a capability the workbook says a post-trade compliance system needs?",
+      "options": [
+        "Creating and maintaining complex, multi-layered and multi-tiered business rules",
+        "A scheduler to determine when the rules are run",
+        "Detailed access controls and full auditing of rule changes",
+        "Generating and sending settlement instructions to custodians"
+      ],
+      "answer": 3,
+      "explanation": "Rule building, clean data, scheduling, breach tracking, access controls and auditing are required; settlement instructions are a settlement system function."
+    },
+    {
+      "id": "C06-100",
+      "level": "intermediate",
+      "section": "7. Post-Trade Compliance",
+      "question": "When do most firms run their post-trade compliance rules?",
+      "options": [
+        "Only once a month, at the client reporting date",
+        "Only when the client requests a compliance report",
+        "On a regular basis, such as each night as part of the end-of-day process or each morning before trading starts",
+        "Only at the moment each order is placed, before execution"
+      ],
+      "answer": 2,
+      "explanation": "Rules can be run from every trade to monthly, but most firms run them nightly at end of day or each morning before trading."
+    }
+  ]
+}

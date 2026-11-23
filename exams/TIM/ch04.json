@@ -1,0 +1,1406 @@
+{
+  "chapter": 4,
+  "title": "The Role of Technology in Trade Capture",
+  "questions": [
+    {
+      "id": "C04-001",
+      "level": "intermediate",
+      "section": "1. Introduction",
+      "question": "According to the workbook, chapters 4, 5 and 6 together follow which of the following?",
+      "options": [
+        "The lifecycle of a technology project from feasibility study to post-implementation review",
+        "The flow of a client order through the various stages of execution and settlement",
+        "The development of capital adequacy regulation from Basel I to Basel III",
+        "The evolution of market infrastructure from floor trading to electronic trading"
+      ],
+      "answer": 1,
+      "explanation": "Chapter 4, with chapters 5 and 6, follows a client order from its issuance through execution to the issuance of settlement instructions, using the STP principles from chapter 1."
+    },
+    {
+      "id": "C04-002",
+      "level": "intermediate",
+      "section": "2. The Investment Decision Process",
+      "question": "Which of the following is the FIRST stage of the portfolio management process?",
+      "options": [
+        "Asset allocation",
+        "Asset selection",
+        "Determining and understanding the investment objectives of the client",
+        "Formulating an investment policy and strategies"
+      ],
+      "answer": 2,
+      "explanation": "The workbook lists the client's investment objectives as stage 1; they must be understood before any advice or management service is offered."
+    },
+    {
+      "id": "C04-003",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "Which of the following shows the stages of the portfolio management process in the correct order?",
+      "options": [
+        "Investment objectives, asset selection, asset allocation, investment policy and strategies, performance measurement",
+        "Investment policy and strategies, investment objectives, asset allocation, asset selection, performance measurement",
+        "Investment objectives, investment policy and strategies, asset allocation, asset selection, performance measurement",
+        "Investment objectives, investment policy and strategies, asset selection, asset allocation, performance measurement"
+      ],
+      "answer": 2,
+      "explanation": "The workbook sequence is objectives, then policy/strategies, then asset allocation, then asset selection, then performance measurement. Asset allocation (broad classes) always comes before asset selection (specific securities)."
+    },
+    {
+      "id": "C04-004",
+      "level": "intermediate",
+      "section": "2. The Investment Decision Process",
+      "question": "At the asset allocation stage, the amount to be invested is apportioned between four broad asset classes. Which are they?",
+      "options": [
+        "Equities, bonds, derivatives and commodities",
+        "Cash, equities, hedge funds and private equity",
+        "Domestic equities, overseas equities, government bonds and corporate bonds",
+        "Cash, equities, fixed income products and property"
+      ],
+      "answer": 3,
+      "explanation": "The workbook names cash, equities, fixed income products and property as the four broad asset classes used in asset allocation."
+    },
+    {
+      "id": "C04-005",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "A portfolio manager has confirmed the client's split between cash, equities, fixed income and property. She is now deciding which specific bonds to buy and whether to hold them in Europe or emerging markets. Which stage of the portfolio management process is this?",
+      "options": [
+        "Asset allocation",
+        "Asset selection",
+        "Formulating an investment policy and strategies",
+        "Performance measurement"
+      ],
+      "answer": 1,
+      "explanation": "Once asset allocation is confirmed, asset selection decides which specific assets to buy and where they are held. Asset allocation is the earlier split across broad asset classes."
+    },
+    {
+      "id": "C04-006",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "Which of the following is LEAST likely to be decided at the 'formulating an investment policy and strategies' stage of the portfolio management process?",
+      "options": [
+        "How much the client has to invest",
+        "How much income the client requires from the portfolio",
+        "Which specific equities should be purchased",
+        "Over what timescale the client wishes to invest"
+      ],
+      "answer": 2,
+      "explanation": "Stage 2 covers the amount to invest, the income required, the timescale and protection for dependants. Choosing specific equities belongs to asset selection."
+    },
+    {
+      "id": "C04-007",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "Which of the following statements about the MiFID II suitability requirements is CORRECT?",
+      "options": [
+        "They apply only to retail clients; professional clients are wholly exempt",
+        "They apply to both professional and retail clients, although a firm may make certain assumptions for a client it has previously classified as professional",
+        "They apply only when the firm provides an execution-only service",
+        "They apply to professional clients only, as retail clients are covered by Treating Customers Fairly instead"
+      ],
+      "answer": 1,
+      "explanation": "The workbook says the suitability requirements apply to professional and retail clients, but a firm may make certain assumptions for clients it has already classified as professional."
+    },
+    {
+      "id": "C04-008",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "When a firm provides portfolio management or investment advice under MiFID II, which of the following must it gather information about to make a suitable recommendation?\nI. The client's knowledge and experience\nII. The client's financial situation\nIII. The client's investment objectives\nIV. The client's Legal Entity Identifier",
+      "options": [
+        "I, II and III only",
+        "I and III only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Suitability requires information on knowledge and experience, financial situation and investment objectives. The LEI is an order identifier under MiFID II, not a suitability input."
+    },
+    {
+      "id": "C04-009",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "Using equities as an example, which of the following would NOT normally cause a buy-side firm to generate a buy order?",
+      "options": [
+        "Its clients need to raise cash to pay pensioners or other liabilities",
+        "Its clients have cash available and it expects the price of a given stock to rise",
+        "Its clients have cash available and it expects the price of stocks in a given sector to rise",
+        "Its clients have cash available and it expects the price of stocks quoted on a given exchange to rise"
+      ],
+      "answer": 0,
+      "explanation": "Needing to raise cash for liabilities such as pensions is a reason to generate sell orders, not buy orders."
+    },
+    {
+      "id": "C04-010",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "A buy-side firm needs cash flow forecasts before it makes investment decisions. Which of the following does the workbook say these forecasts cover?\nI. Predicted cash inflows, eg, from dividends\nII. Predicted cash outflows, eg, to pay pensions\nIII. Cash earmarked for a purpose, eg, as collateral\nIV. Cash that is genuinely free to be invested",
+      "options": [
+        "I and II only",
+        "I, II, III and IV",
+        "I, II and IV only",
+        "III and IV only"
+      ],
+      "answer": 1,
+      "explanation": "The workbook lists all four: predicted inflows, predicted outflows, earmarked cash (eg, for collateral) and genuinely free cash."
+    },
+    {
+      "id": "C04-011",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "Which of the following MOST accurately describes what performance measurement software applications usually do?",
+      "options": [
+        "Supply current market prices and liquidity on the exchanges where instruments are listed",
+        "Compare the performance achieved with peer groups and market indices, and attribute it to factors such as stock and currency selection",
+        "Route orders to the execution venue defined in the firm's execution policy",
+        "Calculate the maximum likely loss on a portfolio at a given confidence level"
+      ],
+      "answer": 1,
+      "explanation": "Performance measurement software compares results with peers and indices and attributes performance to stock and currency selection. Prices and liquidity come from market data, and the maximum likely loss is VaR."
+    },
+    {
+      "id": "C04-012",
+      "level": "intermediate",
+      "section": "2. The Investment Decision Process",
+      "question": "Investing in ESG-compliant firms is often known as:",
+      "options": [
+        "Passive investing",
+        "Value investing",
+        "Responsible investing",
+        "Momentum investing"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that investing in ESG-compliant firms is often called responsible investing."
+    },
+    {
+      "id": "C04-013",
+      "level": "intermediate",
+      "section": "2. The Investment Decision Process",
+      "question": "What is the purpose of ESG?",
+      "options": [
+        "To measure an organisation's financial performance against its industry peer group",
+        "To measure the sustainability and societal impact of an organisation using three non-financial measures",
+        "To measure the credit risk that an organisation will default on its bonds",
+        "To measure the liquidity of an organisation's shares on the exchanges where they are listed"
+      ],
+      "answer": 1,
+      "explanation": "ESG measures sustainability and societal impact through three non-financial measures: environmental, social and governance."
+    },
+    {
+      "id": "C04-014",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "An analyst finds that a company sends its revenue to low-tax jurisdictions and its costs to high-tax countries. Under which ESG heading would this be assessed?",
+      "options": [
+        "Environmental",
+        "Governance",
+        "Social",
+        "It is a financial measure and so falls outside ESG"
+      ],
+      "answer": 1,
+      "explanation": "Tax strategy is one of the governance items, which cover how the organisation polices or governs itself."
+    },
+    {
+      "id": "C04-015",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "Which of the following is NOT one of the 'social' factors that the workbook lists under ESG?",
+      "options": [
+        "Executive compensation",
+        "Diversity",
+        "Consumer protection",
+        "Animal welfare"
+      ],
+      "answer": 0,
+      "explanation": "Executive compensation is a governance item. Diversity, human rights, consumer protection, animal welfare and local communities are the social factors."
+    },
+    {
+      "id": "C04-016",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "Which of the following are 'governance' factors under ESG?\nI. Management structure\nII. Employee relations\nIII. Donations and political lobbying\nIV. Local communities",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II, III and IV",
+        "I, II and III only"
+      ],
+      "answer": 3,
+      "explanation": "Governance includes management structure, employee relations, executive and employee compensation, tax strategy, donations and lobbying, and corruption and bribery. Local communities is a social factor."
+    },
+    {
+      "id": "C04-017",
+      "level": "advanced",
+      "section": "2. The Investment Decision Process",
+      "question": "Which of the following statements about measuring ESG ratings is MOST accurate?",
+      "options": [
+        "The FCA publishes a single recognised method for assessing ESG compliance that all firms must use",
+        "ESG is a financial measure, so its variables can be reliably measured with standard statistical techniques",
+        "There are over 100 ESG data providers using different ratings, models and assumptions, so many firms consume several sources and build their own models",
+        "A small number of providers use a common model, so their ratings can be compared directly"
+      ],
+      "answer": 2,
+      "explanation": "ESG variables are subjective and hard to measure, and over 100 providers use different models. As a result, many firms combine sources and develop their own models."
+    },
+    {
+      "id": "C04-018",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which document sets out an investor's investment objective, risk appetite, ethical stance and other investment constraints?",
+      "options": [
+        "The execution policy",
+        "The trade confirmation",
+        "The service level agreement",
+        "The investment mandate"
+      ],
+      "answer": 3,
+      "explanation": "The investor's objectives and constraints are documented in the investment mandate. A firm cannot invest in anything outside the mandate's rules."
+    },
+    {
+      "id": "C04-019",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "What is the process called in which a buy-side firm checks, before placing an order, that the order is compatible with the rules in the customer's investment mandate?",
+      "options": [
+        "Best execution",
+        "Affirmation",
+        "Allocation",
+        "Pre-trade compliance"
+      ],
+      "answer": 3,
+      "explanation": "The workbook calls this pre-checking against the mandate 'pre-trade compliance'."
+    },
+    {
+      "id": "C04-020",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A client places a limit order to SELL shares with a limit price of £5.00. What does this instruction mean?",
+      "options": [
+        "Sell if and when the market price falls to £5.00",
+        "Do not sell for a price higher than £5.00",
+        "Sell at the best price available at the time, provided it is close to £5.00",
+        "Do not sell for a price lower than £5.00"
+      ],
+      "answer": 3,
+      "explanation": "For a sell limit order, the firm must not sell below the limit price. 'Sell if and when the price falls to this level' describes a stop loss."
+    },
+    {
+      "id": "C04-021",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A fund manager places an order to buy 10,000 shares of ABC plc on a 'fill or kill' basis. The member firm can obtain only 5,000 shares. What should happen?",
+      "options": [
+        "5,000 shares are bought and the remainder stays open until cancelled",
+        "5,000 shares are bought and the remainder is cancelled",
+        "The order is held until its expiry date and then cancelled if still unfilled",
+        "The whole order is rejected"
+      ],
+      "answer": 3,
+      "explanation": "Fill or kill means the order is either completed in full or rejected. Partial fills are not allowed."
+    },
+    {
+      "id": "C04-022",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "An order with no time limit is known as:",
+      "options": [
+        "Fill or kill",
+        "At best",
+        "An expiry-date order",
+        "Good until cancelled (an open order)"
+      ],
+      "answer": 3,
+      "explanation": "A good-until-cancelled, or open, order has no time limit."
+    },
+    {
+      "id": "C04-023",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Under MiFID II, which identifiers must be provided before an order can be processed?\nI. A client identifier (an LEI or a National Insurance number, as appropriate)\nII. The LEI of the firm executing the trade\nIII. The LEI of the counterparty or broker\nIV. The BIC of the client's custodian",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "MiFID II requires three identifiers: the client identifier, the executing firm's LEI and the counterparty's LEI. A custodian BIC is not one of them."
+    },
+    {
+      "id": "C04-024",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Under MiFID II, for which of the following clients would a UK firm need a National Insurance number rather than an LEI before submitting an order?",
+      "options": [
+        "A partnership",
+        "A limited company",
+        "A charity",
+        "A trust that is not a bare trust"
+      ],
+      "answer": 0,
+      "explanation": "Natural persons, including sole traders and partnerships, need a National Insurance number. Legal entities such as companies, charities and trusts (other than bare trusts) need an LEI."
+    },
+    {
+      "id": "C04-025",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "If the MiFID II rules are followed strictly, what happens when one of the three required identifiers is missing from an order?",
+      "options": [
+        "The firm cannot process the order",
+        "The firm may process the order but must obtain the identifier before settlement",
+        "The firm may process the order only if it acts as principal",
+        "The firm may process the order and report the missing identifier to the FCA afterwards"
+      ],
+      "answer": 0,
+      "explanation": "The workbook states that if any of the three identifiers is missing, the firm cannot process the order."
+    },
+    {
+      "id": "C04-026",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which of the following MOST accurately describes the FIX protocol?",
+      "options": [
+        "A proprietary secure messaging network owned by SWIFT",
+        "An electronic trade confirmation service owned by the DTCC",
+        "The order-driven trading system of the London Stock Exchange",
+        "A public-domain messaging standard developed specifically for the real-time electronic exchange of securities transactions"
+      ],
+      "answer": 3,
+      "explanation": "FIX is a public-domain messaging standard for real-time electronic exchange of securities transactions, owned and maintained by FIX Protocol Ltd."
+    },
+    {
+      "id": "C04-027",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which of the following correctly pairs a provider of third-party 'hub and spoke' order-routing services with its product?",
+      "options": [
+        "Bloomberg and TradeSuite ID",
+        "DTCC/Omgeo and POMS/TOMS",
+        "Refinitiv and TradeSuite ID",
+        "Refinitiv and Autex"
+      ],
+      "answer": 3,
+      "explanation": "The workbook lists DTCC/Omgeo with TradeSuite ID, Refinitiv with Autex and Bloomberg with POMS and TOMS."
+    },
+    {
+      "id": "C04-028",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Through which of the following methods may a buy-side firm place orders with a sell-side firm?\nI. Telephone and/or fax\nII. Entering details into a secure web page provided by the sell-side firm\nIII. Sending a SWIFT message\nIV. Entering details directly into the sell-side firm's order management system via a hub and spoke service",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II, III and IV",
+        "III and IV only"
+      ],
+      "answer": 2,
+      "explanation": "The workbook lists all four connectivity methods. Direct entry is usually done through a third-party hub and spoke order-routing service."
+    },
+    {
+      "id": "C04-029",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "When a sell-side firm fills a client order as AGENT, it:",
+      "options": [
+        "Forwards the order to an investment exchange and charges the investor a commission",
+        "Sells the investor stock from its own book and earns the spread",
+        "Buys the stock from the investor into its own position and charges no commission",
+        "Passes the order to a central counterparty, which becomes the buyer to every seller"
+      ],
+      "answer": 0,
+      "explanation": "As agent, the firm forwards the order to an exchange and charges commission. Dealing from its own book is principal trading."
+    },
+    {
+      "id": "C04-030",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A sell-side firm receives a client order to sell shares. It does not forward the order to an exchange. Instead, it buys the shares itself and adds them to its own book. Which of the following is correct?",
+      "options": [
+        "It is acting as agent, and its revenue is a commission",
+        "It is acting as principal, and its revenue is the difference between the buying and selling prices",
+        "It is acting as agent, and its revenue is the difference between the buying and selling prices",
+        "It is acting as principal, and its revenue is a commission plus exchange fees"
+      ],
+      "answer": 1,
+      "explanation": "Dealing from or into its own book is principal trading. The firm earns the spread instead of a commission."
+    },
+    {
+      "id": "C04-031",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "In which of the following markets does the sell-side firm USUALLY act as principal?\nI. Bonds\nII. Foreign exchange\nIII. OTC derivatives such as swaps\nIV. Futures and options",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "The sell-side usually acts as principal in bonds, FX and OTC derivatives. In futures and options it always acts as agent, because these trade on exchanges and each contract is unique to one exchange."
+    },
+    {
+      "id": "C04-032",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "The FCA Conduct of Business Rule 11.2.1 defines best execution as an obligation on a firm to:",
+      "options": [
+        "Take all reasonable steps to obtain the best possible result for its clients, taking into account the execution factors",
+        "Always obtain the lowest available price, whatever the other costs",
+        "Execute every order on the regulated exchange with the greatest liquidity",
+        "Execute every order within the same trading day on which it is received"
+      ],
+      "answer": 0,
+      "explanation": "COBS 11.2.1 requires all reasonable steps to obtain the best possible result, considering execution factors such as price, costs, speed, likelihood of execution and settlement, size and nature."
+    },
+    {
+      "id": "C04-033",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which of the following is NOT one of the execution factors listed in the FCA's definition of best execution?",
+      "options": [
+        "Speed",
+        "The size of the firm's own trading position in the instrument",
+        "Likelihood of execution and settlement",
+        "Size and nature of the order"
+      ],
+      "answer": 1,
+      "explanation": "The execution factors are price, costs, speed, likelihood of execution and settlement, size, nature, or any other consideration relevant to executing the order. The firm's own position is not one of them."
+    },
+    {
+      "id": "C04-034",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which of the following is NOT one of the requirements of MiFID II Article 21 for firms that execute orders on behalf of clients?",
+      "options": [
+        "Execute all client orders on the single most liquid exchange for each instrument",
+        "Establish an execution policy that contains information on the venues used",
+        "Disclose the execution policy to clients and obtain their consent to it",
+        "Be ready, on client request, to demonstrate that an order was executed in line with the policy"
+      ],
+      "answer": 0,
+      "explanation": "Article 21 requires the firm to establish a policy, disclose it and obtain consent, monitor and review it, and demonstrate compliance on request. It does not require use of a single most liquid exchange."
+    },
+    {
+      "id": "C04-035",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Under MiFID II best execution rules, how often must a firm, as a minimum, review the appropriateness of the venues in its execution policy?",
+      "options": [
+        "At least quarterly",
+        "At least every two years",
+        "Only when a client complains about an execution",
+        "At least yearly"
+      ],
+      "answer": 3,
+      "explanation": "Firms must monitor their arrangements and review the venues in their execution policy at least yearly."
+    },
+    {
+      "id": "C04-036",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "In which part of the FCA Handbook have the MiFID II best execution requirements been implemented?",
+      "options": [
+        "SYSC 10",
+        "PRIN 6 and 8",
+        "COBS 11.2.14 to 11.2.18",
+        "COBS 2.1"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that the MiFID II best execution requirements are implemented in the Conduct of Business Sourcebook, COBS 11.2.14 to 11.2.18 inclusive."
+    },
+    {
+      "id": "C04-037",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "An instrument is quoted on only one investment exchange, which uses an order-driven system. How is the best execution obligation usually met for a normal-sized order?",
+      "options": [
+        "By placing the order on the exchange's order queue, where the exchange's systems match it",
+        "By telephoning several market makers to compare quotes",
+        "By buying the stock as principal and proving the price was not above the order book",
+        "By splitting the order into parcels and feeding them on to the order book over several days"
+      ],
+      "answer": 0,
+      "explanation": "For a single-exchange, order-driven instrument, placing the order on the order queue usually meets the obligation. Splitting or principal trading is needed only for very large orders."
+    },
+    {
+      "id": "C04-038",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A client asks a sell-side firm to sell a very large holding. To avoid moving the price adversely, the firm buys the stock as principal and then disposes of it over a few days. What must the firm be able to prove?",
+      "options": [
+        "That the price it paid the investor was not lower than the prevailing order book price at the time",
+        "That the price it paid the investor was not higher than the prevailing order book price at the time",
+        "That it made no profit when it later disposed of the stock",
+        "That the client agreed to pay two lots of brokers' commission"
+      ],
+      "answer": 0,
+      "explanation": "For a large sell order taken on as principal, the firm must prove that the price it paid the investor was not below the prevailing order book price. For a buy order, it must prove the price charged was not above it."
+    },
+    {
+      "id": "C04-039",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A sell-side firm is deciding where to route an order in Sony shares, which are quoted in Tokyo, London, New York and Frankfurt. Which of the following considerations are valid according to the workbook?\nI. The less liquid markets do not usually offer the best prices and may take longer to fill the order\nII. A US investor wanting execution today may not be able to trade in Tokyo, because it has already closed\nIII. A customer who wants to pay in JPY would face additional FX costs and risk if the trade were done in New York or Frankfurt\nIV. Using a local Tokyo broker always reduces the total commission paid",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Statements I to III come straight from the Sony example. Using another broker in Tokyo means two lots of commission, which could cancel out a small price advantage."
+    },
+    {
+      "id": "C04-040",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Why does the Treating Customers Fairly (TCF) rule apply when a sell-side firm executes client orders?",
+      "options": [
+        "Because exchanges require proof of the client's LEI before execution",
+        "Because the firm must review its execution venues at least yearly",
+        "Because of possible conflicts of interest between the sell-side firm and the investor",
+        "Because the client may not have consented to the firm's execution policy"
+      ],
+      "answer": 2,
+      "explanation": "TCF exists because of possible conflicts of interest between the sell-side firm and the investor."
+    },
+    {
+      "id": "C04-041",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A sell-side firm wants to buy Sony shares for its own account while a client wishes to sell a large quantity of Sony shares. Which pair of FCA Principles for Businesses must it pay special attention to?",
+      "options": [
+        "Principle 3 (management and control) and Principle 6 (customers' interests)",
+        "Principle 6 (customers' interests) and Principle 8 (conflicts of interest)",
+        "Principle 8 (conflicts of interest) and Principle 11 (relations with regulators)",
+        "Principle 2 (skill, care and diligence) and Principle 7 (communications with clients)"
+      ],
+      "answer": 1,
+      "explanation": "The workbook names Principle 6 (treat customers fairly) and Principle 8 (manage conflicts of interest fairly) as the relevant principles."
+    },
+    {
+      "id": "C04-042",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which of the following MOST accurately describes the regulatory position on how a sell-side firm manages conflicts of interest?",
+      "options": [
+        "The rules do not prescribe a method, but the firm must be able to demonstrate that it manages the conflict in line with FCA Principles 6 and 8",
+        "The FCA prescribes a standard method that all firms must follow",
+        "The firm must refer every conflict to the exchange before executing the order",
+        "The firm must always refuse to deal for its own account while it holds a client order"
+      ],
+      "answer": 0,
+      "explanation": "The method is left to the firm, but the firm must be able to demonstrate that the conflict is managed in accordance with Principles 6 and 8."
+    },
+    {
+      "id": "C04-043",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "What is the name of the process by which a fund manager tells the sell-side firm which of its clients an order was for, and how many shares each client should receive?",
+      "options": [
+        "Affirmation",
+        "Confirmation",
+        "Allocation",
+        "Novation"
+      ],
+      "answer": 2,
+      "explanation": "Allocation is when the fund manager tells the sell-side firm who its clients are and how many shares each should receive. It happens at the same time as affirmation."
+    },
+    {
+      "id": "C04-044",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A fund manager has just received a confirmation from a sell-side firm for an executed order and agrees with the details. What is the NEXT step in the order flow?",
+      "options": [
+        "The sell-side firm splits the parent trade into child trades",
+        "Both parties issue settlement instructions to their custodians",
+        "The fund manager affirms the confirmation and, at the same time, advises the allocation details",
+        "The fund manager re-affirms each individual fund transaction"
+      ],
+      "answer": 2,
+      "explanation": "After checking the confirmation, the fund manager affirms it and gives allocations. Only then does the sell-side split the trade into child trades and re-confirm."
+    },
+    {
+      "id": "C04-045",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "In the order flow, what is the FINAL step after the fund manager re-affirms the individual child trades?",
+      "options": [
+        "The sell-side firm sends the original confirmation of the parent trade",
+        "Both the fund manager and the sell-side firm issue settlement instructions to their custodians",
+        "The fund manager sends the order to the sell-side firm",
+        "The sell-side firm decides whether to fill the order as agent or principal"
+      ],
+      "answer": 1,
+      "explanation": "After the fund manager re-affirms the child trades, both parties send settlement instructions to their custodians."
+    },
+    {
+      "id": "C04-046",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which of the following would you expect to see in the confirmation that a sell-side firm sends to a fund manager?\nI. The name of the client for whom the order was executed\nII. The trade date and value date\nIII. Whether the firm acted as agent or principal\nIV. If the firm acted as principal, the name of the exchange on which the deal was executed",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The confirmation shows the exchange name only when the firm acted as AGENT, not as principal. Items I to III are all listed."
+    },
+    {
+      "id": "C04-047",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A sell-side firm filled a large order by splitting it into several orders on the order queue at different prices. What price will appear on the confirmation to the fund manager?",
+      "options": [
+        "The average price of all the executed orders",
+        "The price of the first executed order",
+        "The best price achieved across the executed orders",
+        "The limit price specified on the original order"
+      ],
+      "answer": 0,
+      "explanation": "Where an order is split into more than one order on the queue, the confirmation shows the average price of all executed orders."
+    },
+    {
+      "id": "C04-048",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which organisation now wholly owns Omgeo, whose Central Trade Manager is the de facto standard for trade communication between broker and institution?",
+      "options": [
+        "The Depository Trust & Clearing Corporation (DTCC)",
+        "Refinitiv",
+        "SWIFT",
+        "Bloomberg"
+      ],
+      "answer": 0,
+      "explanation": "Omgeo Central Trade Manager was originally developed by Refinitiv and was acquired by the DTCC in 2013. The DTCC now wholly owns Omgeo."
+    },
+    {
+      "id": "C04-049",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "In the simple agency trade example, ABC sold 10,000 HBOS shares on SETS at £11.69 per share and charged 0.75% commission. What net proceeds are payable to the investor?",
+      "options": [
+        "£116,023.25",
+        "£116,900.00",
+        "£117,776.75",
+        "£115,148.25"
+      ],
+      "answer": 0,
+      "explanation": "Principal is £11.69 x 10,000 = £116,900.00. Commission at 0.75% is £876.75, so net proceeds are £116,900.00 - £876.75 = £116,023.25."
+    },
+    {
+      "id": "C04-050",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "In the more complex agency trade, ABC bought 500,000 Sony shares on 20 February in five lots of 100,000 at JPY6,250, 6,500, 6,600, 6,400 and 6,500. What average price was shown on that day's confirmation?",
+      "options": [
+        "JPY6,500",
+        "JPY6,684",
+        "JPY6,450",
+        "JPY6,725"
+      ],
+      "answer": 2,
+      "explanation": "The total principal is JPY3,225,000,000 for 500,000 shares, giving an average of JPY6,450. JPY6,684 was the average for the 21 February fills."
+    },
+    {
+      "id": "C04-051",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "In the principal trade example, XYZ bought USD1,000,000 nominal of a Ford Motor Co 4% bond from ABC at 98.0625%, with 182 days' accrued interest of USD20,222.22. What total amount did XYZ pay?",
+      "options": [
+        "USD1,000,222.22",
+        "USD1,000,847.22",
+        "USD980,625.00",
+        "USD1,001,472.22"
+      ],
+      "answer": 1,
+      "explanation": "Principal is 98.0625% x 1,000,000 = 980,625.00. Adding accrued interest of 20,222.22 gives 1,000,847.22. USD1,000,222.22 is what ABC paid Megabank at 98%."
+    },
+    {
+      "id": "C04-052",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Why does the workbook describe dealing systems as 'mission-critical'?",
+      "options": [
+        "If they are unavailable when markets are under pressure, dealing opportunities may be lost and the sell-side may fail its best execution obligations",
+        "Because they are the only systems regulated directly by the FCA",
+        "Because they calculate the firm's regulatory capital ratio",
+        "Because they hold the legal record of ownership of securities"
+      ],
+      "answer": 0,
+      "explanation": "Dealing systems need high availability and must handle surges in volume. If they fail under pressure, opportunities are lost and best execution may not be achieved."
+    },
+    {
+      "id": "C04-053",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "The usual equity settlement cycle is two days, and in some government bond markets trade date and value date can be the same day. What does the workbook say this implies?",
+      "options": [
+        "Buy-side firms can rely on telephone and fax confirmations because the cycle is short",
+        "Sell-side firms must always act as principal in government bonds",
+        "Communication between buy-side and sell-side firms needs to be highly automated, with the dealing system central to both firms' automation",
+        "Dealing systems are needed only by sell-side firms"
+      ],
+      "answer": 2,
+      "explanation": "Short settlement cycles mean that buy-side/sell-side communication must be highly automated, and the dealing system is an essential part of both firms' automation strategy."
+    },
+    {
+      "id": "C04-054",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "For simple agency trades, many brokers can deliver the best price. On what basis does the workbook say brokers therefore compete?",
+      "options": [
+        "Service levels, such as speed and efficiency of execution notification and ability to automate for customers",
+        "The size of the commission rebate paid to the fund manager",
+        "The number of exchanges on which they are members",
+        "The credit rating of the sell-side firm"
+      ],
+      "answer": 0,
+      "explanation": "Brokers compete on service levels: speed and efficiency of notification, and helping customers automate. This forces them to offer many forms of connectivity."
+    },
+    {
+      "id": "C04-055",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which of the following dealing system capabilities is listed for BUY-SIDE firms but NOT for sell-side firms?",
+      "options": [
+        "Connectivity to the order-driven and quote-driven systems of exchanges",
+        "Income and capital gains tax computation facilities for private investors",
+        "Commission and charges calculation",
+        "Support for the trading book and the ability to mark-to-market"
+      ],
+      "answer": 1,
+      "explanation": "Tax computation for private investors is a buy-side capability. Exchange connectivity, commission calculation and trading book/MTM support are sell-side functions."
+    },
+    {
+      "id": "C04-056",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A sell-side firm trades bonds as principal. Which dealing system function does it need in order to record its positions and historic trade prices and calculate realised and unrealised profit and loss?",
+      "options": [
+        "Commission and charges calculation",
+        "Support for the trading book and the ability to mark-to-market",
+        "Connectivity with buy-side clients",
+        "Multi-currency capabilities"
+      ],
+      "answer": 1,
+      "explanation": "Firms trading as principal need trading book support and MTM to record positions and historic prices and to calculate realised and unrealised P&L."
+    },
+    {
+      "id": "C04-057",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A fund manager produces client reports with a dedicated report-writing application. Why is it important that the dealing system database can be accessed using SQL and web technologies?",
+      "options": [
+        "Because MiFID II requires all client reports to be produced in SQL",
+        "Because the report-writing application must extract the raw data from the dealing system",
+        "Because SQL is the messaging standard used to send confirmations to brokers",
+        "Because SQL access lets clients place orders directly on exchanges"
+      ],
+      "answer": 1,
+      "explanation": "Dedicated report writers have to pull raw data from the dealing system, so database access through SQL and web technologies matters."
+    },
+    {
+      "id": "C04-058",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A sell-side firm's dealing system must offer buy-side clients many forms of connectivity. Which of the following are mentioned?\nI. FIX and SWIFT message protocols\nII. Order management networks such as Omgeo Central Trade Manager and Autex\nIII. Email, including Excel or other attachments\nIV. Secure file transfer protocol (FTP)",
+      "options": [
+        "I and II only",
+        "I, II and IV only",
+        "II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 3,
+      "explanation": "The workbook lists all of these. Some large clients even require email, web browser and secure FTP connectivity."
+    },
+    {
+      "id": "C04-059",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which commission calculation method is typically used by execution-only stockbrokers serving private investors?",
+      "options": [
+        "Flat fee",
+        "Basis points",
+        "Per unit",
+        "Reducing scale"
+      ],
+      "answer": 0,
+      "explanation": "Under a flat fee, the broker charges a fixed £x per trade whatever the trade's value. Many execution-only brokers serving private investors use this method."
+    },
+    {
+      "id": "C04-060",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A client sells USD1,000,000 nominal of a corporate bond. The commission is 'five basis points per million'. What is the commission?",
+      "options": [
+        "USD50",
+        "USD500",
+        "USD5,000",
+        "USD5"
+      ],
+      "answer": 1,
+      "explanation": "One basis point is 1/100th of 1%, so five basis points is 0.05%. 0.05% of USD1,000,000 is USD500."
+    },
+    {
+      "id": "C04-061",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "What is the key difference between a 'sliding scale' and a 'reducing scale' of commission?",
+      "options": [
+        "A sliding scale applies only to futures, while a reducing scale applies only to equities",
+        "A sliding scale is set by the size of each individual order, while a reducing scale is set by the cumulative value of orders over a period",
+        "A sliding scale is set by the cumulative value of orders over a period, while a reducing scale is set by the size of each order",
+        "A sliding scale is a flat fee per trade, while a reducing scale is a percentage of trade value"
+      ],
+      "answer": 1,
+      "explanation": "A sliding scale rate depends on the size of each individual order. A reducing scale applies the rate for the total value of orders placed over a period."
+    },
+    {
+      "id": "C04-062",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A broker uses this sliding scale: 1% below £50,000; 0.85% from £50,001 to £100,000; 0.75% from £100,001 to £150,000. A client places one order worth £120,000, which is executed in three fills of £40,000 each. What is the commission?",
+      "options": [
+        "£1,200",
+        "£1,020",
+        "£1,080",
+        "£900"
+      ],
+      "answer": 3,
+      "explanation": "The size of the order, not the execution, sets the scale. A £120,000 order attracts 0.75%, so the commission is £900. Applying 1% to each £40,000 fill (£1,200) is wrong."
+    },
+    {
+      "id": "C04-063",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A fund manager acts on a recommendation from a sell-side research boutique but places the order with another broker, telling it to share the commission by an agreed formula. Why is the commission shared here?",
+      "options": [
+        "Cross-border trading",
+        "Reducing scale commission",
+        "Principal trading",
+        "Split services: research and execution"
+      ],
+      "answer": 3,
+      "explanation": "Commission sharing happens either in cross-border trading or with split services, where one firm provides research and another executes. This is split services."
+    },
+    {
+      "id": "C04-064",
+      "level": "intermediate",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Which of the following statements about Stamp Duty Reserve Tax (SDRT) is correct?",
+      "options": [
+        "It is payable by buyers, but not sellers, of most UK equity shares at a rate of 0.5%",
+        "It is payable by sellers, but not buyers, of UK equity shares at a rate of 0.5%",
+        "It is payable by both buyers and sellers at a rate of 0.25% each",
+        "It is a fixed charge of £1 on trades with a value over £10,000"
+      ],
+      "answer": 0,
+      "explanation": "SDRT is payable by buyers (not sellers) at 0.5%. The £1 charge on trades over £10,000 is the PTM levy."
+    },
+    {
+      "id": "C04-065",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "On which of the following purchases would SDRT be payable?\nI. Shares in a company incorporated in the UK\nII. Shares in a foreign company that maintains a share register in the UK\nIII. Options to buy shares of the types in I or II\nIV. A contract for difference on a UK-listed share",
+      "options": [
+        "I and II only",
+        "I, III and IV only",
+        "I, II, III and IV",
+        "I, II and III only"
+      ],
+      "answer": 3,
+      "explanation": "SDRT applies to purchases of UK-incorporated company shares, foreign company shares with a UK register, and options to buy such shares. CFDs give exposure without a change of ownership."
+    },
+    {
+      "id": "C04-066",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "Why do UK equity dealing system databases need to hold information about which instruments, trade types and counterparties stamp duty applies to?",
+      "options": [
+        "Because stamp duty is paid by the final investor, so trades between stock exchange member firms are exempt",
+        "Because stamp duty is charged only on trades with a value over £10,000",
+        "Because stamp duty is paid by sellers, not buyers",
+        "Because stamp duty applies only to bonds and OTC derivatives"
+      ],
+      "answer": 0,
+      "explanation": "Stamp duty falls on the final investor and trades between member firms are exempt. The system therefore needs data on which instruments, trade types and counterparties it applies to."
+    },
+    {
+      "id": "C04-067",
+      "level": "advanced",
+      "section": "3. The Technology Support Requirements of Order Placing and Filling",
+      "question": "A UK investor buys shares with an aggregate value of £8,000 and, separately, sells shares with an aggregate value of £25,000. How much Panel of Takeovers and Mergers (PTM) levy is payable in total?",
+      "options": [
+        "£0",
+        "£1",
+        "£2",
+        "£125"
+      ],
+      "answer": 1,
+      "explanation": "The PTM levy is £1 and applies only to trades with an aggregate value over £10,000. Only the £25,000 sale qualifies."
+    },
+    {
+      "id": "C04-068",
+      "level": "intermediate",
+      "section": "4. Algorithmic Trading",
+      "question": "Which of the following BEST defines algorithmic trading?",
+      "options": [
+        "The routing of a security order directly to an execution venue without intervention by a third party",
+        "The electronic exchange of trade confirmations between broker and institution",
+        "The splitting of a parent trade into child trades, one for each fund",
+        "The use of computer programs to enter orders, where the algorithm decides aspects such as timing, price or quantity and often initiates the order without human intervention"
+      ],
+      "answer": 3,
+      "explanation": "This is the workbook's definition of algorithmic trading. The first distractor describes direct market access (DMA)."
+    },
+    {
+      "id": "C04-069",
+      "level": "intermediate",
+      "section": "4. Algorithmic Trading",
+      "question": "What is high-frequency trading (HFT)?",
+      "options": [
+        "A special class of algorithmic trading in which computers make very rapid, complex decisions to initiate orders before human traders could process the information",
+        "A form of principal trading in which market makers quote prices by telephone",
+        "A trading halt that exchanges impose during extreme price swings",
+        "A method of charging commission according to the number of trades placed in a period"
+      ],
+      "answer": 0,
+      "explanation": "HFT is a special class of algorithmic trading. Computers act on electronically received information within milliseconds, before humans could react."
+    },
+    {
+      "id": "C04-070",
+      "level": "advanced",
+      "section": "4. Algorithmic Trading",
+      "question": "According to the workbook, in which of the following investment strategies may algorithmic trading be used?\nI. Market making\nII. Inter-market spreading\nIII. Arbitrage\nIV. Pure speculation",
+      "options": [
+        "I and III only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 3,
+      "explanation": "The workbook states that algorithmic trading may be used in any investment strategy, including market making, inter-market spreading, arbitrage or pure speculation."
+    },
+    {
+      "id": "C04-071",
+      "level": "advanced",
+      "section": "4. Algorithmic Trading",
+      "question": "Why do fund managers mainly use algorithmic trading, according to the workbook?",
+      "options": [
+        "To provide continuous liquidity to the market as market makers",
+        "To avoid paying Stamp Duty Reserve Tax on equity purchases",
+        "To replace the need for pre-trade compliance checks against the mandate",
+        "To divide large trades into several smaller trades to manage market impact and risk"
+      ],
+      "answer": 3,
+      "explanation": "Fund managers use algorithms to split large trades and manage market impact and risk. Providing liquidity is associated with sell-side traders and some hedge funds."
+    },
+    {
+      "id": "C04-072",
+      "level": "advanced",
+      "section": "4. Algorithmic Trading",
+      "question": "Which of the following is NOT listed in the workbook as a driver of growth in algorithmic trading?",
+      "options": [
+        "The rise of AI, machine learning and big data analytics",
+        "Low-code platforms and cloud services making it accessible to retail investors and SMEs",
+        "Growth in cryptocurrency trading and ETF rebalancing strategies",
+        "The removal of best execution requirements under MiFID II"
+      ],
+      "answer": 3,
+      "explanation": "MiFID II is cited as promoting transparency and electronic trading. It did not remove best execution; it extended its scope."
+    },
+    {
+      "id": "C04-073",
+      "level": "advanced",
+      "section": "4. Algorithmic Trading",
+      "question": "Which statement about the estimated size of the algorithmic trading market is consistent with the workbook?",
+      "options": [
+        "Fortune Business Insights forecast US$42.99 billion by 2030 at a 12.9% CAGR",
+        "Fortune Business Insights estimated US$2.36 billion in 2024 rising to US$4.06 billion by 2032, while Grand View Research forecast US$42.99 billion by 2030",
+        "Grand View Research estimated US$2.36 billion in 2024 rising to US$4.06 billion by 2032",
+        "Both sources forecast a CAGR of about 7.0% to 2030"
+      ],
+      "answer": 1,
+      "explanation": "Fortune Business Insights estimated US$2.36bn (2024) to US$4.06bn (2032) at about 7.0% CAGR. Grand View Research forecast US$42.99bn by 2030 at 12.9% CAGR."
+    },
+    {
+      "id": "C04-074",
+      "level": "advanced",
+      "section": "4. Algorithmic Trading",
+      "question": "The 2010 'Flash Crash', when US markets lost about USD1 trillion in minutes, is used in the workbook to illustrate which concern about algorithmic trading?",
+      "options": [
+        "Algorithms reacting to each other in hostile feedback loops that trigger chain reactions",
+        "Coding errors in a single firm's algorithm causing massive incorrect trades",
+        "Black-box AI models whose decisions are hard to explain to clients",
+        "Algorithms exploiting gaps between different countries' regulations"
+      ],
+      "answer": 0,
+      "explanation": "The Flash Crash illustrates hostile feedback loops and chain reactions. The Knight Capital loss illustrates bugs and coding errors."
+    },
+    {
+      "id": "C04-075",
+      "level": "advanced",
+      "section": "4. Algorithmic Trading",
+      "question": "Knight Capital lost $440 million in 45 minutes in 2012. Which problem of algorithmic trading does this illustrate?",
+      "options": [
+        "Fake orders placed to move prices and then cancelled before execution",
+        "High-frequency traders gaining an advantage over slower investors",
+        "Bugs, coding errors, design faults or infrastructure failures causing massive incorrect trades",
+        "Algorithms pulling back in stressed markets, leaving investors unable to trade"
+      ],
+      "answer": 2,
+      "explanation": "The workbook uses Knight Capital as its example of bugs, coding errors, design faults and infrastructure failures in algorithms."
+    },
+    {
+      "id": "C04-076",
+      "level": "advanced",
+      "section": "4. Algorithmic Trading",
+      "question": "A trader uses an algorithm to place large fake orders that move the price and then cancels them before execution. Which regulations does the workbook say explicitly ban such manipulative strategies (spoofing and layering)?",
+      "options": [
+        "Basel II and the Capital Requirements Directive",
+        "COBS 11.2.1 and FCA Principle 6",
+        "Dodd-Frank in the US and MiFID II in Europe",
+        "The Takeover Code and the PTM levy rules"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that rules under Dodd-Frank (US) and MiFID II (Europe) explicitly ban spoofing and layering."
+    },
+    {
+      "id": "C04-077",
+      "level": "advanced",
+      "section": "4. Algorithmic Trading",
+      "question": "A firm's trading algorithm starts malfunctioning and sending large numbers of erroneous orders. Which safeguard are firms required to implement to deal with this?",
+      "options": [
+        "A circuit breaker imposed by the exchange on that one firm",
+        "A minimum resting time for orders",
+        "A speed bump such as that used by IEX",
+        "A kill switch to shut down the malfunctioning algorithm"
+      ],
+      "answer": 3,
+      "explanation": "Firms must have kill switches to shut down malfunctioning algorithms. Circuit breakers and trading halts are market-wide exchange measures, and resting times and speed bumps target other concerns."
+    },
+    {
+      "id": "C04-078",
+      "level": "intermediate",
+      "section": "4. Algorithmic Trading",
+      "question": "What is direct market access (DMA)?",
+      "options": [
+        "A service in which a fund manager telephones several market makers to find the best price",
+        "An exchange rule that requires market makers to provide continuous liquidity",
+        "A confirmation service that lets fund managers affirm trades online",
+        "The automated process of routing a security order directly to an execution venue, avoiding intervention by a third party"
+      ],
+      "answer": 3,
+      "explanation": "DMA routes orders directly to an execution venue (exchange, ATS or ECN) without going through an exchange member firm in the traditional way."
+    },
+    {
+      "id": "C04-079",
+      "level": "advanced",
+      "section": "4. Algorithmic Trading",
+      "question": "Why is direct market access particularly attractive to investors who use algorithmic trading, such as hedge funds?\nI. Timing of the order to the second is critical, and conventional order flow is too slow\nII. It is a more anonymous way of trading\nIII. It allows large quantities of stock to be offloaded without adversely affecting the market price\nIV. It removes the need to comply with best execution rules",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "The workbook gives speed, anonymity and the ability to offload large quantities without moving the price. DMA does not remove best execution obligations."
+    },
+    {
+      "id": "C04-080",
+      "level": "intermediate",
+      "section": "5. Investor Self-Servicing",
+      "question": "Which research finding does the workbook cite on customer attitudes to self-service?",
+      "options": [
+        "Coleman Parks found that 67% of respondents preferred self-service to speaking to a person",
+        "Nuance found that 67% of respondents preferred self-service to speaking to a person",
+        "Nuance found that 40% of respondents preferred to speak to a person",
+        "Coleman Parks found that 90% of contact-centre callers never used self-service first"
+      ],
+      "answer": 1,
+      "explanation": "Nuance reported 67% preferring self-service. Coleman Parks found that 40% of people who contacted a call centre had first tried self-service."
+    },
+    {
+      "id": "C04-081",
+      "level": "advanced",
+      "section": "5. Investor Self-Servicing",
+      "question": "Which of the following is NOT given in the workbook as a driver of investor self-servicing?",
+      "options": [
+        "Customers want to raise issues at any time of day or night, and firms struggle to cost-justify a 24-hour manned help line",
+        "Simple, repeatable activities can be processed automatically, freeing staff for higher-value work",
+        "A regulatory requirement for all investment firms to provide 24-hour self-service facilities",
+        "It lets firms monitor customer behaviour to fine-tune products, fees and servicing"
+      ],
+      "answer": 2,
+      "explanation": "The drivers include tech-savvy customers, technology advances, demand for immediate and 24-hour service, automating simple tasks and monitoring behaviour. No regulation requires self-service."
+    },
+    {
+      "id": "C04-082",
+      "level": "intermediate",
+      "section": "5. Investor Self-Servicing",
+      "question": "What kind of activity is BEST suited to investor self-servicing?",
+      "options": [
+        "Complex problem and issue resolution",
+        "Bespoke advice on unusual investment structures",
+        "Handling complaints that need human judgement",
+        "Repeatable or codified processes that can be driven by a set of clearly defined business rules"
+      ],
+      "answer": 3,
+      "explanation": "Self-servicing suits repeatable, rule-driven processes. Complex problems and issue resolution still need a person."
+    },
+    {
+      "id": "C04-083",
+      "level": "advanced",
+      "section": "5. Investor Self-Servicing",
+      "question": "If self-servicing is implemented properly, which of the following does the workbook say it will offer?\nI. Account opening, changes and closing\nII. Trading, eg, buys, sells, switches and stop-losses\nIII. Reporting, eg, contract notes, valuations and statements\nIV. Resolution of complex issues without any human involvement",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Self-servicing covers account maintenance, advice, payments, news and research, trading, reporting and interactive support. Complex issues still need a person."
+    },
+    {
+      "id": "C04-084",
+      "level": "intermediate",
+      "section": "5. Investor Self-Servicing",
+      "question": "Which of the following is listed in the workbook as a way of delivering self-servicing capabilities?",
+      "options": [
+        "An automated telephone service with voice recognition",
+        "A branch-based adviser network",
+        "A dedicated relationship manager",
+        "Postal instructions processed by staff"
+      ],
+      "answer": 0,
+      "explanation": "Self-servicing is delivered through a website, a mobile phone or tablet app, or an automated telephone service with voice recognition."
+    },
+    {
+      "id": "C04-085",
+      "level": "advanced",
+      "section": "5. Investor Self-Servicing",
+      "question": "Many self-directed investors lack sufficient financial literacy and show behavioural biases such as herd mentality. Which challenge of self-servicing does this describe?",
+      "options": [
+        "Technology reliability and scalability",
+        "Regulatory and ethical challenges",
+        "Investor capability",
+        "Organisational challenges"
+      ],
+      "answer": 2,
+      "explanation": "Poor financial literacy and behavioural biases are concerns about investor capability. They can lead to poor decisions and inappropriate risk."
+    },
+    {
+      "id": "C04-086",
+      "level": "advanced",
+      "section": "5. Investor Self-Servicing",
+      "question": "A self-servicing platform uses gamification features and has conflicts of interest in its order routing. Which category of challenge does the workbook place these under?",
+      "options": [
+        "Regulatory and ethical challenges",
+        "Investor capability challenges",
+        "Technology challenges",
+        "Organisational challenges"
+      ],
+      "answer": 0,
+      "explanation": "Gamification and conflicts in order routing can compromise fairness. The workbook treats them as regulatory and ethical challenges, together with suitability and transparency."
+    },
+    {
+      "id": "C04-087",
+      "level": "advanced",
+      "section": "5. Investor Self-Servicing",
+      "question": "A firm finds it hard to balance automation with customer support, especially in giving guidance and a hybrid support model to less tech-savvy investors. What type of challenge is this?",
+      "options": [
+        "A technology challenge",
+        "An investor capability challenge",
+        "A regulatory challenge",
+        "An organisational challenge"
+      ],
+      "answer": 3,
+      "explanation": "Balancing automation with support, staff training and hybrid support models are the organisational challenges in the workbook."
+    },
+    {
+      "id": "C04-088",
+      "level": "intermediate",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "Market risk is also known as:",
+      "options": [
+        "Counterparty risk",
+        "Position risk",
+        "Operational risk",
+        "Settlement risk"
+      ],
+      "answer": 1,
+      "explanation": "The workbook pairs credit risk with counterparty risk and market risk with position risk."
+    },
+    {
+      "id": "C04-089",
+      "level": "advanced",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "Which of the following statements about credit risk are correct according to the workbook?\nI. The risk that a client cannot pay or deliver on value date is normally mitigated by the CSD arranging simultaneous DvP settlement\nII. For exchange-traded derivatives, counterparty risk is always mitigated by a central counterparty\nIII. All OTC derivatives contracts can now be centrally cleared\nIV. If a bond issuer cannot pay interest or redemption proceeds, the holder remains exposed",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "CCPs now offer to novate OTC derivatives, but not all parties use these services and not all contracts can be centrally cleared, so III is false."
+    },
+    {
+      "id": "C04-090",
+      "level": "advanced",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "Interest rates for a particular currency rise. What is the most likely effect on bonds held in that currency?",
+      "options": [
+        "Bond prices rise, because the bonds' coupons become more valuable",
+        "Bond prices are unaffected, because only the issuer's credit risk changes",
+        "Bond prices fall only for overseas investors who value in a different currency",
+        "Bond prices fall, because market risk on fixed-income securities is closely tied to interest rate risk"
+      ],
+      "answer": 3,
+      "explanation": "As interest rates rise, bond prices decline, and vice versa. This is a market risk."
+    },
+    {
+      "id": "C04-091",
+      "level": "intermediate",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "Which risk mitigation technique is described as 'not putting all your eggs in one basket'?",
+      "options": [
+        "Hedging",
+        "Mark-to-market",
+        "Diversification",
+        "Novation"
+      ],
+      "answer": 2,
+      "explanation": "Diversification spreads the portfolio across many industries and countries, protecting against poor performance in any one sector or country."
+    },
+    {
+      "id": "C04-092",
+      "level": "advanced",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "What does the workbook identify as the technology implication of hedging?",
+      "options": [
+        "Dealing and settlement systems must be able to trade, value and settle a wide range of underlying and derivative instruments, and link the hedge to its position to monitor risk",
+        "Dealing systems must route all hedging orders through a central trade order management system such as OASYS",
+        "Firms must use a separate dedicated system to calculate capital gains tax on hedges",
+        "Systems must calculate VaR at a 99% confidence level for every hedge"
+      ],
+      "answer": 0,
+      "explanation": "To hedge, dealers need systems that can trade, value and settle both underlying and derivative instruments. Those systems also link each hedge to its position to monitor risk."
+    },
+    {
+      "id": "C04-093",
+      "level": "intermediate",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "What is mark-to-market (MTM)?",
+      "options": [
+        "A measure of how much the market value of a portfolio is likely to fall over a given period",
+        "The calculation of the capital gains a client has made on the sale of assets",
+        "The process of novating trades to a central counterparty",
+        "An accounting procedure by which assets are recorded at their current market value"
+      ],
+      "answer": 3,
+      "explanation": "MTM records assets at current market value. Any difference from purchase or book value adjusts the client's unrealised P&L. The first distractor describes VaR."
+    },
+    {
+      "id": "C04-094",
+      "level": "advanced",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "A UK wealth manager handles investments for private clients. According to the workbook, how do many such firms meet the HMRC requirement to calculate the capital gains clients make on asset sales?",
+      "options": [
+        "They rely on the mark-to-market figures in the dealing system, which equal realised capital gains",
+        "They obtain CGT calculations from the central securities depository",
+        "They calculate CGT only when the client requests it under MiFID II",
+        "They use a separate dedicated system, such as CGiX, and as a minimum send each client an annual CGT statement"
+      ],
+      "answer": 3,
+      "explanation": "Many firms use a dedicated system such as CGiX (supported by Financial Software Ltd) for accurate CGT calculations and, as a minimum, send an annual CGT statement."
+    },
+    {
+      "id": "C04-095",
+      "level": "intermediate",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "Value-at-risk (VaR) is BEST described as:",
+      "options": [
+        "The probability that a portfolio will lose a given amount",
+        "The maximum amount at risk of being lost from an investment under normal market conditions over a given holding period, at a particular confidence level",
+        "The maximum possible loss on a portfolio under any market conditions",
+        "The current market value of a portfolio compared with its book value"
+      ],
+      "answer": 1,
+      "explanation": "VaR is the maximum loss at a given confidence level over a holding period under normal conditions. It is the converse of shortfall probability and says nothing about the maximum possible loss."
+    },
+    {
+      "id": "C04-096",
+      "level": "advanced",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "Which of the following is NOT one of the four parameters of VaR?",
+      "options": [
+        "The time horizon (holding period)",
+        "The confidence level",
+        "The credit rating of the counterparty",
+        "The unit of currency used to denominate the VaR"
+      ],
+      "answer": 2,
+      "explanation": "The four VaR parameters are time horizon, confidence level, volatility of the investments, and currency unit."
+    },
+    {
+      "id": "C04-097",
+      "level": "advanced",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "A bank uses VaR within the Advanced Measurement Approach to calculate its Basel II capital requirements. Another firm uses VaR only for internal measurement. Which statement is correct?",
+      "options": [
+        "The bank must use a 99% confidence level, whereas the other firm may set it as low as 95%",
+        "Both firms must use a 99% confidence level",
+        "The bank must use a 95% confidence level, whereas the other firm may set it as high as 99%",
+        "The bank must use a one-year holding period, whereas the other firm must use one day"
+      ],
+      "answer": 0,
+      "explanation": "Under the AMA the confidence level must be 99%. Firms using VaR internally may set it as low as 95%."
+    },
+    {
+      "id": "C04-098",
+      "level": "advanced",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "A firm reports a daily VaR at a 99% confidence level. Which statement about this measure is correct?",
+      "options": [
+        "Losses can never exceed the VaR amount under any market conditions",
+        "On about 1% of trading days (two or three days a year) losses are expected to exceed the VaR, and VaR says nothing about how large those losses may be",
+        "VaR shows the maximum possible loss on the 1% of days when it is exceeded",
+        "Losses are expected to exceed the VaR on 99% of trading days"
+      ],
+      "answer": 1,
+      "explanation": "This is the weakness exposed by Lehman Brothers and the Greek crisis: VaR is exceeded on about 1% of days and says nothing about the size of losses or the maximum possible loss."
+    },
+    {
+      "id": "C04-099",
+      "level": "intermediate",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "What does a CoVaR (Contagion Value-at-Risk) calculation set out to do?",
+      "options": [
+        "Calculate VaR over a ten-day holding period for Capital Requirements Directive purposes",
+        "Combine credit, market and operational risk exposures into a single capital ratio",
+        "Perform the VaR calculation and then ask how it changes if one particular entity, such as a bank or a country, is in distress",
+        "Measure the probability of losing a given amount rather than the amount lost"
+      ],
+      "answer": 2,
+      "explanation": "CoVaR performs a VaR calculation and then tests how it changes if a specific entity, such as Lehman's or Greece, is in distress."
+    },
+    {
+      "id": "C04-100",
+      "level": "intermediate",
+      "section": "6. Trade Capture and Risk Management for Trade Capture Functions",
+      "question": "According to the workbook, what is one of the bigger challenges in designing, implementing and maintaining risk control applications?",
+      "options": [
+        "Finding a programming language that regulators will approve",
+        "Ensuring the applications run only on mainframe computers",
+        "Providing them with fast, consistent, accurate and reliable data covering counterparties and positions",
+        "Obtaining client consent to the firm's execution policy"
+      ],
+      "answer": 2,
+      "explanation": "The workbook concludes that a major challenge is supplying fast, consistent, accurate and reliable counterparty and position data."
+    }
+  ]
+}
