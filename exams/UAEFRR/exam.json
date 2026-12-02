@@ -1,0 +1,20 @@
+{
+  "code": "UAEFRR",
+  "provider": "CISI · SCA",
+  "name": "UAE Financial Rules and Regulations",
+  "level": "Regulatory",
+  "edition": "Ed4 · v4.5 (Feb 2026)",
+  "totalQuestions": 100,
+  "passMarkPercent": 70,
+  "mockMinutes": 120,
+  "chapters": [
+    {"chapter": 1, "title": "The Regulatory Infrastructure", "examWeight": 11},
+    {"chapter": 2, "title": "Licensed Bodies", "examWeight": 14},
+    {"chapter": 3, "title": "Investment Funds", "examWeight": 15},
+    {"chapter": 4, "title": "Markets", "examWeight": 14},
+    {"chapter": 5, "title": "Anti-Money Laundering and Combating the Financing of Terrorism", "examWeight": 14},
+    {"chapter": 6, "title": "Client Protection", "examWeight": 10},
+    {"chapter": 7, "title": "Trading", "examWeight": 11},
+    {"chapter": 8, "title": "Dubai Financial Market (DFM)", "examWeight": 11}
+  ]
+}

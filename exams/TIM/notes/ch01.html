@@ -1,0 +1,228 @@
+<div class="numgrid">
+  <div class="n"><b>~4 of 50</b><span>exam questions from this chapter</span></div>
+  <div class="n"><b>T+2</b><span>standard settlement for spot FX and the equity/bond examples</span></div>
+  <div class="n"><b>T to T+7</b><span>any FX settlement in this window still counts as spot</span></div>
+  <div class="n"><b>&gt; 7 days</b><span>FX settlement beyond this = forward</span></div>
+  <div class="n"><b>$6.6tn</b><span>daily global FX turnover (April 2022); UK nearly 43%</span></div>
+  <div class="n"><b>$30m</b><span>investable assets for a typical UHNWI definition</span></div>
+  <div class="n"><b>5</b><span>key principles of automation</span></div>
+  <div class="n"><b>5 years</b><span>typical term of a CDS contract</span></div>
+  <div class="n"><b>365 days</b><span>day basis for accrued interest on sterling bonds</span></div>
+  <div class="n"><b>10+ years</b><span>horizon over which equities have traditionally beaten bonds and cash</span></div>
+</div>
+
+<section class="ns">
+  <h3>1. Introduction</h3>
+  <ul class="hy">
+    <li>Technology is a <b>critical function</b> in asset management (trading, settlement, client management, regulatory compliance) &ndash; firms <b>could not operate without it</b>.</li>
+    <li>Firms need both a <b>robust technology infrastructure</b> and the <b>capabilities and controls</b> to manage it.</li>
+    <li>The workbook has <span class="kn">10</span> chapters = syllabus areas: Ch1 participants/instruments/automation; Ch2 regulation; Ch3 trading venues, clearing houses, information vendors; <b>Ch4&ndash;7</b> trade processing from order to settled position; <b>Ch8&ndash;10</b> technology management (operations, change, supplier selection, outsourcing/offshoring).</li>
+    <li>Achieving <b>automation</b> is a goal of the technology department in most investment firms.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>2. Financial Services Sector Participants</h3>
+  <ul class="hy">
+    <li><b>Retail (high street) banks</b>: take deposits, lend to retail customers, payments and money transmission; branch networks plus internet/telephone banking; larger ones also sell own and third-party investments, pensions, insurance.</li>
+    <li><b>Building societies</b>: UK savings institutions founded in the <span class="kn">19th century</span>; <b>mutual</b> &ndash; owned by their <b>members</b> (depositors and borrowers). Late <span class="kn">1980s</span> legislation allowed <b>demutualisation</b> into companies/banks; some (e.g. <b>Nationwide</b>) remain mutual, specialising in deposits and mortgages.</li>
+    <li><b>Investment banks</b>: advise and arrange finance for companies (flotations, share/bond issues, M&amp;A) and serve institutional investors. Services: <b>corporate finance &amp; advisory</b>, <b>banking</b>, <b>treasury dealing</b> (FX, hedging interest/exchange rate risk), <b>investment management</b>, <b>securities trading</b> and broking. Few offer all; most specialise.</li>
+    <li><b>Asset owners</b> legally own the assets that firms manage. Five most common in the UK: <b>pension funds, sovereign wealth funds, insurance companies, UHNWIs, retail investors</b>.</li>
+    <li><b>Pension funds</b>: large, long-term; invest in traditional assets, alternatives (private equity, property) and derivatives (to hedge market falls).</li>
+    <li><b>SWFs</b>: <b>state-owned</b>; funded when governments have a <b>budget surplus</b> or little/no debt. Two purposes: <b>reduce volatility</b> of government revenue (counter boom-bust) and <b>build savings</b> for the future.</li>
+    <li><b>Insurance companies</b>: manage risk; invest <b>premium income</b> in shares and bonds, realising them to pay claims.</li>
+    <li><b>UHNWI</b>: commonly <span class="kn">$30m+</span> investable assets, excluding personal assets (primary residence, collectibles, consumer durables); usually use a <b>wealth manager</b>.</li>
+    <li><b>Fund managers</b> (= asset / investment management): run portfolios for institutions, CISs (unit trusts, OEICs) and wealthier individuals; includes <b>hedge funds</b> (leverage, long/short, derivatives, aiming for high returns). Split into <b>institutional</b> (larger portfolios) and <b>private client</b>. Fee = <b>small % of AUM</b>, sometimes plus performance.</li>
+    <li><b>Wealth managers</b> (= <b>private client stockbrokers</b>): trade for private investors and charities; <b>advisory</b> or <b>execution-only</b>.</li>
+    <li><b>Platforms</b>: online services for wealth managers, advisers and retail investors &ndash; single view of holdings, research, online orders, income tracking, tax liabilities, &lsquo;what-if&rsquo; modelling, benchmark comparison. Charge % of portfolio; some add a <b>platform fee</b>.</li>
+    <li><b>Financial advisers</b>: set objectives and <b>attitude to risk</b>, recommend suitable investments. Small clients &rarr; mostly <b>CISs</b> (easiest way to diversify); large clients &rarr; appoint a <b>discretionary wealth manager</b>, adviser charges an <b>annual oversight fee</b>.</li>
+    <li><b>Robo-advisors</b>: online, rule/algorithm-driven, minimal human involvement; client answers short questionnaire (objectives, risk appetite, time horizon) and is placed in one of a <b>small number of funds</b>; <b>low cost</b>, aimed at small investors; may use <b>AI and ML</b>.</li>
+    <li><b>Custodians</b>: banks providing <b>safe custody</b> for fund managers, pension funds, insurers. Cost pressure has led to consolidation &ndash; dominated by a few <b>global custodians</b>, often divisions of investment banks.</li>
+    <li><b>TPAs</b>: perform investment administration for other firms; growing with <b>outsourcing</b> (Ch10).</li>
+    <li><b>Trading venues</b>: regulated marketplaces &ndash; <b>Regulated Markets, MTFs, OTFs</b> (detail in Ch3).</li>
+  </ul>
+
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Who</th><th>Typical charge</th></tr></thead>
+    <tbody>
+      <tr><td>Fund manager</td><td>Small % of AUM, sometimes plus performance fee</td></tr>
+      <tr><td>Wealth manager &ndash; advisory</td><td>% of portfolio value</td></tr>
+      <tr><td>Wealth manager &ndash; execution-only</td><td>Commission per transaction</td></tr>
+      <tr><td>Adviser / platform</td><td>% of portfolio value (+ platform fee at some platforms)</td></tr>
+      <tr><td>Adviser using a discretionary manager</td><td>Annual oversight fee</td></tr>
+    </tbody>
+  </table>
+
+  <div class="mnemonic"><div class="mn-word">PLEASE SAVE IT UP REGULARLY</div><p>Pension funds, Sovereign wealth funds, Insurance companies, UHNWIs, Retail investors &ndash; the five most common UK asset owners.</p></div>
+
+  <div class="mnemonic"><div class="mn-word">HOLD-SETTLE-COLLECT</div><p>Custodian core jobs: <b>Hold</b> assets in safekeeping, <b>Settle</b> purchases/sales, <b>Collect</b> income (dividends on equities, interest on bonds) &ndash; plus corporate action and AGM information, cash and FX transactions, client reporting, <b>stock lending</b>, and international custody for offshore investing.</p></div>
+
+  <div class="trap"><p><b>IFA vs tied adviser:</b> an <b>Independent Financial Adviser</b> can recommend any provider's funds; a <b>tied</b> adviser can only offer the funds of the provider that owns it.</p></div>
+</section>
+
+<section class="ns">
+  <h3>3. Financial Instruments Covered by this Workbook</h3>
+  <h4>Currencies</h4>
+  <ul class="hy">
+    <li>FX is <b>by far the largest market</b> in the world and runs <span class="kn">24 hours</span> (Asia, Europe, America).</li>
+    <li>April 2022: <span class="kn">$6.6tn</span> per day; <b>UK nearly 43%</b> (London largest centre), <b>US 16.5%</b>, <b>Hong Kong and Singapore tied third at 7.6%</b>.</li>
+    <li>Always traded in <b>pairs</b>; ISO <span class="kn">3-letter</span> codes (GBP). Most quoted pairs: <b>USD/JPY, EUR/USD, USD/CHF, GBP/USD</b>.</li>
+    <li>First currency = <b>base</b> (always 1 unit); second = <b>counter/quote</b> currency.</li>
+    <li>Bid/ask quote e.g. EUR/USD <b>1.2377/79</b>: buying &euro;100,000 costs the <b>higher</b> price ($123,790); selling receives the <b>lower</b> ($123,770).</li>
+    <li>Spot FX is an <b>OTC</b> market; main players are large international banks; <b>central banks</b> also participate (money supply, inflation, interest rates).</li>
+    <li><b>Spot</b>: standard <span class="kn">T+2</span>, but anything from <span class="kn">T to T+7</span> is spot; always <b>physically settles</b>. <b>Forward</b>: settlement <b>beyond 7 days</b>; may physically settle at the agreed rate or <b>net settle</b> the difference vs spot. <b>FX swap</b>: most common forward transaction &ndash; exchange currencies now, reverse later.</li>
+  </ul>
+
+  <figure class="dg"><figcaption>FX settlement windows</figcaption>
+    <ol class="timeline">
+      <li><span class="t">T</span> trade date &ndash; spot window opens</li>
+      <li><span class="t">T+2</span> <b>standard</b> spot settlement</li>
+      <li><span class="t">up to T+7</span> still treated as spot</li>
+      <li><span class="t">beyond T+7</span> forward transaction (physical or net settled)</li>
+    </ol>
+  </figure>
+
+  <div class="trap"><p><b>Spot is not only T+2.</b> T+2 is the <i>standard</i>; anything from T to T+7 is still spot. Only settlement more than seven days after trade date makes it a forward.</p></div>
+
+  <h4>Bonds and equities</h4>
+  <ul class="hy">
+    <li><b>Bonds</b> = IOUs: issuer pays regular interest (<b>coupon rate</b>, on the <b>coupon date</b>) and returns capital at <b>maturity/redemption</b>. Bonds are the <b>larger market</b> by global investment value.</li>
+    <li>Issuers: governments, <b>municipal</b> (local/regional/state), <b>supranational</b> (EIB, World Bank), <b>corporate</b>.</li>
+    <li>Bonds traditionally less risky (coupon owed regardless of markets); governments rarely default; corporates can default. <b>Both carry interest rate risk</b>: rates up &rarr; prices down.</li>
+    <li><b>Equities</b> = ownership stake. Riskier: liquidation risk, more likely to fall in value, poor year may cut/omit <b>dividend</b>. Attraction: <b>dividends + capital growth</b>.</li>
+    <li><b>Primary market</b> = creating the security; most common route is the <b>IPO</b>, usually <b>underwritten</b> (banks, for a fee, buy any unsold shares &ndash; guaranteeing the issuer a full sale). Listing brings heavy compliance and reporting.</li>
+    <li>Later new share sales by an already-listed company = <b>follow-on offering</b>.</li>
+    <li><b>Secondary market</b> = investors trade without the issuer; the workbook is mainly about secondary trades.</li>
+  </ul>
+
+  <figure class="dg"><figcaption>Primary vs secondary market</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>Primary</h4><ul><li>Security created and first sold</li><li>Issuer receives the money</li><li>IPO, usually underwritten</li><li>Later issues = follow-on offering</li></ul></div>
+      <div class="cc"><h4>Secondary</h4><ul><li>Investors buy/sell among themselves</li><li>No issuer involvement</li><li>Main focus of this workbook</li><li>Securities may also be borrowed and lent (Ch6)</li></ul></div>
+    </div>
+  </figure>
+
+  <h4>Elements of a secondary market trade</h4>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Term</th><th>Meaning</th><th>Equity example</th><th>Bond example</th></tr></thead>
+    <tbody>
+      <tr><td>Trade date</td><td>Date the trade is done</td><td>7 April</td><td>5 Feb 2020</td></tr>
+      <tr><td>Trade price</td><td>Price; bonds quoted as % of trade quantity</td><td>&pound;10.00/share</td><td>96%</td></tr>
+      <tr><td>Trade quantity</td><td>Amount bought/sold</td><td>100 shares</td><td>&pound;100,000 face value</td></tr>
+      <tr><td>Principal amount</td><td>Quantity &times; price</td><td>&pound;1,000.00</td><td>&pound;96,000.00</td></tr>
+      <tr><td>Accrued interest</td><td>Bonds only (sterling: 365-day year)</td><td>&ndash;</td><td>&pound;241.10 (22 days at 4%)</td></tr>
+      <tr><td>Fees</td><td>Commission and other charges</td><td>&pound;50.00</td><td>Nil</td></tr>
+      <tr><td>Consideration</td><td>Principal + accrued + fees</td><td>&pound;1,050.00</td><td>&pound;96,241.10</td></tr>
+      <tr><td>Value date</td><td>When the investor <i>should</i> pay and take ownership (T+2)</td><td>9 April</td><td>7 Feb 2020</td></tr>
+      <tr><td>Settlement date</td><td>When the investor <i>actually</i> pays and takes ownership</td><td>9 April</td><td>7 Feb 2020</td></tr>
+    </tbody>
+  </table>
+  <ul class="hy">
+    <li><b>Instrument currency</b> = currency of the trade price; <b>settlement currency</b> = currency paid (usually, not necessarily, the same).</li>
+    <li>Coupons usually <b>annual or semi-annual</b>; paid to the holder on the <b>record date</b> (usually <span class="kn">1 business day</span> before coupon date) for the <b>whole period</b> &ndash; so accrued interest changes hands on every secondary bond trade.</li>
+  </ul>
+
+  <figure class="dg"><figcaption>Building the consideration (bond example)</figcaption>
+    <div class="flow">
+      <div class="step"><b>Principal</b><br>&pound;100,000 &times; 96% = &pound;96,000</div>
+      <div class="step"><b>+ Accrued interest</b><br>4% for 22 days = &pound;241.10</div>
+      <div class="step"><b>+ Commission &amp; fees</b><br>nil here</div>
+      <div class="step"><b>= Consideration</b><br>&pound;96,241.10</div>
+    </div>
+  </figure>
+
+  <div class="mnemonic"><div class="mn-word">PAY ALL CHARGES FIRST</div><p>Consideration = <b>P</b>rincipal + <b>A</b>ccrued interest + <b>C</b>ommission + <b>F</b>ees and charges &ndash; the inclusive definition for both bond and equity trades.</p></div>
+
+  <div class="trap"><p><b>Value date vs settlement date:</b> value date is when settlement <i>should</i> happen; settlement date is when it <i>actually</i> happens. They should match but can differ if there are processing delays. <b>Principal vs consideration:</b> principal is just quantity &times; price; consideration adds accrued interest and fees.</p></div>
+
+  <h4>Derivatives</h4>
+  <ul class="hy">
+    <li>Price derived from an <b>underlying asset</b>. Two groups by how traded: <b>exchange-traded (ETD)</b> and <b>OTC</b>.</li>
+    <li><b>ETDs</b> (futures, options) have <b>standardised</b> features set by the exchange. Underlyings include FX rates, interest rates, government bonds, equity indices (FTSE 100), regions, individual equities, commodities, volatility, ETFs, cryptocurrencies.</li>
+    <li><b>Future</b>: <b>obligation</b> to deliver/take delivery at a set price on a set date. <b>Call</b>: <b>right, not obligation, to buy</b>. <b>Put</b>: <b>right, not obligation, to sell</b> &ndash; on or before a given date.</li>
+    <li><b>OTC</b>: negotiated privately, customisable, more complex; <b>larger than exchange market</b> by daily value. Since 2008 reform, some standard liquid OTC classes must trade on a venue. <b>EMIR</b> adds risk and reporting obligations.</li>
+    <li><b>Interest rate swap</b>: most common swap; fixed leg vs floating leg on a <b>notional amount</b>; used to hedge rate exposure (e.g. company with variable borrowing pays fixed, receives floating).</li>
+    <li>LIBOR (typically LIBOR + 0.5%, reset quarterly) was <b>phased out end-2021</b>: replaced by <b>SONIA</b> (GBP), <b>SOFR</b> (USD), <b>&euro;STR</b> (EUR).</li>
+    <li><b>Currency swap</b>: two payment streams in different currencies; principal re-exchanged at the rate agreed at the start.</li>
+    <li><b>CDS</b>: protection buyer pays periodic fee; seller pays on a <b>credit event</b> of the <b>reference obligation</b> &ndash; physical settlement (takes the bond at par) or cash settlement (par minus recovery). Most widely traded credit derivative; typical term <span class="kn">5 years</span>; seen as a major cause of the 2008 credit crunch.</li>
+    <li><b>Equity / equity index swap</b>: one leg based on equity or index return.</li>
+    <li><b>CFD</b>: seller pays buyer the change in an equity's value (buyer pays if negative); long or short; <b>no fixed expiry or contract size</b>; no ownership, so <b>no stamp duty</b>.</li>
+  </ul>
+
+  <figure class="dg"><figcaption>Derivatives family tree</figcaption>
+    <div class="tree"><div class="node root">Derivatives</div>
+      <div class="children">
+        <div class="tree"><div class="node">Exchange-traded (standardised)</div>
+          <div class="children"><div class="node">Futures</div><div class="node">Call options</div><div class="node">Put options</div></div></div>
+        <div class="tree"><div class="node">OTC (customised)</div>
+          <div class="children"><div class="node">Interest rate swaps</div><div class="node">Currency swaps</div><div class="node">CDS</div><div class="node">Equity / index swaps</div><div class="node">CFDs</div></div></div>
+      </div>
+    </div>
+  </figure>
+
+  <div class="mnemonic"><div class="mn-word">CALL IN, PUT OUT</div><p>A <b>call</b> calls the asset in to you (right to <b>buy</b>); a <b>put</b> puts it out to someone else (right to <b>sell</b>). A <b>future</b> is the only one that <b>forces</b> you &ndash; obligation, not right.</p></div>
+
+  <div class="trap"><p><b>CDS is not insurance.</b> It resembles insurance but is not regulated as such &ndash; no policyholder protection, and you need not hold the bond, so it can be used to speculate on credit spreads. <b>CFD vs spread bet:</b> spread bets are <b>free of CGT</b>; CFD profits are taxable but losses can be offset. Spread bets always have a fixed expiry; CFDs do not (except futures). Neither pays stamp duty.</p></div>
+</section>
+
+<section class="ns">
+  <h3>4. The Concept of Automation</h3>
+  <ul class="hy">
+    <li><b>Automation</b> (formerly <b>straight-through processing, STP</b>): working practices and systems that move transactions through the cycle <b>without manual intervention or redundant handling</b> &ndash; no rekeying.</li>
+    <li>Helped the industry <b>shorten settlement cycles</b> and cope with growth in electronic trading.</li>
+    <li>Aims today: <b>reduce systemic and operational risk</b>, <b>improve certainty of settlement</b>, <b>minimise operational cost</b>, <b>improve customer service</b>.</li>
+    <li><b>The more complex the instrument, the lower the automation rate.</b></li>
+    <li><b>ISDA Operations Benchmarking Survey</b> (latest 2013): average outstanding confirmations for large firms fell sharply from 2009.</li>
+  </ul>
+
+  <figure class="dg"><figcaption>The five principles of automation</figcaption>
+    <div class="flow">
+      <div class="step"><b>Enter once</b><br>never rekeyed</div>
+      <div class="step"><b>Interfaces</b><br>automated links to every system that holds the record</div>
+      <div class="step"><b>Stages</b><br>logical sequence; each starts only when the previous succeeds</div>
+      <div class="step"><b>Exceptions</b><br>staff manage by exception</div>
+      <div class="step"><b>Between firms</b><br>common message standards (Ch6)</div>
+    </div>
+  </figure>
+
+  <div class="mnemonic"><div class="mn-word">ONLY INTEGRATED SYSTEMS ESCAPE BLUNDERS</div><p><b>O</b>nce-only entry, automated <b>I</b>nterfaces, sequential <b>S</b>tages, manage by <b>E</b>xception, apply it <b>B</b>etween firms too. Five words = the five principles.</p></div>
+
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Instrument class (large firms)</th><th>2009 (days)</th><th>2013 (days)</th><th>Improvement</th></tr></thead>
+    <tbody>
+      <tr><td>Interest rate derivatives</td><td>6.8</td><td>0.9</td><td>86.76%</td></tr>
+      <tr><td>Credit derivatives</td><td>3.5</td><td>0.3</td><td>91.43%</td></tr>
+      <tr><td>Equity derivatives</td><td>9.7</td><td>5.0</td><td>48.45%</td></tr>
+      <tr><td>Currency options</td><td>2.6</td><td>1.5</td><td>42.30%</td></tr>
+      <tr><td>Commodity derivatives</td><td>2.4</td><td>0.6</td><td>75.00%</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="ns">
+  <h3>5. The Criticality of Data Management</h3>
+  <ul class="hy">
+    <li>Data is described as the <b>blood of the industry</b>: fund managers need portfolio, price data and news; platforms/wealth managers need full client data; also regulatory returns, cost/profit, cash management, settlement.</li>
+    <li>Data must be <b>accurate, complete, timely and securely delivered</b>.</li>
+    <li>Challenge 1: data arrives from <b>multiple sources in incompatible formats</b> &rarr; must be re-aligned (<b>scrubbed/cleaned</b>).</li>
+    <li>Challenge 2: <b>multiple operating and technology platforms</b> make processing inefficient &rarr; firms fall back on <b>spreadsheets/offline processes</b>, which weaken <b>change tracking and the audit trail</b>.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">ACTS</div><p>Good data is <b>A</b>ccurate, <b>C</b>omplete, <b>T</b>imely and <b>S</b>ecurely delivered &ndash; the data has to ACT before the firm can.</p></div>
+</section>
+
+<section class="ns"><h3>Last-minute checklist</h3>
+  <ul class="hy">
+    <li>Five UK asset owners: pension funds, SWFs, insurers, UHNWIs, retail investors.</li>
+    <li>Building societies are mutuals owned by members; demutualisation allowed from late 1980s.</li>
+    <li>Wealth managers = private client stockbrokers; advisory = % of portfolio, execution-only = commission.</li>
+    <li>Robo-advisors: algorithms, short questionnaire, small number of funds, low cost.</li>
+    <li>FX: $6.6tn/day, UK ~43%; spot T to T+7 (standard T+2); forward beyond 7 days.</li>
+    <li>Buying FX pays the higher (ask) price; selling gets the lower (bid).</li>
+    <li>Consideration = principal + accrued interest + commission + fees.</li>
+    <li>Value date = should settle; settlement date = actually settles.</li>
+    <li>Coupon goes to the record-date holder (usually 1 business day before coupon date).</li>
+    <li>Futures = obligation; options = right, not obligation (call buy, put sell).</li>
+    <li>LIBOR ended 2021: SONIA (GBP), SOFR (USD), &euro;STR (EUR).</li>
+    <li>Automation = STP; five principles; complex instruments have lower automation rates.</li>
+  </ul>
+</section>

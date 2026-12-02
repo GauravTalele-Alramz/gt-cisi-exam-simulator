@@ -1,0 +1,1405 @@
+{
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "C03-001",
+      "level": "intermediate",
+      "section": "1. Local Funds",
+      "question": "Which Article of SCA Resolution No. 01/Chairman of 2023 concerning the Regulation of Investment Funds sets out the persons who may establish a local fund?",
+      "options": [
+        "Article (6)",
+        "Article (4)",
+        "Article (12)",
+        "Article (14)"
+      ],
+      "answer": 1,
+      "explanation": "Article (4) of the 2023 Resolution details who may establish a local fund; Articles 6, 7 and 12 deal with approvals and documents, and Article 14 with reporting."
+    },
+    {
+      "id": "C03-002",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "Which of the following may establish a local fund?\nI. An entity licensed by the Authority to carry on the activity of management of investment fund investments\nII. An entity licensed by the Authority to conduct family investment management, in relation to a family fund\nIII. Two or more natural and/or corporate persons, in relation to a self-managed fund\nIV. A single natural person, in relation to a self-managed fund",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II, III and IV only",
+        "I, II and III only"
+      ],
+      "answer": 3,
+      "explanation": "Article (4) permits a licensed fund manager, a licensed family investment manager (for a family fund) and two or more natural and/or corporate persons (for a self-managed fund); a single person cannot found a self-managed fund."
+    },
+    {
+      "id": "C03-003",
+      "level": "intermediate",
+      "section": "1. Local Funds",
+      "question": "What proportion of a family fund's units must be owned by one or more members of the family?",
+      "options": [
+        "At least 51%",
+        "At least 75%",
+        "100%",
+        "At least 90%"
+      ],
+      "answer": 2,
+      "explanation": "A family fund's units must be 100% owned by family members (natural persons and/or corporate persons wholly owned by them), with the unit holder being the beneficial owner."
+    },
+    {
+      "id": "C03-004",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "A UAE-established insurance company wishes to act as a founder of a self-managed fund. What is the minimum capital it must have?",
+      "options": [
+        "AED 5 million",
+        "AED 7 million",
+        "AED 20 million",
+        "AED 180 million"
+      ],
+      "answer": 2,
+      "explanation": "A corporate founder of a self-managed fund must have capital of not less than AED 20 million; AED 5 million is the minimum the founders must subscribe into the fund."
+    },
+    {
+      "id": "C03-005",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "The founders of a self-managed fund must subscribe at least ____ into the fund and must not dispose of their units for at least ____ from the date of foundation.",
+      "options": [
+        "AED 5 million; 6 months",
+        "AED 20 million; 6 months",
+        "AED 5 million; 12 months",
+        "AED 20 million; 12 months"
+      ],
+      "answer": 0,
+      "explanation": "Founders must subscribe at least AED 5 million and hold their units for at least 6 months from foundation; AED 20 million is the minimum capital of a corporate founder."
+    },
+    {
+      "id": "C03-006",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "A natural person who co-founds a self-managed fund must meet the fit and proper standards for approved employees in the Financial Activities Rulebook, with which exclusions?",
+      "options": [
+        "Passing the professional licensing tests and continuous professional development",
+        "The qualification and fitness standards",
+        "Continuous professional development and the AED 20 million capital requirement",
+        "Passing the professional licensing tests and the AED 5 million subscription requirement"
+      ],
+      "answer": 0,
+      "explanation": "The natural person must meet the qualification and fitness standards for approved employees, excluding passing the professional licensing tests and continuous professional development."
+    },
+    {
+      "id": "C03-007",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "Each of the following is a condition for a corporate person founding a self-managed fund EXCEPT:",
+      "options": [
+        "It must be established in the UAE",
+        "It must conduct a financial, banking or insurance activity",
+        "It must meet the initial approval conditions and assessment requirements of the Financial Activities Rulebook",
+        "Its shares must be listed on a UAE market"
+      ],
+      "answer": 3,
+      "explanation": "The corporate founder must be UAE-established, conduct a financial, banking or insurance activity, have AED 20 million capital, a two-year profit record and meet Rulebook approval conditions; listing is not a requirement."
+    },
+    {
+      "id": "C03-008",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "Within what period must the Authority grant or reject applications for initial approval of a local fund, counted from receipt of the application?",
+      "options": [
+        "Five working days for a public fund and ten working days for a private fund",
+        "Ten working days for both public and private funds",
+        "30 business days for a public fund and ten working days for a private fund",
+        "Ten working days for a public fund and five working days for a private fund"
+      ],
+      "answer": 3,
+      "explanation": "The Authority decides within ten working days for a public fund and five working days for a private fund; 30 business days is the period for licensing a GP/LP fund."
+    },
+    {
+      "id": "C03-009",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "Which of the following is NOT one of the stated grounds on which the Authority may reject an application for initial approval of a local fund?",
+      "options": [
+        "Approval is not in the best interests of the public",
+        "The investment is not suitable for the investment environment in the UAE",
+        "The application does not represent the interests of the investors",
+        "The fund manager has been licensed for less than two years"
+      ],
+      "answer": 3,
+      "explanation": "The stated grounds are public interest, unsuitability for the UAE investment environment and failure to represent investors' interests; the Authority must notify the applicant and state its grounds."
+    },
+    {
+      "id": "C03-010",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "After obtaining initial approval only, a fund manager starts accepting subscriptions for units in a new local fund. What is the status of these acts?",
+      "options": [
+        "They are valid, but the manager must notify the Authority within five days",
+        "They are valid if the KIID has been published",
+        "They are considered null and void",
+        "They are valid but the fund cannot invest until final approval"
+      ],
+      "answer": 2,
+      "explanation": "Initial approval does not license the fund to conduct its activity, and any act relating to carrying on the fund's activity based only on initial approval is null and void."
+    },
+    {
+      "id": "C03-011",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "During the period of its establishment and licensing, which of the following may a local fund carry out using its limited corporate identity?\nI. Leasing premises\nII. Opening bank accounts\nIII. Distributing promotional materials for its units\nIV. Appointing approved employees",
+      "options": [
+        "I and II only",
+        "I, II and IV only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "The fund may have a corporate identity to the extent needed to meet licensing conditions (e.g. premises, bank accounts, approved employees), but promotion is prohibited until final approval."
+    },
+    {
+      "id": "C03-012",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "By when must the founders of a self-managed fund ensure that the fund meets the licensing conditions for managing the investments of investment funds?",
+      "options": [
+        "During the initial approval period and before the offering procedures commence",
+        "Within 12 months of the fund being licensed",
+        "Within 30 days of closing subscriptions",
+        "Before the first annual licence renewal"
+      ],
+      "answer": 0,
+      "explanation": "Founders must ensure the fund meets the Section 2 licensing conditions of the Financial Activities Rulebook during the initial approval period and before commencement of the offering procedures."
+    },
+    {
+      "id": "C03-013",
+      "level": "intermediate",
+      "section": "1. Local Funds",
+      "question": "For a local fund, the term 'Key Investor Information Document' (KIID) refers to which document?",
+      "options": [
+        "The subscription form",
+        "The semi-annual performance report",
+        "The offering document",
+        "The offering document information summary"
+      ],
+      "answer": 3,
+      "explanation": "The KIID is the alternative name for the offering document information summary; the offering document itself is also known as the prospectus."
+    },
+    {
+      "id": "C03-014",
+      "level": "intermediate",
+      "section": "1. Local Funds",
+      "question": "Who must sign a local fund's offering document and its summary (KIID) and be responsible for the validity of the information in them?",
+      "options": [
+        "The fund manager and the founders of a self-managed fund",
+        "The Authority",
+        "The fund's external auditor",
+        "The fund's administrator"
+      ],
+      "answer": 0,
+      "explanation": "The fund manager and the founders of a self-managed fund sign the offering document and KIID and are responsible for the validity of their data."
+    },
+    {
+      "id": "C03-015",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "Which statement correctly contrasts the language requirements for a local fund's offering document and KIID with those for its periodic reports?",
+      "options": [
+        "Offering document and KIID in Arabic or English; reports in Arabic and English",
+        "Both must be in Arabic and English",
+        "Offering document and KIID in Arabic and English; reports in Arabic or English",
+        "Both must be in Arabic only, with optional translations"
+      ],
+      "answer": 0,
+      "explanation": "The offering document and KIID are prepared in Arabic or English, whereas the required reports must be published in Arabic and English (other languages optional)."
+    },
+    {
+      "id": "C03-016",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "A local fund's prospectus must disclose in-kind shares provided and the units issued against them. Which of the following is NOT a required disclosure?",
+      "options": [
+        "A guarantee that the in-kind shares will keep their value after the fund is established",
+        "A summary of the evaluation report of the in-kind shares",
+        "The number of units to be issued against each in-kind share",
+        "The extent to which the in-kind shares can be disposed of after the fund is established"
+      ],
+      "answer": 0,
+      "explanation": "The prospectus must explain the extent to which in-kind share values may vary; it must not contain any promises or guarantees."
+    },
+    {
+      "id": "C03-017",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "The subscription form attached to a local fund's prospectus must include each of the following EXCEPT:",
+      "options": [
+        "The subscriber's nationality",
+        "The subscriber's profession or activity",
+        "The subscriber's annual income",
+        "An undertaking to accept the provisions of the offering document and its summary"
+      ],
+      "answer": 2,
+      "explanation": "The form covers the fund's name, strategy, capital and subscription conditions plus the subscriber's name, address in the State, profession, nationality, units desired and an undertaking; income is not listed."
+    },
+    {
+      "id": "C03-018",
+      "level": "intermediate",
+      "section": "1. Local Funds",
+      "question": "Which type of local fund is excluded from the requirement to publish its prospectus, KIID and historical performance on the website?",
+      "options": [
+        "A family fund",
+        "A private fund",
+        "A self-managed fund",
+        "A fund whose units are listed"
+      ],
+      "answer": 0,
+      "explanation": "These documents must be available free of charge on the website, but family funds are excluded from the need for website publication."
+    },
+    {
+      "id": "C03-019",
+      "level": "intermediate",
+      "section": "1. Local Funds",
+      "question": "Within what period of the date of closing subscriptions must the fund manager submit the auditor's certificate of completed capital subscription to the Authority?",
+      "options": [
+        "30 days",
+        "Ten working days",
+        "45 days",
+        "Three months"
+      ],
+      "answer": 0,
+      "explanation": "Under the final approval rules the required items must be submitted within no more than 30 days of the date of closing subscriptions."
+    },
+    {
+      "id": "C03-020",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "The founders of a self-managed fund fail to submit the required final-approval documents to the Authority within the time limit after subscriptions close. What is the consequence?",
+      "options": [
+        "The Authority grants an automatic 30-day extension",
+        "The founders pay a penalty and the fund proceeds to licensing",
+        "The establishment procedures are deemed non-existent and the amounts subscribed must be returned",
+        "The fund is reclassified as a private fund"
+      ],
+      "answer": 2,
+      "explanation": "Failure to submit within 30 days of closing subscriptions deems the establishment procedures non-existent and requires the return of the amounts subscribed."
+    },
+    {
+      "id": "C03-021",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "For a family fund seeking final approval, which of the following must be submitted to the Authority?\nI. A certificate from the fund's auditor that subscription to capital has been completed\nII. Evidence that all subscribers are family members and 100% beneficial owners\nIII. An evaluation report prepared by two licensed evaluators\nIV. The fund's first semi-annual financial report",
+      "options": [
+        "I only",
+        "I and II only",
+        "I, II and III only",
+        "II and IV only"
+      ],
+      "answer": 1,
+      "explanation": "Final approval requires the auditor's certificate and, for a family fund, evidence that subscribers are family members and 100% beneficial owners; the Authority then issues the certificate within 5 days on payment of the licensing fee."
+    },
+    {
+      "id": "C03-022",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "A local fund received its first licence on 1 April. Which statement about its licence is correct?",
+      "options": [
+        "It expires on 31 December of the same year and renewal must be sought at least one month before expiry",
+        "It runs for one year from 1 April and renewal must be applied for at least seven days before expiry",
+        "It runs for one year from 1 April and renewal must be applied for annually not less than one month before expiry",
+        "It lasts until the end of the fund's first financial year and then renews automatically"
+      ],
+      "answer": 2,
+      "explanation": "A local fund's licence runs for one year from issue of the first licence, with annual renewal applications not less than one month before expiry; the 31 December expiry applies to GP/LP funds."
+    },
+    {
+      "id": "C03-023",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "Once licensed, a local fund bears the expenses of its incorporation and licensing. Which expenses must instead be borne by the fund manager or self-managed fund founders from their own resources?",
+      "options": [
+        "The annual licence renewal fee",
+        "The expenses of offering and promoting the public fund units and of preparing the offering document",
+        "The costs of opening bank accounts and leasing premises",
+        "The fees of the auditor certifying completion of subscription"
+      ],
+      "answer": 1,
+      "explanation": "The fund bears the associated expenses except those of offering and promoting public fund units and preparing the offering document and related documents, which the manager or founders bear."
+    },
+    {
+      "id": "C03-024",
+      "level": "intermediate",
+      "section": "1. Local Funds",
+      "question": "Within what period from the date of being licensed must a local fund begin to exercise its investment policy?",
+      "options": [
+        "Six months",
+        "18 months",
+        "Three months",
+        "12 months"
+      ],
+      "answer": 3,
+      "explanation": "A local fund must begin to exercise its investment policy within a period not exceeding 12 months from the date of being licensed."
+    },
+    {
+      "id": "C03-025",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "From what point does a local fund have full corporate identity and independent financial accounts?",
+      "options": [
+        "The date of the Authority's initial approval",
+        "The date subscriptions close",
+        "The date it begins to exercise its investment policy",
+        "The date of issuance of the certificate of establishment"
+      ],
+      "answer": 3,
+      "explanation": "Full corporate identity and independent accounts arise from the date of issuance of the certificate of establishing; before that the fund has only a limited corporate identity for licensing purposes."
+    },
+    {
+      "id": "C03-026",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "A local fund was licensed on 1 March. Which proposed length for its first financial year would be permitted?",
+      "options": [
+        "Four months",
+        "15 months",
+        "20 months",
+        "24 months"
+      ],
+      "answer": 1,
+      "explanation": "The first financial year must be no longer than 18 months and no shorter than 6 months from the licensing date; subsequent years run for 12 months."
+    },
+    {
+      "id": "C03-027",
+      "level": "intermediate",
+      "section": "1. Local Funds",
+      "question": "In accordance with which standards must a local fund's financial reports be prepared?",
+      "options": [
+        "International Financial Reporting Standards (IFRS)",
+        "Standards chosen by the fund's auditor",
+        "The fund's Sharia Supervision Committee standards only",
+        "UAE federal tax accounting rules"
+      ],
+      "answer": 0,
+      "explanation": "Reports must be prepared under IFRS and, if required, include the opinion of the Sharia Supervision Committee."
+    },
+    {
+      "id": "C03-028",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "A local fund's financial year ends on 31 December. By when must its annual financial reports, audited by an external independent auditor, be prepared?",
+      "options": [
+        "14 February",
+        "31 March",
+        "30 April",
+        "30 June"
+      ],
+      "answer": 1,
+      "explanation": "Annual audited financial reports are due within no longer than three months of the financial year end; the 45-day limit applies to semi-annual reports."
+    },
+    {
+      "id": "C03-029",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "Which item must be covered in a local fund's annual performance report but is NOT specifically required in the semi-annual performance report?",
+      "options": [
+        "Material changes in the fund",
+        "Changes in the fund's asset values",
+        "Changes made to the fund's investment policy",
+        "Investment restriction violations and the corrective procedures taken"
+      ],
+      "answer": 3,
+      "explanation": "The annual report must also include related party transactions, investment restriction violations with corrective procedures and the performance of service providers; the semi-annual report covers material changes including asset values and policy changes."
+    },
+    {
+      "id": "C03-030",
+      "level": "intermediate",
+      "section": "1. Local Funds",
+      "question": "Which form of promotion must a private fund refrain from using?",
+      "options": [
+        "Public advertisement media, including audio, video and read media",
+        "Materials that include the disclaimer required by the Authority",
+        "Promotional materials distributed to unit holders and copied to the Authority",
+        "Materials clarifying the fund's private nature"
+      ],
+      "answer": 0,
+      "explanation": "Private funds must refrain from using public advertisement media of all types, including audio, video and read media (Article 31)."
+    },
+    {
+      "id": "C03-031",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "Which of the following are requirements for advertisements and promotional materials of a private fund distributed to unit holders?\nI. They must be copied to the Authority\nII. They must clarify the private fund's specific nature\nIII. They must include the disclaimer laid down by the Authority\nIV. They must be pre-approved by the market",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III only",
+        "I, III and IV only"
+      ],
+      "answer": 2,
+      "explanation": "Private fund promotional materials must be copied to the Authority, clarify the fund's specific nature and include the required disclaimer; market pre-approval is not a stated requirement."
+    },
+    {
+      "id": "C03-032",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "Which of the following transfers of private fund units are permitted?\nI. Transfer to an existing unit holder\nII. Transfer to a counterparty of units with a nominal value of AED 200,000\nIII. Transfer to a retail investor of units with a nominal value of AED 500,000\nIV. In a family fund, transfer to a family member",
+      "options": [
+        "I and IV only",
+        "I, II and IV only",
+        "II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Transfers are limited to existing unit holders, professional investors or counterparties (minimum nominal value AED 180,000) and, in a family fund, family members or their 100%-owned corporate persons (Article 32)."
+    },
+    {
+      "id": "C03-033",
+      "level": "advanced",
+      "section": "1. Local Funds",
+      "question": "The owner of units in a family fund wishes to dispose of them. Which of the following is permitted?",
+      "options": [
+        "Pledging the units to a bank as security for a loan",
+        "Selling the units to a professional investor for AED 180,000",
+        "Selling the units to a company 60% owned by a family member",
+        "Transferring the units to a corporate person 100% owned by a family member"
+      ],
+      "answer": 3,
+      "explanation": "Family fund units must not be sold or pledged to anyone who is not a family member or a corporate person 100% owned by one; the AED 180,000 route does not override this."
+    },
+    {
+      "id": "C03-034",
+      "level": "intermediate",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "In a private equity fund, what is the founder that holds shares in the fund and typically manages it called?",
+      "options": [
+        "The general partner",
+        "The authorised agent",
+        "The limited partner",
+        "The investment committee"
+      ],
+      "answer": 0,
+      "explanation": "The founder of a private equity fund is the general partner (GP); limited partners hold shares but have no role in management."
+    },
+    {
+      "id": "C03-035",
+      "level": "intermediate",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "Private equity funds are required to invest most of their assets in which type of instrument?",
+      "options": [
+        "Shares",
+        "Debt instruments",
+        "Real estate assets",
+        "Units of other investment funds"
+      ],
+      "answer": 0,
+      "explanation": "Private equity funds must invest most of their assets in shares, typically in limited liability companies, partnerships, limited partnerships or private shareholding companies."
+    },
+    {
+      "id": "C03-036",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "Which statement about the valuation obligations of a private equity fund's general partner is correct?",
+      "options": [
+        "NAV and unit price are calculated every three months at fair value, with a more detailed valuation at least once a year based on investee companies' audited annual reports",
+        "NAV is calculated daily, with a detailed valuation every six months by a real estate appraiser",
+        "NAV is calculated every six months, with a detailed valuation every three years",
+        "NAV is calculated monthly at cost, with a detailed annual valuation performed by the Authority"
+      ],
+      "answer": 0,
+      "explanation": "The GP calculates NAV and unit price at the end of every three months at fair value under international standards, and performs a more detailed valuation at least annually based on investee companies' audited annual reports."
+    },
+    {
+      "id": "C03-037",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "The incorporation agreement of a private equity fund must, as a minimum, include which of the following?\nI. The borrowing limits of the fund for investment purposes\nII. The remuneration of the general partner and any additional incentives\nIII. The fund's term, dividend distribution dates and withdrawal procedures\nIV. The minimum credit rating of debt instruments held",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The minimum contents include size, intended investments, outsourcing, GP remuneration, borrowing limits, term/dividend dates/withdrawals and the liquidation mechanism; a minimum credit rating is a cash fund rule."
+    },
+    {
+      "id": "C03-038",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "A private equity fund wishes to buy securities of a public shareholding company. In which circumstance is this permitted?",
+      "options": [
+        "The company has been listed for at least three years",
+        "The holding will not exceed 10% of the fund's assets",
+        "The company is a constituent of a recognised index",
+        "The company has started the process of converting to a private shareholding company"
+      ],
+      "answer": 3,
+      "explanation": "Private equity funds may buy securities of public shareholding companies that have started converting to private shareholding companies or are about to commence liquidation."
+    },
+    {
+      "id": "C03-039",
+      "level": "intermediate",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "A private investment fund that invests in high-risk assets such as new projects, modern technologies and distressed projects is best described as which type of fund?",
+      "options": [
+        "A private equity fund",
+        "A venture capital fund",
+        "A GP/LP fund",
+        "A cash investment fund"
+      ],
+      "answer": 1,
+      "explanation": "A venture capital fund is a private investment fund investing in high-risk assets such as new projects, modern technologies, distressed projects or companies with new or creative ideas."
+    },
+    {
+      "id": "C03-040",
+      "level": "intermediate",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "What minimum proportion of its assets must a venture capital fund invest in the specified venture capital investments?",
+      "options": [
+        "50%",
+        "75%",
+        "90%",
+        "70%"
+      ],
+      "answer": 3,
+      "explanation": "A venture capital fund must invest at least 70% of its assets in the specified investments (other VC fund units, unlisted equity, permitted lending)."
+    },
+    {
+      "id": "C03-041",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "A venture capital fund wishes to count an investment in units of another venture capital fund towards its minimum qualifying investments. What condition must be met?",
+      "options": [
+        "The other fund invests not more than 10% of its assets in other venture capital funds",
+        "The other fund's units are listed on a UAE market",
+        "The investment does not exceed 30% of the investing fund's assets",
+        "The other fund has managed assets of at least AED 180 million"
+      ],
+      "answer": 0,
+      "explanation": "Units of other venture capital funds qualify provided those funds' investments in other venture capital funds are not more than 10% of their assets."
+    },
+    {
+      "id": "C03-042",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "Under what conditions may a venture capital fund count loans to unlisted companies towards its qualifying investments?",
+      "options": [
+        "Lending is no more than 10% of the fund's assets and the borrower is a new project",
+        "Lending is no more than 30% of the fund's assets and the fund is an investor in the company issuing the instruments",
+        "Lending is no more than 50% of the fund's assets and the lender is authorised in the UAE",
+        "Lending is no more than 30% of the fund's net asset value and is used only to meet redemptions"
+      ],
+      "answer": 1,
+      "explanation": "Lending to unlisted companies qualifies if it is not more than 30% of the fund's assets and the fund is an investor in the issuing company."
+    },
+    {
+      "id": "C03-043",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "What is the maximum proportion of a venture capital fund's assets that may be held in investments that would be permitted for a public investment fund?",
+      "options": [
+        "10%",
+        "20%",
+        "30%",
+        "50%"
+      ],
+      "answer": 2,
+      "explanation": "A venture capital fund's investments that would be permitted for a public investment fund must not exceed 30% of its assets."
+    },
+    {
+      "id": "C03-044",
+      "level": "intermediate",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "At or above what value of managed assets must a venture capital fund appoint a Risk Management Officer?",
+      "options": [
+        "AED 20 million",
+        "AED 100 million",
+        "AED 500 million",
+        "AED 180 million"
+      ],
+      "answer": 3,
+      "explanation": "Venture capital funds with managed assets of AED 180 million or more must prepare an IFRS annual report, appoint a Risk Management Officer and keep total risk exposure within NAV."
+    },
+    {
+      "id": "C03-045",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "A venture capital fund has managed assets valued at AED 150 million. Which of the following applies to it?",
+      "options": [
+        "It must appoint a Risk Management Officer",
+        "It must prepare a summary of the annual report in accordance with IFRS and not exceed its NAV in total risk exposure",
+        "It must prepare a full IFRS annual report and appoint a Risk Management Officer",
+        "It has no additional obligations because it is below the threshold"
+      ],
+      "answer": 1,
+      "explanation": "Below AED 180 million, a venture capital fund must prepare a summary annual report under IFRS and not exceed its NAV in total exposure; the RMO requirement applies only at AED 180 million or more."
+    },
+    {
+      "id": "C03-046",
+      "level": "intermediate",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "Who may act as the general partner of a general and limited partnership (GP/LP) fund?",
+      "options": [
+        "Any natural person with annual income of at least AED 3 million",
+        "A firm licensed by the Authority to manage investment funds",
+        "Any UAE-established bank",
+        "A sovereign fund"
+      ],
+      "answer": 1,
+      "explanation": "The general partner of a GP/LP fund must be a firm licensed by the Authority to manage investment funds."
+    },
+    {
+      "id": "C03-047",
+      "level": "intermediate",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "Which feature describes a general and limited partnership (GP/LP) fund?",
+      "options": [
+        "It is an investment fund with fixed capital governed by a partnership agreement",
+        "Its units must be listed on a UAE market",
+        "It has variable capital with daily redemptions",
+        "Its units must be 100% owned by one family"
+      ],
+      "answer": 0,
+      "explanation": "A GP/LP fund is an investment fund with fixed capital, formed in the UAE by general and limited partners and governed by a partnership agreement."
+    },
+    {
+      "id": "C03-048",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "A natural person wishes to become a limited partner in a GP/LP fund. Which financial thresholds apply, in addition to a declaration of sufficient knowledge and experience?",
+      "options": [
+        "Annual income of not less than AED 3 million, or net equity rights (excluding main residence) of AED 7 million",
+        "Annual income of not less than AED 1 million, or net equity rights (including main residence) of AED 5 million",
+        "Annual income of not less than AED 7 million, or net equity rights (excluding main residence) of AED 3 million",
+        "Net equity rights of at least AED 20 million, including main residence"
+      ],
+      "answer": 0,
+      "explanation": "Natural person LPs must declare annual income of not less than AED 3 million or net equity rights, excluding the main residence, of AED 7 million, plus sufficient knowledge and experience (alone or via a financial adviser)."
+    },
+    {
+      "id": "C03-049",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "Which of the following may be limited partners in a GP/LP fund?\nI. A company fully owned by a local government\nII. A sovereign fund\nIII. An international organisation\nIV. A natural person declaring annual income of AED 1 million with no other assets",
+      "options": [
+        "I and III only",
+        "I, II and III only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Government-owned companies, sovereign funds and international organisations are eligible; a natural person needs annual income of at least AED 3 million or net equity of AED 7 million."
+    },
+    {
+      "id": "C03-050",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "Which statement about liability in a GP/LP fund is correct?",
+      "options": [
+        "The general partner is fully liable for the fund's obligations, multiple general partners are jointly liable, and limited partners are liable only to the extent of their share in the capital",
+        "All partners are jointly liable for the fund's obligations",
+        "Limited partners are fully liable and general partners only to the extent of their capital",
+        "Only the fund itself is liable, as it has independent legal personality"
+      ],
+      "answer": 0,
+      "explanation": "The GP is fully liable (jointly if there are several), while LPs are liable only up to their respective share of the fund's capital."
+    },
+    {
+      "id": "C03-051",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "Within what period must the Authority decide on a complete licensing application for a GP/LP fund?",
+      "options": [
+        "Five working days",
+        "Ten working days",
+        "Seven days",
+        "30 business days"
+      ],
+      "answer": 3,
+      "explanation": "The Authority approves or rejects a complete GP/LP licensing application within no longer than 30 business days; five and ten working days are the initial approval periods for local funds."
+    },
+    {
+      "id": "C03-052",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "A GP/LP fund is licensed on 1 September. When does its first licence expire?",
+      "options": [
+        "31 August of the following year",
+        "31 December of the same year",
+        "31 December of the following year",
+        "30 September of the following year"
+      ],
+      "answer": 1,
+      "explanation": "GP/LP fund licences expire on 31 December every year, and the first licence runs from issue until the end of December of the same year."
+    },
+    {
+      "id": "C03-053",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "A limited partner in a GP/LP fund becomes a general partner. Who must notify the Authority, and within what period?",
+      "options": [
+        "The limited partner, within seven days",
+        "The general partner, within 30 business days",
+        "The general partner, within seven days",
+        "The general partner, at the next annual licence renewal"
+      ],
+      "answer": 2,
+      "explanation": "The general partner must notify the Authority within seven days of changes including any LP becoming a GP (or vice versa), partner names and main business locations."
+    },
+    {
+      "id": "C03-054",
+      "level": "advanced",
+      "section": "2. Provisions Specific to Certain Public Investment Funds",
+      "question": "A GP/LP fund licensing application must enclose each of the following EXCEPT:",
+      "options": [
+        "A notarised true copy of the partnership agreement",
+        "A declaration signed by the general partner confirming payment of the required capital",
+        "The fund's name ending with the phrase 'GP/LP Fund'",
+        "An in-kind shares evaluation report from two licensed evaluators"
+      ],
+      "answer": 3,
+      "explanation": "The application (submitted by the GP, not an LP) includes partner details, the name ending 'GP/LP Fund', the address, the notarised partnership agreement and a capital payment declaration; no evaluation report is listed."
+    },
+    {
+      "id": "C03-055",
+      "level": "intermediate",
+      "section": "3. Cash Investment Funds",
+      "question": "Cash investment funds are similar to which type of fund in other jurisdictions?",
+      "options": [
+        "Private equity funds",
+        "Exchange-traded funds",
+        "Money market funds",
+        "Venture capital funds"
+      ],
+      "answer": 2,
+      "explanation": "Cash investment funds, defined in SCA Decision No. 52 of 2016, are similar to money market funds in other jurisdictions."
+    },
+    {
+      "id": "C03-056",
+      "level": "intermediate",
+      "section": "3. Cash Investment Funds",
+      "question": "What minimum proportion of its assets must a cash investment fund invest in cash instruments with high liquidity?",
+      "options": [
+        "70%",
+        "75%",
+        "80%",
+        "90%"
+      ],
+      "answer": 3,
+      "explanation": "A cash investment fund must invest a minimum of 90% of its assets in highly liquid cash instruments."
+    },
+    {
+      "id": "C03-057",
+      "level": "advanced",
+      "section": "3. Cash Investment Funds",
+      "question": "What is the maximum weighted average maturity of a cash investment fund's investments?",
+      "options": [
+        "90 days",
+        "120 days",
+        "397 days",
+        "Two years"
+      ],
+      "answer": 1,
+      "explanation": "The weighted average maturity may not exceed 120 days; 397 days or two years relates to the maturity of individual eligible instruments in the definition."
+    },
+    {
+      "id": "C03-058",
+      "level": "advanced",
+      "section": "3. Cash Investment Funds",
+      "question": "Decision No. 52 of 2016 defines cash investment funds by reference to investment in instruments with maturity dates extending to:",
+      "options": [
+        "120 days or one year, as the case may be",
+        "397 days only",
+        "397 days or two years, as the case may be",
+        "Three years, including medium-term bonds"
+      ],
+      "answer": 2,
+      "explanation": "The definition refers to instruments with maturity dates extending 397 days or two years, as the case may be, such as treasury notes, commercial papers, deposit certificates, bank acceptances and medium-term bonds."
+    },
+    {
+      "id": "C03-059",
+      "level": "advanced",
+      "section": "3. Cash Investment Funds",
+      "question": "What is the lowest credit rating permitted for the debt instruments in which a cash investment fund invests?",
+      "options": [
+        "A-",
+        "BBB+",
+        "BBB",
+        "BBB-"
+      ],
+      "answer": 1,
+      "explanation": "Debt instruments must be rated not less than BBB+ or equivalent by a recognised rating agency."
+    },
+    {
+      "id": "C03-060",
+      "level": "advanced",
+      "section": "3. Cash Investment Funds",
+      "question": "A cash investment fund with net assets of AED 300 million faces heavy redemption requests. Which borrowing is permitted?",
+      "options": [
+        "Up to AED 30 million, solely to cover redemption requests",
+        "Up to AED 150 million for any purpose",
+        "Up to AED 30 million for investment purposes",
+        "No borrowing of any kind is permitted"
+      ],
+      "answer": 0,
+      "explanation": "A cash fund must not borrow except to cover redemption requests, up to a maximum of 10% of its net asset value; the 50% limit applies to real estate funds."
+    },
+    {
+      "id": "C03-061",
+      "level": "advanced",
+      "section": "3. Cash Investment Funds",
+      "question": "A cash investment fund has net assets of AED 200 million. What is the maximum it may invest in debt instruments of a single issuer?",
+      "options": [
+        "AED 10 million",
+        "AED 30 million",
+        "AED 40 million",
+        "AED 20 million"
+      ],
+      "answer": 3,
+      "explanation": "Investments in debt instruments of one issuer may not exceed 10% of the fund's net assets, i.e. AED 20 million."
+    },
+    {
+      "id": "C03-062",
+      "level": "advanced",
+      "section": "3. Cash Investment Funds",
+      "question": "Each of the following is a requirement for a cash investment fund EXCEPT:",
+      "options": [
+        "Assets must be valued at fair value where no market price is available",
+        "Borrowing is limited to covering redemption requests",
+        "At least 75% of its assets must produce revenues",
+        "Single-issuer debt exposure is limited to 10% of net assets"
+      ],
+      "answer": 2,
+      "explanation": "The revenue-producing 75% rule applies to real estate funds; cash funds have fair-value, borrowing, single-issuer, 90% liquidity, 120-day maturity and BBB+ rating rules."
+    },
+    {
+      "id": "C03-063",
+      "level": "intermediate",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "Which SCA decision concerns exchange-traded funds?",
+      "options": [
+        "Decision No. 52 of 2016",
+        "Decision No. 49 of 2016",
+        "Decision No. 6 of 2019",
+        "Decision No. 63 of 2019"
+      ],
+      "answer": 1,
+      "explanation": "Administrative Decision No. 49 of 2016 concerns ETFs; No. 52 of 2016 covers cash funds, No. 6 of 2019 real estate funds and No. 63 of 2019 in-kind shares."
+    },
+    {
+      "id": "C03-064",
+      "level": "intermediate",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "How is an exchange-traded fund (ETF) described under SCA rules?",
+      "options": [
+        "A closed-ended fund investing in unlisted shares",
+        "A fixed-capital fund governed by a partnership agreement",
+        "A fund investing mainly in cash instruments with high liquidity",
+        "An open-ended investment fund investing its assets in the components of an index determined by its investment policy"
+      ],
+      "answer": 3,
+      "explanation": "An ETF is an open-ended investment fund investing its assets in the components of an index determined by its investment policy."
+    },
+    {
+      "id": "C03-065",
+      "level": "advanced",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "An ETF whose units are listed on a UAE market wishes to list some of its units on a foreign market as well. Which statement is correct?",
+      "options": [
+        "This is permitted subject to the Authority's approval",
+        "This is permitted without further approval once the units are listed in the UAE",
+        "This is prohibited, as ETF units may only be listed in the UAE",
+        "This is permitted only if all units are delisted from the UAE market"
+      ],
+      "answer": 0,
+      "explanation": "ETF units must be listed in one or more UAE markets, and some or all units may be listed on a foreign market subject to the Authority's approval."
+    },
+    {
+      "id": "C03-066",
+      "level": "intermediate",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "Which of the following is commonly cited as an argument in favour of index-tracking funds?",
+      "options": [
+        "High portfolio turnover",
+        "Concentrated exposure to a few stocks",
+        "Low operating expenses",
+        "Guaranteed returns"
+      ],
+      "answer": 2,
+      "explanation": "Index-tracking funds typically provide broad market exposure, low operating expenses and low portfolio turnover."
+    },
+    {
+      "id": "C03-067",
+      "level": "advanced",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "The index tracked by an ETF must meet each of the following requirements EXCEPT:",
+      "options": [
+        "It must have a known and clearly defined target",
+        "It must reasonably reflect the market or sector it represents",
+        "Its components must have adequate liquidity",
+        "Its components must all be listed on a UAE market"
+      ],
+      "answer": 3,
+      "explanation": "The index must have a clear target, reasonably reflect its market or sector, reflect price and weighting changes and have liquid components; there is no requirement that components be UAE-listed."
+    },
+    {
+      "id": "C03-068",
+      "level": "advanced",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "An ETF does not wish to hold every component of its index. Which approach is permitted?",
+      "options": [
+        "Representing the index through a selected sample that reflects it using a specific correlation coefficient",
+        "Holding any assets, provided the NAV is announced daily",
+        "Holding cash equal to the index value",
+        "Tracking a different index chosen by the authorised agent"
+      ],
+      "answer": 0,
+      "explanation": "An ETF may fully replicate the index or represent it through a selected sample reflecting it using a specific correlation coefficient."
+    },
+    {
+      "id": "C03-069",
+      "level": "advanced",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "Which of the following must be included in an ETF's prospectus and prospectus data summary?\nI. Details of the index tracked\nII. The name of the authorised agent\nIII. The maximum deviation from the index tracked\nIV. The minimum credit rating of debt instruments held",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "II and III only",
+        "I, III and IV only"
+      ],
+      "answer": 1,
+      "explanation": "The prospectus must include the index details, investment/divestment and issuance/redemption mechanisms, listing markets, authorised agent, bid-offer spread and maximum deviation; credit rating limits relate to cash funds."
+    },
+    {
+      "id": "C03-070",
+      "level": "advanced",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "Which ETF participant issues new units and cancels units submitted by the authorised agent for redemption?",
+      "options": [
+        "The administrative services company",
+        "The safe custodian",
+        "The market",
+        "The management company or investment manager"
+      ],
+      "answer": 3,
+      "explanation": "The management company or investment manager issues new units and cancels units submitted by the authorised agent for redemption, in line with the approved prospectus."
+    },
+    {
+      "id": "C03-071",
+      "level": "intermediate",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "What is the corporate person approved by the market to trade an ETF's units directly in order to provide the required liquidity called?",
+      "options": [
+        "The safe custodian",
+        "The authorised agent",
+        "The administrative services company",
+        "The general partner"
+      ],
+      "answer": 1,
+      "explanation": "The authorised agent is approved by the market to trade the ETF's listed units directly for the purpose of providing liquidity."
+    },
+    {
+      "id": "C03-072",
+      "level": "advanced",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "Which of the following are obligations of an ETF's administrative services company?\nI. Announcing the net value of the unit's assets on a daily basis\nII. Regularly announcing the indicative value during daily trading\nIII. Publishing the components of the ETF's index regularly\nIV. Providing permanent bids and offers on the ETF's units",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "II, III and IV only",
+        "I, III and IV only"
+      ],
+      "answer": 1,
+      "explanation": "The administrative services company announces daily NAV, the intraday indicative value and the index components; permanent bids and offers come from the authorised agent."
+    },
+    {
+      "id": "C03-073",
+      "level": "advanced",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "When an ETF is established, what must the management company ensure about the correlation coefficient between the value of the ETF's units and the index?",
+      "options": [
+        "It is not less than the value set in the investment policy and announced in the prospectus",
+        "It is at least equal to the value approved by the market",
+        "It is not less than the value set by the authorised agent",
+        "It is reviewed only once a year by the safe custodian"
+      ],
+      "answer": 0,
+      "explanation": "The management company must ensure the correlation coefficient is not less than the value set in the investment policy and announced in the prospectus."
+    },
+    {
+      "id": "C03-074",
+      "level": "advanced",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "Which of the following is an obligation of the authorised agent of an ETF?",
+      "options": [
+        "Reviewing the daily evaluation of the net value of the unit's assets",
+        "Not exceeding the agreed spread between selling and buying prices specified in the prospectus",
+        "Ensuring transfer of ownership of units is completed before any redemption or issuance",
+        "Publishing the components of the index on a regular basis"
+      ],
+      "answer": 1,
+      "explanation": "The authorised agent must not exceed the agreed bid-offer spread in the prospectus; the other tasks belong to the administrative services company and safe custodian."
+    },
+    {
+      "id": "C03-075",
+      "level": "advanced",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "The authorised agent's sell and buy orders must maintain liquidity based on which value?",
+      "options": [
+        "The NAV per unit announced at the previous month end",
+        "The value set by the safe custodian",
+        "The announced NAV per unit or the indicative value during daily trading, whichever is latest",
+        "The last traded price on the market only"
+      ],
+      "answer": 2,
+      "explanation": "Orders are based on the announced net value of the unit's assets or the indicative value during daily trading, whichever is latest."
+    },
+    {
+      "id": "C03-076",
+      "level": "advanced",
+      "section": "4. Exchange-Traded Funds (ETFs)",
+      "question": "Which ETF participant must ensure that the transfer of ownership of ETF units from or to it is completed before any redemption, cancellation or issuance of units?",
+      "options": [
+        "The authorised agent",
+        "The management company",
+        "The administrative services company",
+        "The safe custodian"
+      ],
+      "answer": 3,
+      "explanation": "The safe custodian must ensure the transfer of ownership of units from or to it is completed before redemption, cancellation or issuance, and that unit/index exchanges go through the administrative services company."
+    },
+    {
+      "id": "C03-077",
+      "level": "intermediate",
+      "section": "5. Real Estate Funds",
+      "question": "What minimum proportion of its assets must a real estate investment fund invest in real estate assets?",
+      "options": [
+        "50%",
+        "70%",
+        "75%",
+        "90%"
+      ],
+      "answer": 2,
+      "explanation": "Under Decision No. 6/RT of 2019 a real estate investment fund must invest at least 75% of its assets in real estate assets."
+    },
+    {
+      "id": "C03-078",
+      "level": "advanced",
+      "section": "5. Real Estate Funds",
+      "question": "A real estate investment fund with total assets of AED 500 million wants to own a real estate services company and its subsidiaries. What is the maximum investment permitted?",
+      "options": [
+        "AED 50 million",
+        "AED 100 million",
+        "AED 125 million",
+        "AED 250 million"
+      ],
+      "answer": 1,
+      "explanation": "Investment in the ownership of a real estate services company and its subsidiaries may not exceed 20% of the fund's total assets."
+    },
+    {
+      "id": "C03-079",
+      "level": "advanced",
+      "section": "5. Real Estate Funds",
+      "question": "A real estate fund holds an asset through a usufructuary right. What is the minimum remaining period of the usufructuary right for it to qualify?",
+      "options": [
+        "Three years",
+        "Five years",
+        "Ten years",
+        "Seven years"
+      ],
+      "answer": 3,
+      "explanation": "The remaining period of the usufructuary right must be not less than seven years, and the rights must be free of restrictions or obligations."
+    },
+    {
+      "id": "C03-080",
+      "level": "advanced",
+      "section": "5. Real Estate Funds",
+      "question": "Upon listing its units, a real estate fund's investment in usufructuary rights with a remaining period of less than 30 years must not exceed what proportion of its net assets?",
+      "options": [
+        "25%",
+        "20%",
+        "50%",
+        "75%"
+      ],
+      "answer": 0,
+      "explanation": "Investment in usufructuary rights with less than 30 years remaining must not exceed 25% of net assets upon listing or upon transfer of the right to the fund."
+    },
+    {
+      "id": "C03-081",
+      "level": "advanced",
+      "section": "5. Real Estate Funds",
+      "question": "Which statement about revenue requirements for a real estate investment fund is correct?",
+      "options": [
+        "At least 90% of real estate assets must produce revenues, and real estate revenue must be at least 75% of total revenues",
+        "At least 75% of real estate assets must produce revenues, and real estate revenue must be at least 90% of total revenues",
+        "At least 80% of real estate assets must produce revenues, and real estate revenue must be at least 80% of total revenues",
+        "At least 75% of real estate assets must produce revenues, and at least 80% of revenues must be distributed"
+      ],
+      "answer": 1,
+      "explanation": "At least 75% of real estate assets held must produce revenues, and revenue from real estate must be not less than 90% of the fund's total revenues."
+    },
+    {
+      "id": "C03-082",
+      "level": "intermediate",
+      "section": "5. Real Estate Funds",
+      "question": "How often, at a minimum, must a real estate fund's real estate assets be evaluated?",
+      "options": [
+        "Every three months",
+        "Every six months",
+        "Once a year",
+        "Every two years"
+      ],
+      "answer": 1,
+      "explanation": "Evaluation must take place at least every six months, based on the reports of the fund's Real Estate Appraiser."
+    },
+    {
+      "id": "C03-083",
+      "level": "intermediate",
+      "section": "5. Real Estate Funds",
+      "question": "Who may, for acceptable reasons and after notifying the SCA, postpone the date of a real estate fund's asset evaluation?",
+      "options": [
+        "The real estate appraiser",
+        "The fund's auditor",
+        "The management company or board of directors of the fund",
+        "The unit holders by majority vote"
+      ],
+      "answer": 2,
+      "explanation": "The management company or board of directors may postpone the evaluation date for acceptable reasons after notifying the SCA."
+    },
+    {
+      "id": "C03-084",
+      "level": "advanced",
+      "section": "5. Real Estate Funds",
+      "question": "A real estate investment fund has total assets of AED 400 million. Which borrowing arrangement complies with the rules?",
+      "options": [
+        "Borrowing AED 40 million from any lender, solely to meet redemptions",
+        "Borrowing AED 250 million from a lender authorised by the competent UAE authority",
+        "Borrowing AED 180 million from a lender authorised by the competent UAE authority, with any relationship to the fund disclosed",
+        "Borrowing AED 200 million from an unlicensed related party, provided it is disclosed"
+      ],
+      "answer": 2,
+      "explanation": "A real estate fund may borrow up to 50% of total assets (here AED 200 million) from a lender authorised in the UAE, with any lender relationship disclosed and conflicts managed."
+    },
+    {
+      "id": "C03-085",
+      "level": "advanced",
+      "section": "5. Real Estate Funds",
+      "question": "A public real estate investment fund achieved net profits of AED 50 million this year. What is the minimum it must distribute to unit holders?",
+      "options": [
+        "AED 25 million in a single annual distribution",
+        "AED 37.5 million, in one or more distributions",
+        "AED 40 million, in one or more distributions during the year",
+        "AED 45 million in a single annual distribution"
+      ],
+      "answer": 2,
+      "explanation": "A public real estate fund must distribute at least 80% of achieved net profits every year, and more than one distribution during the year is possible."
+    },
+    {
+      "id": "C03-086",
+      "level": "advanced",
+      "section": "5. Real Estate Funds",
+      "question": "A real estate fund's management company plans to buy a building using a valuation report dated four months ago. Which statement is correct?",
+      "options": [
+        "It may proceed, as reports are valid for six months",
+        "It may proceed if the SCA has been notified",
+        "It may proceed if the auditor approves the report",
+        "It must not rely on the report, as reports older than three months may not be used"
+      ],
+      "answer": 3,
+      "explanation": "The management company or board must not rely on any report dating back more than three months when dealing in a real estate asset of the fund."
+    },
+    {
+      "id": "C03-087",
+      "level": "advanced",
+      "section": "5. Real Estate Funds",
+      "question": "Each of the following is an obligation of a real estate fund's management company or board of directors EXCEPT:",
+      "options": [
+        "Signing a contract with a legal adviser to review the fund's contracts and legal dealings",
+        "Insuring the fund's assets against any risks",
+        "Performing the evaluation of the fund's real estate assets itself to ensure independence",
+        "Including the credit rating of any bond investments in the biannual financial reports"
+      ],
+      "answer": 2,
+      "explanation": "Assets must be valued by a contracted, independent real estate appraiser before buying or selling; the other items are listed obligations."
+    },
+    {
+      "id": "C03-088",
+      "level": "advanced",
+      "section": "5. Real Estate Funds",
+      "question": "Which of the following must the real estate appraiser include in its evaluation report?\nI. The evaluation approach, method and assumptions\nII. Analysis of real estate market variables such as supply and demand\nIII. The risks related to the property\nIV. Disclosure of any violations or risks related to the assets and the remedial mechanisms",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 3,
+      "explanation": "The evaluation report must include all four items: approach/method/assumptions, market variable analysis, property risks and disclosure of violations or risks with remedial mechanisms."
+    },
+    {
+      "id": "C03-089",
+      "level": "intermediate",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "Which SCA decision sets out provisions for the evaluation of in-kind shares for investment funds?",
+      "options": [
+        "Decision No. 49 of 2016",
+        "Decision No. 6 of 2019",
+        "Decision No. 63 of 2019",
+        "Decision No. 52 of 2016"
+      ],
+      "answer": 2,
+      "explanation": "Decision No. 63 of 2019 covers cases where fund units are exchanged for assets other than cash (in-kind shares)."
+    },
+    {
+      "id": "C03-090",
+      "level": "advanced",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "Shares provided by an investor to subscribe for fund units must meet each of the following requirements EXCEPT:",
+      "options": [
+        "They must be consistent with the fund prospectus and investment policy",
+        "They must be capable of being liquidated",
+        "They must be listed on the main market",
+        "They must not be charged with any rights or guarantees in favour of third parties"
+      ],
+      "answer": 2,
+      "explanation": "In-kind shares must fit the prospectus and policy, be liquidatable, be free of legal dispute and third-party charges; unlisted shares are permitted but then need evaluators who are licensed financial advisers."
+    },
+    {
+      "id": "C03-091",
+      "level": "advanced",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "Two evaluators value an in-kind share at AED 12 million and AED 10 million respectively. At what value should it be taken?",
+      "options": [
+        "AED 10 million",
+        "AED 11 million",
+        "AED 12 million",
+        "A third evaluation must be obtained"
+      ],
+      "answer": 0,
+      "explanation": "In-kind shares are valued by two evaluators at fair value, taking into account the lower value for each evaluated asset."
+    },
+    {
+      "id": "C03-092",
+      "level": "advanced",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "In which of the following situations must both evaluators of in-kind shares be financial advisers licensed by the Authority?\nI. The shares are in a company not listed on the main market\nII. Four months have elapsed since the last announced price\nIII. Trading in the shares is limited and inactive\nIV. The shares were listed and actively traded on the evaluation date",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "I, II and III only",
+        "II, III and IV only"
+      ],
+      "answer": 2,
+      "explanation": "Licensed financial advisers are required where shares are unlisted on the main market, there is no announced price, three months have elapsed since the last price, or trading is limited and inactive."
+    },
+    {
+      "id": "C03-093",
+      "level": "advanced",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "What minimum experience must an evaluator of in-kind shares have?",
+      "options": [
+        "Five years in the evaluation field and three years in evaluating the type of asset provided",
+        "Three years in the evaluation field and five years in evaluating the type of asset provided",
+        "Ten years in the evaluation field and three years in evaluating the type of asset provided",
+        "Five years in the evaluation field and two years in evaluating the type of asset provided"
+      ],
+      "answer": 0,
+      "explanation": "The evaluator needs a licence or approval from the competent authority, at least five years' evaluation experience and at least three years evaluating the relevant asset type."
+    },
+    {
+      "id": "C03-094",
+      "level": "intermediate",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "Which party is prohibited from evaluating in-kind shares provided to a fund?",
+      "options": [
+        "A financial adviser licensed by the Authority with no link to the fund",
+        "The auditor of the same fund",
+        "An evaluator licensed by the competent authority in the State",
+        "An independent evaluator with ten years' experience"
+      ],
+      "answer": 1,
+      "explanation": "An auditor or financial adviser to a fund cannot evaluate the in-kind shares provided to the same fund; evaluators must be completely independent."
+    },
+    {
+      "id": "C03-095",
+      "level": "intermediate",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "Which of the following is an obligation of an in-kind shares evaluator?",
+      "options": [
+        "Clarifying whether the in-kind shares provided can be liquidated",
+        "Ensuring the value of units allocated does not exceed the in-kind share value",
+        "Bearing the evaluation expenses if subscription fails",
+        "Signing the fund's offering document"
+      ],
+      "answer": 0,
+      "explanation": "The evaluator must clarify whether the in-kind shares can be liquidated; ensuring unit allocation does not exceed value is a management company obligation."
+    },
+    {
+      "id": "C03-096",
+      "level": "advanced",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "An in-kind shares evaluator issues its report on 20 June. During which period must it refrain from trading in securities associated with the evaluation subject, including derivatives?",
+      "options": [
+        "10 June to 30 June",
+        "5 June to 25 June",
+        "20 May to 20 July",
+        "15 June to 5 July"
+      ],
+      "answer": 1,
+      "explanation": "The evaluator must not trade from 15 days before issuing the report until five days after it (5 June to 25 June)."
+    },
+    {
+      "id": "C03-097",
+      "level": "advanced",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "Which statement about the timing and circulation of an in-kind shares evaluation report is correct?",
+      "options": [
+        "It must be based on data not older than three months before the evaluation date, and be provided to the Authority before disclosure to third parties",
+        "It may use data up to six months old and be sent first to the management company",
+        "It must be provided to the Authority within 45 days and may be shared with the investment manager at the same time",
+        "It must be published on the market's website before being provided to the Authority"
+      ],
+      "answer": 0,
+      "explanation": "The report must use updated data of a period not exceeding three months before the evaluation date and go to the Authority (within three months of the report date) before disclosure to third parties; the management company receives it only after the Authority."
+    },
+    {
+      "id": "C03-098",
+      "level": "intermediate",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "For how long must the management company keep the in-kind shares evaluation report and related records?",
+      "options": [
+        "Five years",
+        "Seven years",
+        "No less than ten years",
+        "15 years"
+      ],
+      "answer": 2,
+      "explanation": "The management company, self-fund founders or investment manager must keep the evaluation report and related records for no less than ten years."
+    },
+    {
+      "id": "C03-099",
+      "level": "intermediate",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "If the Authority considers it necessary to appoint another in-kind shares evaluator, at whose expense is this done?",
+      "options": [
+        "The original evaluator",
+        "The in-kind share providers",
+        "The Authority",
+        "The management company or the investment fund"
+      ],
+      "answer": 3,
+      "explanation": "The Authority may discuss the report with the evaluator or relevant parties and appoint another evaluator at the expense of the management company or the investment fund."
+    },
+    {
+      "id": "C03-100",
+      "level": "advanced",
+      "section": "6. Evaluation of In-Kind Shares of Investment Funds",
+      "question": "In-kind shares were evaluated and transferred when founding a fund, but the subscription fails. There was no agreement with the in-kind share providers on costs. Who bears the evaluation and transfer expenses?",
+      "options": [
+        "The in-kind share providers",
+        "The evaluators",
+        "The management company or the self-fund founders",
+        "The expenses are recovered as foundation expenses of the fund"
+      ],
+      "answer": 2,
+      "explanation": "These expenses are initially borne by the management company or self-fund founders and recovered as foundation expenses if the fund is set up; if subscription fails they fall on the management company or founders unless agreed otherwise with the providers."
+    }
+  ]
+}

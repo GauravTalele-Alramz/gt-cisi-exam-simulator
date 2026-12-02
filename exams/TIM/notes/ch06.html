@@ -1,0 +1,247 @@
+<div class="numgrid">
+  <div class="n"><b>5 / 50</b><span>exam questions from this chapter</span></div>
+  <div class="n"><b>USD 25</b><span>Euroclear Bank settle-within-tolerance threshold</span></div>
+  <div class="n"><b>1973</b><span>SWIFT founded (239 banks, 15 countries)</span></div>
+  <div class="n"><b>1992</b><span>investment firms join SWIFT; FIX initiated</span></div>
+  <div class="n"><b>224</b><span>business-related MT (FIN) messages</span></div>
+  <div class="n"><b>ISO 15022</b><span>MT500 securities series (from 1997)</span></div>
+  <div class="n"><b>ISO 20022</b><span>XML &lsquo;MX&rsquo; messages (all new since 2004)</span></div>
+  <div class="n"><b>5 days</b><span>horizon of a real maturity ladder</span></div>
+  <div class="n"><b>6 months</b><span>rolling stock method must cover all assets</span></div>
+</div>
+
+<section class="ns">
+<h3>1. The Technology Requirements of Transaction Instructions</h3>
+<ul class="hy">
+  <li>A <b>settlement instruction</b> tells a settlement agent to deliver or receive securities, usually against cash.</li>
+  <li><b>DvP</b> = delivery inextricably linked to payment (the norm). <b>FoP</b> = not linked, so creates <b>credit risk</b>; systems usually need a <b>second level of authorisation</b> before an FoP instruction is sent.</li>
+  <li>Instruction contents: from/to (usually <b>BIC</b>), value date, deliver/receive, DvP/FoP, quantity, security (usually ISIN in Europe), currency, net settlement value, our depot and cash accounts, counterparty depot and nostro details, <b>our reference</b>, transmission time.</li>
+  <li>Transmission: <b>SWIFT</b>; the agent&rsquo;s <b>proprietary</b> system/portal (increasingly web-based); or <b>email, fax, telex</b> &ndash; declining, high operational risk, need manual call-backs.</li>
+  <li>Between receipt and settlement the agent sends <b>status messages</b>. CSDs/ICSDs usually provide status in <b>real time</b>; some custodians send one SWIFT message at end of day.</li>
+</ul>
+<table class="table table-sm table-bordered">
+  <thead><tr><th>Illustrative code</th><th>Meaning</th><th>Action</th></tr></thead>
+  <tbody>
+    <tr><td>UNM0</td><td>Unmatched; not due until T+1 or later</td><td>Take up with trade party</td></tr>
+    <tr><td>UNM1</td><td>Urgent unmatched; due tomorrow or earlier</td><td>Take up urgently</td></tr>
+    <tr><td>CUNM</td><td>Counterparty alleges a trade you have not instructed</td><td>Investigate / take up</td></tr>
+    <tr><td>USEC</td><td>Matched, but <b>you</b> have no stock</td><td>Find out why; borrow if necessary</td></tr>
+    <tr><td>CSEC</td><td>Matched, but <b>counterparty</b> has no stock</td><td>Take up with trade party</td></tr>
+    <tr><td>COLL</td><td>Matched, but you lack cash/credit at the agent</td><td>Transfer cash or arrange credit</td></tr>
+    <tr><td>OTH</td><td>Other &ndash; usually the other party lacks cash/collateral</td><td>Take up with trade party</td></tr>
+    <tr><td>OK</td><td>Fine for future settlement</td><td>None</td></tr>
+  </tbody>
+</table>
+<figure class="dg"><figcaption>One instruction&rsquo;s status history</figcaption>
+<ol class="timeline">
+  <li><span class="t">UNM0</span> ABC instructs; XYZ has not yet</li>
+  <li><span class="t">USEC</span> XYZ instructs, but ABC has no stock</li>
+  <li><span class="t">OK</span> another settlement gives ABC the stock</li>
+  <li><span class="t">CUNM</span> ABC cancels the instruction in error</li>
+  <li><span class="t">OK</span> ABC corrects the error</li>
+</ol>
+</figure>
+<ul class="hy">
+  <li>The agent settles when <span class="kn">4</span> conditions hold: <b>value date reached</b>, <b>seller has stock</b>, <b>buyer has cash or credit</b>, <b>instructions match</b>.</li>
+  <li><b>Settle within tolerance</b>: if only the cash differs slightly, the agent settles using the <b>seller&rsquo;s</b> cash figure. Euroclear Bank threshold = <span class="kn">USD 25</span> equivalent.</li>
+  <li>Your <b>unique instruction reference</b> is quoted back on every agent message &ndash; this enables automation and status updates.</li>
+</ul>
+<div class="mnemonic"><div class="mn-word">VSCM</div><p>&ldquo;<b>V</b>ery <b>S</b>mart <b>C</b>lerks <b>M</b>atch&rdquo; &ndash; <b>V</b>alue date reached, <b>S</b>eller has stock, buyer has <b>C</b>ash/credit, instructions <b>M</b>atch.</p></div>
+<ul class="hy">
+  <li><b>Trade reference &ne; instruction reference.</b> Best practice is a <b>many-to-many</b> relationship between trades and instructions, because of: multi-instruction trades (stock loan: start leg, margin calls, fee payments, end leg), <b>partial</b> settlement, <b>netting</b>, and cancel/re-issue after <b>errors</b>.</li>
+</ul>
+<figure class="dg"><figcaption>Why trades and instructions are many-to-many</figcaption>
+<svg viewBox="0 0 640 200" role="img" aria-label="One stock loan creates several instructions while several trades can net into one instruction">
+  <defs><marker id="ch6-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10" class="s-line"/></marker></defs>
+  <rect x="10" y="20" width="140" height="44" rx="8" class="s-box2"/><text x="80" y="47" text-anchor="middle" class="s-text inv">1 stock loan</text>
+  <rect x="200" y="5" width="130" height="30" rx="6" class="s-box"/><text x="265" y="25" text-anchor="middle" class="s-text">start leg DvP</text>
+  <rect x="200" y="40" width="130" height="30" rx="6" class="s-box"/><text x="265" y="60" text-anchor="middle" class="s-text">margin / fees</text>
+  <rect x="200" y="75" width="130" height="30" rx="6" class="s-box"/><text x="265" y="95" text-anchor="middle" class="s-text">end leg DvP</text>
+  <line x1="150" y1="40" x2="198" y2="20" class="s-line" marker-end="url(#ch6-arr)"/>
+  <line x1="150" y1="44" x2="198" y2="55" class="s-line" marker-end="url(#ch6-arr)"/>
+  <line x1="150" y1="50" x2="198" y2="90" class="s-line" marker-end="url(#ch6-arr)"/>
+  <rect x="380" y="115" width="110" height="26" rx="6" class="s-box"/><text x="435" y="133" text-anchor="middle" class="s-text">trade A</text>
+  <rect x="380" y="145" width="110" height="26" rx="6" class="s-box"/><text x="435" y="163" text-anchor="middle" class="s-text">trade B</text>
+  <rect x="380" y="175" width="110" height="22" rx="6" class="s-box"/><text x="435" y="191" text-anchor="middle" class="s-text">trade C</text>
+  <rect x="530" y="135" width="105" height="44" rx="8" class="s-accent"/><text x="582" y="155" text-anchor="middle" class="s-text">1 netted</text><text x="582" y="172" text-anchor="middle" class="s-text">instruction</text>
+  <line x1="490" y1="128" x2="528" y2="148" class="s-line" marker-end="url(#ch6-arr)"/>
+  <line x1="490" y1="158" x2="528" y2="158" class="s-line" marker-end="url(#ch6-arr)"/>
+  <line x1="490" y1="186" x2="528" y2="168" class="s-line" marker-end="url(#ch6-arr)"/>
+</svg>
+</figure>
+<div class="mnemonic"><div class="mn-word">MPNE</div><p>Why not reuse the trade reference? <b>M</b>ultiple instructions per trade, <b>P</b>artial delivery, <b>N</b>etting, <b>E</b>rrors (cancel and re-issue) &ndash; &ldquo;Many Paths, Not Exactly one&rdquo;.</p></div>
+</section>
+
+<section class="ns">
+<h3>2. Stock Lending, Stock Borrowing and Repo Transactions</h3>
+<figure class="dg"><figcaption>Stock loan vs repo</figcaption>
+<div class="compare">
+  <div class="cc"><h4>Stock loan</h4><ul><li>Purpose: borrower needs a <b>specific stock</b> (eg, to settle a short sale); lender earns a <b>fee</b></li><li>Many equities and bonds acceptable</li><li>Lending <b>fee</b> + interest on collateral</li></ul></div>
+  <div class="cc"><h4>Repo (sale and repurchase)</h4><ul><li>Purpose: stock owner <b>borrows cash</b> more cheaply (secured); cash lender lends secured</li><li>Only a small number of <b>OECD government bonds</b></li><li><b>No lending fee</b> &ndash; only repo-rate interest</li></ul></div>
+</div>
+</figure>
+<ul class="hy">
+  <li>Both use <b>collateral</b> to cut the lender&rsquo;s credit risk, and both change <b>nominal</b> but not <b>beneficial</b> ownership. Same <b>SLIs</b> act in both.</li>
+  <li><b>Start leg</b>: lender delivers stock against collateral. <b>End leg</b>: stock and collateral returned; lender gets the <b>fee</b>, borrower gets <b>interest on the collateral</b>.</li>
+  <li>Repo example: ABC rated A could borrow unsecured at about <span class="kn">5.5%</span> but at <span class="kn">5%</span> against AAA government bonds.</li>
+  <li>Global securities available for loan: about <span class="kn">&euro;28.5tn</span> (end 2022); grew until 2007, declined after the crisis. Statistics from <b>ISLA</b>.</li>
+  <li><b>Borrowers</b>: market makers covering shorts, firms covering <b>delivery failures</b>, hedge funds shorting or using borrowed votes. <b>Lenders</b>: &lsquo;long only&rsquo; fund managers earning fees &ndash; UK clients must <b>consent</b> (CASS 2.5.4).</li>
+  <li>Under UK law the <b>borrower is legal (nominal) owner</b>, receives dividends/coupons but must pass them back, and <b>gets the vote</b>. A lender wanting to vote must <b>recall</b> the stock.</li>
+  <li>Lenders earn most extra income by <b>investing cash collateral</b>; some accept government bonds or letters of credit (non-cash collateral).</li>
+  <li><b>SLIs</b> (bank/custodian lending desks, niche firms) split big, long or non-cash-collateral requests into smaller parcels; usually act as <b>principal</b>, earning a margin.</li>
+  <li><b>Tri-party repo</b> = UK <b>delivery-by-value (DBV)</b>: eg, market maker borrows <span class="kn">&pound;10m</span> overnight; Euroclear selects <span class="kn">&pound;10.5m</span> of unneeded securities as collateral and reverses it next day.</li>
+  <li>CSD automatic lending: EUI lends Member B&rsquo;s stock to Member A anonymously; participants must <b>pledge</b> holdings to the CSD.</li>
+</ul>
+<div class="trap"><p><b>Who gets what?</b> In a stock loan the <b>borrower</b> becomes legal owner and gets the <b>vote</b>, but the <b>lender</b> stays beneficial owner and is entitled to the income. Repo has <b>no stock lending fee</b>.</p></div>
+<ul class="hy">
+  <li><b>Segregation</b>: client securities held in separate (<b>nominee</b>) accounts. Principle 10: adequate protection for client assets. <b>CASS 6.4.1</b>: no use of client safe custody assets in securities financing without <b>express prior consent</b> on specified terms; omnibus accounts need every client&rsquo;s consent or controls; <b>retail</b> consent needs a <b>signature</b> or equivalent.</li>
+  <li>Technology must: manage collateral (revalue, message counterparties), send instructions, calculate interest and fees, <b>find lendable stock</b>, and flag holdings <b>out on loan</b> so they are not sold.</li>
+  <li>Lendable stock example: asked for <span class="kn">750,000</span> shares with a book position of 1m; on a settled basis ABC can lend at most <span class="kn">700,000</span>, and only <span class="kn">100,000</span> in the worst case.</li>
+</ul>
+</section>
+
+<section class="ns">
+<h3>3. Cash Funding</h3>
+<ul class="hy">
+  <li>A <b>cash flow projection module</b> &ndash; <b>maturity ladder</b> or <b>cash ladder</b> &ndash; shows funding needs per currency account; real ladders cover all accounts for the next <span class="kn">5</span> working days.</li>
+  <li>Example (USD at Euroclear): 5 Mar close <span class="kn">$2m</span>; 6 Mar <b>excess</b> $3.65m; 7 Mar <b>shortage</b> $8.35m; 8 Mar shortage $7.85m. Overdue unsettled trades are rolled into the next day.</li>
+  <li>Excess: put $3m on <b>overnight deposit</b> (at 4%: 3,000,000 &times; 4% &times; 1/360 interest).</li>
+  <li>Shortage: transfer from another nostro, borrow on money markets/overdraft (say 5%), or <b>repo</b> government bonds (say 4% &ndash; cheapest). With the repo, balances stay between <span class="kn">$0.15m</span> and <span class="kn">$0.65m</span>.</li>
+</ul>
+</section>
+
+<section class="ns">
+<h3>4. The Function of Technology within the Settlement Process</h3>
+<figure class="dg"><figcaption>Main settlement system through the trade life</figcaption>
+<div class="flow">
+  <div class="step"><b>Hold</b><br>reference (static) data</div>
+  <div class="step"><b>Enrich</b><br>real-time trade feeds with SSIs, calculation rules</div>
+  <div class="step"><b>Instruct</b><br>format and send to agents</div>
+  <div class="step"><b>Monitor</b><br>status updates, potential fails</div>
+  <div class="step"><b>Settle</b><br>record full/partial settlement, control actual fails</div>
+  <div class="step"><b>Feed</b><br>GL, regulatory accounting, reconciliation</div>
+</div>
+</figure>
+<ul class="hy">
+  <li>Also: maturity ladder/funding, <b>interest accruals</b>, corporate actions, dividends, coupons, option expiry/exercise, <b>mark-to-market</b>, data for <b>VaR</b>, management information on fails. Regulatory reporting/central matching may sit here or in trade capture; many firms add <b>regulatory reporting hubs</b>.</li>
+  <li><b>Accrual</b>: record items as earned or incurred, regardless of payment. Needed for bonds, stock lending/repo, money market loans and deposits.</li>
+  <li>Example: borrow <span class="kn">&pound;1m</span> for 30 days at 5% (value 7 Mar, maturity 6 Apr): repay <b>&pound;1,004,109.59</b>; daily accrual <span class="kn">&pound;136.99</span>.</li>
+  <li>Conventions: <b>no interest on the start date</b>, interest on the end date; <b>Mon&ndash;Thu one day, Friday three days</b> (four if Monday is a holiday) &ndash; but <b>never beyond month-end</b>. Month split: 24 days &pound;3,287.67 (March), 6 days &pound;821.92 (April).</li>
+</ul>
+</section>
+
+<section class="ns">
+<h3>5. Messaging Standards</h3>
+<figure class="dg"><figcaption>SWIFT milestones</figcaption>
+<ol class="timeline">
+  <li><span class="t">1973</span> SWIFT founded &ndash; 239 banks, 15 countries</li>
+  <li><span class="t">1977</span> first SWIFT message</li>
+  <li><span class="t">1987</span> first securities message standards</li>
+  <li><span class="t">1992</span> investment firms and fund managers admitted</li>
+  <li><span class="t">1997</span> ISO 15022 for securities (settlement/reconciliation 1998)</li>
+  <li><span class="t">2002</span> old ISO 7775 MT500 removed; corporates allowed (SCORE, MA-CUG)</li>
+  <li><span class="t">2003</span> first XML messages (mutual funds)</li>
+  <li><span class="t">2004</span> ISO 20022 widened to all financial services</li>
+  <li><span class="t">2005</span> network based on IP</li>
+</ol>
+</figure>
+<ul class="hy">
+  <li>Today: members in <span class="kn">200+</span> countries, over <span class="kn">9bn</span> messages a year (9&times; 1999). Two roles: <b>secure store-and-forward network</b> and <b>message standards</b>.</li>
+  <li>Connectivity: secure <b>IP network</b>; leased line plus back-up; throughput based on a Committed Data Rate of <span class="kn">70%</span> of nominal bandwidth; network partners such as AT&amp;T, BT. Outsourcing: <b>shared connection</b>, <b>service bureau</b>, <b>member/concentrator</b>.</li>
+  <li><b>SWIFTNet Link</b>: software for interoperability (Windows/UNIX), XML-based APIs including &lsquo;trusted time&rsquo; and load balancing; supplied directly inside <b>SWIFTAlliance</b>. These products are called <b>SWIFT Gateways</b>.</li>
+  <li><b>SWIFTNet PKI</b>: security layer using digital certificates; firms first exchange <b>authenticator keys</b>.</li>
+  <li><b>Store and forward</b>: messages held at an intermediate station &ndash; copes with time zones, different holidays, outages and peak traffic.</li>
+</ul>
+<div class="mnemonic"><div class="mn-word">CAN AI</div><p>Key exchange gives five benefits: <b>C</b>onfidentiality, <b>A</b>ccess control (smart card + password), <b>N</b>on-repudiation, <b>A</b>uthenticity, <b>I</b>ntegrity &ndash; &ldquo;CAN AI read it? Only the right recipient can.&rdquo;</p></div>
+<figure class="dg"><figcaption>London settlement instruction to Tokyo via SWIFT</figcaption>
+<div class="flow">
+  <div class="step"><b>Settlement system</b><br>enriches with SSIs, formats</div>
+  <div class="step"><b>Gateway</b><br>validates (fail = repair queue), authorises, encrypts</div>
+  <div class="step"><b>European hub</b><br>time-stamps, validates: ACK or NACK</div>
+  <div class="step"><b>Asia Pacific hub</b><br>delivers if online, else stores</div>
+  <div class="step"><b>Receiver gateway</b><br>decrypts, routes by business rules or repair queue</div>
+</div>
+</figure>
+<ul class="hy">
+  <li>SWIFT devises standards with members; <b>ISO</b> adopts them; SWIFT is ISO&rsquo;s <b>registration authority</b> for financial messages.</li>
+  <li><b>FIN = MT messages</b> (pre-2000, tagged data), eg, MT300 FX confirmation. <b>ISO 7775</b> governs all series except <b>MT500</b>, which uses <b>ISO 15022</b> (data dictionary approach).</li>
+  <li>Securities firms mainly use <b>MT100, 200, 300, 900</b> (cash) and <b>MT500</b> (securities).</li>
+  <li>MT950 header shows receiver BIC, message type (2:O950) and sender BIC. Tags: <b>:25:</b> account, <b>:28C:</b> statement/page, <b>:60F:</b> opening balance, <b>:61:</b> each entry (D/C), <b>:62M:</b> closing balance.</li>
+  <li><b>ISO 20022 / MX</b>: XML, data dictionary, all SWIFT messages since 2004; MT and MX run in <b>dual operation</b>.</li>
+  <li><b>SCORE</b>: SWIFT-run closed user group for corporates <b>listed in a FATF country</b> (or majority-owned subsidiaries); network-validated messages only. <b>MA-CUG</b>: run by the bank; corporate talks only to that bank; any data, <b>not network-validated</b>.</li>
+  <li><b>FileAct</b> = file transfer (mass payments, reports). <b>InterAct</b> = request/response, synchronous or asynchronous (CLS Bank uses it).</li>
+</ul>
+<table class="table table-sm table-bordered">
+  <thead><tr><th>Series</th><th>Purpose</th><th>Example</th><th>ISO</th></tr></thead>
+  <tbody>
+    <tr><td>MT100</td><td>Customer payments and cheques</td><td>MT111 stop cheque</td><td>7775</td></tr>
+    <tr><td>MT200</td><td>Financial institution transfers</td><td>MT202</td><td>7775</td></tr>
+    <tr><td>MT300</td><td>FX, money markets, derivatives</td><td>MT300 FX confirm; MT360 IRS</td><td>7775</td></tr>
+    <tr><td>MT500</td><td>Securities markets (60 messages)</td><td>MT502 order; MT543 deliver vs payment; MT547 DvP settled</td><td><b>15022</b></td></tr>
+    <tr><td>MT900</td><td>Cash management, status</td><td>MT950 statement</td><td>7775</td></tr>
+  </tbody>
+</table>
+<table class="table table-sm table-bordered">
+  <thead><tr><th>Standard</th><th>What it covers</th><th>Key facts</th></tr></thead>
+  <tbody>
+    <tr><td><b>FIX</b></td><td>Pre-trade/trade between brokers and institutions: IOIs, orders, fills, allocations</td><td>1992; open, no owner; <b>not a network</b> &ndash; bilateral links via &lsquo;FIX engines&rsquo;; session and application levels; v5.0 SP2 (2009)</td></tr>
+    <tr><td><b>FpML</b></td><td>XML for <b>OTC derivatives</b></td><td>JP Morgan &amp; PwC, 9 June 1999; managed by <b>ISDA</b>; freely licensed; <b>no network/transport</b>; 5.12 recommended</td></tr>
+    <tr><td><b>XBRL</b></td><td>XML for corporate <b>financial reporting</b> (balance sheet, P&amp;L)</td><td>Compatible with ISO 20022; moving into corporate action announcements</td></tr>
+  </tbody>
+</table>
+<div class="mnemonic"><div class="mn-word">FIX ORDERS, FpML DERIVES, XBRL REPORTS</div><p><b>FIX</b> fixes up the trade (orders and fills); <b>F-p-ML</b> = <b>p</b>rivately negotiated derivatives; <b>XBRL</b> = <b>B</b>usiness <b>R</b>eporting. Only SWIFT is also a network.</p></div>
+<div class="trap"><p><b>ISO 7775 vs 15022 vs 20022:</b> 7775 = original MT standard (all series except MT500); 15022 = MT500 securities series (1997); 20022 = XML MX messages (all new since 2004).</p></div>
+</section>
+
+<section class="ns">
+<h3>6. Post-Settlement Reconciliation Procedures</h3>
+<ul class="hy">
+  <li>Reconcile cash amounts, cash balances, stock/derivative quantities and positions. <b>External</b> = against settlement agents (nostro and depot). <b>Internal</b> = between the firm&rsquo;s own systems.</li>
+  <li>Holding client money or assets makes reconciliation a <b>UK regulatory requirement</b>.</li>
+  <li><b>CASS 6.5</b> (safe custody assets): <b>total count</b> method counts everything on the same date; an alternative (eg, <b>rolling stock</b>) must count each asset on one date and all assets within <span class="kn">6 months</span>, with the <b>auditor&rsquo;s written confirmation</b> to the regulator first.</li>
+  <li>Reconciliations should be done by someone <b>independent</b> of the records (CASS 6.5.9); discrepancies corrected promptly and shortfalls made good (6.5.10); suspense/error items count as discrepancies (6.5.11); breaches reported to the FCA <b>without delay</b> (6.5.13).</li>
+  <li><b>CASS 7.6</b> (client money): internal shortfall paid in (or excess withdrawn) by <b>close of business on the day of reconciliation</b>; external differences corrected ASAP unless pure <b>timing</b>; unresolved differences &ndash; assume the higher requirement and <b>pay in own money</b>.</li>
+  <li>Without reconciliation the firm risks losses from <b>fraud</b>, internal errors and external errors &ndash; eg, undelivered Maxicorp shares cost &pound;500 dividend and &pound;15,000 takeover proceeds.</li>
+  <li>Bank charges and interest first appear on statements; post them via a <b>journal voucher</b>.</li>
+  <li>Reconciliation apps match on the <b>unique instruction reference</b>, allow for <b>settle-within-tolerance</b> write-offs, and need internal feeds with <b>equivalent data</b>. Internal reconciliation uses the same apps but <b>no external feeds</b>.</li>
+</ul>
+<table class="table table-sm table-bordered">
+  <thead><tr><th>SWIFT message</th><th>Use in reconciliation</th></tr></thead>
+  <tbody>
+    <tr><td>MT950 statement / MT940 customer statement</td><td>Nostro (cash) balances and transactions &ndash; MT940 has extra narrative tags</td></tr>
+    <tr><td>MT535 statement of holdings</td><td>Balance of each security at the depot</td></tr>
+    <tr><td>MT536 statement of transactions</td><td>Actual stock settlements at the depot</td></tr>
+  </tbody>
+</table>
+<div class="mnemonic"><div class="mn-word">9 = CASH, 5 = STOCK</div><p>MT<b>9</b>40/MT<b>9</b>50 reconcile the <b>cash</b> nostro; MT<b>5</b>35 (holdings, balance) and MT<b>5</b>36 (transactions) reconcile the <b>stock</b> depot &ndash; &ldquo;35 stays, 36 moves&rdquo;.</p></div>
+</section>
+
+<section class="ns">
+<h3>7. Post-Trade Compliance</h3>
+<ul class="hy">
+  <li>Regularly checks positions against rules so the portfolio does not drift from its <b>mandate</b>.</li>
+  <li>Rules come from the <b>client mandate</b> (eg, 10% cash / 90% invested; no tobacco or landmines) or <b>regulation</b> (eg, <b>UCITS</b> limits on holdings, overdrafts, derivatives).</li>
+  <li>Breaches reported immediately to the fund manager. <b>Active</b> = manager trades into a wrong investment &ndash; fix ASAP. <b>Passive</b> = market movement (eg, 90/10 drifts to 88/12) &ndash; fix quickly but less urgently.</li>
+  <li>Systems need: complex multi-tier <b>rules</b>; <b>clean data</b> (bad classifications miss or invent breaches); a <b>scheduler</b> (usually nightly EOD or pre-open); breach highlighting, routing and tracking; <b>access controls</b> and full <b>audit</b>.</li>
+  <li>Trend: from in-house systems to <b>third-party applications</b> with built-in market data; the manager just supplies holdings.</li>
+</ul>
+<div class="trap"><p><b>Active vs passive breach:</b> active is caused by the manager&rsquo;s trade; passive by market moves. Both are resolved in the client&rsquo;s best interests, but active ones more urgently.</p></div>
+</section>
+
+<section class="ns">
+<h3>Last-minute checklist</h3>
+<ul class="hy">
+  <li>DvP is the norm; FoP creates credit risk and needs extra authorisation.</li>
+  <li>Agent settles when value date reached, seller has stock, buyer has cash, instructions match.</li>
+  <li>Settle within tolerance uses the seller&rsquo;s cash; Euroclear Bank USD 25.</li>
+  <li>Trades to instructions: many-to-many.</li>
+  <li>Repo: cheaper cash borrowing, OECD government bonds, no lending fee.</li>
+  <li>Stock borrower gets legal title and the vote; lender must recall to vote.</li>
+  <li>Client assets need express prior consent (retail: signature) for lending/repo &ndash; CASS 6.4.1.</li>
+  <li>Maturity ladder = cash ladder; five working days per currency account.</li>
+  <li>SWIFT 1973; ISO 15022 = MT500; ISO 20022 = XML MX.</li>
+  <li>FIX = orders (not a network); FpML = OTC derivatives (ISDA); XBRL = financial reporting.</li>
+  <li>MT950/940 cash, MT535 holdings, MT536 stock transactions.</li>
+  <li>Rolling stock reconciliation: all assets within six months, auditor confirmation first.</li>
+</ul>
+</section>

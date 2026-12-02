@@ -1,0 +1,1405 @@
+{
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "C05-001",
+      "level": "intermediate",
+      "section": "1. Offences",
+      "question": "Under Federal Law No. 20 of 2018, what term is typically used for the criminal offence from which laundered proceeds were derived?",
+      "options": [
+        "The underlying laundering offence",
+        "The originating misdemeanour",
+        "The predicate offence",
+        "The principal concealment offence"
+      ],
+      "answer": 2,
+      "explanation": "The criminal offence that generated the proceeds is referred to as the ‘predicate offence’; money laundering is then committed by dealing with those proceeds."
+    },
+    {
+      "id": "C05-002",
+      "level": "advanced",
+      "section": "1. Offences",
+      "question": "A person who knows that funds are the proceeds of a crime wilfully commits the acts below. Which of them constitute money laundering?\nI. Transferring the proceeds with the aim of disguising their illegal source\nII. Acquiring, possessing or using the proceeds upon receipt\nIII. Assisting the perpetrator of the predicate offence to escape punishment\nIV. Concealing the true ownership of, or rights with respect to, the proceeds",
+      "options": [
+        "I and IV only",
+        "I, II and IV only",
+        "II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 3,
+      "explanation": "All four acts are listed in Federal Law No. 20 of 2018 as money laundering when done wilfully with knowledge of the criminal source; mere possession or use on receipt is enough."
+    },
+    {
+      "id": "C05-003",
+      "level": "advanced",
+      "section": "1. Offences",
+      "question": "Mr K launders the proceeds of a fraud committed by his brother. The brother has never been prosecuted for the fraud. Which statement is correct?",
+      "options": [
+        "Mr K cannot be punished until his brother is convicted of the predicate offence",
+        "Mr K can be punished only if the fraud was classed as a felony rather than a misdemeanour",
+        "Mr K can be punished, because money laundering is an independent crime and punishment for the predicate offence is not required",
+        "Mr K can be punished only if he also took part in committing the fraud"
+      ],
+      "answer": 2,
+      "explanation": "Money laundering is an independent crime: punishing the perpetrator of the predicate offence is not required and does not prevent punishment for laundering its proceeds."
+    },
+    {
+      "id": "C05-004",
+      "level": "intermediate",
+      "section": "1. Offences",
+      "question": "In which Articles of Federal Law No. 20 of 2018 are the offences of money laundering and financing of terrorism laid down?",
+      "options": [
+        "Articles 15 to 17",
+        "Articles 22 to 25",
+        "Articles 2 to 4",
+        "Articles 5 to 8"
+      ],
+      "answer": 2,
+      "explanation": "The offences of both money laundering and the financing of terrorism are laid down in Articles 2 to 4 of Federal Law No. 20 of 2018; Articles 15–17 cover reporting obligations."
+    },
+    {
+      "id": "C05-005",
+      "level": "advanced",
+      "section": "1. Offences",
+      "question": "Which statement about the crime of financing terrorism under Federal Law No. 20 of 2018 is correct?",
+      "options": [
+        "The offence is committed only if the funds are wholly owned by a terrorist organisation",
+        "The offence requires proof of an intention to conceal or disguise the illicit origin of the funds",
+        "The offence applies only where the funds are actually used to carry out a completed terrorist act",
+        "Dealing with funds known to be only partly owned by a terrorist organisation is an offence even without any intention to conceal their illicit origin"
+      ],
+      "answer": 3,
+      "explanation": "The law covers funds wholly or even partly owned by, or intended to finance, a terrorist organisation, person or act, even without intention to conceal their origin."
+    },
+    {
+      "id": "C05-006",
+      "level": "advanced",
+      "section": "1. Offences",
+      "question": "Under Article 4 of Federal Law No. 20 of 2018, when is a legal person criminally responsible for a money laundering or terrorist financing crime?",
+      "options": [
+        "When the crime is committed intentionally in its name or for its account",
+        "Only when a board member has been personally convicted of the same crime",
+        "Whenever any employee commits the crime, whether or not it is for the legal person’s account",
+        "Only when the legal person has previously received an administrative warning"
+      ],
+      "answer": 0,
+      "explanation": "Article 4 makes a legal person criminally responsible if the crime is committed intentionally in its name or for its account."
+    },
+    {
+      "id": "C05-007",
+      "level": "intermediate",
+      "section": "1. Offences",
+      "question": "Money laundering, as described in Federal Law No. 20 of 2018, involves dealing with the proceeds of which type of offence?",
+      "options": [
+        "A felony only",
+        "A felony or a misdemeanour",
+        "Terrorist offences only",
+        "Offences punishable by more than ten years’ imprisonment"
+      ],
+      "answer": 1,
+      "explanation": "Money laundering involves criminally derived funds, namely the proceeds of a felony or a misdemeanour according to the law."
+    },
+    {
+      "id": "C05-008",
+      "level": "advanced",
+      "section": "1. Offences",
+      "question": "Each of the following acts constitutes the crime of financing terrorism EXCEPT:",
+      "options": [
+        "Collecting funds while knowing they will be used in part for the commission of a terrorist offence",
+        "Facilitating the obtaining of funds on behalf of a terrorist organisation while aware of its true purpose",
+        "Providing funds with the intent that they be used for terrorist purposes",
+        "Acquiring the proceeds of a theft, knowing their criminal origin, where there is no link to any terrorist person, organisation or act"
+      ],
+      "answer": 3,
+      "explanation": "Knowingly acquiring the proceeds of crime with no terrorist link is money laundering, not terrorist financing; the other acts all fall within the financing terrorism offence."
+    },
+    {
+      "id": "C05-009",
+      "level": "intermediate",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "To which body must financial institutions and DNFBPs submit reports of suspected money laundering or terrorist financing?",
+      "options": [
+        "The Securities and Commodities Authority (SCA)",
+        "The Financial Intelligence Unit (FIU) at the UAE Central Bank",
+        "The Federal Public Prosecution",
+        "The firm’s external auditor"
+      ],
+      "answer": 1,
+      "explanation": "Reports must be submitted to the UAE’s Financial Intelligence Unit (FIU), the financial intelligence department at the UAE Central Bank."
+    },
+    {
+      "id": "C05-010",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "Which of the following professionals is exempt from the obligation to report suspicions to the FIU in respect of information about an operation?",
+      "options": [
+        "A lawyer who obtained the information subject to professional confidentiality",
+        "An accountant who obtained the information under a confidential client engagement letter",
+        "A real estate agent whose client insisted on contractual confidentiality",
+        "A dealer in precious metals whose customer requested strict secrecy"
+      ],
+      "answer": 0,
+      "explanation": "Only lawyers, notaries, other legal professionals and independent legal auditors are exempt where the information was obtained subject to professional confidentiality; accountants are not covered by this exemption."
+    },
+    {
+      "id": "C05-011",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "The chapter classifies entities obliged to report suspicions as financial institutions, designated non-financial businesses and designated non-financial professions. Which of the following are given as examples of designated non-financial BUSINESSES?\nI. Brokers\nII. Real estate agents\nIII. Accountants\nIV. Dealers in precious metals",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Brokers, real estate agents and dealers in precious metals are given as designated non-financial businesses; lawyers and accountants are designated non-financial professions."
+    },
+    {
+      "id": "C05-012",
+      "level": "intermediate",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "When the FIU requests additional information about a reported transaction, what is the position regarding confidentiality?",
+      "options": [
+        "The firm must provide the information and has no right to object under confidentiality provisions",
+        "The firm may object if the customer has not consented to disclosure",
+        "The firm may withhold information protected by contractual secrecy clauses",
+        "The firm must first obtain a court order before releasing the information"
+      ],
+      "answer": 0,
+      "explanation": "Reports must include all available data and any additional information required by the FIU, with no right to object under confidentiality provisions."
+    },
+    {
+      "id": "C05-013",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "A UAE broker has a branch network and several group companies. To which entities must its senior-management-approved internal AML/CFT policies, controls and procedures be applied?",
+      "options": [
+        "Only the head office, as subsidiaries maintain their own policies",
+        "Any entity in which the broker holds 25% or more",
+        "Only subsidiaries incorporated in the UAE",
+        "All subsidiaries and affiliates in which a majority stake is held"
+      ],
+      "answer": 3,
+      "explanation": "Internal policies approved by senior management must be applied to all subsidiaries and affiliates in which a majority stake is held; 25% is the beneficial ownership threshold, not this test."
+    },
+    {
+      "id": "C05-014",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "Financial institutions and DNFBPs are obliged to do each of the following EXCEPT:",
+      "options": [
+        "Identify the crime risks they face and continuously assess, document and update those assessments",
+        "Refrain from conducting transactions under an anonymous or fictitious name, pseudonym or number",
+        "Submit their crime risk assessment to the FIU every six months",
+        "Promptly apply directives implementing UN Security Council decisions on terrorist financing and proliferation"
+      ],
+      "answer": 2,
+      "explanation": "The risk assessment and supporting data must be available to the supervisory authorities on request; there is no requirement to submit it to the FIU every six months."
+    },
+    {
+      "id": "C05-015",
+      "level": "intermediate",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "Under Article 6 of Decision No. 10 of 2019, CDD is required for occasional transactions carried out for a customer for amounts equal to or exceeding what value?",
+      "options": [
+        "AED 3,500",
+        "AED 50,000",
+        "AED 100,000",
+        "AED 55,000"
+      ],
+      "answer": 3,
+      "explanation": "CDD applies to occasional transactions equal to or exceeding AED 55,000, whether in one transaction or several that appear linked; AED 3,500 is the threshold for wire transfers."
+    },
+    {
+      "id": "C05-016",
+      "level": "intermediate",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "What is the threshold at or above which CDD must be undertaken for occasional transactions in the form of wire transfers?",
+      "options": [
+        "AED 55,000",
+        "AED 5,000",
+        "AED 3,500",
+        "AED 35,000"
+      ],
+      "answer": 2,
+      "explanation": "Article 6 of Decision No. 10 of 2019 requires CDD for occasional wire transfers equal to or exceeding AED 3,500."
+    },
+    {
+      "id": "C05-017",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "A walk-in customer with no business relationship carries out three cash transactions of AED 20,000 each over a few days, and they appear to be linked. No wire transfers are involved and there is no suspicion. Which statement is correct?",
+      "options": [
+        "CDD is not required, because each transaction is below AED 55,000",
+        "CDD is required, because linked occasional transactions are aggregated and total more than AED 55,000",
+        "CDD is not required, because CDD applies only when a business relationship is established",
+        "CDD is required only because each transaction exceeds AED 3,500"
+      ],
+      "answer": 1,
+      "explanation": "The AED 55,000 threshold applies whether the amount is reached in a single transaction or several transactions that appear to be linked; AED 3,500 applies only to wire transfers."
+    },
+    {
+      "id": "C05-018",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "In which of the following situations does Article 6 of Decision No. 10 of 2019 require CDD measures to be undertaken?\nI. When establishing a business relationship\nII. Whenever there is a suspicion of crime\nIII. Where there are doubts about the veracity or adequacy of identification data previously obtained\nIV. Whenever an existing customer requests a new statement",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II, III and IV only",
+        "I, II and III only"
+      ],
+      "answer": 3,
+      "explanation": "Article 6 lists establishing a relationship, occasional transactions above thresholds, suspicion of crime and doubts about previous identification data; requesting a statement is not a trigger."
+    },
+    {
+      "id": "C05-019",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "Where there is a low crime risk, verification of a customer’s identity may take place after the business relationship is established. Which of the following is NOT one of the conditions for this?",
+      "options": [
+        "The customer provides a written undertaking to supply identification documents later",
+        "The verification is conducted in a timely manner from the start of the relationship or transaction",
+        "The delay is necessary in order not to obstruct the natural course of business",
+        "Appropriate and effective measures are implemented to control the risks of crime"
+      ],
+      "answer": 0,
+      "explanation": "The three conditions are timely verification, necessity to avoid obstructing the natural course of business, and effective risk control measures; a customer undertaking is not a condition."
+    },
+    {
+      "id": "C05-020",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "Which of the following is NOT among the CDD information required for a natural person customer?",
+      "options": [
+        "Place of birth",
+        "Names of persons holding senior management positions",
+        "Name and address of employer",
+        "A copy of the original and valid identification card or travel document"
+      ],
+      "answer": 1,
+      "explanation": "Names of senior management are required for legal persons and legal arrangements; for natural persons the requirements include name, nationality, address, place of birth, employer details and a copy of valid ID."
+    },
+    {
+      "id": "C05-021",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "A company incorporated outside the UAE opens an account with a UAE broker. In addition to its name, legal form, memorandum of association and principal place of business, what must the CDD record include?",
+      "options": [
+        "The name and address of every shareholder holding 10% or more",
+        "A copy of the passport of its external auditor",
+        "The name and address of its legal representative in the UAE, with supporting documents as proof",
+        "Written approval from the FIU to open the account"
+      ],
+      "answer": 2,
+      "explanation": "If the legal person or arrangement is foreign, the CDD record must mention the name and address of its legal representative in the UAE and submit the necessary documents as proof."
+    },
+    {
+      "id": "C05-022",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "An individual arrives at a brokerage claiming to act on behalf of a corporate client and asks to place orders. What must the brokerage do?",
+      "options": [
+        "Accept the instructions once the corporate client’s own identity has been verified",
+        "Verify that the person is authorised to act for the customer and verify that person’s identity",
+        "Obtain senior management approval in place of verifying the person",
+        "Accept the instructions provided the orders are below AED 55,000"
+      ],
+      "answer": 1,
+      "explanation": "Financial institutions and DNFBPs must verify that any person purporting to act on behalf of the customer is so authorised and verify the identity of that person."
+    },
+    {
+      "id": "C05-023",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "A legal person customer is based in a country regarded as high risk for money laundering and terrorist financing. What does the CDD regime require?",
+      "options": [
+        "Automatic refusal of the business relationship",
+        "Enhanced CDD measures based on the level of risk that might arise from the business relationship",
+        "Standard CDD measures, provided senior management approves",
+        "An STR to the FIU before the relationship is established"
+      ],
+      "answer": 1,
+      "explanation": "Where the natural or legal person is from a high-risk country, enhanced CDD measures must be applied based on the level of risk arising from the relationship (Article 22 of Decision No. 10 of 2019)."
+    },
+    {
+      "id": "C05-024",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "Which of the following form part of the ongoing supervision of business relationships required of financial institutions and DNFBPs?\nI. Auditing transactions throughout the relationship to ensure consistency with what is known about the customer, including source of funds where necessary\nII. Keeping CDD documents, data and information up to date, particularly for high-risk customer categories\nIII. Applying CDD measures to customers whose relationships pre-date the 2019 requirement, based on relative importance and risk priority\nIV. Closing any relationship that has been dormant for more than five years",
+      "options": [
+        "I and II only",
+        "II and IV only",
+        "I, II and III only",
+        "I, III and IV only"
+      ],
+      "answer": 2,
+      "explanation": "Ongoing supervision covers transaction auditing, keeping CDD records up to date and applying CDD to pre-existing customers by risk priority; closing dormant accounts is not listed."
+    },
+    {
+      "id": "C05-025",
+      "level": "intermediate",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "For a customer that is a legal person, beneficial ownership verification involves identifying the natural person who, alone or jointly, has a controlling ownership interest of at least what percentage?",
+      "options": [
+        "10%",
+        "50%",
+        "25%",
+        "20%"
+      ],
+      "answer": 2,
+      "explanation": "Under Decision No. 10 of 2019, the natural person with a controlling ownership interest of 25% or more must be identified and verified."
+    },
+    {
+      "id": "C05-026",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "A broker cannot verify the identity of any natural person exercising control through ownership of a corporate client. What should it do next under the beneficial ownership rules?",
+      "options": [
+        "Rely on the company’s written declaration that it has no beneficial owner",
+        "Verify only the identity of the shareholder with the largest stake, even if below 25%",
+        "Verify the identity of the natural person(s) holding the position of senior management officer",
+        "Treat the company as low risk and defer verification indefinitely"
+      ],
+      "answer": 2,
+      "explanation": "Where the controlling natural person cannot be verified, or is not the beneficial owner, the identity of the relevant senior management officer(s) must be verified instead."
+    },
+    {
+      "id": "C05-027",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "When a customer is a legal arrangement such as a trust, whose identities must be verified to validate beneficial ownership?\nI. The settlor\nII. The trustee(s) or anyone holding a similar position\nIII. The beneficiaries or class of beneficiaries\nIV. Any other natural person exercising ultimate effective control over the arrangement",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "I, II, III and IV",
+        "II, III and IV only"
+      ],
+      "answer": 2,
+      "explanation": "For legal arrangements the settlor, trustee(s), beneficiaries (or class) and any other natural person exercising ultimate effective control must all be identified."
+    },
+    {
+      "id": "C05-028",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "In which case is a firm exempt from identifying and verifying the identity of shareholders, partners or beneficial owners of a customer?",
+      "options": [
+        "Where the customer is a private company owned entirely by UAE nationals",
+        "Where all the customer’s directors are personally known to the firm’s senior management",
+        "Where reliable sources show the customer is a company listed on a regulated stock exchange",
+        "Where the customer has a single shareholder holding 100% of the shares"
+      ],
+      "answer": 2,
+      "explanation": "The exemption applies where reliable sources show the customer or controlling owner is a company listed on a regulated stock exchange, or a subsidiary whose equity is majority-held by a holding company."
+    },
+    {
+      "id": "C05-029",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "A life insurance policyholder names the beneficiaries as ‘my children’. What must the insurer do in respect of the beneficiaries?",
+      "options": [
+        "Obtain sufficient information to be able to establish the beneficiaries’ identity at the time of pay out",
+        "Obtain and verify each child’s full identity documents before the policy can be issued",
+        "Take no action, as CDD on beneficiaries applies only to investment-linked policies",
+        "Apply enhanced CDD, as beneficiaries designated by class are automatically high risk"
+      ],
+      "answer": 0,
+      "explanation": "Where a beneficiary is designated by characteristics or class, such as a family relation, the institution must obtain sufficient information to establish their identity at the time of pay out."
+    },
+    {
+      "id": "C05-030",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "In all cases, by what point must a financial institution verify the identity of the beneficiary of a life insurance policy?",
+      "options": [
+        "At the inception of the policy, before the first premium is accepted",
+        "At the time of pay out, or prior to the exercise of any rights related to the policy",
+        "Within five years of the policy being issued",
+        "Only when the beneficiary is identified as a PEP"
+      ],
+      "answer": 1,
+      "explanation": "Verification of the beneficiary’s identity must take place at the time of pay out of the policy, or prior to exercising any rights related to it."
+    },
+    {
+      "id": "C05-031",
+      "level": "advanced",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "An insurer identifies the beneficiary of a life policy as a high-risk legal arrangement. What is the insurer required to do?",
+      "options": [
+        "Refuse to pay out on the policy",
+        "Obtain the FIU’s consent before paying out",
+        "Conduct enhanced CDD measures to identify the beneficial owner of that beneficiary",
+        "Apply standard CDD at pay out, as high-risk status is relevant only to the policyholder"
+      ],
+      "answer": 2,
+      "explanation": "If the beneficiary is a high-risk legal person or arrangement, enhanced CDD must be conducted to identify the beneficial owner of that beneficiary."
+    },
+    {
+      "id": "C05-032",
+      "level": "intermediate",
+      "section": "2. The Role of the Financial Services Sector",
+      "question": "In simple terms, what does customer due diligence (CDD) involve?",
+      "options": [
+        "Monitoring the firm’s own staff for personal account dealing",
+        "Reporting all cash transactions above AED 55,000 to the FIU",
+        "Verifying customers are who they say they are, checking they are not on prohibited lists and assessing their risk factors",
+        "Reviewing the firm’s capital adequacy before accepting new business"
+      ],
+      "answer": 2,
+      "explanation": "CDD is verifying whether customers are who they say they are, confirming they are not on prohibited lists and assessing their risk factors before onboarding."
+    },
+    {
+      "id": "C05-033",
+      "level": "advanced",
+      "section": "3. Prohibitions",
+      "question": "A prospective client refuses to provide the documents needed for CDD but still wishes to open an account. What should the firm do?",
+      "options": [
+        "Open the account but restrict it to transactions below AED 55,000 until documents arrive",
+        "Open the account and apply enhanced ongoing monitoring instead",
+        "Open the account provided senior management approves",
+        "Not establish the relationship or execute any transaction, and consider reporting a suspicious transaction to the FIU"
+      ],
+      "answer": 3,
+      "explanation": "Firms are prohibited from establishing or maintaining a relationship or executing a transaction where CDD cannot be undertaken, and should consider filing an STR with the FIU."
+    },
+    {
+      "id": "C05-034",
+      "level": "advanced",
+      "section": "3. Prohibitions",
+      "question": "A compliance officer suspects a crime but has reasonable grounds to believe that carrying out CDD would tip off the customer. What should the firm do?",
+      "options": [
+        "Complete the CDD measures anyway and then file a report",
+        "Ask the customer to explain the transaction before deciding whether to report",
+        "Not apply the CDD measures, and report a suspicious transaction to the FIU with the reasons that prevented CDD",
+        "Postpone any action until the customer’s next periodic review"
+      ],
+      "answer": 2,
+      "explanation": "Where undertaking CDD would tip off the customer, firms should not apply it but must report to the FIU, including the reasons that prevented CDD (Articles 13 and 14 of Decision No. 10 of 2019)."
+    },
+    {
+      "id": "C05-035",
+      "level": "intermediate",
+      "section": "3. Prohibitions",
+      "question": "Financial institutions and DNFBPs are prohibited from opening accounts in the names of, or accepting funds or deposits from, which type of institution?",
+      "options": [
+        "Shell banks",
+        "Foreign banks",
+        "Correspondent banks",
+        "Islamic banks"
+      ],
+      "answer": 0,
+      "explanation": "Financial institutions and DNFBPs are prohibited from dealing with shell banks, including opening accounts in their names or accepting funds or deposits from them."
+    },
+    {
+      "id": "C05-036",
+      "level": "advanced",
+      "section": "3. Prohibitions",
+      "question": "Which of the following are prohibited for financial institutions?\nI. Accepting deposits from a shell bank\nII. Keeping a numbered account without the account holder’s name\nIII. Maintaining a relationship with a foreign PEP after obtaining senior management approval\nIV. Creating account records under a pseudonym",
+      "options": [
+        "I, II and IV only",
+        "I and II only",
+        "II, III and IV only",
+        "I and IV only"
+      ],
+      "answer": 0,
+      "explanation": "Dealing with shell banks and keeping accounts under pseudonyms, fictitious names or numbers without the holder’s name are prohibited; a foreign PEP relationship approved by senior management is permitted."
+    },
+    {
+      "id": "C05-037",
+      "level": "intermediate",
+      "section": "3. Prohibitions",
+      "question": "Which Articles of Decision No. 10 of 2019 set out the types of business that financial institutions and DNFBPs are prohibited from engaging with?",
+      "options": [
+        "Articles 16, 17 and 18",
+        "Articles 13 and 14",
+        "Articles 9, 10 and 11",
+        "Articles 19 and 23"
+      ],
+      "answer": 1,
+      "explanation": "The prohibitions are in Articles 13 and 14; Articles 16–18 deal with STRs and Articles 9–11 with beneficial ownership."
+    },
+    {
+      "id": "C05-038",
+      "level": "advanced",
+      "section": "3. Prohibitions",
+      "question": "Which of the following is NOT a prohibited practice for a financial institution?",
+      "options": [
+        "Opening an account for a customer under a fictitious name",
+        "Relying on a third party within the same group to undertake CDD measures",
+        "Accepting funds from a shell bank",
+        "Maintaining a business relationship where CDD measures cannot be undertaken"
+      ],
+      "answer": 1,
+      "explanation": "Reliance on group third parties for CDD is expressly permitted (subject to caveats); the other practices are all prohibited."
+    },
+    {
+      "id": "C05-039",
+      "level": "intermediate",
+      "section": "4. Politically Exposed Persons (PEPs)",
+      "question": "What distinguishes a domestic PEP from a foreign PEP?",
+      "options": [
+        "Whether the person holds UAE nationality",
+        "Whether the person is currently resident in the UAE",
+        "Whether the person currently holds, or has previously held, the function",
+        "Whether the prominent public function was entrusted in the UAE or in another country"
+      ],
+      "answer": 3,
+      "explanation": "A PEP is a natural person who is or has been entrusted with a prominent public function in the UAE (domestic PEP) or any other foreign country (foreign PEP)."
+    },
+    {
+      "id": "C05-040",
+      "level": "advanced",
+      "section": "4. Politically Exposed Persons (PEPs)",
+      "question": "Which of the following fall within the definition of a PEP in Decision No. 10 of 2019?\nI. The spouse of a PEP\nII. The spouse of a PEP’s child\nIII. A PEP’s brother\nIV. An individual with joint ownership rights in a legal person with a PEP",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "II, III and IV only",
+        "I, II and IV only"
+      ],
+      "answer": 3,
+      "explanation": "Direct family members are the spouse, children, spouses of children and parents, and close associates include joint owners with a PEP; siblings are not listed."
+    },
+    {
+      "id": "C05-041",
+      "level": "advanced",
+      "section": "4. Politically Exposed Persons (PEPs)",
+      "question": "Which of the following is NOT given as an example of a prominent public function for PEP purposes?",
+      "options": [
+        "A senior executive manager of a state-owned corporation",
+        "A senior official of a political party",
+        "A person previously entrusted with the management of an international organisation",
+        "A junior clerk in a municipal government department"
+      ],
+      "answer": 3,
+      "explanation": "Examples include heads of state, senior politicians and officials, judicial or military officials, senior executives of state-owned corporations, senior party officials and those managing international organisations; junior officials are not included."
+    },
+    {
+      "id": "C05-042",
+      "level": "advanced",
+      "section": "4. Politically Exposed Persons (PEPs)",
+      "question": "In addition to normal CDD, a firm must do each of the following for a foreign PEP EXCEPT:",
+      "options": [
+        "Obtain senior management approval before establishing or continuing the relationship",
+        "Take reasonable measures to establish the source of funds",
+        "Conduct enhanced ongoing monitoring of the relationship",
+        "Notify the FIU before establishing the business relationship"
+      ],
+      "answer": 3,
+      "explanation": "The foreign PEP measures are risk management systems, senior management approval, establishing source of funds and enhanced ongoing monitoring; prior notification to the FIU is not required."
+    },
+    {
+      "id": "C05-043",
+      "level": "advanced",
+      "section": "4. Politically Exposed Persons (PEPs)",
+      "question": "A broker onboards a customer who is a domestic PEP. The relationship is assessed as NOT high risk. Which statement is correct?",
+      "options": [
+        "The broker must apply exactly the same measures as for a foreign PEP in every case",
+        "No measures beyond standard CDD are needed, as domestic PEPs are exempt from the PEP rules",
+        "The broker must take sufficient measures to identify PEP status, but senior management approval, source of funds checks and enhanced monitoring apply only if the relationship is high risk",
+        "The broker must obtain SCA approval before accepting the customer"
+      ],
+      "answer": 2,
+      "explanation": "For domestic PEPs the firm must take sufficient measures to identify them, and apply the foreign-PEP steps (approval, source of funds, enhanced monitoring) when there is a high-risk business relationship (Article 15)."
+    },
+    {
+      "id": "C05-044",
+      "level": "advanced",
+      "section": "4. Politically Exposed Persons (PEPs)",
+      "question": "An existing customer of a bank is appointed as a senior government official in another country. What is required to keep the relationship going?",
+      "options": [
+        "Senior management approval to continue the existing relationship, plus the other foreign PEP measures",
+        "Nothing further, as approval is needed only when establishing a new relationship",
+        "Immediate termination of the relationship",
+        "An STR to the FIU, as a change of PEP status is itself suspicious"
+      ],
+      "answer": 0,
+      "explanation": "For foreign PEPs, senior management approval is required before establishing a business relationship or continuing an existing one."
+    },
+    {
+      "id": "C05-045",
+      "level": "advanced",
+      "section": "4. Politically Exposed Persons (PEPs)",
+      "question": "An insurer finds that the beneficiary of a family takaful policy due for pay out is a PEP. Which action is required?",
+      "options": [
+        "Refuse to pay out until the FIU approves",
+        "Pay out without further action, as PEP rules do not apply to beneficiaries",
+        "Obtain approval from the Securities and Commodities Authority before paying out",
+        "Inform senior management before paying out, examine the overall relationship and consider an STR to the FIU"
+      ],
+      "answer": 3,
+      "explanation": "If the beneficiary or beneficial owner of a life or family takaful policy is a PEP, senior management should be informed before pay out, the relationship examined, and an STR considered."
+    },
+    {
+      "id": "C05-046",
+      "level": "intermediate",
+      "section": "4. Politically Exposed Persons (PEPs)",
+      "question": "Whose approval is required before a firm establishes a business relationship with a foreign PEP?",
+      "options": [
+        "The compliance officer",
+        "The FIU",
+        "The board of the SCA",
+        "Senior management"
+      ],
+      "answer": 3,
+      "explanation": "Senior management approval is required before establishing (or continuing) a business relationship with a foreign PEP."
+    },
+    {
+      "id": "C05-047",
+      "level": "intermediate",
+      "section": "4. Politically Exposed Persons (PEPs)",
+      "question": "Which Article of Decision No. 10 of 2019 contains the definition of a politically exposed person?",
+      "options": [
+        "Article 15",
+        "Article 6",
+        "Article 22",
+        "Article 1"
+      ],
+      "answer": 3,
+      "explanation": "The PEP definition is in Article 1; the required measures for PEPs are in Article 15."
+    },
+    {
+      "id": "C05-048",
+      "level": "intermediate",
+      "section": "5. Suspicious Transaction Reports (STRs)",
+      "question": "When must a financial institution submit an STR to the FIU once it has reasonable grounds to suspect a transaction?",
+      "options": [
+        "Without any delay",
+        "Within five working days",
+        "After completing an internal investigation",
+        "In its next semi-annual compliance report"
+      ],
+      "answer": 0,
+      "explanation": "STRs must be submitted directly to the FIU without any delay once there are reasonable grounds to suspect."
+    },
+    {
+      "id": "C05-049",
+      "level": "intermediate",
+      "section": "5. Suspicious Transaction Reports (STRs)",
+      "question": "What minimum transaction value must be reached before an STR is required?",
+      "options": [
+        "AED 55,000",
+        "AED 3,500",
+        "AED 50,000",
+        "There is no minimum: an STR is required regardless of the amount"
+      ],
+      "answer": 3,
+      "explanation": "STRs are required regardless of the amount; the AED 55,000 and AED 3,500 figures are CDD thresholds for occasional transactions."
+    },
+    {
+      "id": "C05-050",
+      "level": "advanced",
+      "section": "5. Suspicious Transaction Reports (STRs)",
+      "question": "In which of the following cases must an STR be submitted to the FIU?\nI. A firm has reasonable grounds to suspect that funds are partly the proceeds of crime\nII. A customer attempts but abandons a transaction that the firm reasonably suspects is related to crime\nIII. A firm reasonably suspects funds are intended to be used in a crime in future\nIV. A large transaction that is consistent with the customer’s profile, with no grounds for suspicion",
+      "options": [
+        "I and III only",
+        "I, II and III only",
+        "I and II only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "STRs cover transactions, attempted transactions or funds that are wholly or partly proceeds of crime, related to crime or intended to be used in it; size alone is not a ground for suspicion."
+    },
+    {
+      "id": "C05-051",
+      "level": "intermediate",
+      "section": "5. Suspicious Transaction Reports (STRs)",
+      "question": "By what means should an STR be submitted?",
+      "options": [
+        "Through the FIU’s electronic system or other means approved by the FIU",
+        "Through the Securities and Commodities Authority’s online portal",
+        "By letter to the firm’s supervisory authority, which forwards it to the FIU",
+        "Through the firm’s external auditor"
+      ],
+      "answer": 0,
+      "explanation": "STRs are submitted directly to the FIU via its electronic system or any other means approved by the FIU."
+    },
+    {
+      "id": "C05-052",
+      "level": "advanced",
+      "section": "5. Suspicious Transaction Reports (STRs)",
+      "question": "A customer’s account agreement contains a strict confidentiality clause. The bank forms reasonable grounds to suspect the customer’s funds. Which statement is correct?",
+      "options": [
+        "The bank must first obtain the customer’s consent to override the clause",
+        "The bank may file only if a court order lifts the confidentiality obligation",
+        "The bank must file the STR, as complying with the requirement is not a breach of banking or contractual secrecy",
+        "The bank must file but must inform the customer that the clause has been overridden"
+      ],
+      "answer": 2,
+      "explanation": "Adherence to STR requirements is not a breach of banking or contractual secrecy, and informing the customer would amount to tipping off."
+    },
+    {
+      "id": "C05-053",
+      "level": "advanced",
+      "section": "5. Suspicious Transaction Reports (STRs)",
+      "question": "In which situation would a lawyer NOT be exempt from the STR requirements?",
+      "options": [
+        "Where the information was obtained while arranging a transfer of a client’s funds, not subject to professional confidentiality and unrelated to legal advice or proceedings",
+        "Where the information was obtained while assessing the client’s legal position",
+        "Where the information was obtained while representing the client in arbitration",
+        "Where the information was obtained while providing a legal opinion on legal proceedings"
+      ],
+      "answer": 0,
+      "explanation": "The exemption covers assessing a client’s legal position, defending or representing them before judiciary authorities, arbitration or mediation, and legal opinions on proceedings; other activities are not covered."
+    },
+    {
+      "id": "C05-054",
+      "level": "advanced",
+      "section": "5. Suspicious Transaction Reports (STRs)",
+      "question": "An employee files an STR in good faith. The customer is later shown to be innocent and threatens to sue the employee. Which statement is correct?",
+      "options": [
+        "The employee is not subject to any administrative, civil or criminal liability for the report",
+        "The employee is protected from criminal liability but not from civil claims",
+        "The employee is protected only if the suspicion is later proven",
+        "Only the compliance officer, not other employees, is protected"
+      ],
+      "answer": 0,
+      "explanation": "Financial institutions, DNFBPs and their board members, employees and authorised representatives are not subject to administrative, civil or criminal liability for reporting to the FIU in good faith."
+    },
+    {
+      "id": "C05-055",
+      "level": "advanced",
+      "section": "5. Suspicious Transaction Reports (STRs)",
+      "question": "Which statement about suspicion indicators is correct?",
+      "options": [
+        "Indicators are issued solely by the FIU, so firms need not develop their own",
+        "Indicators are fixed when the firm is licensed and are not changed thereafter",
+        "Firms must put indicators in place and update them to reflect developing crime methods and instructions from the FIU and supervisory authorities",
+        "Indicators apply only to transactions above AED 55,000"
+      ],
+      "answer": 2,
+      "explanation": "Firms must put indicators in place to identify suspicions and update them to reflect the development and diversity of methods, in compliance with FIU and supervisory instructions."
+    },
+    {
+      "id": "C05-056",
+      "level": "advanced",
+      "section": "5. Suspicious Transaction Reports (STRs)",
+      "question": "A customer asks a bank clerk why her transfer has been delayed. The clerk knows that an internal report has been raised and the compliance officer intends to file an STR, but nothing has yet been sent to the FIU. What should the clerk do?",
+      "options": [
+        "Not disclose, directly or indirectly, that a report has been made or is intended",
+        "Tell her about the internal report, as no STR has yet been filed",
+        "Hint that compliance is reviewing the transfer, as long as the STR is not mentioned",
+        "Explain the position once the FIU has acknowledged the STR"
+      ],
+      "answer": 0,
+      "explanation": "Staff must not disclose, directly or indirectly, to the customer or anyone else that they have reported or are intending to report a suspicious transaction."
+    },
+    {
+      "id": "C05-057",
+      "level": "advanced",
+      "section": "6. Practical Measures",
+      "question": "A firm may use a third party service provider to undertake CDD, subject to caveats. Which of the following is NOT one of those caveats?",
+      "options": [
+        "The firm must immediately obtain the identification data collected through the CDD measures",
+        "Responsibility for the validity of the CDD measures transfers to the third party",
+        "The firm must ensure copies of CDD documents can be obtained without delay upon request",
+        "The firm must ensure the third party is regulated and supervised and adheres to CDD and record-keeping requirements"
+      ],
+      "answer": 1,
+      "explanation": "The firm itself remains responsible for the validity of the CDD measures undertaken by a third party (Article 19 of Decision No. 10 of 2019)."
+    },
+    {
+      "id": "C05-058",
+      "level": "advanced",
+      "section": "6. Practical Measures",
+      "question": "A UAE broker relies on a regulated affiliate in its group to perform CDD on new clients. A supervisor later finds deficiencies in that CDD. Who is responsible for the validity of the measures?",
+      "options": [
+        "The affiliate alone, as it performed the measures",
+        "The broker, which remains responsible for the validity of the CDD measures",
+        "The broker and the affiliate equally, by law",
+        "The affiliate’s own supervisory authority"
+      ],
+      "answer": 1,
+      "explanation": "Reliance on a third party, including a group entity, is permitted, but the relying firm remains responsible for the validity of the measures."
+    },
+    {
+      "id": "C05-059",
+      "level": "intermediate",
+      "section": "6. Practical Measures",
+      "question": "When a firm relies on a third party to carry out CDD, when must it obtain the identification data collected?",
+      "options": [
+        "Within five years",
+        "Immediately",
+        "Only when the FIU requests it",
+        "At the customer’s next periodic review"
+      ],
+      "answer": 1,
+      "explanation": "The firm must immediately obtain the identification data and other necessary information collected through the CDD measures."
+    },
+    {
+      "id": "C05-060",
+      "level": "advanced",
+      "section": "6. Practical Measures",
+      "question": "A brokerage plans to launch a new mobile trading app through which both new and existing products will be offered. What must it do?",
+      "options": [
+        "Identify and assess the money laundering and terrorist financing risks that may arise and take appropriate measures to manage and mitigate them",
+        "Obtain the FIU’s approval before launch",
+        "Nothing additional, as the products themselves are not new",
+        "Apply simplified CDD to app customers, as the channel is electronic"
+      ],
+      "answer": 0,
+      "explanation": "When developing new products and practices, including new means of delivering new and existing products, firms must identify and assess the ML/TF risks and take measures to manage them (Article 23)."
+    },
+    {
+      "id": "C05-061",
+      "level": "advanced",
+      "section": "6. Practical Measures",
+      "question": "Which of the following must be included in a firm’s internal AML/CFT policies, procedures and controls?\nI. Procedures for managing the risk of business relationships before verification is completed\nII. Procedures for reporting suspicious transactions\nIII. Screening procedures to ensure the competence of new staff\nIV. A requirement for the compliance officer to approve every customer transaction",
+      "options": [
+        "II and III only",
+        "I and II only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The required elements include CDD and pre-verification risk management, STR procedures, compliance arrangements, staff screening, training and independent audit; approval of every transaction is not required."
+    },
+    {
+      "id": "C05-062",
+      "level": "advanced",
+      "section": "6. Practical Measures",
+      "question": "Each of the following must be included in a firm’s internal AML/CFT policies, procedures and controls EXCEPT:",
+      "options": [
+        "An independent audit function to test the effectiveness and adequacy of the policies",
+        "Annual rotation of the compliance officer",
+        "Periodic programmes and workshops to build the capabilities of the compliance officer and other employees",
+        "Appropriate compliance arrangements, including appointing a compliance officer"
+      ],
+      "answer": 1,
+      "explanation": "Article 20 requires an independent audit function, periodic training and appointment of a compliance officer, among others; rotation of the compliance officer is not a requirement."
+    },
+    {
+      "id": "C05-063",
+      "level": "intermediate",
+      "section": "6. Practical Measures",
+      "question": "Internal AML/CFT policies, procedures and controls must be commensurate with what?",
+      "options": [
+        "The firm’s paid-up capital",
+        "The number of STRs filed in the previous year",
+        "The size of the firm’s largest client",
+        "The risks, reflecting the nature and size of the business"
+      ],
+      "answer": 3,
+      "explanation": "Internal policies, procedures and controls must be commensurate with the risks, reflecting the nature and size of the business, and apply to all branches and subsidiaries."
+    },
+    {
+      "id": "C05-064",
+      "level": "intermediate",
+      "section": "6. Practical Measures",
+      "question": "How often must the compliance officer prepare and submit reports on the internal rules and procedures to senior management?",
+      "options": [
+        "Semi-annually",
+        "Quarterly",
+        "Annually",
+        "Monthly"
+      ],
+      "answer": 0,
+      "explanation": "The compliance officer prepares and submits semi-annual reports to senior management (Article 21 of Decision No. 10 of 2019)."
+    },
+    {
+      "id": "C05-065",
+      "level": "advanced",
+      "section": "6. Practical Measures",
+      "question": "To whom must a copy of the compliance officer’s periodic report to senior management be sent, and with what?",
+      "options": [
+        "The relevant supervisory authority, with senior management’s remarks and decisions",
+        "The FIU, with the compliance officer’s list of pending STRs",
+        "The firm’s external auditor, with the board’s signed approval",
+        "All shareholders, with the firm’s annual accounts"
+      ],
+      "answer": 0,
+      "explanation": "The report is copied to the relevant supervisory authority with senior management’s remarks and decisions."
+    },
+    {
+      "id": "C05-066",
+      "level": "advanced",
+      "section": "6. Practical Measures",
+      "question": "Which of the following are tasks of the compliance officer?\nI. Detecting money laundering and terrorist financing transactions\nII. Approving business relationships with foreign PEPs in place of senior management\nIII. Preparing, executing and documenting ongoing AML/CFT training programmes for employees\nIV. Collaborating with the supervisory authority and the FIU and giving them access to necessary records",
+      "options": [
+        "I and III only",
+        "I, III and IV only",
+        "I, II and IV only",
+        "II, III and IV only"
+      ],
+      "answer": 1,
+      "explanation": "Detection, training and collaboration with the supervisor and FIU are compliance officer tasks; approving foreign PEP relationships is a senior management responsibility."
+    },
+    {
+      "id": "C05-067",
+      "level": "intermediate",
+      "section": "6. Practical Measures",
+      "question": "Within a firm, who is responsible for receiving and scrutinising data on potentially suspicious transactions and deciding whether to notify the FIU?",
+      "options": [
+        "The head of internal audit",
+        "The compliance officer",
+        "The chief executive officer",
+        "The chairman of the board"
+      ],
+      "answer": 1,
+      "explanation": "Receiving, reviewing and scrutinising data on potentially suspicious transactions and deciding to notify the FIU, in complete confidentiality, is a compliance officer task."
+    },
+    {
+      "id": "C05-068",
+      "level": "intermediate",
+      "section": "7. Record Keeping Requirements",
+      "question": "For what minimum period must financial institutions and DNFBPs retain records of transactions and CDD?",
+      "options": [
+        "Three years",
+        "Six years",
+        "Ten years",
+        "Five years"
+      ],
+      "answer": 3,
+      "explanation": "Under Article 24 of Decision No. 10 of 2019, records must be kept for no less than five years."
+    },
+    {
+      "id": "C05-069",
+      "level": "advanced",
+      "section": "7. Record Keeping Requirements",
+      "question": "From which point does the minimum record retention period run?",
+      "options": [
+        "The date of completion of the transaction or termination of the business relationship",
+        "The date the account was opened",
+        "The date any STR relating to the customer was filed",
+        "The end of the financial year in which the customer was onboarded"
+      ],
+      "answer": 0,
+      "explanation": "Records must be kept for no less than five years from the date of completion of the transaction or termination of the business relationship."
+    },
+    {
+      "id": "C05-070",
+      "level": "advanced",
+      "section": "7. Record Keeping Requirements",
+      "question": "Which of the following must be retained under the record keeping requirements?\nI. Records obtained through CDD measures and ongoing monitoring\nII. Account files and business correspondence\nIII. Copies of STRs and the results of any analysis\nIV. Copies of personal identification documents",
+      "options": [
+        "I, II, III and IV",
+        "I and II only",
+        "I, II and IV only",
+        "II, III and IV only"
+      ],
+      "answer": 0,
+      "explanation": "Records include CDD and ongoing monitoring records, account files and correspondence, copies of personal identification documents, STRs and results of analysis."
+    },
+    {
+      "id": "C05-071",
+      "level": "advanced",
+      "section": "7. Record Keeping Requirements",
+      "question": "A competent authority asks a firm for a customer’s CDD file and correspondence. When must the firm make it available?",
+      "options": [
+        "Within 30 days of the request",
+        "Within five working days",
+        "Immediately upon request",
+        "After obtaining the customer’s consent"
+      ],
+      "answer": 2,
+      "explanation": "All customer information, records and correspondence must be made available immediately to the competent authorities upon request."
+    },
+    {
+      "id": "C05-072",
+      "level": "intermediate",
+      "section": "7. Record Keeping Requirements",
+      "question": "How must AML/CFT records and documents be organised?",
+      "options": [
+        "So as to permit data analysis and tracking of financial transactions",
+        "Alphabetically by customer surname only",
+        "In hard copy at the firm’s head office",
+        "By product type, separately from CDD records"
+      ],
+      "answer": 0,
+      "explanation": "Records must be organised so as to permit data analysis and tracking of financial transactions."
+    },
+    {
+      "id": "C05-073",
+      "level": "intermediate",
+      "section": "8. Penalties",
+      "question": "What is the range of administrative fines that may be imposed on a financial institution or DNFBP for each violation of the AML/CFT law and regulations?",
+      "options": [
+        "AED 100,000 to AED 5,000,000",
+        "AED 50,000 to AED 1,000,000",
+        "AED 500,000 to AED 50,000,000",
+        "AED 50,000 to AED 5,000,000"
+      ],
+      "answer": 3,
+      "explanation": "Administrative penalties are no less than AED 50,000 and no more than AED 5,000,000 for each violation; AED 500,000–50,000,000 is the criminal fine for legal persons."
+    },
+    {
+      "id": "C05-074",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "Each of the following is an administrative penalty that a supervisory authority may impose on a financial institution for AML/CFT violations EXCEPT:",
+      "options": [
+        "Banning the violator from working in the related sector for a period it determines",
+        "Court-ordered dissolution of the institution and closure of its offices",
+        "Constraining the powers of responsible board or management members, including appointing a temporary inspector",
+        "Cancelling the violator’s licence"
+      ],
+      "answer": 1,
+      "explanation": "Dissolution and closure of offices is a criminal sanction ordered by the court when a legal person is convicted of financing terrorism, not an administrative penalty."
+    },
+    {
+      "id": "C05-075",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "After imposing administrative penalties for AML/CFT violations, what will the supervisory authority do?",
+      "options": [
+        "Keep the penalties confidential to protect the institution’s reputation",
+        "Publish the penalties, and it may request regular reports on the measures taken to correct the violation",
+        "Refer every case automatically to the criminal courts",
+        "Notify the institution’s customers individually"
+      ],
+      "answer": 1,
+      "explanation": "The supervisory authority will publish the penalties and may request regular reports on the corrective measures taken."
+    },
+    {
+      "id": "C05-076",
+      "level": "intermediate",
+      "section": "8. Penalties",
+      "question": "What is the maximum term of imprisonment for a person who commits or attempts to commit money laundering, in the absence of aggravating factors?",
+      "options": [
+        "Five years",
+        "Ten years",
+        "Three years",
+        "Life imprisonment"
+      ],
+      "answer": 1,
+      "explanation": "The basic money laundering offence carries imprisonment not exceeding ten years and/or a fine of AED 100,000 to AED 5,000,000 (Article 22)."
+    },
+    {
+      "id": "C05-077",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "What fine range applies to the basic offence of money laundering by a natural person?",
+      "options": [
+        "AED 300,000 to AED 10,000,000",
+        "AED 100,000 to AED 5,000,000",
+        "AED 50,000 to AED 5,000,000",
+        "AED 100,000 to AED 1,000,000"
+      ],
+      "answer": 1,
+      "explanation": "A person committing or attempting money laundering faces a fine of no less than AED 100,000 and no more than AED 5,000,000, and/or up to ten years’ imprisonment."
+    },
+    {
+      "id": "C05-078",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "A person launders the proceeds of crime through a non-profit organisation. Which penalty applies?",
+      "options": [
+        "Imprisonment not exceeding ten years and/or a fine of AED 100,000 to AED 5,000,000",
+        "Life imprisonment or temporary imprisonment of at least ten years",
+        "A fine of AED 500,000 to AED 50,000,000",
+        "Temporary imprisonment and a fine of AED 300,000 to AED 10,000,000"
+      ],
+      "answer": 3,
+      "explanation": "Committing money laundering through a non-profit organisation is an aggravating factor attracting temporary imprisonment and a fine of AED 300,000 to AED 10,000,000 (Article 22)."
+    },
+    {
+      "id": "C05-079",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "Which of the following circumstances attract the higher penalty of temporary imprisonment and a fine of AED 300,000 to AED 10,000,000 for money laundering?\nI. The perpetrator abuses the influence or power granted by their profession\nII. The crime is committed through an organised crime group\nIII. The perpetrator is a repeat offender\nIV. The laundered amount is below AED 55,000",
+      "options": [
+        "I, II and III only",
+        "I and II only",
+        "II and III only",
+        "I, III and IV only"
+      ],
+      "answer": 0,
+      "explanation": "The aggravating factors are abuse of professional influence or power, use of a non-profit organisation, use of an organised crime group and repeat offending; a small amount is not one."
+    },
+    {
+      "id": "C05-080",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "A person attempts to launder money but is stopped before the transaction is completed. What penalty applies?",
+      "options": [
+        "Half of the penalty prescribed for the completed offence",
+        "The full penalty prescribed for perpetrating the offence",
+        "Administrative penalties only",
+        "No penalty, as no proceeds were actually laundered"
+      ],
+      "answer": 1,
+      "explanation": "An attempt to commit a money laundering offence is punishable by the full penalty prescribed for perpetrating the same offence."
+    },
+    {
+      "id": "C05-081",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "Which penalty applies to a person who uses funds for terrorist financing?",
+      "options": [
+        "Life imprisonment or temporary imprisonment of no less than ten years, and a fine of AED 300,000 to AED 10,000,000",
+        "Imprisonment not exceeding ten years and/or a fine of AED 100,000 to AED 5,000,000",
+        "Temporary imprisonment and a fine of no less than AED 300,000, with no life sentence available",
+        "Imprisonment of no less than six months and/or a fine of AED 100,000 to AED 500,000"
+      ],
+      "answer": 0,
+      "explanation": "Terrorist financing carries life imprisonment or temporary imprisonment of no less than ten years and a fine of AED 300,000 to AED 10,000,000 (Article 22)."
+    },
+    {
+      "id": "C05-082",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "How does the penalty for using funds to finance illegal organisations compare with that for terrorist financing?",
+      "options": [
+        "Both carry life imprisonment and a fine of AED 300,000 to AED 10,000,000",
+        "Illegal organisations: imprisonment not exceeding ten years and a fine of AED 100,000 to AED 5,000,000; terrorist financing: life imprisonment only",
+        "Illegal organisations: temporary imprisonment and a fine of no less than AED 300,000; terrorist financing: life or temporary imprisonment of at least ten years plus a fine of AED 300,000 to AED 10,000,000",
+        "Illegal organisations: administrative penalties only; terrorist financing: temporary imprisonment of at least ten years"
+      ],
+      "answer": 2,
+      "explanation": "Financing illegal organisations carries temporary imprisonment and a fine of at least AED 300,000, while terrorist financing can carry life imprisonment."
+    },
+    {
+      "id": "C05-083",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "An offender charged with financing an illegal organisation gives the authorities information that leads to the arrest of the other perpetrators. What may the court do?",
+      "options": [
+        "Commute the sentence or exempt the offender from it",
+        "Nothing, as cooperation cannot affect a mandatory sentence",
+        "Reduce only the fine, not any term of imprisonment",
+        "Transfer the case to the supervisory authority for administrative penalties"
+      ],
+      "answer": 0,
+      "explanation": "The court may commute or exempt offenders from a sentence if they provide information leading to the disclosure, prosecution or arrest of the perpetrators."
+    },
+    {
+      "id": "C05-084",
+      "level": "intermediate",
+      "section": "8. Penalties",
+      "question": "What fine range applies to a legal person where its representatives, managers or agents commit money laundering or terrorist financing in its name or for its account?",
+      "options": [
+        "AED 300,000 to AED 10,000,000",
+        "AED 50,000 to AED 5,000,000",
+        "AED 100,000 to AED 5,000,000",
+        "AED 500,000 to AED 50,000,000"
+      ],
+      "answer": 3,
+      "explanation": "Legal persons face a fine of no less than AED 500,000 and no more than AED 50,000,000 (Article 23)."
+    },
+    {
+      "id": "C05-085",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "A company is convicted of financing terrorism through the acts of its managers. Which additional order will the court make specifically because the conviction is for financing terrorism?",
+      "options": [
+        "Dissolution of the company and closure of the offices where its activities are performed",
+        "A bar on trading in securities for a period not exceeding one year",
+        "Appointment of a temporary inspector by the supervisory authority",
+        "A requirement to submit semi-annual reports to the FIU"
+      ],
+      "answer": 0,
+      "explanation": "If a legal person is convicted of financing terrorism, the court will order its dissolution and the closure of its offices; the court will also order publication of a summary of the judgment at its expense."
+    },
+    {
+      "id": "C05-086",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "What penalty applies to a failure to report suspicions, or gross negligence in implementing suspicion-related procedures?",
+      "options": [
+        "Imprisonment of at least six months and/or a fine of AED 100,000 to AED 500,000",
+        "A fine of AED 50,000 to AED 5,000,000 only",
+        "Imprisonment and/or a fine of AED 100,000 to AED 1,000,000",
+        "Imprisonment not exceeding ten years and a fine of AED 300,000 to AED 10,000,000"
+      ],
+      "answer": 2,
+      "explanation": "Failure to report suspicions, or gross negligence in related procedures, can result in imprisonment and/or a fine of AED 100,000 to AED 1,000,000 (Article 24)."
+    },
+    {
+      "id": "C05-087",
+      "level": "advanced",
+      "section": "8. Penalties",
+      "question": "A broker’s employee warns a customer that his transactions are being reviewed because of suspicions. What penalty does the employee face?",
+      "options": [
+        "Imprisonment and/or a fine of AED 100,000 to AED 1,000,000",
+        "Imprisonment of no less than six months and/or a fine of AED 100,000 to AED 500,000",
+        "An administrative fine of AED 50,000 to AED 5,000,000",
+        "Imprisonment not exceeding ten years and/or a fine of AED 100,000 to AED 5,000,000"
+      ],
+      "answer": 1,
+      "explanation": "Warning a person about suspicions or revealing a transaction under review is tipping off, punishable by at least six months’ imprisonment and/or a fine of AED 100,000 to AED 500,000 (Article 25); AED 1,000,000 is the cap for failure to report."
+    },
+    {
+      "id": "C05-088",
+      "level": "intermediate",
+      "section": "9. Market Abuse Regulations in the UAE",
+      "question": "Under Article 16 of the Regulations as to Trading, Clearing, Settlement, Transfer of Ownership and Custody of Securities, what is the status of a dealing in securities made with the aim of deceiving other parties?",
+      "options": [
+        "It is valid but subject to a fine",
+        "It is null and void",
+        "It is valid once settled",
+        "It is voidable only at the request of the counterparty"
+      ],
+      "answer": 1,
+      "explanation": "Article 16 provides that any dealing in securities with the aim of deceiving other transacting parties will be null and void."
+    },
+    {
+      "id": "C05-089",
+      "level": "advanced",
+      "section": "9. Market Abuse Regulations in the UAE",
+      "question": "A trader repeatedly buys and sells the same shares between accounts he controls so that other investors believe there is an active market in the stock. How is this treated under Article 16 of the trading regulations?",
+      "options": [
+        "It is a series of illusory transactions deemed to be a form of deception",
+        "It is permitted, provided no rumours are spread",
+        "It is insider dealing on undisclosed information",
+        "It is permitted, provided the trades are reported to the exchange"
+      ],
+      "answer": 0,
+      "explanation": "Resorting to a series of illusory transactions to delude others as to the existence of an active market is deemed a form of deception under Article 16."
+    },
+    {
+      "id": "C05-090",
+      "level": "intermediate",
+      "section": "9. Market Abuse Regulations in the UAE",
+      "question": "What range of imprisonment applies under Article 37 of the Regulations as to Disclosure and Transparency for market abuse offences?",
+      "options": [
+        "Not less than three months and not more than three years",
+        "Not less than six months and not more than three years",
+        "Not less than three months and not more than ten years",
+        "Not exceeding one year"
+      ],
+      "answer": 0,
+      "explanation": "Article 37 provides for imprisonment of not less than three months and not more than three years, and/or a fine of AED 100,000 to AED 1 million."
+    },
+    {
+      "id": "C05-091",
+      "level": "intermediate",
+      "section": "9. Market Abuse Regulations in the UAE",
+      "question": "What fine range applies under Article 37 of the Regulations as to Disclosure and Transparency?",
+      "options": [
+        "AED 50,000 to AED 5 million",
+        "AED 100,000 to AED 1 million",
+        "AED 100,000 to AED 500,000",
+        "AED 300,000 to AED 10 million"
+      ],
+      "answer": 1,
+      "explanation": "Article 37 provides for a fine of not less than AED 100,000 and not more than AED 1 million, or imprisonment, or both."
+    },
+    {
+      "id": "C05-092",
+      "level": "advanced",
+      "section": "9. Market Abuse Regulations in the UAE",
+      "question": "Which of the following acts make a person liable to the penalties in Article 37 of the Regulations as to Disclosure and Transparency?\nI. Furnishing untrue information that affects the market value of securities\nII. Dealing in securities on the basis of undisclosed information acquired by virtue of position\nIII. Buying shares on the basis of the issuer’s published annual results\nIV. Spreading tendentious rumours about the buying or selling of shares",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I and IV only",
+        "I, II and IV only"
+      ],
+      "answer": 3,
+      "explanation": "Article 37 covers untrue information, dealing on unpublicised information acquired by position, spreading tendentious rumours and exploiting unpublicised information; trading on published results is legitimate."
+    },
+    {
+      "id": "C05-093",
+      "level": "advanced",
+      "section": "9. Market Abuse Regulations in the UAE",
+      "question": "What is the maximum period for which the SCA may bar an investor from trading as an administrative sanction?",
+      "options": [
+        "Three years from the date of the decision",
+        "Six months from the date of the decision",
+        "Five years from the date of the decision",
+        "One year from the date of the decision"
+      ],
+      "answer": 3,
+      "explanation": "The SCA board may impose a monetary penalty and/or bar any investor, natural or juristic, from trading for a period not exceeding one year from the date of the decision."
+    },
+    {
+      "id": "C05-094",
+      "level": "advanced",
+      "section": "9. Market Abuse Regulations in the UAE",
+      "question": "An investor places a series of large orders intending to push up a share’s price so that other investors will join in buying. What is the status of this act under Article 16 of the trading regulations?",
+      "options": [
+        "It is valid unless the price rise exceeds a set percentage",
+        "It is valid but must be disclosed to the SCA",
+        "It is null and void only if the investor is an insider",
+        "It is null and void"
+      ],
+      "answer": 3,
+      "explanation": "Any act aimed at causing a rise or fall in a security’s price with the intention of encouraging others to join in as buyers or sellers is null and void under Article 16."
+    },
+    {
+      "id": "C05-095",
+      "level": "intermediate",
+      "section": "10. Conflicts of Interest Accepted Practice in the UAE",
+      "question": "What is a ‘Chinese wall’?",
+      "options": [
+        "A physical barrier between a firm’s trading floor and its back office",
+        "A rule requiring all client information to be shared with the compliance department",
+        "An arrangement under which information held in one part of a firm is withheld from, or at least not used by, people in another part of the business",
+        "A limit on the volume of trades an employee may place for their own account"
+      ],
+      "answer": 2,
+      "explanation": "A Chinese wall is an arrangement whereby information held by an employee in one part of the business is withheld from (or not used by) people in another part."
+    },
+    {
+      "id": "C05-096",
+      "level": "advanced",
+      "section": "10. Conflicts of Interest Accepted Practice in the UAE",
+      "question": "Under accepted practice, the requirement to withhold information behind a Chinese wall applies only to what extent?",
+      "options": [
+        "Both parts of the business must be carrying on regulated activities",
+        "The information must relate to a listed security",
+        "At least one of the parts of the business must be carrying on a regulated activity, or an activity in connection with one",
+        "The firm must have more than one office"
+      ],
+      "answer": 2,
+      "explanation": "The requirement applies only to the extent that at least one of the parts of the business is carrying on regulated activities or an activity carried on in connection with a regulated activity."
+    },
+    {
+      "id": "C05-097",
+      "level": "advanced",
+      "section": "10. Conflicts of Interest Accepted Practice in the UAE",
+      "question": "Which of the following is part of the requirement to maintain Chinese walls?",
+      "options": [
+        "Obtaining annual SCA certification of the arrangements",
+        "Locating the separated business areas in different buildings",
+        "Taking reasonable steps to ensure the arrangements remain effective and are adequately monitored",
+        "Disclosing the content of the withheld information to affected clients"
+      ],
+      "answer": 2,
+      "explanation": "The requirement to maintain Chinese walls includes taking reasonable steps to ensure the arrangements remain effective and are adequately monitored."
+    },
+    {
+      "id": "C05-098",
+      "level": "advanced",
+      "section": "10. Conflicts of Interest Accepted Practice in the UAE",
+      "question": "A financial analyst knows the content and likely timing of a research report that is not yet available to clients. When may the analyst undertake a personal transaction in the security concerned, outside any exception?",
+      "options": [
+        "Immediately, provided the trade is disclosed in the research",
+        "At any time, provided the trade is in the same direction as the recommendation",
+        "Once the draft has been reviewed by the issuer",
+        "Not until the recipients of the research have had a reasonable opportunity to act on it"
+      ],
+      "answer": 3,
+      "explanation": "Analysts who know the likely timing or content of unpublished research cannot trade until the recipients have had a reasonable opportunity to act on it."
+    },
+    {
+      "id": "C05-099",
+      "level": "advanced",
+      "section": "10. Conflicts of Interest Accepted Practice in the UAE",
+      "question": "Which of the following is given as an exception to the restriction on analysts and relevant persons trading ahead of investment research?",
+      "options": [
+        "Trading for the firm’s own proprietary book",
+        "Executing an instruction received from an execution-only client",
+        "A personal trade by the analyst’s spouse",
+        "A trade in the opposite direction to the research recommendation"
+      ],
+      "answer": 1,
+      "explanation": "The exceptions given are the receipt of an instruction from an execution-only client and a market maker acting in good faith."
+    },
+    {
+      "id": "C05-100",
+      "level": "advanced",
+      "section": "10. Conflicts of Interest Accepted Practice in the UAE",
+      "question": "Which of the following are rules on managing conflicts of interest in investment research?\nI. The firm and persons involved in research must not accept inducements from those with a material interest in its subject matter\nII. Favourable research coverage may be promised to issuers if disclosed\nIII. Issuers may not review draft research containing a recommendation or target price, other than to verify compliance with the firm’s legal obligations\nIV. Personal account transactions outside the exceptions require prior approval from compliance or legal, and only in exceptional circumstances",
+      "options": [
+        "I and III only",
+        "I, II and IV only",
+        "II, III and IV only",
+        "I, III and IV only"
+      ],
+      "answer": 3,
+      "explanation": "Firms must not accept inducements, must not promise favourable coverage, must restrict review of drafts with target prices, and personal trades outside the exceptions need prior compliance or legal approval."
+    }
+  ]
+}

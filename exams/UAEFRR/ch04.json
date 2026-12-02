@@ -1,0 +1,1405 @@
+{
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "C04-001",
+      "level": "intermediate",
+      "section": "1. The Central Depository",
+      "question": "The functions of the Depository Centre are laid down in which SCA decision?",
+      "options": [
+        "Decision No. 40 of 2015",
+        "Decision No. 13 of 2020",
+        "Decision No. 19 of 2018",
+        "Decision No. 23 of 2020"
+      ],
+      "answer": 2,
+      "explanation": "The Depository Centre’s functions (Article 8) are set out in the Authority’s Decision No. 19 of 2018. Decision No. 40 of 2015 covers share buy-backs."
+    },
+    {
+      "id": "C04-002",
+      "level": "advanced",
+      "section": "1. The Central Depository",
+      "question": "Two investors agree a transfer of shares listed on the DFM, but the transaction is never registered with the Depository Centre. What is the status of the transaction?",
+      "options": [
+        "It is valid but cannot be relied on against the issuer",
+        "It is voidable at the option of the buyer",
+        "It becomes valid once the market confirms the price",
+        "It is deemed null and void"
+      ],
+      "answer": 3,
+      "explanation": "One of the Depository Centre’s functions under Article 8 is keeping a register of all transactions in listed securities, and any transaction in listed securities that is not registered is deemed null and void."
+    },
+    {
+      "id": "C04-003",
+      "level": "advanced",
+      "section": "1. The Central Depository",
+      "question": "Which of the following is NOT one of the functions of the Depository Centre set out in Article 8 of Decision No. 19 of 2018?",
+      "options": [
+        "Registering pledges or liens on the ownership of securities",
+        "Maintaining investors’ bank account details to facilitate the distribution of cash dividends",
+        "Approving applications by issuers to list securities on the market",
+        "Opening accounts for investors to deposit securities to enable settlement"
+      ],
+      "answer": 2,
+      "explanation": "The Depository Centre opens investor accounts, registers transactions, keeps ownership records (including pledges and liens), ensures final settlement and keeps bank details for dividends; approving listings is not among its functions."
+    },
+    {
+      "id": "C04-004",
+      "level": "intermediate",
+      "section": "1. The Central Depository",
+      "question": "The Depository Centre must provide the Authority with a periodical, updated report on the equity percentages of shareholders holding more than what proportion of its capital?",
+      "options": [
+        "5%",
+        "10%",
+        "3%",
+        "25%"
+      ],
+      "answer": 0,
+      "explanation": "Under Article 10 the Depository Centre must report on shareholders who hold more than 5% of its capital, alongside its quarterly and annual financial reports."
+    },
+    {
+      "id": "C04-005",
+      "level": "advanced",
+      "section": "1. The Central Depository",
+      "question": "Which of the following correctly states the deadlines for the Depository Centre’s financial reporting to the Authority?",
+      "options": [
+        "Quarterly reports reviewed by the external auditor within 30 days of quarter end; audited annual report within three months of year end",
+        "Quarterly reports reviewed by the external auditor within 45 days of quarter end; audited annual report within 180 days of year end",
+        "Quarterly reports reviewed by the external auditor within 45 days of quarter end; audited annual report within three months of year end",
+        "Quarterly reports reviewed by the external auditor within 15 days of quarter end; audited annual report within four months of year end"
+      ],
+      "answer": 2,
+      "explanation": "Article 10 requires reviewed interim (quarterly) reports within 45 days of the quarter end and an audited annual report within three months of the end of the fiscal year. The 180-day period applies to Sukuk obligors, not the Depository Centre."
+    },
+    {
+      "id": "C04-006",
+      "level": "advanced",
+      "section": "1. The Central Depository",
+      "question": "The board of the Depository Centre decides to remove its internal auditor. Which requirement applies?",
+      "options": [
+        "The Authority must give its prior approval within 15 working days",
+        "The Authority and the internal auditor must be notified at least 90 days in advance",
+        "The removal must first be approved by the general assembly by special resolution",
+        "The Authority and the internal auditor must be notified at least 30 days in advance, stating the reasons and justifications"
+      ],
+      "answer": 3,
+      "explanation": "Article 10 prohibits removing the internal auditor without a decision of the board (or relevant director) and requires at least 30 days’ advance notice, with reasons, to the Authority and the internal auditor."
+    },
+    {
+      "id": "C04-007",
+      "level": "advanced",
+      "section": "1. The Central Depository",
+      "question": "Which of the following actions requires the Depository Centre to obtain the Authority’s PRIOR approval, rather than simply notifying the Authority immediately?",
+      "options": [
+        "A change to the members of its board of directors",
+        "Increasing or decreasing its capital",
+        "Becoming a party to a lawsuit that could affect its financial position",
+        "A violation of the market’s regulations by one of its approved employees"
+      ],
+      "answer": 1,
+      "explanation": "Under Article 10, capital changes, amendments to the constitutional documents, licence activity changes, mergers/acquisitions and changes of partners require prior approval; board changes, lawsuits and employee violations are matters for immediate notification."
+    },
+    {
+      "id": "C04-008",
+      "level": "advanced",
+      "section": "1. The Central Depository",
+      "question": "A member of the Depository Centre’s board of directors is appointed to the board of a listed public joint-stock company. What is the Depository Centre required to do?",
+      "options": [
+        "Obtain the Authority’s prior approval before the appointment takes effect",
+        "Require the director to resign from one of the boards within 30 days",
+        "Immediately notify the Authority",
+        "Disclose the appointment in its next annual financial report"
+      ],
+      "answer": 2,
+      "explanation": "Article 10 requires the Depository Centre to notify the Authority immediately if any board member serves on the board of any public joint-stock company, or of any other potential conflict of interest."
+    },
+    {
+      "id": "C04-009",
+      "level": "intermediate",
+      "section": "1. The Central Depository",
+      "question": "Within what period after approval of its listing must an issuer deliver an up-to-date copy of its register of shareholders to the Depository Centre?",
+      "options": [
+        "15 working days",
+        "One week",
+        "30 days",
+        "Three months"
+      ],
+      "answer": 1,
+      "explanation": "Article 12 requires the issuer to deliver an up-to-date shareholder register within one week of the listing being approved; the Depository Centre must also install a registrar terminal within one week."
+    },
+    {
+      "id": "C04-010",
+      "level": "advanced",
+      "section": "1. The Central Depository",
+      "question": "Which of the following statements regarding the general provisions in Articles 11 and 12 of Decision No. 19 are correct?\nI. The market, and any central counterparty it uses, must provide the Depository Centre with the data it needs to exercise its business.\nII. The Depository Centre’s records are legal evidence of ownership, giving the holder the right to vote at general assemblies and to receive dividends and bonus shares.\nIII. The issuing company pays cash dividends directly into shareholders’ bank accounts, bypassing the Depository Centre.\nIV. The Depository Centre must install a terminal device for the registrar of a listed entity within one week of the listing approval.",
+      "options": [
+        "I and II only",
+        "I, II and IV only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Statement III is wrong: under Article 11 the issuer deposits cash dividends in the Depository Centre’s bank account and the Depository Centre then pays them into shareholders’ accounts. The other statements reflect Articles 11 and 12."
+    },
+    {
+      "id": "C04-011",
+      "level": "intermediate",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "Under SCA Resolution 11 of 2016, what is the minimum subscription for a newly incorporated public joint-stock company offering its shares?",
+      "options": [
+        "AED10 million",
+        "AED5 million",
+        "AED7 million",
+        "AED4 million"
+      ],
+      "answer": 1,
+      "explanation": "The conditions for newly incorporated companies include a minimum subscription of AED5 million. AED10 million is the minimum aggregate value for listing debt securities and Sukuk."
+    },
+    {
+      "id": "C04-012",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "A newly incorporated public joint-stock company is preparing to offer its shares. In which of the following cases are the subscribers NOT required to be qualified investors?",
+      "options": [
+        "The company is an insurance company",
+        "The company’s founders already hold more than half of the shares",
+        "The subscription will exceed AED10 million",
+        "The company has appointed a listing adviser for two years"
+      ],
+      "answer": 0,
+      "explanation": "Resolution 11 of 2016 requires subscribers to a newly incorporated PJSC to be qualified investors unless the company is a bank, a finance corporation or an insurance company."
+    },
+    {
+      "id": "C04-013",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "A newly incorporated public joint-stock company must appoint a listing adviser for a period from the listing date, and must have sufficient working capital for a period. What are these two periods?",
+      "options": [
+        "Listing adviser for one year; working capital for 12 months",
+        "Listing adviser for two years; working capital for 24 months",
+        "Listing adviser for three years; working capital for six months",
+        "Listing adviser for two years; working capital for 12 months"
+      ],
+      "answer": 3,
+      "explanation": "Resolution 11 of 2016 requires a listing adviser to ensure the company meets the listing requirements for two years from listing, and sufficient working capital for 12 months."
+    },
+    {
+      "id": "C04-014",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "An existing private company wishes to convert into a public joint-stock company and offer shares. What profitability requirement must it meet?",
+      "options": [
+        "A net operating profit of no less than 5% of its capital during the two financial years preceding approval of the conversion",
+        "A net operating profit of no less than 10% of its capital during the two financial years preceding approval of the conversion",
+        "A net operating profit of no less than 10% of its capital during the three financial years preceding approval of the conversion",
+        "A net operating profit of no less than 25% of its capital in the last financial year"
+      ],
+      "answer": 1,
+      "explanation": "For conversions, the company must have achieved a net operating profit of no less than 10% of its capital during the previous two financial years preceding approval of its conversion."
+    },
+    {
+      "id": "C04-015",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "All of the following are requirements for an existing company offering shares after conversion into a public joint-stock company EXCEPT:",
+      "options": [
+        "A minimum subscription of AED5 million",
+        "A special resolution to convert the company into a public joint-stock company",
+        "The shares already issued must have been paid in full",
+        "A subscription receiving body must have been appointed"
+      ],
+      "answer": 0,
+      "explanation": "The AED5 million minimum subscription is a condition for newly incorporated companies; converting companies need a special resolution, fully paid shares, a subscription receiving body and a prospectus, among other things."
+    },
+    {
+      "id": "C04-016",
+      "level": "intermediate",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "A public joint-stock company may increase its issued share capital through a programme of a series of offerings deemed to be a single offering. Within what period must the programme fall?",
+      "options": [
+        "One year",
+        "Three years",
+        "Two years",
+        "Six months"
+      ],
+      "answer": 2,
+      "explanation": "One of the capital-increase mechanisms under Resolution 11 of 2016 is a programme of a series of offerings deemed a single offering within a period of two years."
+    },
+    {
+      "id": "C04-017",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "A PJSC wishes to add a share premium to the nominal value of shares issued in a capital increase. How is the premium calculated, and what deduction is permitted?",
+      "options": [
+        "Based on the average market value over the six months before the issue date; up to 25% of the calculated premium may be deducted",
+        "Based on the average market value over the three months before the issue date; up to 25% of the calculated premium may be deducted",
+        "Based on the average market value over the six months before the issue date; up to 10% of the calculated premium may be deducted",
+        "Based on the closing price on the day before the issue date; up to 50% of the calculated premium may be deducted"
+      ],
+      "answer": 0,
+      "explanation": "Under a special resolution and with the Authority’s approval, the premium is based on the average market value in the six months preceding issue, and the company may deduct no more than 25% of it."
+    },
+    {
+      "id": "C04-018",
+      "level": "intermediate",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "A public joint-stock company may exceptionally issue capital increase shares at a discount. Whose acceptance of the case is required under the Commercial Companies Law?",
+      "options": [
+        "The market",
+        "The general assembly by ordinary resolution",
+        "The Cabinet",
+        "The Depository Centre"
+      ],
+      "answer": 2,
+      "explanation": "A share discount is only permitted in cases accepted by the Cabinet in accordance with the Commercial Companies Law; the discount is calculated under a mechanism set by the company and approved by the Authority."
+    },
+    {
+      "id": "C04-019",
+      "level": "intermediate",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "How far in advance of the start date of subscription must a company announce a rights issue?",
+      "options": [
+        "At least ten business days",
+        "At least 14 days",
+        "At least 15 working days",
+        "At least twenty business days"
+      ],
+      "answer": 3,
+      "explanation": "The company must announce a rights issue at least twenty business days before the subscription start date, giving the amount and percentage of the increase, the exercise price and the trading and subscription dates."
+    },
+    {
+      "id": "C04-020",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "In a rights issue, which shareholders are entitled to subscribe, and what is the minimum trading period for the rights?",
+      "options": [
+        "Shareholders registered twenty business days before the subscription start date; at least ten business days",
+        "Shareholders registered at the end of the day preceding the subscription start date by ten days; at least ten business days",
+        "Shareholders registered at the end of the day preceding the subscription start date by ten days; at least five business days",
+        "Shareholders registered on the subscription start date; at least twenty business days"
+      ],
+      "answer": 1,
+      "explanation": "Shareholders registered at the end of the day which precedes the subscription start date by ten days are entitled, and the rights trading period must be not less than ten business days."
+    },
+    {
+      "id": "C04-021",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "Which of the following statements about the trading of subscription rights are correct?\nI. The rights are traded separately from the original shares.\nII. The rights are registered with the clearinghouse in the names of their holders, separately from the original shares.\nIII. The listing of the rights remains in place until the end of the subscription period for the new shares.",
+      "options": [
+        "I and III only",
+        "II and III only",
+        "I and II only",
+        "I, II and III"
+      ],
+      "answer": 2,
+      "explanation": "The rights are registered and traded separately from the original shares, but their listing ends on the expiry of the rights trading period, not at the end of the subscription period."
+    },
+    {
+      "id": "C04-022",
+      "level": "intermediate",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "Under SCA Decision No. 40 of 2015, a buy-back of shares may not exceed what proportion of the company’s issued and paid-up share capital?",
+      "options": [
+        "5%",
+        "15%",
+        "25%",
+        "10%"
+      ],
+      "answer": 3,
+      "explanation": "Decision No. 40 of 2015 limits any buy-back to 10% of the issued and paid-up share capital. 25% is the maximum deduction from a calculated share premium."
+    },
+    {
+      "id": "C04-023",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "A company listed three years ago has issued three audited balance sheets approved by its general assembly. It sold its previously bought-back shares eight months ago and now wishes to start a new buy-back. Can it proceed?",
+      "options": [
+        "No, because at least one year must have elapsed since the last sale of previously bought-back shares",
+        "Yes, because more than two financial years have elapsed since listing",
+        "No, because at least three financial years must elapse after any previous sale",
+        "Yes, provided the buy-back is approved by an ordinary resolution of the general assembly"
+      ],
+      "answer": 0,
+      "explanation": "Decision No. 40 of 2015 requires two financial years since listing, two approved audited balance sheets and at least one year since the last sale of bought-back shares; the last condition is not met."
+    },
+    {
+      "id": "C04-024",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "Before carrying out an approved buy-back, how must the company announce the transaction to the public?",
+      "options": [
+        "In one Arabic-language daily newspaper, at least 15 working days before the actual buy-back",
+        "In two widely circulated local daily newspapers, at least one in Arabic, at least 30 days before the actual buy-back",
+        "On the market’s website, at least three days before the actual buy-back",
+        "In two widely circulated local daily newspapers, at least one in Arabic, at least 14 days before the actual buy-back"
+      ],
+      "answer": 3,
+      "explanation": "The company must announce the buy-back in two widely circulated local daily newspapers, at least one in Arabic, at least 14 days before the buy-back date. The 15 working days is the Authority’s deadline for deciding on the application."
+    },
+    {
+      "id": "C04-025",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "A company with an approved buy-back programme is about to disclose its financial statements. During which window around that disclosure is it prohibited from buying back its shares?",
+      "options": [
+        "Ten days before and ten days after the disclosure",
+        "Three days before and 15 days after the disclosure",
+        "14 days before and two days after the disclosure",
+        "15 days before and three days after the disclosure"
+      ],
+      "answer": 3,
+      "explanation": "Decision No. 40 of 2015 prohibits buy-backs within 15 days before and three days after the disclosure of financial statements or other price-sensitive material information."
+    },
+    {
+      "id": "C04-026",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "A company bought back its shares under an approved programme but has not sold them within two years of its last buy-back transaction. What is the consequence?",
+      "options": [
+        "The Authority automatically extends the sale period by one further year",
+        "The shares must be offered to existing shareholders through a rights issue",
+        "The buy-back is considered a capital reduction and the bought-back shares must be written off",
+        "The shares may be held indefinitely provided they carry no voting rights"
+      ],
+      "answer": 2,
+      "explanation": "Bought-back shares must be sold within two years of the last buy-back transaction; otherwise the buy-back is treated as a capital reduction requiring the shares to be written off."
+    },
+    {
+      "id": "C04-027",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "Which of the following is NOT a restriction that applies to a buy-back with a view to resale under Decision No. 40 of 2015?",
+      "options": [
+        "Members of the board of directors and executive management may not be a party to the buy-back or sale transactions",
+        "The buy-back must be completed within six months of the Authority’s approval",
+        "A subsidiary must not buy the shares of its parent company",
+        "No new shares may be issued in a public offer before the sale of the bought-back shares is completed"
+      ],
+      "answer": 1,
+      "explanation": "The buy-back must be executed within no longer than one year of the Authority’s approval, not six months. The other three options are genuine restrictions in the decision."
+    },
+    {
+      "id": "C04-028",
+      "level": "advanced",
+      "section": "2. Issuing and Offering Shares in Public Joint-Stock Companies",
+      "question": "A company completed a public offer of securities four months ago and now wants to begin a buy-back programme. Which rule prevents it?",
+      "options": [
+        "A buy-back may not be executed within one year of the last issuance of any securities in a public offer",
+        "A buy-back may not be executed within three months of the last issuance of any securities in a public offer",
+        "A buy-back may not be executed within two years of the last issuance of any securities in a public offer",
+        "A buy-back may not be executed within six months of the last issuance of any securities in a public offer"
+      ],
+      "answer": 3,
+      "explanation": "Decision No. 40 of 2015 prohibits executing a buy-back within six months of the last issuance of any securities in a public offer."
+    },
+    {
+      "id": "C04-029",
+      "level": "intermediate",
+      "section": "3. Troubled Public Joint-Stock Companies",
+      "question": "Which SCA decision deals with listed companies that are moved from the first category of listing to the second category?",
+      "options": [
+        "Decision No. 13 of 2020",
+        "Decision No. 42 of 2015",
+        "Decision No. 40 of 2015",
+        "Decision No. 19 of 2018"
+      ],
+      "answer": 0,
+      "explanation": "SCA Decision No. 13 of 2020 concerns troubled listed companies and the first and second categories of listing. Decision No. 42 of 2015 deals with conciliation."
+    },
+    {
+      "id": "C04-030",
+      "level": "advanced",
+      "section": "3. Troubled Public Joint-Stock Companies",
+      "question": "According to its last audited annual financial statements, a listed company has accumulated losses equal to 45% of its capital. Its shares have been suspended for four months. How should it be classified?",
+      "options": [
+        "It is transferred to the second category because of its accumulated losses",
+        "It is transferred to the second category because of the suspension",
+        "It remains in the first category",
+        "It is delisted and its shares are transferred over the counter"
+      ],
+      "answer": 2,
+      "explanation": "Under Article 2, a company falls to the second category only if its shares are suspended for six months or more or its accumulated losses reach 50% or more of capital; neither threshold is met."
+    },
+    {
+      "id": "C04-031",
+      "level": "intermediate",
+      "section": "3. Troubled Public Joint-Stock Companies",
+      "question": "Which body transfers a listed company’s shares between the first and second categories?",
+      "options": [
+        "The Authority’s joint committee",
+        "The Depository Centre",
+        "The market",
+        "The company’s general assembly"
+      ],
+      "answer": 2,
+      "explanation": "Under Article 3 it is the market that transfers a company’s shares between the two categories, and transfers are announced on the market’s website."
+    },
+    {
+      "id": "C04-032",
+      "level": "advanced",
+      "section": "3. Troubled Public Joint-Stock Companies",
+      "question": "How often does the market transfer a company between the first and second categories on the basis of its reported losses?",
+      "options": [
+        "Quarterly, after each set of reviewed interim financial statements",
+        "Immediately whenever any financial report shows losses of 50% or more",
+        "Every six months, after the half-yearly financial statements",
+        "Once a year, after the company provides its audited financial statements as at the end of its fiscal year"
+      ],
+      "answer": 3,
+      "explanation": "Article 3 provides for loss-based transfers once a year after the audited year-end financial statements are provided; a suspension of six months or more is a separate trigger."
+    },
+    {
+      "id": "C04-033",
+      "level": "advanced",
+      "section": "3. Troubled Public Joint-Stock Companies",
+      "question": "A second category company’s audited accounts now show accumulated losses well below 50% of its capital, but it has repeatedly breached the market’s regulations. What may happen?",
+      "options": [
+        "The market must transfer it back to the first category, as the losses condition is met",
+        "The Authority must cancel its listing within 30 days",
+        "Following the Authority’s approval, the market may decide not to transfer it back to the first category",
+        "It is transferred back to the first category but must remain on the watch list for three years"
+      ],
+      "answer": 2,
+      "explanation": "Under Article 3, following the Authority’s approval, the market may choose not to transfer a company from the second to the first category if it failed to comply with the Authority’s or the market’s regulations."
+    },
+    {
+      "id": "C04-034",
+      "level": "advanced",
+      "section": "3. Troubled Public Joint-Stock Companies",
+      "question": "Shares of a company that has been suspended for six months or more are re-traded after transfer to the second category. How is this trading organised?",
+      "options": [
+        "Only over the counter, away from the market’s systems",
+        "On the ordinary trading screen, restricted to qualified investors",
+        "On the ordinary trading screen, with a daily price limit set by the Authority",
+        "On a dedicated screen for second category companies, with the company’s name shown next to its listing category"
+      ],
+      "answer": 3,
+      "explanation": "Article 4 requires the market to provide a screen dedicated to second category shares, showing the company name next to its category; the re-trading announcement also covers watch list requirements and risks."
+    },
+    {
+      "id": "C04-035",
+      "level": "intermediate",
+      "section": "3. Troubled Public Joint-Stock Companies",
+      "question": "For how long does the Authority’s joint committee monitor a company placed on the watch list?",
+      "options": [
+        "Initially one year, extendable to three years",
+        "Initially six months, extendable to two years",
+        "Initially one year, extendable to two years",
+        "Initially two years, extendable to five years"
+      ],
+      "answer": 0,
+      "explanation": "Under Article 5, the joint committee monitors watch list companies initially for one year, extendable to three years, and recommends whether they should return to the first category."
+    },
+    {
+      "id": "C04-036",
+      "level": "advanced",
+      "section": "3. Troubled Public Joint-Stock Companies",
+      "question": "A company placed on the watch list must submit an action plan for regularising its status. Who must approve the plan, and how often must progress be disclosed to the committee?",
+      "options": [
+        "The company’s board and an entity with financial and technical expertise approved by the Authority; every three months or on request",
+        "The company’s general assembly and the market; every six months",
+        "The company’s board and the Authority; annually",
+        "The company’s board and its external auditor; monthly"
+      ],
+      "answer": 0,
+      "explanation": "Article 6 requires the plan to be approved by the company’s board and by an Authority-approved entity with financial and technical expertise, with implementation disclosed every three months or on request."
+    },
+    {
+      "id": "C04-037",
+      "level": "advanced",
+      "section": "3. Troubled Public Joint-Stock Companies",
+      "question": "Where a monitored watch list company does not gain the committee’s recommendation to return to the first category, which two recommendations may the committee make instead?",
+      "options": [
+        "Keep the company in the second category with trading suspended, or cancel the listing of its shares",
+        "Extend the monitoring period beyond three years, or cancel the listing of its shares",
+        "Keep the company in the second category with continued trading of its shares, or cancel the listing of its shares",
+        "Keep the company in the second category with continued trading, or require it to reduce its capital"
+      ],
+      "answer": 2,
+      "explanation": "Under Article 5, the committee’s only alternatives are to keep the company in the second category with continued trading, or to cancel the listing of its shares."
+    },
+    {
+      "id": "C04-038",
+      "level": "advanced",
+      "section": "3. Troubled Public Joint-Stock Companies",
+      "question": "The Authority, after consulting the market, decides to delist a company’s shares. Which of the following correctly describes what follows?",
+      "options": [
+        "Within 15 days the market announces the delisting on its website, stating that subsequent transfers will take place over the counter",
+        "Within 30 days the market announces the delisting, stating that the shares will continue to trade on the second category screen",
+        "Within 60 days the Authority notifies the company, and the shares may no longer be transferred at all",
+        "Within 30 days the market announces the delisting on its website, stating that subsequent transfers will take place over the counter, away from the market’s systems"
+      ],
+      "answer": 3,
+      "explanation": "Under Articles 7 and 8, the Authority notifies the company within 30 days of its decision and the market posts an announcement within 30 days explaining that later transfers will be over the counter."
+    },
+    {
+      "id": "C04-039",
+      "level": "intermediate",
+      "section": "4. Conciliation",
+      "question": "Which SCA decision sets out the controls and procedures for conciliation in offences relating to public shareholding companies?",
+      "options": [
+        "Decision No. 40 of 2015",
+        "Decision No. 42 of 2015",
+        "Decision No. 13 of 2020",
+        "Decision No. 17 of 2014"
+      ],
+      "answer": 1,
+      "explanation": "Conciliation is governed by SCA Decision No. 42 of 2015, whose annex lists the offences covered, such as breaches of governance rules."
+    },
+    {
+      "id": "C04-040",
+      "level": "advanced",
+      "section": "4. Conciliation",
+      "question": "Which of the following best describes conciliation under SCA Decision No. 42 of 2015?",
+      "options": [
+        "The Authority suspends the procedures to initiate a criminal prosecution for specified offences and instead the offender pays the prescribed amount",
+        "The Authority mediates between a company and its shareholders to settle a civil dispute",
+        "The courts reduce a criminal penalty where the offender admits guilt",
+        "The market cancels a trade executed in error and compensates the affected parties"
+      ],
+      "answer": 0,
+      "explanation": "Conciliation allows the Authority to suspend procedures to initiate criminal prosecution for specified offences, such as refusing to co-operate with auditors, in return for payment of the prescribed amount."
+    },
+    {
+      "id": "C04-041",
+      "level": "intermediate",
+      "section": "4. Conciliation",
+      "question": "Within what period must the Authority’s committee consider and decide on a completed conciliation application?",
+      "options": [
+        "10 working days",
+        "30 days",
+        "15 working days",
+        "45 days"
+      ],
+      "answer": 2,
+      "explanation": "The committee decides, by majority, within 15 working days of receiving the completed conciliation application."
+    },
+    {
+      "id": "C04-042",
+      "level": "intermediate",
+      "section": "4. Conciliation",
+      "question": "By when must a violator submit a conciliation application to the Authority?",
+      "options": [
+        "Within 15 working days of being notified of the violation",
+        "Before a criminal case is referred to the court",
+        "At any time before a final judgment is issued",
+        "Only after a court of first instance has issued its judgment"
+      ],
+      "answer": 1,
+      "explanation": "The starting point is that the violator submits an application, on the Authority’s designated form, before a criminal case is referred to the court."
+    },
+    {
+      "id": "C04-043",
+      "level": "advanced",
+      "section": "4. Conciliation",
+      "question": "Which of the following statements about the conciliation procedure are correct?\nI. The committee decides on the application by majority.\nII. The committee approves or rejects the application based on the public interest.\nIII. Criminal procedures continue in parallel while the committee considers the application.\nIV. If the Authority has already asked the Public Prosecution to initiate a case, the Public Prosecution is notified of the committee’s decision.",
+      "options": [
+        "I and II only",
+        "I, II and IV only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Statement III is wrong: the procedures to initiate a criminal case are suspended from submission of the application until the committee decides. The other statements reflect Decision No. 42 of 2015."
+    },
+    {
+      "id": "C04-044",
+      "level": "advanced",
+      "section": "4. Conciliation",
+      "question": "The committee approves a conciliation application, but the violator fails to pay the prescribed amount within the period specified in the decision. What may happen?",
+      "options": [
+        "The prescribed amount is automatically doubled",
+        "The committee must reconsider the application within 15 working days",
+        "The approval stands and the amount is recovered as a civil debt only",
+        "The Authority may proceed with the procedures to initiate a criminal case"
+      ],
+      "answer": 3,
+      "explanation": "If the application is rejected or the violator fails to pay within the specified period, the Authority may proceed to initiate a criminal case. Had the violator paid, no case would be initiated and it would waive its legal rights and claims."
+    },
+    {
+      "id": "C04-045",
+      "level": "intermediate",
+      "section": "5. Debt Securities",
+      "question": "The definition of a qualified investor discussed in the context of debt securities is set out in Article 1 of which SCA decision?",
+      "options": [
+        "Decision No. 16 of 2014",
+        "Decision No. 17 of 2014",
+        "Decision No. 20 of 2018",
+        "Decision No. 11 of 2016"
+      ],
+      "answer": 1,
+      "explanation": "Article 1 of Decision No. 17 of 2014 concerning the Regulations of Debt Securities defines a qualified investor. Decision No. 16 of 2014 regulates Sukuk."
+    },
+    {
+      "id": "C04-046",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "A company that is not a governmental or licensed entity can be a qualified investor if, at the date of its last financial statements, it meets at least two of which requirements?",
+      "options": [
+        "Total budget of AED75 million; net annual return of AED150 million; funds or paid-up capital of AED7 million",
+        "Total budget of AED150 million; net annual return of AED75 million; funds or paid-up capital of AED7 million",
+        "Total budget of AED75 million; net annual return of AED150 million; funds or paid-up capital of AED10 million",
+        "Total budget of AED75 million; net annual return of AED15 million; funds or paid-up capital of AED7 million"
+      ],
+      "answer": 0,
+      "explanation": "Under Article 1 of Decision No. 17 of 2014, a corporate person qualifies if it meets at least two of: total budget of AED75 million, net annual return of AED150 million, and funds or paid-up capital of AED7 million."
+    },
+    {
+      "id": "C04-047",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "An individual has net equity of AED5 million excluding their main house, annual income of AED600,000, and declares adequate investment knowledge and experience. Do they meet the natural-person qualified investor conditions?",
+      "options": [
+        "Yes, because net equity exceeds AED4 million and they have made the required declaration",
+        "No, because net equity must be at least AED7 million",
+        "No, because annual income must be not less than AED1 million",
+        "Yes, provided they are also represented by an entity licensed by the Authority"
+      ],
+      "answer": 2,
+      "explanation": "All three conditions must be met: net equity (excluding the main house) of AED4 million, annual income of not less than AED1 million, and the declaration or licensed representation. The income test fails."
+    },
+    {
+      "id": "C04-048",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "Which of the following is NOT listed in Article 1 of Decision No. 17 of 2014 as a corporate person that qualifies as a qualified investor?",
+      "options": [
+        "Any public joint-stock company listed on a UAE market",
+        "International bodies and organisations",
+        "Foreign governments and companies fully owned by them",
+        "Entities licensed by the Authority or by a similar regulatory authority"
+      ],
+      "answer": 0,
+      "explanation": "Governments, foreign governments, international bodies, licensed entities and companies meeting two of the financial thresholds qualify; listing on a market alone is not a qualifying criterion."
+    },
+    {
+      "id": "C04-049",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "A foreign issuer wishes to conduct a dual listing of its debt securities on a UAE market. What must its application include in addition to the standard documents?",
+      "options": [
+        "The preliminary or final approval of the other supervisory authority which carries out similar functions to the Authority",
+        "A guarantee from a UAE-licensed bank for the full value of the issue",
+        "Evidence that it is incorporated in the State and outside a financial free zone",
+        "A resolution of the market’s board approving the dual listing"
+      ],
+      "answer": 0,
+      "explanation": "A foreign or financial free zone issuer seeking a dual listing must submit a similar application that also includes the preliminary or final approval from the other supervisory authority."
+    },
+    {
+      "id": "C04-050",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "All of the following must accompany an application to issue, offer and primarily list debt securities EXCEPT:",
+      "options": [
+        "A draft prospectus and statements confirming its disclosure, signed by the issuer",
+        "A resolution of the issuer’s general assembly, board or relevant body approving the issuance and listing",
+        "Where the government guarantees the issue, a copy of the law or resolution allowing the guarantee, with the guarantee document",
+        "A credit rating issued by an approved rating agency"
+      ],
+      "answer": 3,
+      "explanation": "Articles 8 and 9 require a draft prospectus, signed disclosure statements, an approving resolution, recent audited financial statements, guarantee documents where relevant and fees; a credit rating is not among the listed documents."
+    },
+    {
+      "id": "C04-051",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "A joint-stock company incorporated in a financial free zone wishes to issue debt securities into the primary market. Which issuer listing condition is relevant?",
+      "options": [
+        "The company must first convert into a public joint-stock company",
+        "The company must appoint a listing adviser for two years",
+        "A joint-stock company issuing debt securities into the primary market must be incorporated in the State and outside a financial free zone",
+        "The company must obtain a Shariah Committee approval"
+      ],
+      "answer": 2,
+      "explanation": "Under the issuer listing conditions (Articles 4 and 6), a joint-stock company issuing debt securities into the primary market must be incorporated in the State and outside a financial free zone."
+    },
+    {
+      "id": "C04-052",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "For a primary listing of debt securities by a joint-stock company, the issuer must sign an agreement with an independent representative of the holders. Who may act in this role?",
+      "options": [
+        "Only the issuer’s listing adviser",
+        "The Depository Centre",
+        "The trustee for secured debt securities, or the paying agent",
+        "A member of the issuer’s board of directors"
+      ],
+      "answer": 2,
+      "explanation": "Where the issuer is a joint-stock company it must sign an agreement with an independent representative to protect the holders’ rights; this may be the trustee for secured debt securities or the paying agent."
+    },
+    {
+      "id": "C04-053",
+      "level": "intermediate",
+      "section": "5. Debt Securities",
+      "question": "Unless the Authority decides otherwise, what is the minimum aggregate value of all debt securities to be listed?",
+      "options": [
+        "AED5 million",
+        "AED10 million",
+        "AED7 million",
+        "AED75 million"
+      ],
+      "answer": 1,
+      "explanation": "Under Article 5, the aggregate value of debt securities to be listed must be at least AED10 million or an acceptable foreign-currency equivalent."
+    },
+    {
+      "id": "C04-054",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "Which listing condition applies specifically where the debt securities to be listed are secured?",
+      "options": [
+        "The issuer must hold the secured assets with the Depository Centre",
+        "A trustee must be appointed to represent the holders, with the right of access to any information relating to the assets",
+        "The issue must be guaranteed by the government",
+        "The issuer must appoint a Shariah Supervisory Committee"
+      ],
+      "answer": 1,
+      "explanation": "Article 5 requires a trustee to be appointed for secured debt securities to represent the holders, with the right of access to any information relating to the assets."
+    },
+    {
+      "id": "C04-055",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "A mortgagee takes possession of part of a debt securities issuer’s assets. Above what threshold must the issuer notify the Authority and the market?",
+      "options": [
+        "Assets with an aggregate value in excess of 5% of their book value",
+        "Assets with an aggregate value in excess of 10% of their book value",
+        "Assets with an aggregate value in excess of 25% of their book value",
+        "Assets with an aggregate value in excess of 50% of their book value"
+      ],
+      "answer": 1,
+      "explanation": "The continuing obligations require notification when a mortgagee enters into possession of, or sells, assets with an aggregate value in excess of 10% of their book value; the same threshold applies to adverse court orders."
+    },
+    {
+      "id": "C04-056",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "Which of the following events must an issuer of publicly subscribed debt securities notify to the Authority and the market as soon as they come to its attention?\nI. A decision not to pay an interest payment on any of its debt securities.\nII. A change to the composition of its board of directors.\nIII. A court order that may adversely affect its enjoyment of assets worth more than 10% of their book value.\nIV. The appointment of a new external auditor.",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II, III and IV",
+        "I, II and III only"
+      ],
+      "answer": 3,
+      "explanation": "Statements I to III are among the notifiable events under the continuing obligations (Articles 19 and 20); appointing a new external auditor is not on the list."
+    },
+    {
+      "id": "C04-057",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "A subsidiary of a debt securities issuer buys some of the issuer’s listed debt securities in the market. What disclosure is required?",
+      "options": [
+        "None, because the purchase was made by a subsidiary rather than the issuer",
+        "Disclosure in the issuer’s next annual financial statements only",
+        "Disclosure to the holders’ trustee within 90 days",
+        "Disclosure to the Authority and the market as soon as possible, publication on the issuer’s website, and a statement of the amount outstanding afterwards"
+      ],
+      "answer": 3,
+      "explanation": "Any purchase, redemption or cancellation by the issuer or any member of its group must be disclosed to the Authority and the market as soon as possible, published on the website and state the amount outstanding afterwards."
+    },
+    {
+      "id": "C04-058",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "A foreign issuer with debt securities listed on a UAE market finds that the Authority’s regulations conflict with those of its home market. What must it do?",
+      "options": [
+        "Immediately notify the Authority of the conflict so that it can take any appropriate decisions or steps",
+        "Apply the home market’s rules, as the primary listing venue prevails",
+        "Apply whichever rule is stricter without notifying anyone",
+        "Request a temporary suspension of trading until the market resolves the conflict"
+      ],
+      "answer": 0,
+      "explanation": "A foreign or financial free zone issuer must immediately notify the Authority of any conflict between the Authority’s regulations and those of a foreign or free zone market."
+    },
+    {
+      "id": "C04-059",
+      "level": "intermediate",
+      "section": "5. Debt Securities",
+      "question": "An issuer wishes voluntarily to cancel the listing of its debt securities. How much advance written notice must it give the holders, the Authority and the market?",
+      "options": [
+        "At least 30 days",
+        "At least 60 days",
+        "At least 90 days",
+        "At least 180 days"
+      ],
+      "answer": 2,
+      "explanation": "Voluntary cancellation requires approval under the issuer’s constitutional documents and written notice to holders, the Authority and the market at least 90 days in advance."
+    },
+    {
+      "id": "C04-060",
+      "level": "advanced",
+      "section": "5. Debt Securities",
+      "question": "The Authority may cancel the listing of listed debt securities in all of the following circumstances EXCEPT:",
+      "options": [
+        "A decision is made to dissolve or wind up the issuer",
+        "The suspension of listing continues for more than six months",
+        "The debt securities are completely redeemed",
+        "The specified listing fees or fines have not been paid"
+      ],
+      "answer": 3,
+      "explanation": "Non-payment of listing fees or fines is a ground for suspension, not cancellation. Cancellation grounds are dissolution or winding up, suspension lasting more than six months, and full redemption."
+    },
+    {
+      "id": "C04-061",
+      "level": "intermediate",
+      "section": "6. Islamic Securities",
+      "question": "Which SCA decision sets the minimum contents of the offering document for Islamic securities, including details of the Shariah Supervisory Committee?",
+      "options": [
+        "Decision No. 20 of 2018",
+        "Decision No. 16 of 2014",
+        "Decision No. 22 of 2018",
+        "Decision No. 17 of 2014"
+      ],
+      "answer": 0,
+      "explanation": "Decision No. 20 of 2018 regulates the listing and offer of Islamic securities and sets minimum prospectus contents; Decision No. 16 of 2014 regulates the listing of Sukuk."
+    },
+    {
+      "id": "C04-062",
+      "level": "advanced",
+      "section": "6. Islamic Securities",
+      "question": "Which of the following is NOT among the minimum contents of an Islamic security prospectus under Decision No. 20 of 2018, but is instead an additional statement required from a foreign issuer?",
+      "options": [
+        "The names, qualifications and expertise of the Shariah Supervisory Committee members",
+        "The mechanism for re-allocating resources if the security ceases to be compatible with Shariah principles",
+        "The methods of resolving disputes relating to the Islamic security or the issuer",
+        "A statement of any differences in taxation on the Islamic security"
+      ],
+      "answer": 3,
+      "explanation": "The taxation statement is one of three statements a foreign issuer must provide to the Authority; the other options are part of the minimum prospectus contents."
+    },
+    {
+      "id": "C04-063",
+      "level": "advanced",
+      "section": "6. Islamic Securities",
+      "question": "A foreign issuer that pledges to follow AAOIFI standards wishes to offer Islamic securities in the UAE. It must give the Authority a statement of any conflict between AAOIFI standards and which other standards?",
+      "options": [
+        "International Standards on Auditing",
+        "International Financial Reporting Standards (IFRS)",
+        "US Generally Accepted Accounting Principles",
+        "The Shariah standards of the Authority’s own Shariah board"
+      ],
+      "answer": 1,
+      "explanation": "Decision No. 20 of 2018 requires a foreign issuer to state any conflict between IFRS and AAOIFI standards, alongside statements on conflicts of laws and Shariah principles and on taxation differences."
+    },
+    {
+      "id": "C04-064",
+      "level": "intermediate",
+      "section": "6. Islamic Securities",
+      "question": "Which Sukuk are excluded from the scope of SCA Decision No. 16 of 2014?",
+      "options": [
+        "Retail Sukuk",
+        "Government Sukuk",
+        "Convertible Sukuk",
+        "Sukuk listed on a UAE market"
+      ],
+      "answer": 1,
+      "explanation": "Decision No. 16 of 2014 applies to Sukuk issued in the UAE or listed on a UAE market, but excludes government Sukuk."
+    },
+    {
+      "id": "C04-065",
+      "level": "advanced",
+      "section": "6. Islamic Securities",
+      "question": "An obligor incorporated in a UAE financial free zone wishes to conduct a primary listing of retail Sukuk on a UAE market. Is this permitted?",
+      "options": [
+        "Yes, provided it submits the approval of the free zone regulator",
+        "Yes, provided the Sukuk are approved by its Shariah Committee",
+        "No, because for a primary listing of retail Sukuk the obligor must be incorporated in the UAE and outside a financial free zone",
+        "No, because only government entities may issue retail Sukuk"
+      ],
+      "answer": 2,
+      "explanation": "Under Articles 4 and 6 of Decision No. 16 of 2014, where the primary listing is for retail Sukuk the obligor must be incorporated in the UAE and outside a financial free zone."
+    },
+    {
+      "id": "C04-066",
+      "level": "advanced",
+      "section": "6. Islamic Securities",
+      "question": "Which requirement applies to the paying agent for a primary listing of Sukuk?",
+      "options": [
+        "It may be any paying agent in the State and may be changed without informing the Authority",
+        "It must be located in the obligor’s home jurisdiction",
+        "The Depository Centre must act as paying agent",
+        "It must be one of the licensed banks in the UAE and must be maintained continuously until the Sukuk are finally redeemed"
+      ],
+      "answer": 3,
+      "explanation": "The obligor must appoint a UAE-licensed bank as paying agent in the UAE, keep a paying agent until final redemption, and notify the Authority and the market of any change."
+    },
+    {
+      "id": "C04-067",
+      "level": "advanced",
+      "section": "6. Islamic Securities",
+      "question": "An obligor without its own Shariah Committee wishes to list Sukuk. Whose approval of the Sukuk is required?",
+      "options": [
+        "The Shariah Supervisory Committee of the market",
+        "The Authority’s board of directors",
+        "The trustee appointed under the trust agreement",
+        "A Shariah Committee approved by the arranger of the issue"
+      ],
+      "answer": 3,
+      "explanation": "Article 5 requires listed Sukuk to be approved by the obligor’s Shariah Committee or, if it has none, by a Shariah Committee approved by the arranger of the issue."
+    },
+    {
+      "id": "C04-068",
+      "level": "advanced",
+      "section": "6. Islamic Securities",
+      "question": "Unless the Authority decides otherwise, how do the minimum values for listing debt securities and Sukuk compare?",
+      "options": [
+        "Both must be at least AED10 million",
+        "Debt securities AED10 million; Sukuk AED5 million",
+        "Debt securities AED5 million; Sukuk AED10 million",
+        "Both must be at least AED7 million"
+      ],
+      "answer": 0,
+      "explanation": "The aggregate value of listed debt securities and the total nominal value of Sukuk must each be at least AED10 million, or an accepted foreign-currency equivalent, unless the Authority decides otherwise."
+    },
+    {
+      "id": "C04-069",
+      "level": "intermediate",
+      "section": "6. Islamic Securities",
+      "question": "An obligor whose Sukuk are admitted to listing plans to issue an advertisement in the UAE. What does Article 12 of Decision No. 16 of 2014 require, unless the obligor is a government entity?",
+      "options": [
+        "It must be notified to the market within three days after publication",
+        "It must be approved by the obligor’s Shariah Committee only",
+        "It must be published in Arabic and English in two local newspapers",
+        "The advertisement must be authorised by the Authority before publication"
+      ],
+      "answer": 3,
+      "explanation": "With the exception of government entities, any advertisement issued in the UAE by or on behalf of an obligor or issuer of listed Sukuk must be authorised by the Authority before publication."
+    },
+    {
+      "id": "C04-070",
+      "level": "intermediate",
+      "section": "6. Islamic Securities",
+      "question": "Within what period must an obligor of listed Sukuk submit its audited annual financial statements to the Authority and the market?",
+      "options": [
+        "90 days of the end of the fiscal year",
+        "180 days of the end of the fiscal year",
+        "45 days of the end of the fiscal year",
+        "120 days of the end of the fiscal year"
+      ],
+      "answer": 1,
+      "explanation": "The continuing obligations require audited annual financial statements within 180 days of the fiscal year end. The 45-day period applies to the Depository Centre’s quarterly reports."
+    },
+    {
+      "id": "C04-071",
+      "level": "advanced",
+      "section": "6. Islamic Securities",
+      "question": "An obligor of listed Sukuk becomes aware of non-public information that may materially affect the price of the Sukuk. How must it handle the information?",
+      "options": [
+        "Notify the Authority and the market immediately and, after obtaining the Authority’s approval, publish it on its website in Arabic and English",
+        "Publish it on its website in Arabic only within 14 days, then notify the Authority",
+        "Disclose it in two widely circulated daily newspapers before notifying the market",
+        "Publish it in English on its website immediately, without informing the Authority"
+      ],
+      "answer": 0,
+      "explanation": "Under the continuing obligations, the obligor must immediately notify the Authority and the market and, immediately after obtaining the Authority’s approval, publish the developments on its website in Arabic and English."
+    },
+    {
+      "id": "C04-072",
+      "level": "advanced",
+      "section": "6. Islamic Securities",
+      "question": "Which of the following statements on the suspension and cancellation of listed Sukuk are correct?\nI. An obligor may request a temporary suspension upon a material event requiring immediate disclosure, provided an announcement is made as soon as practicable.\nII. The Authority must accept any temporary suspension request made by an obligor.\nIII. The Authority may cancel a suspension at the obligor’s request where the reasons for the suspension cease.\nIV. The Authority may cancel the listing if the suspension continues for more than six months.",
+      "options": [
+        "I and III only",
+        "I, III and IV only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Statement II is wrong: the Authority may accept or reject an obligor’s suspension request. The other statements reflect Articles 19–23 of Decision No. 16 of 2014."
+    },
+    {
+      "id": "C04-073",
+      "level": "intermediate",
+      "section": "7. Derivatives",
+      "question": "Which SCA decision lays down regulations for exchange-traded derivatives contracts?",
+      "options": [
+        "Decision No. 23 of 2020",
+        "Decision No. 22 of 2018",
+        "Decision No. 20 of 2018",
+        "Decision No. 19 of 2018"
+      ],
+      "answer": 1,
+      "explanation": "The Authority’s Decision No. 22 of 2018 regulates derivatives contracts, mainly exchange-traded derivatives based on local securities or indexes, or foreign securities."
+    },
+    {
+      "id": "C04-074",
+      "level": "intermediate",
+      "section": "7. Derivatives",
+      "question": "In which circumstance must a market refrain from deregistering an underlying security of its exchange-traded derivatives?",
+      "options": [
+        "When there are pending unsettled exchange-traded derivatives on the market based on that security",
+        "When the underlying security has been suspended for less than six months",
+        "When the issuer of the underlying security has requested continued listing",
+        "When the derivative has been traded for less than one year"
+      ],
+      "answer": 0,
+      "explanation": "Decision No. 22 of 2018 requires the market to refrain from deregistering any underlying securities while there are pending unsettled exchange-traded derivatives based on them."
+    },
+    {
+      "id": "C04-075",
+      "level": "advanced",
+      "section": "7. Derivatives",
+      "question": "In relation to its exchange-traded derivatives, a market is required to do all of the following EXCEPT:",
+      "options": [
+        "Specify the initial margin",
+        "Guarantee settlement of all contracts from its own capital rather than through a central counterparty",
+        "Announce the working days, trading hours and opening and closing times",
+        "Specify the underlying securities, contract settlement month, month of contracting and effective date"
+      ],
+      "answer": 1,
+      "explanation": "The market must specify contract details and initial margin, announce trading times, set listing and trading rules and settle all transactions through the central counterparty (CCP)."
+    },
+    {
+      "id": "C04-076",
+      "level": "intermediate",
+      "section": "7. Derivatives",
+      "question": "Through which party must all exchange-traded derivatives transactions be settled?",
+      "options": [
+        "The Depository Centre",
+        "The central counterparty (CCP)",
+        "The paying agent",
+        "The executing broker, bilaterally"
+      ],
+      "answer": 1,
+      "explanation": "Under Decision No. 22 of 2018 the market must settle all exchange-traded derivatives transactions through the central counterparty."
+    },
+    {
+      "id": "C04-077",
+      "level": "advanced",
+      "section": "7. Derivatives",
+      "question": "Who may temporarily or permanently suspend or delist an exchange-traded derivative, for example where trading would not serve the public interest?",
+      "options": [
+        "The Authority, or the market with the Authority’s approval",
+        "The market alone, without reference to the Authority",
+        "The central counterparty",
+        "The Depository Centre, after consulting the market"
+      ],
+      "answer": 0,
+      "explanation": "The Authority, or the market with the Authority’s approval, may suspend or delist derivatives in extraordinary circumstances, where proper working is undermined, or where trading would not serve the public interest or would prejudice shareholders’ rights."
+    },
+    {
+      "id": "C04-078",
+      "level": "intermediate",
+      "section": "8. Crypto Assets",
+      "question": "Which SCA decision regulates crypto assets, crypto asset exchanges and custodial services in the UAE?",
+      "options": [
+        "Decision No. 23 of 2020",
+        "Decision No. 22 of 2018",
+        "Decision No. 13 of 2020",
+        "Decision No. 20 of 2018"
+      ],
+      "answer": 0,
+      "explanation": "The Authority’s Decision No. 23 of 2020 Concerning Crypto Assets Activities Regulation contains the UAE definition of a crypto asset and regulates exchanges and custodians."
+    },
+    {
+      "id": "C04-079",
+      "level": "intermediate",
+      "section": "8. Crypto Assets",
+      "question": "A crypto asset gives its holder the right to be repaid a specific sum of money, similar to a bond. How is it classified under the regulations?",
+      "options": [
+        "A regulated commodity token",
+        "A commodity token",
+        "A security token",
+        "A utility token"
+      ],
+      "answer": 2,
+      "explanation": "A security token takes a form similar to a financial instrument such as a share or bond; a commodity token is any crypto asset that is not a security token."
+    },
+    {
+      "id": "C04-080",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "A commodity token is listed and made available for trading on a crypto asset exchange licensed by the Authority. What is the effect on its classification?",
+      "options": [
+        "It is immediately categorised as a regulated commodity token",
+        "It is reclassified as a security token",
+        "It remains unregulated until the Authority issues a separate decision",
+        "It becomes a regulated commodity token only after 12 months of trading"
+      ],
+      "answer": 0,
+      "explanation": "Under Article 8, commodity tokens listed and made available for trading on an exchange are immediately categorised as regulated commodity tokens."
+    },
+    {
+      "id": "C04-081",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "A person promoting a crypto asset in the UAE becomes aware that the asset has changed from a commodity token into a security token. What must it do?",
+      "options": [
+        "Notify the holders in writing at least 90 days in advance",
+        "Delist the asset from every crypto asset exchange",
+        "Obtain a fresh approval from its general assembly",
+        "Promptly notify the Authority"
+      ],
+      "answer": 3,
+      "explanation": "Article 6 requires anyone promoting or offering crypto assets to monitor developments and promptly notify the Authority if a crypto asset changes to, or from, being a regulated commodity token or a security token."
+    },
+    {
+      "id": "C04-082",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "A UAE-incorporated offering person plans to offer security tokens to retail investors who are not qualified investors. What is required from the Authority?",
+      "options": [
+        "Only submission of the offer documentation to the Authority",
+        "No involvement of the Authority, provided the offering person is incorporated in the UAE",
+        "Approval of the crypto asset exchange on which the tokens will trade, instead of the Authority",
+        "The Authority’s prior approval of the offering"
+      ],
+      "answer": 3,
+      "explanation": "Under Article 7, submitting the offer documentation suffices only where the offering is limited to qualified investors; prior approval is needed if the offering includes other persons."
+    },
+    {
+      "id": "C04-083",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "When approving an offering of security tokens, the Authority will request the offering person to do all of the following EXCEPT:",
+      "options": [
+        "Record transfers of the security tokens by way of a written instrument of transfer",
+        "Maintain the final register of ownership by way of an electronic or digital network or database",
+        "Not issue physical certificates unless its constitutional documents or the terms of issuance provide otherwise",
+        "Accept that the Authority may restrict trading in the tokens for such period as it considers necessary"
+      ],
+      "answer": 0,
+      "explanation": "The Authority will request the offering person not to conduct transfers of security tokens by written document; it also requires an electronic register and generally no physical certificates, and may restrict trading."
+    },
+    {
+      "id": "C04-084",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "Which of the following statements on listing a crypto asset on a crypto asset exchange licensed by the Authority are correct?\nI. The offering person must appoint a crypto asset custodian, unless the Authority decides on a justified request that custody arrangements are not required.\nII. All fees and commissions related to the listing must be disclosed to investors.\nIII. A crypto asset may be listed on only one licensed crypto asset exchange in the UAE.",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": 0,
+      "explanation": "Statement III is wrong: a crypto asset may be listed and traded on more than one crypto asset exchange licensed by the Authority. Statements I and II reflect Article 8."
+    },
+    {
+      "id": "C04-085",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "The crypto asset disclosure requirements call for financial information on the offering person, and a personal record of the project team’s existing business operations. Over what periods?",
+      "options": [
+        "Financial information for the last three fiscal years; team record over the last five years",
+        "Financial information for the last two fiscal years; team record over the last three years",
+        "Financial information for the last five fiscal years; team record over the last three years",
+        "Financial information for the last three fiscal years; team record over the last two years"
+      ],
+      "answer": 0,
+      "explanation": "Article 9 requires financial information for the last three fiscal years before offering and details of the team’s existing business operations to identify a personal record over the last five years."
+    },
+    {
+      "id": "C04-086",
+      "level": "intermediate",
+      "section": "8. Crypto Assets",
+      "question": "What must the ‘key investor information’ document or section in crypto asset offer documentation be like?",
+      "options": [
+        "A full technical description of the source code, written for software developers",
+        "Concise and in non-technical language, highlighting the essential characteristics and risks of the crypto assets",
+        "A summary of the offering person’s audited accounts for the last five years",
+        "A legal opinion confirming the crypto asset is not a security"
+      ],
+      "answer": 1,
+      "explanation": "The key investor information document must be concise, in non-technical language, and highlight the essential characteristics so investors can reasonably understand the nature and risks of the crypto asset."
+    },
+    {
+      "id": "C04-087",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "All of the following are additional disclosure requirements specific to security tokens EXCEPT:",
+      "options": [
+        "Detailing the type of security represented by, or created by, the security token",
+        "Describing how an investor may exercise its rights if an operator of connected software or technology fails or becomes insolvent",
+        "A statement that the crypto assets are not legal tender in any state and are not backed by any government",
+        "Describing how the crypto asset represents a legal right to interests in the relevant security"
+      ],
+      "answer": 2,
+      "explanation": "The ‘not legal tender’ statement is a disclaimer required for regulated commodity tokens under Article 11; the other options are Article 10 disclosures for security tokens."
+    },
+    {
+      "id": "C04-088",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "Which of the following must be included in the information and disclaimer for regulated commodity tokens offered or issued in the UAE?\nI. The crypto assets are not considered securities under UAE laws and are not afforded protection under such laws.\nII. The crypto assets are not legal tender in any state and are not backed by any government.\nIII. Transactions may be irreversible, so losses from fraudulent or accidental transactions may not be recoverable.\nIV. Losses are covered by an investor protection arrangement operated by the Authority.",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Statements I to III are among the required Article 11 disclaimers; statement IV is false, as investors must be willing to lose their entire invested capital and may have no recourse."
+    },
+    {
+      "id": "C04-089",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "Which of the following practices by a crypto asset custodian would breach its obligations under Article 13?",
+      "options": [
+        "Creating a separate account for each client showing its ownership and transactions",
+        "Allowing a single senior officer who operates the cryptographic keys to authorise client transactions completely on their own",
+        "Storing cryptographic keys outside a network subject to online attack",
+        "Entering into a signed written agreement with each holder setting out its duties"
+      ],
+      "answer": 1,
+      "explanation": "A custodian must ensure that no single individual with rights to operate the cryptographic keys can completely authorise actions in respect of clients’ crypto assets; the other practices are required."
+    },
+    {
+      "id": "C04-090",
+      "level": "intermediate",
+      "section": "8. Crypto Assets",
+      "question": "When may a crypto asset custodian transfer crypto assets out of a client’s account?",
+      "options": [
+        "Whenever it considers the transfer to be in the client’s best interests",
+        "Whenever the Authority’s prior approval has been obtained",
+        "Only on the client’s express instruction, unless the circumstances for using its own discretion have been disclosed to and consented to by the client in advance",
+        "Only to settle the custodian’s own fees"
+      ],
+      "answer": 2,
+      "explanation": "Article 13 permits transfers out of a client’s account only on the client’s express instruction, unless circumstances for the custodian’s own initiative were disclosed in advance and consented to by the client."
+    },
+    {
+      "id": "C04-091",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "A crypto asset custodian cannot avoid a conflict of interest between its custody function and another activity of a related party. What must it do?",
+      "options": [
+        "Cease the custody activity within 30 days",
+        "Obtain the written consent of every client before continuing",
+        "Notify the Authority of the conflict and the systems and controls mitigating it, and disclose the conflict to all relevant clients",
+        "Transfer all client crypto assets to another custodian"
+      ],
+      "answer": 2,
+      "explanation": "Article 13 requires custodians to avoid conflicts; where this is impossible, they must notify the Authority of the conflict and controls in place and disclose it to all relevant clients."
+    },
+    {
+      "id": "C04-092",
+      "level": "intermediate",
+      "section": "8. Crypto Assets",
+      "question": "Where fundraising for an offer of crypto assets is not restricted to qualified investors, what is the maximum any client may invest?",
+      "options": [
+        "AED1 million or its equivalent",
+        "AED350,000 or its equivalent",
+        "AED500,000 or its equivalent",
+        "AED250,000 or its equivalent"
+      ],
+      "answer": 1,
+      "explanation": "Article 14 limits each client to AED350,000 or its equivalent, an amount the Authority may amend from time to time."
+    },
+    {
+      "id": "C04-093",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "The Authority will only license an applicant to operate a crypto fundraising platform if it is a legal person in one of the specified forms. Which of the following is NOT one of those forms?",
+      "options": [
+        "An exchange licensed by the Authority in the UAE",
+        "A company incorporated according to the Commercial Companies Law",
+        "A person authorised to operate a crypto asset exchange",
+        "A natural person who meets the qualified investor conditions"
+      ],
+      "answer": 3,
+      "explanation": "Under Article 15 the applicant must be a legal person: an Authority-licensed exchange, a company incorporated under the Commercial Companies Law, or a person authorised to operate a crypto asset exchange."
+    },
+    {
+      "id": "C04-094",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "To whom must a licensed crypto asset exchange restrict trading on its platform?",
+      "options": [
+        "Only qualified investors meeting the AED4 million net equity condition",
+        "Any adult UAE resident who completes client due diligence checks",
+        "Only brokers licensed by the Authority acting for clients",
+        "Persons with a record of regularly investing, or adequate knowledge and expertise, in securities, commodities and/or crypto assets, and persons acquiring crypto assets solely to use their utility"
+      ],
+      "answer": 3,
+      "explanation": "Article 16 restricts trading to experienced or knowledgeable investors and to persons who only acquire or sell crypto assets to exercise their utility, without an investment purpose."
+    },
+    {
+      "id": "C04-095",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "A listing application for a crypto asset on a crypto asset exchange must include all of the following EXCEPT:",
+      "options": [
+        "Audited financial statements of the exchange operator for the last three fiscal years",
+        "Any hacking vulnerabilities of the technology underlying the crypto asset",
+        "Any fees paid by the issuer, promoter or sponsor to the exchange operator for the listing",
+        "The type and details of the distributed ledger technology and/or protocol used"
+      ],
+      "answer": 0,
+      "explanation": "Article 17 requires selection criteria, details of the DLT or protocol, listing fees paid, hacking vulnerabilities and traceability for AML purposes; the exchange operator’s audited accounts are not listed."
+    },
+    {
+      "id": "C04-096",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "A firm licensed for financial activities in security tokens deals with a non-qualified investor who has no record of regular crypto asset investing over the past two years and cannot demonstrate relevant expertise. What must the firm be satisfied of?",
+      "options": [
+        "That the investor has net equity of at least AED4 million excluding their main residence",
+        "That the investor will invest no more than AED350,000",
+        "That the Authority has approved the investor’s participation",
+        "That the investor is ready to lose all of the invested funds and has the financial resources to bear this loss"
+      ],
+      "answer": 3,
+      "explanation": "Article 18 requires the licensed person, for such an investor, to be satisfied that the investor is ready to lose all invested funds and can bear that loss."
+    },
+    {
+      "id": "C04-097",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "Which of the following are required anti-money laundering controls for firms involved in crypto assets?\nI. Treating clients as high risk for client due diligence purposes, to the extent they transact in crypto assets.\nII. Conducting all deposits and withdrawals only through a designated bank account in the client’s name with an authorised financial institution in the UAE or another acceptable jurisdiction.\nIII. Accepting crypto assets that cannot be traced, provided the client signs a declaration of source of funds.\nIV. Updating business risk assessments taking into account FATF directions and recommendations.",
+      "options": [
+        "I and II only",
+        "I, II and IV only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Statement III is wrong: Article 21 prohibits the use of crypto assets that do not permit tracing measures to fund accounts or make transactions. The other statements are required controls."
+    },
+    {
+      "id": "C04-098",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "A licensed person outsources its crypto asset technology systems and oversight to a third-party provider, which then fails to meet the technological standards. Who bears responsibility?",
+      "options": [
+        "The licensed person continues to bear full responsibility",
+        "The third-party provider alone, once the outsourcing has been notified to the Authority",
+        "Responsibility is shared equally between the licensed person and the provider",
+        "The appointed technology officer personally"
+      ],
+      "answer": 0,
+      "explanation": "Under Article 22, a licensed person that outsources technology tasks continues to bear full responsibility for matters arising, including the third party’s failure to meet the obligations."
+    },
+    {
+      "id": "C04-099",
+      "level": "advanced",
+      "section": "8. Crypto Assets",
+      "question": "Under Article 27, what are the maximum suspension periods the Authority may impose for breaches of the crypto asset regulations on a licensed firm and on an approved individual respectively?",
+      "options": [
+        "Firm: not exceeding two months; individual: not exceeding a year",
+        "Firm: not exceeding six months; individual: not exceeding one month",
+        "Firm: not exceeding a year; individual: not exceeding two months",
+        "Firm: not exceeding a year; individual: not exceeding six months"
+      ],
+      "answer": 2,
+      "explanation": "The Authority may suspend a licensed person from practising the activity for up to a year, and suspend an individual such as a board member, CEO or approved employee for up to two months."
+    },
+    {
+      "id": "C04-100",
+      "level": "intermediate",
+      "section": "8. Crypto Assets",
+      "question": "Under Article 28, what may the Authority publish in relation to violations of the crypto asset regulations?",
+      "options": [
+        "Only anonymised statistics on the number of violations",
+        "Nothing, as all enforcement matters are confidential",
+        "The names of violators, including details of their violations and any penalties imposed",
+        "The names of violators only after a final court judgment"
+      ],
+      "answer": 2,
+      "explanation": "The Authority can choose to publish the names of violators of the crypto asset regulations, with details of their violations and penalties imposed."
+    }
+  ]
+}

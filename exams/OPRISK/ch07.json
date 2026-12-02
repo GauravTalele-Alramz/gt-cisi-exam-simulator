@@ -1,0 +1,1405 @@
+{
+ "chapter": 7,
+ "questions": [
+  {
+   "id": "C07-001",
+   "level": "intermediate",
+   "section": "1. Introduction",
+   "question": "Which Basel Accord was the first to include an explicit treatment of operational risk?",
+   "options": [
+    "Basel II",
+    "Basel I",
+    "Basel III",
+    "The 1996 market risk amendment"
+   ],
+   "answer": 0,
+   "explanation": "Basel II included an explicit treatment of operational risk for the first time. Basel I set capital standards for credit risk, and the market risk amendment dealt with market risk."
+  },
+  {
+   "id": "C07-002",
+   "level": "advanced",
+   "section": "1. Introduction",
+   "question": "Why have standard methodologies for operational risk not yet found widespread agreement?",
+   "options": [
+    "Regulators have discouraged firms from sharing operational risk practices",
+    "Practical difficulties remain in identifying and assessing exposures",
+    "Operational risk is already fully covered by credit risk capital charges",
+    "No guidelines for good practice have yet been made available to firms"
+   ],
+   "answer": 1,
+   "explanation": "The chapter attributes the lack of agreed methodologies to practical difficulties in identifying and accurately assessing exposures. Good-practice guidelines do exist."
+  },
+  {
+   "id": "C07-003",
+   "level": "advanced",
+   "section": "1. Introduction",
+   "question": "How have the operational risk guidelines for good practice that are available to firms mainly evolved?",
+   "options": [
+    "Through global research, surveys and investigation",
+    "Through a binding rulebook issued by the Basel Committee in 1988",
+    "Through the qualifying criteria of the advanced measurement approach",
+    "Through enforcement decisions published by national regulators"
+   ],
+   "answer": 0,
+   "explanation": "The guidelines evolved from global research, surveys and investigation into the disparate methods of understanding, assessing and managing operational risk."
+  },
+  {
+   "id": "C07-004",
+   "level": "advanced",
+   "section": "1. Introduction",
+   "question": "Consider the following statements about the development of operational risk practice:\nI. Basel II represented a watershed in the drive for common standards and protection.\nII. Guidelines for good practice are available for firms to use.\nIII. Standard operational risk methodologies have now found widespread agreement.\nIV. The operational risk area may appear relatively immature in some aspects of financial services.\nWhich of the statements are correct?",
+   "options": [
+    "I, II and III only",
+    "II, III and IV only",
+    "I, II and IV only",
+    "I and III only"
+   ],
+   "answer": 2,
+   "explanation": "Statement III is wrong: standard methodologies have not yet found widespread agreement. The other three statements reflect the chapter introduction."
+  },
+  {
+   "id": "C07-005",
+   "level": "intermediate",
+   "section": "1. Introduction",
+   "question": "How does the chapter characterise the significance of Basel II for operational risk?",
+   "options": [
+    "The first accord to set capital adequacy standards for credit risk",
+    "A watershed in the drive for common standards and protection",
+    "The accord that replaced the AMA with a single approach",
+    "The accord that introduced two new liquidity ratios"
+   ],
+   "answer": 1,
+   "explanation": "Basel II is described as a watershed in the drive for common standards and protection. Credit risk standards date from 1988, and the AMA replacement and liquidity ratios came with Basel III."
+  },
+  {
+   "id": "C07-006",
+   "level": "advanced",
+   "section": "1. Introduction",
+   "question": "The investigations that gradually built up a body of operational risk 'good practice' attempted to highlight which of the following?",
+   "options": [
+    "The minimum legal requirements imposed in each jurisdiction",
+    "The single approach that all firms should be required to adopt",
+    "The most promising and effective practices in the industry",
+    "The largest historical losses suffered by internationally active banks"
+   ],
+   "answer": 2,
+   "explanation": "These investigations sought to highlight the most promising and effective practices in the industry. The chapter notes there is no convincing argument for a single common approach."
+  },
+  {
+   "id": "C07-007",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which feature distinguishes operational risk from credit risk and market risk?",
+   "options": [
+    "It can be fully measured by a value-at-risk model approved by the firm's regulators",
+    "It needs no regulatory capital separate from credit and market risk capital",
+    "Its effects are confined to positions held in the firm's trading book",
+    "Its causes can lie outside the firm's control and its effects cannot be capped"
+   ],
+   "answer": 3,
+   "explanation": "Unlike credit and market risk, operational risk involves risks whose cause can lie outside the firm's control and whose effects cannot be limited or capped."
+  },
+  {
+   "id": "C07-008",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which of the following views on operational risk management is NOT consistent with the chapter's account of market developments?",
+   "options": [
+    "All firms should adopt one commonly accepted approach",
+    "Operational risk should be assessed separately from credit and market risk",
+    "Regulatory capital should be provided separately for operational risk",
+    "Operational risk will be managed differently because each firm is unique"
+   ],
+   "answer": 0,
+   "explanation": "There is no commonly accepted approach, nor a convincing argument that there should be one. The other three views are described as accepted and reflected in regulators' rules."
+  },
+  {
+   "id": "C07-009",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "When did the UK Corporate Governance Code come into effect?",
+   "options": [
+    "July 2018",
+    "January 2024",
+    "January 2025",
+    "September 2016"
+   ],
+   "answer": 0,
+   "explanation": "The Code came into effect in July 2018. It was updated in January 2024, with the updated code applying to accounting periods from January 2025."
+  },
+  {
+   "id": "C07-010",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "The updated UK Corporate Governance Code applies to LSE-listed companies for accounting periods starting from when?",
+   "options": [
+    "January 2025",
+    "January 2024",
+    "July 2018",
+    "January 2027"
+   ],
+   "answer": 0,
+   "explanation": "The Code was updated in January 2024 and the updated code applies for accounting periods from January 2025. January 2024 is the date of the update itself."
+  },
+  {
+   "id": "C07-011",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "A privately owned investment firm wishes to follow the UK Corporate Governance Code. Which statement best describes its position?",
+   "options": [
+    "It must conform and disclose compliance because it is a regulated firm",
+    "It may not apply the Code because the Code is restricted to listed firms",
+    "It must disclose compliance only if it has adopted a Code section in full",
+    "It is encouraged to conform but need not disclose compliance"
+   ],
+   "answer": 3,
+   "explanation": "The principles apply only to LSE-listed companies, but private companies are encouraged to conform. There is no requirement for private companies to disclose compliance in their accounts."
+  },
+  {
+   "id": "C07-012",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "Into how many overarching sections is the UK Corporate Governance Code broken down?",
+   "options": [
+    "Three",
+    "Four",
+    "Eighteen",
+    "Five"
+   ],
+   "answer": 3,
+   "explanation": "The Code has five overarching sections, supported by 18 principles."
+  },
+  {
+   "id": "C07-013",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which of the following is NOT one of the overarching sections of the UK Corporate Governance Code?",
+   "options": [
+    "Division of responsibilities",
+    "Stakeholder engagement and conduct",
+    "Composition, succession and evaluation",
+    "Audit, risk and internal control"
+   ],
+   "answer": 1,
+   "explanation": "The five sections are board leadership and company purpose; division of responsibilities; composition, succession and evaluation; audit, risk and internal control; and remuneration. Stakeholder engagement is a principle, not a section."
+  },
+  {
+   "id": "C07-014",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Under which section of the UK Corporate Governance Code does the principle that the board should determine the nature and extent of the principal risks it is willing to take fall?",
+   "options": [
+    "Board leadership and company purpose",
+    "Division of responsibilities",
+    "Audit, risk and internal control",
+    "Composition, succession and evaluation"
+   ],
+   "answer": 2,
+   "explanation": "Principle o, on managing risks, overseeing the internal control framework and determining principal risks, sits in the audit, risk and internal control section."
+  },
+  {
+   "id": "C07-015",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Under the Corporate Governance Code principles, who is responsible for ensuring that directors receive accurate, timely and clear information?",
+   "options": [
+    "The company secretary",
+    "The chair",
+    "The independent non-executive directors",
+    "The audit committee"
+   ],
+   "answer": 1,
+   "explanation": "The chair leads the board, is responsible for its overall effectiveness and ensures directors receive accurate, timely and clear information. The company secretary supports the board on resources, policies and processes."
+  },
+  {
+   "id": "C07-016",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Consider the following roles:\nI. Provide constructive challenge.\nII. Hold management to account.\nIII. Lead the board and be responsible for its overall effectiveness.\nIV. Offer specialist advice.\nWhich are described in the Code principles as roles of non-executive directors?",
+   "options": [
+    "I, II and III only",
+    "II, III and IV only",
+    "I and III only",
+    "I, II and IV only"
+   ],
+   "answer": 3,
+   "explanation": "Non-executive directors should provide constructive challenge, strategic guidance, specialist advice and hold management to account. Leading the board is the role of the chair."
+  },
+  {
+   "id": "C07-017",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Under the Code principles, the board should present an assessment of the company's position and prospects that has which qualities?",
+   "options": [
+    "Accurate, timely, clear and complete",
+    "Formal, rigorous and transparent",
+    "Prudent, complete and verified",
+    "Fair, balanced and understandable"
+   ],
+   "answer": 3,
+   "explanation": "The board should present a fair, balanced and understandable assessment. 'Accurate, timely and clear' describes information to directors, and 'formal, rigorous and transparent' describes board appointments."
+  },
+  {
+   "id": "C07-018",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "In which year was the Sarbanes-Oxley Act enacted?",
+   "options": [
+    "2001",
+    "2002",
+    "2007",
+    "2010"
+   ],
+   "answer": 1,
+   "explanation": "SOX was enacted in 2002 following major corporate failures and accounting scandals. 2001 was the year of the sharp stock market falls that preceded it."
+  },
+  {
+   "id": "C07-019",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "What was the principal purpose of the Sarbanes-Oxley Act?",
+   "options": [
+    "To end the concept that a US firm is too big to fail and stop bailouts",
+    "To require foreign institutions to report US account holders",
+    "To bring OTC derivatives under SEC or CFTC regulation",
+    "To protect investors by improving the reliability of financial reporting"
+   ],
+   "answer": 3,
+   "explanation": "SOX aimed to protect investors by improving the accuracy and reliability of corporate financial reporting and disclosures. The other options describe Dodd-Frank and FATCA."
+  },
+  {
+   "id": "C07-020",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Following the 2001 stock market falls, who investigated the quality and impartiality of advice given by research analysts?",
+   "options": [
+    "The Securities and Exchange Commission",
+    "The New York Attorney General",
+    "The Commodity Futures Trading Commission",
+    "The Financial Services Authority"
+   ],
+   "answer": 1,
+   "explanation": "The New York Attorney General conducted the investigation, which uncovered serious conflicts of interest in investment research. SOX later gave the SEC new powers."
+  },
+  {
+   "id": "C07-021",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "The Sarbanes-Oxley Act brought in new rules relating to each of the following EXCEPT:",
+   "options": [
+    "corporate responsibility and auditor independence",
+    "analysts' conflicts of interest",
+    "public company accounting",
+    "the regulation of credit default swaps"
+   ],
+   "answer": 3,
+   "explanation": "SOX covered public company accounting, auditor independence, corporate responsibility and analysts' conflicts of interest. Regulation of high-risk OTC derivatives such as CDSs is a Dodd-Frank measure."
+  },
+  {
+   "id": "C07-022",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "In which year did the Markets in Financial Instruments Directive (MiFID I) come into force?",
+   "options": [
+    "2002",
+    "2007",
+    "2004",
+    "2018"
+   ],
+   "answer": 1,
+   "explanation": "MiFID I came into force in 2007. It was significantly amended in 2018 by MiFID II and MiFIR."
+  },
+  {
+   "id": "C07-023",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "What is the key difference between MiFID and MiFIR?",
+   "options": [
+    "MiFIR sets goals for member states; MiFID imposes rules all countries must follow",
+    "MiFID sets goals for member states; MiFIR imposes rules all countries must follow",
+    "MiFID applies only to EU firms; MiFIR applies only to UK firms after onshoring",
+    "MiFID covers investor protection; MiFIR covers regulatory capital requirements"
+   ],
+   "answer": 1,
+   "explanation": "MiFID sets out goals that EU member states should strive to meet, while MiFIR imposes rules that all countries must follow. Regulatory capital is set by the CRD."
+  },
+  {
+   "id": "C07-024",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which of the following was NOT a main objective of MiFID I?",
+   "options": [
+    "Increasing competition",
+    "Increasing investor protection",
+    "Reducing greenwashing in product labelling",
+    "Levelling the playing field for market participants"
+   ],
+   "answer": 2,
+   "explanation": "MiFID I aimed to increase competition and investor protection and level the playing field. Reducing greenwashing is associated with the SDR."
+  },
+  {
+   "id": "C07-025",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "By what process was MiFIR transposed into UK law after the end of the UK's transition period with the EU?",
+   "options": [
+    "Passporting",
+    "Grandfathering",
+    "Equivalence",
+    "Onshoring"
+   ],
+   "answer": 3,
+   "explanation": "MiFIR was transposed into UK law under the EU (Withdrawal) Act 2018 in a process known as onshoring."
+  },
+  {
+   "id": "C07-026",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Most firms within the scope of MiFID must also comply with the Capital Requirements Directive. What does the CRD set?",
+   "options": [
+    "Rules on client classification, best execution and suitability",
+    "Requirements for the regulatory capital a firm must hold",
+    "Requirements for an independent compliance function",
+    "Standards for ICT third-party risk management"
+   ],
+   "answer": 1,
+   "explanation": "The CRD sets requirements for the regulatory capital that a firm must hold. Client classification and compliance functions are MiFID matters; ICT third-party risk is a DORA pillar."
+  },
+  {
+   "id": "C07-027",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Under the MiFID requirements, which function must be independent 'unless inappropriate or impractical to do so'?",
+   "options": [
+    "The internal audit function",
+    "The compliance function",
+    "The risk control function",
+    "The data protection function"
+   ],
+   "answer": 1,
+   "explanation": "Firms must have an independent compliance function unless inappropriate or impractical. Internal audit is required if appropriate and proportionate, and a risk control function if proportionate."
+  },
+  {
+   "id": "C07-028",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Consider the following statements about MiFID compliance and risk requirements:\nI. Firms must appoint a compliance officer with the necessary authority and responsibility for compliance oversight.\nII. Firms must always establish an internal audit function, regardless of proportionality.\nIII. Firms must establish a monitoring programme to assess and review compliance deficiencies.\nIV. The risk function must document the organisation and responsibilities of the risk assessment function.\nWhich are correct?",
+   "options": [
+    "I, II and III only",
+    "I, III and IV only",
+    "II, III and IV only",
+    "I and II only"
+   ],
+   "answer": 1,
+   "explanation": "Statement II is wrong: an internal audit function is required only if appropriate and proportionate. The other statements reflect the MiFID requirements listed."
+  },
+  {
+   "id": "C07-029",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "In which month and year was the Dodd-Frank Act enacted?",
+   "options": [
+    "July 2018",
+    "March 2016",
+    "September 2020",
+    "July 2010"
+   ],
+   "answer": 3,
+   "explanation": "Dodd-Frank was enacted in July 2010, following the global financial crisis of 2007-08."
+  },
+  {
+   "id": "C07-030",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which of the following is NOT an aim of the Dodd-Frank Act?",
+   "options": [
+    "Ending the concept that a US firm is too big to fail",
+    "Protecting consumers from abusive financial services practices",
+    "Requiring non-US institutions to identify their US account holders",
+    "Improving accountability and transparency in the US financial system"
+   ],
+   "answer": 2,
+   "explanation": "Identifying US account holders is a FATCA requirement. Dodd-Frank aims to improve accountability and transparency, end 'too big to fail' and protect consumers."
+  },
+  {
+   "id": "C07-031",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Under Dodd-Frank, high-risk OTC derivatives such as credit default swaps must be regulated by which bodies?",
+   "options": [
+    "The SEC or the IRS",
+    "The SEC or the CFTC",
+    "The CFTC or the US Treasury",
+    "The IRS or the US Treasury"
+   ],
+   "answer": 1,
+   "explanation": "Dodd-Frank requires high-risk OTC derivatives to be regulated by the SEC or the CFTC, so that firms taking excessive risks can be identified."
+  },
+  {
+   "id": "C07-032",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Under FATCA, what are non-US based financial institutions required to do?",
+   "options": [
+    "Report all their non-US clients' accounts to the IRS on a monthly basis",
+    "Obtain SEC approval before opening any new accounts for US persons living abroad",
+    "Identify US persons among account holders and report them to the US Treasury",
+    "Hold additional capital against assets owned by their US clients"
+   ],
+   "answer": 2,
+   "explanation": "FATCA requires all non-US financial institutions to examine account holders to identify US persons and report their identities and assets to the US Treasury."
+  },
+  {
+   "id": "C07-033",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Consider the following potential consequences of FATCA's complexity:\nI. Inaccuracies and errors in regulatory reporting.\nII. Incorrect tax treatment for clients.\nIII. Withdrawal of qualified intermediary status.\nIV. Automatic loss of the firm's banking licence.\nWhich are identified in the chapter?",
+   "options": [
+    "I, II and III only",
+    "I, II and IV only",
+    "II, III and IV only",
+    "I and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Complexity can lead to reporting errors, incorrect tax treatment, client dissatisfaction, regulatory fines or withdrawal of qualified intermediary status. Loss of a banking licence is not mentioned."
+  },
+  {
+   "id": "C07-034",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "How can conduct risk be described?",
+   "options": [
+    "The risk of loss from inadequate internal ICT controls",
+    "The risk that a firm's capital falls below 8% of its risk-weighted assets",
+    "A failure to successfully deliver fair outcomes to customers",
+    "The risk of error in the firm's regulatory tax reporting"
+   ],
+   "answer": 2,
+   "explanation": "Conduct risk can be described as a failure to successfully deliver fair outcomes to customers."
+  },
+  {
+   "id": "C07-035",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "What position has the FCA taken on defining conduct risk?",
+   "options": [
+    "It has defined it within the Consumer Duty's single overarching principle",
+    "It has not defined it and suggests firms adopt their own definitions",
+    "It has adopted the definition used in the Basel Accords",
+    "It has defined it as one of the six TCF consumer outcomes"
+   ],
+   "answer": 1,
+   "explanation": "The FCA has not defined conduct risk specifically, but has suggested that individual firms adopt their own definitions."
+  },
+  {
+   "id": "C07-036",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "How many consumer outcomes has the FCA defined under its TCF/FTOC initiative?",
+   "options": [
+    "Four",
+    "Five",
+    "Six",
+    "Three"
+   ],
+   "answer": 2,
+   "explanation": "The FCA defined six consumer outcomes for TCF/FTOC. The Consumer Duty has four outcomes and three cross-cutting rules."
+  },
+  {
+   "id": "C07-037",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which of the following is NOT one of the six TCF/FTOC consumer outcomes?",
+   "options": [
+    "Advice is suitable and takes account of consumers' circumstances",
+    "Products are designed to meet the needs of identified consumer groups",
+    "Products provide fair value relative to the price consumers pay",
+    "Consumers are kept appropriately informed before, during and after sale"
+   ],
+   "answer": 2,
+   "explanation": "Fair value relative to price is the Consumer Duty 'price and value' outcome. The other options are TCF/FTOC outcomes."
+  },
+  {
+   "id": "C07-038",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "A firm makes it deliberately difficult and costly for customers to switch provider or submit a claim after sale. Which TCF/FTOC outcome is most directly breached?",
+   "options": [
+    "Advice is suitable and reflects customer circumstances",
+    "Products are targeted at identified consumer groups",
+    "Fair treatment is central to the corporate culture",
+    "Consumers do not face unreasonable post-sale barriers"
+   ],
+   "answer": 3,
+   "explanation": "The sixth outcome states that consumers should not face unreasonable post-sale barriers to change product, switch provider, submit a claim or make a complaint."
+  },
+  {
+   "id": "C07-039",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which of the following is given in the chapter as an example of a conduct risk?",
+   "options": [
+    "The failure of a cloud data storage provider supporting the firm's critical services",
+    "Governance procedures for how products are created, signed off and marketed",
+    "Errors in the business indicator component of the capital calculation",
+    "Loss of qualified intermediary status following FATCA reporting errors"
+   ],
+   "answer": 1,
+   "explanation": "The example given relates to product governance: how products are created, considered, signed off, marketed, distributed and reviewed."
+  },
+  {
+   "id": "C07-040",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "In which year did the GDPR come into force within the EU and the EEA?",
+   "options": [
+    "2016",
+    "2020",
+    "2018",
+    "2022"
+   ],
+   "answer": 2,
+   "explanation": "The GDPR came into force in 2018 and was retained in UK domestic law as UK GDPR after the UK left the EU."
+  },
+  {
+   "id": "C07-041",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "A bank outsources its client payroll processing to a specialist firm, which processes personal data on the bank's behalf. Under GDPR, how are the two parties classified?",
+   "options": [
+    "The bank is the data controller and the specialist firm is the data processor",
+    "The specialist firm is the data controller and the bank is the data processor",
+    "Both firms are data controllers sharing ultimate responsibility for the data",
+    "The bank is the data subject and the specialist firm is the data controller"
+   ],
+   "answer": 0,
+   "explanation": "The data controller is responsible for the processing and has ultimate responsibility; the data processor processes the data on its behalf."
+  },
+  {
+   "id": "C07-042",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which of the following is NOT one of the GDPR principles listed in the chapter?",
+   "options": [
+    "Purpose limitation",
+    "Proportionality",
+    "Storage limitation",
+    "Data minimisation"
+   ],
+   "answer": 1,
+   "explanation": "The principles listed are lawfulness, fairness and transparency; purpose limitation; data minimisation; accuracy; storage limitation; integrity and confidentiality; and accountability."
+  },
+  {
+   "id": "C07-043",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "In the UK, what is the maximum penalty for non-compliance with the GDPR?",
+   "options": [
+    "£17.5 million or 2% of global turnover",
+    "£11 million or 4% of global turnover",
+    "£17.5 million or 4% of global turnover",
+    "£5 million or 3% of global turnover"
+   ],
+   "answer": 2,
+   "explanation": "Penalties can be up to £17.5 million or 4% of global turnover. £11 million was the FCA's fine on Equifax."
+  },
+  {
+   "id": "C07-044",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "In which year was the Sustainable Disclosure Regulation (SDR) framework introduced?",
+   "options": [
+    "2018",
+    "2022",
+    "2021",
+    "2026"
+   ],
+   "answer": 1,
+   "explanation": "SDR was introduced in 2022. The EU's SFDR came into effect in 2021, and SDR implementation continues until December 2026."
+  },
+  {
+   "id": "C07-045",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which of the following is NOT one of the key components introduced by the SDR?",
+   "options": [
+    "Sustainable investment labels",
+    "Language restrictions",
+    "Information sharing",
+    "Nature-related disclosures"
+   ],
+   "answer": 2,
+   "explanation": "Information sharing is one of DORA's five pillars. Labels, product-level and detailed disclosures, language restrictions and nature-related disclosures are SDR components."
+  },
+  {
+   "id": "C07-046",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Under the SDR's full implementation timetable, when will additional legal entity level disclosures be introduced, and for firms of what size?",
+   "options": [
+    "January 2027, firms with £5 billion of AUM",
+    "December 2026, firms with £17.5 million of AUM",
+    "December 2026, firms with £5 billion of AUM",
+    "January 2025, firms with £5 billion of AUM"
+   ],
+   "answer": 2,
+   "explanation": "Full SDR implementation continues until December 2026, when entity level disclosures are introduced for firms with assets under management of £5 billion."
+  },
+  {
+   "id": "C07-047",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "A UK asset manager markets an ESG-focused fund to investors in the EU. Which regime's disclosure requirements apply to it in respect of that marketing?",
+   "options": [
+    "Only SDR, as the firm is based outside the EU and is regulated by the FCA",
+    "DORA, as it governs all products sold to EU customers",
+    "Neither, as both regimes cover only domestic firms",
+    "SFDR, as it applies to non-EU firms marketing products in the EU"
+   ],
+   "answer": 3,
+   "explanation": "SFDR applies to non-EU firms marketing products within the EU. DORA concerns digital operational resilience, not sustainability disclosures."
+  },
+  {
+   "id": "C07-048",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "Who introduced the Digital Operational Resilience Act (DORA), and when?",
+   "options": [
+    "The European Commission, in September 2016",
+    "The European Commission, in September 2020",
+    "The Basel Committee, in September 2020",
+    "The FCA and PRA, in March 2016"
+   ],
+   "answer": 1,
+   "explanation": "DORA was introduced by the European Commission in September 2020."
+  },
+  {
+   "id": "C07-049",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which of the following is NOT one of DORA's five pillars?",
+   "options": [
+    "Market discipline",
+    "ICT-related incident reporting",
+    "Digital operational resilience testing",
+    "ICT third-party risk"
+   ],
+   "answer": 0,
+   "explanation": "DORA's pillars are ICT risk management and governance, ICT-related incident reporting, digital operational resilience testing, ICT third-party risk and information sharing. Market discipline is Basel Pillar 3."
+  },
+  {
+   "id": "C07-050",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "A US-based FinTech firm, not itself regulated, provides software as a service to several EU banks. How is it affected by DORA?",
+   "options": [
+    "It may need to comply, as DORA reaches unregulated providers to EU firms",
+    "It is outside scope, as DORA applies only to EU-based firms regulated in the EU",
+    "It is outside scope, as DORA applies only to cloud data storage providers",
+    "It must comply only if it holds its own EU banking authorisation"
+   ],
+   "answer": 0,
+   "explanation": "DORA applies to all firms providing products or services to EU customers or EU firms, including unregulated FinTech or ICT firms, and extends to key non-financial third parties."
+  },
+  {
+   "id": "C07-051",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "When did the main rules of the Senior Managers Regime come into effect?",
+   "options": [
+    "7 March 2016",
+    "September 2016",
+    "31 July 2023",
+    "July 2018"
+   ],
+   "answer": 0,
+   "explanation": "The SMR's main rules came into effect on 7 March 2016. The whistle-blowing rules followed in September 2016."
+  },
+  {
+   "id": "C07-052",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "What does the senior manager's 'duty of responsibility' require?",
+   "options": [
+    "Personally approving the annual fitness and propriety assessment of every certified employee",
+    "Accepting strict liability for any breach that occurs anywhere in the firm",
+    "Producing the firm's responsibilities map and submitting it to the FCA",
+    "Taking the steps reasonable for a person in that position to prevent a breach"
+   ],
+   "answer": 3,
+   "explanation": "Senior managers must take the steps that are reasonable for a person in that position to take to prevent a regulatory breach. It is not strict liability."
+  },
+  {
+   "id": "C07-053",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Under the Certification Regime, who must reassess the fitness and propriety of certified staff, and how often?",
+   "options": [
+    "The FCA, as part of its annual review",
+    "The firm itself, every three years",
+    "The PRA, before each appointment",
+    "The firm itself, on an annual basis"
+   ],
+   "answer": 3,
+   "explanation": "Firms must have procedures to reassess the fitness and propriety of certified staff annually; regulators are effectively requiring firms to carry out their own fit and proper checks."
+  },
+  {
+   "id": "C07-054",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "An employee administers benchmarks but is not a senior manager. Under SM&CR, which part of the regime most directly applies to them?",
+   "options": [
+    "The Certification Regime",
+    "The Senior Managers Regime",
+    "Only the Conduct Rules",
+    "No part, as ancillary staff are exempt"
+   ],
+   "answer": 0,
+   "explanation": "The Certification Regime applies to material risk-takers who could cause significant harm, such as staff who give investment advice or administer benchmarks."
+  },
+  {
+   "id": "C07-055",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which group of staff are NOT subject to the SM&CR conduct requirements?",
+   "options": [
+    "Staff who are subject to the Remuneration Code",
+    "Staff who give investment advice to customers",
+    "Board members who serve as non-executive directors of financial institutions",
+    "Ancillary staff not directly employed in investment activity"
+   ],
+   "answer": 3,
+   "explanation": "The only group to which the requirements do not apply are ancillary staff who are not directly employed in investment activity."
+  },
+  {
+   "id": "C07-056",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "When did the Consumer Duty come into force in the UK?",
+   "options": [
+    "31 July 2023",
+    "7 March 2016",
+    "1 January 2027",
+    "31 July 2018"
+   ],
+   "answer": 0,
+   "explanation": "The Consumer Duty came into force on 31 July 2023."
+  },
+  {
+   "id": "C07-057",
+   "level": "intermediate",
+   "section": "2. Market Developments",
+   "question": "What is the structure of the Consumer Duty?",
+   "options": [
+    "One principle, four cross-cutting rules and three outcomes",
+    "One principle, three cross-cutting rules and four outcomes",
+    "Three principles, one cross-cutting rule and six outcomes",
+    "One principle, three cross-cutting rules and six outcomes"
+   ],
+   "answer": 1,
+   "explanation": "The Duty consists of one overarching principle, three cross-cutting rules and four outcomes. Six outcomes belong to TCF/FTOC."
+  },
+  {
+   "id": "C07-058",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "Which of the following is NOT one of the Consumer Duty's three cross-cutting rules?",
+   "options": [
+    "Act in good faith towards retail customers",
+    "Avoid foreseeable harm",
+    "Treat customers fairly at the point of sale",
+    "Enable customers to pursue their financial objectives"
+   ],
+   "answer": 2,
+   "explanation": "The three cross-cutting rules are to act in good faith, avoid foreseeable harm, and enable and support retail customers to pursue their financial objectives."
+  },
+  {
+   "id": "C07-059",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "A firm's review finds that charges on a retail product bear little relation to the benefit customers receive. Which Consumer Duty outcome is most relevant?",
+   "options": [
+    "Price and value",
+    "Products and services",
+    "Consumer understanding",
+    "Consumer support"
+   ],
+   "answer": 0,
+   "explanation": "The price and value outcome requires fair value, with a reasonable relationship between the price paid and the benefit received."
+  },
+  {
+   "id": "C07-060",
+   "level": "advanced",
+   "section": "2. Market Developments",
+   "question": "A product manufacturer sells only through intermediaries and has no direct relationship with retail customers. How does the Consumer Duty apply to it?",
+   "options": [
+    "It does not apply, as the Duty covers only firms dealing directly with customers",
+    "It applies only to the price and value outcome for the manufacturer",
+    "It applies, as the Duty covers firms with a key role in retail outcomes",
+    "It applies only once the FCA has identified gaps in implementation"
+   ],
+   "answer": 2,
+   "explanation": "The Duty applies to all firms with a key role in delivering retail customer outcomes, including those with no direct customer relationship."
+  },
+  {
+   "id": "C07-061",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "Under the auspices of which body was the Basel Committee on Banking Supervision formed?",
+   "options": [
+    "The European Commission",
+    "The Bank for International Settlements",
+    "The Securities and Exchange Commission",
+    "The Financial Services Authority"
+   ],
+   "answer": 1,
+   "explanation": "The BCBS was formed under the auspices of the BIS and comprises representatives from central banks and regulatory authorities."
+  },
+  {
+   "id": "C07-062",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "Since which year has the Basel Committee set capital adequacy standards for banks in respect of credit risk?",
+   "options": [
+    "1993",
+    "1996",
+    "1988",
+    "2004"
+   ],
+   "answer": 2,
+   "explanation": "Credit risk capital standards date from 1988. The CAD was first issued in 1993 and Basel II was published in 2004."
+  },
+  {
+   "id": "C07-063",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "During the 1990s, the Basel Committee began addressing additional capital for market and operational risk in response to which events?",
+   "options": [
+    "The global financial crisis of 2007-08 and the bank bailouts that followed it",
+    "The collapse of technology, media and telecom stocks in 2001",
+    "Market events including the Barings crisis and other high-profile cases",
+    "Accounting scandals that led to the Sarbanes-Oxley Act"
+   ],
+   "answer": 2,
+   "explanation": "The 1990s work responded to market events including the Barings crisis. The global financial crisis prompted Basel III, and the 2001 falls preceded SOX."
+  },
+  {
+   "id": "C07-064",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "What was the original minimum capital requirement for banks under the Basel framework?",
+   "options": [
+    "At least 8% of risk-weighted assets",
+    "At least 3% of average total consolidated assets",
+    "At least 15% of gross income",
+    "At least 2.5% of risk-weighted assets"
+   ],
+   "answer": 0,
+   "explanation": "The original requirement was capital of at least 8% of RWAs. 3% is the Basel III leverage ratio, 15% the BIA alpha and 2.5% the Basel III buffer."
+  },
+  {
+   "id": "C07-065",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "In which year was the second Basel Accord (Basel II) published?",
+   "options": [
+    "1996",
+    "2006",
+    "2004",
+    "2007"
+   ],
+   "answer": 2,
+   "explanation": "Basel II was published in 2004. Global implementation began at the end of 2006, with UK implementation from 2007."
+  },
+  {
+   "id": "C07-066",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "What was a significant innovation of the Basel II framework compared with Basel I?",
+   "options": [
+    "Greater use of banks' internal risk assessments in capital calculations",
+    "A minimum leverage ratio based on a bank's average total consolidated assets",
+    "Two new liquidity ratios covering 30-day and one-year periods",
+    "A single standardised approach based on income and internal losses"
+   ],
+   "answer": 0,
+   "explanation": "Basel II made greater use of risk assessments from banks' internal systems. The leverage ratio, liquidity ratios and the new single standardised approach came with Basel III."
+  },
+  {
+   "id": "C07-067",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "A universal bank identifies part of its statement of financial position as a 'trading book'. Under the European approach described in the chapter, how is capital held?",
+   "options": [
+    "Trading book capital under the Basel Accord; the remainder under the CAD",
+    "All capital under the CAD, since the bank operates in Europe",
+    "All capital under the Basel Accord, since the bank is a universal bank",
+    "Trading book capital under the CAD; the remainder under the Basel Accord"
+   ],
+   "answer": 3,
+   "explanation": "In the example, capital for the trading book is held in accordance with the CAD and capital for the rest of the balance sheet in accordance with the Basel Accord."
+  },
+  {
+   "id": "C07-068",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "In which year was the Capital Adequacy Directive superseded by the Capital Requirements Directive?",
+   "options": [
+    "1993",
+    "2006",
+    "2004",
+    "2007"
+   ],
+   "answer": 1,
+   "explanation": "The CAD (first issued in 1993) was superseded by the CRD in 2006."
+  },
+  {
+   "id": "C07-069",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Consider the following:\nI. Have in place a comprehensive and risk-sensitive framework.\nII. Encourage and enhance risk management among financial institutions.\nIII. Maximise the effectiveness of the capital rules in ensuring continuing financial stability.\nIV. Replace national regulators with a single EU capital supervisor.\nWhich are aims of the Capital Requirements Directive?",
+   "options": [
+    "I, II and IV only",
+    "II, III and IV only",
+    "I and III only",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "The CRD aims cover a comprehensive risk-sensitive framework, enhanced risk management and effective capital rules. Implementation is by national regulators across member states, so IV is wrong."
+  },
+  {
+   "id": "C07-070",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Which statement correctly compares the EU CRD with Basel II?",
+   "options": [
+    "The CRD is more prescriptive and applies to all financial institutions",
+    "The CRD is less prescriptive and applies to banks only",
+    "The CRD is more prescriptive and applies to banks only",
+    "The CRD is less prescriptive and applies to all financial institutions"
+   ],
+   "answer": 3,
+   "explanation": "The EU CRD is less prescriptive than Basel II and applies to all financial institutions, not just banks."
+  },
+  {
+   "id": "C07-071",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "What did Basel III require of banks, credit institutions and investment firms in order to limit the likelihood and impact of future crises?",
+   "options": [
+    "Use of the advanced measurement approach for all operational risk capital",
+    "Annual reassessment of certified staff fitness",
+    "Minimum leverage ratios and higher-quality reserve capital",
+    "Disclosure of 18 governance principles in accounts"
+   ],
+   "answer": 2,
+   "explanation": "Basel III required minimum leverage ratios and levels of reserve capital, of higher quality and against more conservatively calculated RWAs."
+  },
+  {
+   "id": "C07-072",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "Under Basel III, what additional percentage of capital can national regulators insist banks hold during periods of high credit growth?",
+   "options": [
+    "3%",
+    "8%",
+    "2.5%",
+    "15%"
+   ],
+   "answer": 2,
+   "explanation": "The additional buffer is 2.5%. 3% is the leverage ratio, 8% the minimum capital ratio and 15% the BIA alpha."
+  },
+  {
+   "id": "C07-073",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "What minimum leverage ratio does Basel III require banks to exceed?",
+   "options": [
+    "2.5% of average total consolidated assets",
+    "8% of average total consolidated assets",
+    "3% of average total consolidated assets",
+    "3% of risk-weighted assets"
+   ],
+   "answer": 2,
+   "explanation": "Banks must hold in excess of 3% of their average total consolidated assets."
+  },
+  {
+   "id": "C07-074",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Which pairing correctly matches the Basel III liquidity ratios with their time horizons?",
+   "options": [
+    "LCR: one year of extended stress; NSFR: 30 days",
+    "LCR: 10 years; NSFR: one year of extended stress",
+    "LCR: 30 days; NSFR: three years of extended stress",
+    "LCR: 30 days; NSFR: one year of extended stress"
+   ],
+   "answer": 3,
+   "explanation": "The LCR covers net outflows over a 30-day period, while the NSFR covers stable funding over a one-year period of extended stress."
+  },
+  {
+   "id": "C07-075",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "How does the Basel III standardised approach differ from the approaches it replaces?",
+   "options": [
+    "It is a single approach based on income and ten years of internal losses",
+    "It allows each bank to use its own internal measurement system and loss data",
+    "It applies fixed beta factors to eight defined business lines",
+    "It applies a fixed 15% alpha to gross income for smaller banks"
+   ],
+   "answer": 0,
+   "explanation": "The Basel III standardised approach replaces the AMA with a single approach focusing on income and historical internal losses over ten years. The other options describe the AMA, the old standardised approach and the BIA."
+  },
+  {
+   "id": "C07-076",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "Which pairing correctly reflects the three pillars of Basel II?",
+   "options": [
+    "Pillar 1 supervision; Pillar 2 minimum capital; Pillar 3 market discipline",
+    "Pillar 1 minimum capital; Pillar 2 market discipline; Pillar 3 supervision",
+    "Pillar 1 market discipline; Pillar 2 supervision; Pillar 3 minimum capital",
+    "Pillar 1 minimum capital; Pillar 2 supervision; Pillar 3 market discipline"
+   ],
+   "answer": 3,
+   "explanation": "Basel II: Pillar 1 minimum capital requirements, Pillar 2 regulatory supervision and Pillar 3 market discipline."
+  },
+  {
+   "id": "C07-077",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "A supervisor's review of a bank's internal capital assessment processes is unsatisfactory. Under which pillar does this arise, and what can follow?",
+   "options": [
+    "Pillar 2; an immediate additional capital charge",
+    "Pillar 1; a switch to the basic indicator approach",
+    "Pillar 3; mandatory public disclosure of the findings",
+    "Pillar 2; withdrawal of qualified intermediary status"
+   ],
+   "answer": 0,
+   "explanation": "Under the Pillar 2 supervisory review process, an unsatisfactory review can result in an immediate additional capital charge and/or changes in senior management responsibilities."
+  },
+  {
+   "id": "C07-078",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Pillar 2 recommendations for the independent review of a firm's operational risk included reviewing each of the following EXCEPT:",
+   "options": [
+    "the firm's public disclosure of its risk profile",
+    "the effectiveness of the firm's risk management process",
+    "the firm's procedures for timely resolution of risk events",
+    "the effectiveness of the firm's monitoring and reporting systems"
+   ],
+   "answer": 0,
+   "explanation": "Public disclosure of risk profiles is the concern of Pillar 3. The other items are among the Pillar 2 review recommendations."
+  },
+  {
+   "id": "C07-079",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "Under the basic indicator approach, what fixed percentage ('alpha') of gross income must be held as operational risk capital?",
+   "options": [
+    "8%",
+    "12%",
+    "18%",
+    "15%"
+   ],
+   "answer": 3,
+   "explanation": "The alpha is set by the Basel Committee at 15% of gross income. 18% is the beta for corporate finance under the standardised approach."
+  },
+  {
+   "id": "C07-080",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "A small domestic bank using the basic indicator approach has gross income of £40 million. What is its operational risk capital requirement?",
+   "options": [
+    "£3.2 million",
+    "£7.2 million",
+    "£4.8 million",
+    "£6.0 million"
+   ],
+   "answer": 3,
+   "explanation": "The BIA requires 15% of gross income: 15% x £40m = £6.0m. £7.2m would use the 18% beta and £3.2m the 8% capital ratio."
+  },
+  {
+   "id": "C07-081",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Which type of institution did the Basel Committee anticipate would use the basic indicator approach?",
+   "options": [
+    "Smaller domestic institutions without sophisticated risk management tools",
+    "Internationally active banks that have assigned clear responsibilities to an ORM function",
+    "Banks seeking to reduce capital through better risk management",
+    "Universal banks with a significant trading book"
+   ],
+   "answer": 0,
+   "explanation": "The BIA was expected to be used by smaller, domestic institutions lacking sophisticated risk management tools and techniques."
+  },
+  {
+   "id": "C07-082",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Under the standardised approach, a firm's corporate finance business line has gross income of £10 million. What operational risk capital is required for that line?",
+   "options": [
+    "£1.5 million",
+    "£1.8 million",
+    "£1.2 million",
+    "£0.8 million"
+   ],
+   "answer": 1,
+   "explanation": "The regulator has set a beta of 18% for corporate finance: £10m x 18% = £1.8m. £1.5m would use the 15% BIA alpha."
+  },
+  {
+   "id": "C07-083",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "Under the standardised approach, gross income is split between how many defined business lines?",
+   "options": [
+    "Five",
+    "Eight",
+    "Seven",
+    "Ten"
+   ],
+   "answer": 1,
+   "explanation": "Gross income is split between eight business lines, each multiplied by its own beta factor. Seven is the number of defined loss event risk types."
+  },
+  {
+   "id": "C07-084",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Why is the standardised approach considered more refined than the basic indicator approach?",
+   "options": [
+    "It replaces gross income with the bank's own internal measurement system and loss data",
+    "It allows different risk profiles to be allocated to different activities",
+    "It requires a 99.9% confidence level over a one-year holding period",
+    "It recognises insurance up to 20% of total operational risk capital"
+   ],
+   "answer": 1,
+   "explanation": "The standardised approach allocates different risk profiles to different activities via business-line betas, while still using gross income. The other options are AMA features."
+  },
+  {
+   "id": "C07-085",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Which of the following is NOT a qualifying criterion for the use of the standardised approach?",
+   "options": [
+    "Active board and senior management oversight of the ORM framework",
+    "Regular internal audits of the operational risk process",
+    "A minimum five-year observation period of loss data",
+    "Systematic tracking of operational risk data by business line"
+   ],
+   "answer": 2,
+   "explanation": "The five-year observation period is an AMA quantitative requirement. The other options are standardised approach qualifying criteria."
+  },
+  {
+   "id": "C07-086",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "What is the primary motive for a firm to move from the standardised approach to the AMA?",
+   "options": [
+    "To avoid having to collect external loss data",
+    "To be able to use regulator-set beta factors",
+    "To reduce its capital allocation requirement",
+    "To be exempt from Pillar 2 supervisory review"
+   ],
+   "answer": 2,
+   "explanation": "The AMA rewards more sophisticated risk management, so the primary motive is to reduce the capital allocation requirement. The AMA in fact requires external loss data."
+  },
+  {
+   "id": "C07-087",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "Under the AMA, the risk measure must reflect the equivalent of which holding period and confidence level?",
+   "options": [
+    "30 days at 99.9%",
+    "One year at 99%",
+    "Ten years at 99.9%",
+    "One year at 99.9%"
+   ],
+   "answer": 3,
+   "explanation": "The risk measure must reflect a one-year holding period and a 99.9% confidence level, although there are exceptions to its application."
+  },
+  {
+   "id": "C07-088",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "A bank is applying to move to the AMA for the first time. What minimum observation period of loss data must its measures be based on?",
+   "options": [
+    "Three years",
+    "Five years",
+    "One year",
+    "Ten years"
+   ],
+   "answer": 0,
+   "explanation": "The normal minimum is five years, but a minimum of three years is required when a bank first moves to the AMA."
+  },
+  {
+   "id": "C07-089",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Under the AMA, up to what limit can the risk mitigation impact of insurance be recognised?",
+   "options": [
+    "15% of total operational risk capital",
+    "18% of total operational risk capital",
+    "8% of total operational risk capital",
+    "20% of total operational risk capital"
+   ],
+   "answer": 3,
+   "explanation": "Insurance can be recognised up to a limit of 20% of total operational risk capital."
+  },
+  {
+   "id": "C07-090",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Which of the following is NOT one of the seven defined risk types to which AMA loss data must be assigned?",
+   "options": [
+    "Damage to physical assets",
+    "Clients, products and business practice",
+    "Employment practices and workplace safety",
+    "Regulatory change and compliance"
+   ],
+   "answer": 3,
+   "explanation": "The seven types are internal fraud, external fraud, employment practices and workplace safety, clients products and business practice, damage to physical assets, business disruption and systems failures, and execution, delivery and process management."
+  },
+  {
+   "id": "C07-091",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Consider the following statements about the AMA:\nI. The risk process must include external as well as internal loss data.\nII. The risk measure must incorporate the impact of infrequent, high-impact losses.\nIII. Qualitative measures, if used, must be capable of objective validation.\nIV. The risk mitigation impact of insurance can be recognised without limit.\nWhich are correct?",
+   "options": [
+    "I, II and III only",
+    "I, II and IV only",
+    "II, III and IV only",
+    "I and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Statements I to III are AMA requirements. Insurance can be recognised only up to 20% of total operational risk capital."
+  },
+  {
+   "id": "C07-092",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Under the 2018 Basel III changes to the three pillars, which pillar was extended to cover liquidity as well as capital?",
+   "options": [
+    "Pillar 1",
+    "Pillar 2",
+    "Pillar 3",
+    "Pillars 2 and 3"
+   ],
+   "answer": 0,
+   "explanation": "Pillar 1 became 'enhanced minimum capital and liquidity requirements'. Pillar 2 covers firm-wide risk management and capital planning, and Pillar 3 risk disclosure and market discipline."
+  },
+  {
+   "id": "C07-093",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Recent debate on Basel III has included each of the following topics EXCEPT:",
+   "options": [
+    "whether liquidity ratios should replace the leverage ratio",
+    "whether capital requirements for loans to SMEs should be lower",
+    "whether capital rules lower systemic risk among the largest firms",
+    "how much customisation firms should be allowed in implementation"
+   ],
+   "answer": 0,
+   "explanation": "The topics cited are SME loan capital, systemic risk among the largest firms, and customisation in implementing Basel I, II and III."
+  },
+  {
+   "id": "C07-094",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Which of the following is one of the two broad assumptions underpinning the revised Basel III standardised approach?",
+   "options": [
+    "Firms with sophisticated internal models will need less operational risk capital",
+    "Smaller domestic firms pose greater operational risk than larger firms",
+    "Operational risk capital should be a fixed percentage of gross income",
+    "Firms with higher historical losses are likely to incur greater future losses"
+   ],
+   "answer": 3,
+   "explanation": "The two assumptions are that risk increases with income (larger firms pose more risk) and that firms with higher historical losses will incur greater losses in future."
+  },
+  {
+   "id": "C07-095",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "How is operational risk capital (ORC) calculated under the revised Basel III standardised approach?",
+   "options": [
+    "Business indicator component x internal loss multiplier",
+    "Gross income x alpha of 15%",
+    "Sum of gross income for each business line multiplied by its beta factor",
+    "Internal loss multiplier x 15% of gross income"
+   ],
+   "answer": 0,
+   "explanation": "ORC = BIC x ILM. The gross income and alpha/beta calculations belong to the BIA and the old standardised approach."
+  },
+  {
+   "id": "C07-096",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Which of the following is NOT an element of the business indicator component (BIC)?",
+   "options": [
+    "The interest, leases and dividend component",
+    "The operational losses component",
+    "The services component",
+    "The financial component"
+   ],
+   "answer": 1,
+   "explanation": "The BIC, based on the last three years' financial statements, comprises the interest, leases and dividend component, the services component and the financial component. Losses feed the ILM."
+  },
+  {
+   "id": "C07-097",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "Over what period are a firm's historical operational risk losses measured for the internal loss multiplier (ILM)?",
+   "options": [
+    "The previous three years",
+    "The previous five years",
+    "The previous 10 years",
+    "The previous 30 days"
+   ],
+   "answer": 2,
+   "explanation": "The ILM reflects average historical losses over the previous 10 years. Three years relates to the BIC's financial statements and five years to the AMA observation period."
+  },
+  {
+   "id": "C07-098",
+   "level": "intermediate",
+   "section": "3. Basel Accords",
+   "question": "By what date must the new Basel III standardised approach for operational risk have been implemented?",
+   "options": [
+    "1 January 2027",
+    "31 July 2023",
+    "December 2026",
+    "1 January 2025"
+   ],
+   "answer": 0,
+   "explanation": "The new standardised approach must have been implemented by 1 January 2027. December 2026 is the SDR full implementation date."
+  },
+  {
+   "id": "C07-099",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "What is the overall impact of replacing the AMA and existing standardised approaches with the new Basel III standardised approach?",
+   "options": [
+    "Lower risk capital requirements, as insurance can now be fully recognised",
+    "Higher risk capital requirements, in line with rising historical losses",
+    "Lower risk capital requirements for firms with sophisticated models",
+    "Unchanged capital, as only the reporting format is altered"
+   ],
+   "answer": 1,
+   "explanation": "The change is increasing risk capital requirements in line with increasing historical losses across financial institutions internationally."
+  },
+  {
+   "id": "C07-100",
+   "level": "advanced",
+   "section": "3. Basel Accords",
+   "question": "A bank is fined for overcharging its credit card customers. Under Basel II, which part of Pillar 1 is designed to reflect this kind of event in capital?",
+   "options": [
+    "The market risk requirement, dealing with trading losses",
+    "The credit risk capital requirement",
+    "The operational risk capital requirement",
+    "The liquidity coverage requirement"
+   ],
+   "answer": 2,
+   "explanation": "The new operational risk element of Pillar 1 required capital to reflect the risk of mistakes and wrongdoing; the chapter's example is a fine for overcharging credit card customers."
+  }
+ ]
+}

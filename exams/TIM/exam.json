@@ -1,0 +1,62 @@
+{
+  "code": "TIM",
+  "provider": "CISI",
+  "name": "Technology in Investment Management",
+  "level": "Level 3",
+  "edition": "Ed13 · v13.1 (Feb 2026)",
+  "totalQuestions": 50,
+  "passMarkPercent": 70,
+  "mockMinutes": 30,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Technology in Investment Management",
+      "examWeight": 4
+    },
+    {
+      "chapter": 2,
+      "title": "The Regulatory Framework",
+      "examWeight": 6
+    },
+    {
+      "chapter": 3,
+      "title": "Technology and the Functional Flow of Financial Instruments",
+      "examWeight": 3
+    },
+    {
+      "chapter": 4,
+      "title": "The Role of Technology in Trade Capture",
+      "examWeight": 4
+    },
+    {
+      "chapter": 5,
+      "title": "The Role of Technology in the Pre-Settlement Phase",
+      "examWeight": 5
+    },
+    {
+      "chapter": 6,
+      "title": "The Role of Technology in the Settlement and Post-Settlement Phases",
+      "examWeight": 5
+    },
+    {
+      "chapter": 7,
+      "title": "The Impact of Technology on Financial Control",
+      "examWeight": 5
+    },
+    {
+      "chapter": 8,
+      "title": "Technology Management",
+      "examWeight": 8
+    },
+    {
+      "chapter": 9,
+      "title": "Managing Business Change",
+      "examWeight": 6
+    },
+    {
+      "chapter": 10,
+      "title": "Technology Services Procurement",
+      "examWeight": 4
+    }
+  ]
+}

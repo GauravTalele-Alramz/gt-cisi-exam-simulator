@@ -1,0 +1,269 @@
+<div class="numgrid">
+  <div class="n"><b>~7 of 50</b><span>exam questions from this chapter</span></div>
+  <div class="n"><b>Baa / BBB</b><span>lowest investment grade; below = junk / high yield</span></div>
+  <div class="n"><b>Annually</b><span>board reviews credit risk strategy (at least)</span></div>
+  <div class="n"><b>1974</b><span>BCBS established (BIS); ~60 member central banks</span></div>
+  <div class="n"><b>4 days</b><span>Enron still investment grade before bankruptcy (2002)</span></div>
+  <div class="n"><b>Sept 1998</b><span>Russian Government default on interest and bonds</span></div>
+  <div class="n"><b>99 in 100</b><span>VaR example: loss below £1m in 99 weeks out of 100</span></div>
+  <div class="n"><b>3.3 / 3 / 3</b><span>mean / median / mode of 1,1,2,3,3,3,4,5,5,6</span></div>
+  <div class="n"><b>£4m → £2m</b><span>A’s replacement cost if C defaults: without vs with netting</span></div>
+  <div class="n"><b>Sept 2007</b><span>Northern Rock liquidity crisis (solvent but illiquid)</span></div>
+</div>
+
+<section class="ns">
+  <h3>1. Credit Risk</h3>
+  <h4>1.1 Nature, definition and types</h4>
+  <ul class="hy">
+    <li>Traditionally the <b>primary risk</b> for financial institutions: potential loss from lending. Higher-risk borrowers pay <b>higher interest rates</b>.</li>
+    <li><b>Credit risk</b> (aka <b>default risk</b>): the risk of loss caused by the <b>failure of a counterparty to meet its obligations or to repay monies due</b>.</li>
+    <li>The firm owing the obligation is the <b>obligor</b>. A <b>counterparty</b> is one party to a transaction (buyer/seller, lender/borrower). Credit risk is present in the trading of <b>all</b> financial instruments.</li>
+    <li><b>On-balance sheet</b>: loans → <b>direct risk</b> (loan default); holding debt securities → <b>issuer risk</b> (default on interest or redemption); buying/selling securities → <b>counterparty risk</b>, reduced by <b>DVP</b> (simultaneous exchange of securities and cash).</li>
+    <li>Issuer risk assessment: <b>likelihood, severity and timing</b> of default. Government bonds (eg, <b>gilts</b>) are less risky than corporate bonds, but governments can default – <b>Russia, September 1998</b>.</li>
+    <li><b>Off-balance sheet</b>: securitisation products, forwards, <b>OTC derivatives</b>, transfers to <b>SPVs</b>; bilateral so carry <b>counterparty risk</b>; treated differently for <b>capital adequacy</b> and reduce balance sheet liabilities.</li>
+    <li>Both on- and off-balance sheet can carry <b>pre-settlement</b> risk (default <b>before</b> settlement while the instrument has <b>positive economic value</b> to the other party) and <b>settlement</b> risk (default <b>during</b> a <b>non-simultaneous</b> exchange of value).</li>
+  </ul>
+  <figure class="dg"><figcaption>Types of credit risk</figcaption>
+    <div class="tree">
+      <div class="node root">Credit risk</div>
+      <div class="children">
+        <div class="tree"><div class="node">On-balance sheet</div><div class="children"><div class="node">Loans → direct risk</div><div class="node">Debt securities → issuer risk</div><div class="node">Buying/selling → counterparty risk</div></div></div>
+        <div class="tree"><div class="node">Off-balance sheet</div><div class="children"><div class="node">Securitisation, forwards, OTC derivatives, SPVs → counterparty risk</div></div></div>
+        <div class="tree"><div class="node">Both</div><div class="children"><div class="node">Pre-settlement risk</div><div class="node">Settlement risk</div></div></div>
+      </div>
+    </div>
+  </figure>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Workbook example</th><th>Credit risk faced</th></tr></thead>
+    <tbody>
+      <tr><td>Loan to a corporate client</td><td>Direct</td></tr>
+      <tr><td>Bond investor, issuer fails</td><td>Issuer</td></tr>
+      <tr><td>Interest rate swap moves in Firm A’s favour; Firm B owes net obligation</td><td>Pre-settlement</td></tr>
+      <tr><td>FX forward: euros paid, dollars delayed by time differences</td><td>Settlement</td></tr>
+      <tr><td>Foreign sovereign debt</td><td>Government issuer</td></tr>
+    </tbody>
+  </table>
+  <div class="trap"><p><b>Pre-settlement</b> = default <b>before</b> settlement date when the contract is in your favour (the swap example). <b>Settlement</b> = you have paid, they have not – default <b>during</b> a non-simultaneous exchange (the FX time-zone example). DVP reduces settlement-type counterparty risk.</p></div>
+
+  <h4>1.2 Measuring credit risk</h4>
+  <ul class="hy">
+    <li>Four basic techniques: <b>credit exposure management, credit risk premium, credit ratings, modern measurement techniques</b>. Crudest approach: exposure = notional values of all transactions.</li>
+    <li><b>Credit exposure</b> = amount potentially lost if a debtor defaults = <b>current exposure</b> (obligation outstanding now) + <b>potential future exposure</b> (likely maximum future loss, statistical, part of <b>VaR</b>).</li>
+    <li><b>Credit risk premium</b> = borrowing rate minus the rate on a <b>default-free security</b> (eg, investment grade government bond). Higher rating → lower premium → cheaper borrowing; a <b>downgrade</b> can sharply raise borrowing costs.</li>
+    <li><b>Credit rating</b> = external assessment of creditworthiness by an independent agency, usually with short- and long-term outlook. Main three: <b>Moody’s, Standard &amp; Poor’s, Fitch</b>.</li>
+    <li>Moody’s long-term scale runs from <b>Aaa</b> (highest quality) down to C ratings. Up to and including <b>Baa/BBB</b> = <b>investment grade (IG)</b>; below = <b>non-investment grade</b> (‘junk’/‘high yield’).</li>
+    <li>Top short-term ratings in the table: Moody’s <b>P-1</b>, S&amp;P <b>A-1+</b>, Fitch <b>F1+</b>.</li>
+  </ul>
+  <figure class="dg"><figcaption>Long-term rating ladder (Moody’s / S&amp;P &amp; Fitch)</figcaption>
+    <div class="tiers">
+      <div class="tier">Aaa / AAA<small>highest quality</small></div>
+      <div class="tier">Aa1–Aa3 / AA+ to AA- · A1–A3 / A+ to A-</div>
+      <div class="tier">Baa1–Baa3 / BBB+ to BBB-<small>bottom of investment grade</small></div>
+      <div class="tier">Ba1 / BB+ and below<small>non-investment grade: junk / high yield</small></div>
+      <div class="tier">C ratings → D (default)<small>most likely to default</small></div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li>Criticisms of agencies: <b>slow downgrades</b> (Enron IG <span class="kn">4 days</span> before bankruptcy in 2002); <b>too familiar</b> with management and <b>conflict of interest</b> (issuer pays); <b>AAA on structured products</b> later downgraded/defaulted.</li>
+    <li><b>Sarbanes-Oxley Act 2002</b> required the US <b>SEC</b> to report on how credit ratings are used in US regulation.</li>
+    <li><b>Modern techniques</b>: portfolio models estimating <b>probability of default (PD)</b> and <b>loss given default (LGD)</b>, leading to a <b>VaR</b> estimate (maximum loss in a given period).</li>
+    <li>Accuracy depends on <b>good-quality historical data</b>, undermined by: no data (eg, emerging markets); major economic/political change; major market events (eg, <b>euro in 1999</b>, <b>COVID-19</b>).</li>
+    <li>Common modelling flaws: <b>simplified potential future exposure</b> (charges as % of notional); assuming <b>equal credit risk</b> (original BCBS rules treated South Korean and German banks alike); ignoring the <b>time period</b> (default risk rises with time); ignoring <b>diversification</b>.</li>
+    <li><b>BCBS</b> is a committee of the <b>Bank for International Settlements (BIS)</b>, established end-<span class="kn">1974</span>, some <span class="kn">60</span> member central banks; sets broad standards and best practice that national authorities implement.</li>
+  </ul>
+  <div class="trap"><p><b>Credit exposure</b> is <i>how much</i> you could lose (current + potential future exposure). <b>Credit risk premium</b> is the <i>extra interest</i> charged for default risk over a default-free rate. Do not confuse them.</p></div>
+</section>
+
+<section class="ns">
+  <h3>2. Credit Risk Management and Reporting</h3>
+  <h4>2.1 The credit risk management function</h4>
+  <ul class="hy">
+    <li>Key objective: <b>maximise risk-adjusted rate of return</b> by keeping credit exposure within acceptable limits; hold <b>adequate capital</b>.</li>
+    <li><b>Board</b>: ultimate responsibility for approving and, <b>at least annually</b>, reviewing credit risk strategy and major policies. <b>Senior management</b>: implements it.</li>
+    <li>Sound policy: credit analysis by <b>counterparty, country and sector</b> (incl. <b>KYC</b>); credit decisions <b>independent of trading areas</b>; credit policy integrated with business strategy.</li>
+    <li>External ratings: <b>limited value</b> – too historic, not detailed, less sensitive.</li>
+    <li>Responsibilities: set and enforce credit policy; decide trading methods to cut risk (eg, <b>netting</b>); set, monitor and review <b>credit limits</b>; measure <b>daily</b> exposure (feeds capital adequacy); assess potential credit events; <b>report and escalate</b> to senior management.</li>
+  </ul>
+
+  <h4>2.2 Credit risk mitigation</h4>
+  <figure class="dg"><figcaption>Mitigation at two levels</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>Individual level</h4><ul><li>Centralised clearing</li><li>Underwriting standards</li><li>Credit limits</li><li>Collateral and margin</li><li>Netting</li></ul></div>
+      <div class="cc"><h4>Portfolio level</h4><ul><li>Diversification</li><li>Asset securitisation</li><li>Loan sales</li><li>Credit derivatives</li></ul></div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">“3 Cs at the UN” + “Do Sell Loans Cleverly”</div><p>Individual: C = Centralised clearing, C = Credit limits, C = Collateral &amp; margin, U = Underwriting standards, N = Netting. Portfolio: D = Diversification, S = Securitisation, L = Loan sales, C = Credit derivatives.</p></div>
+  <ul class="hy">
+    <li><b>Clearing house</b>: intermediary that <b>guarantees</b> the contract if a clearing member defaults. <b>CCP</b>: becomes counterparty via <b>novation</b> – buyer to every seller, seller to every buyer.</li>
+    <li><b>Underwriting standards</b>: review cash flow and financial statements; earnings, profit margin, debt; industry variables; control loan terms (size, repayment schedule, extra collateral for higher risk).</li>
+    <li><b>Credit limits</b>: maximum limits for all aspects of exposure to a counterparty; set by <b>all</b> financial institutions.</li>
+    <li><b>Collateral</b>: asset (cash or securities) held as security; seized on default. Arrangements: <b>unilateral</b> (one party gives), <b>bilateral</b> (both post, eg, swap or FX forward), <b>netted</b> (net obligor posts for net obligation only).</li>
+    <li><b>Initial margin</b> = collateral provided upfront by buyer to seller; collateral is <b>marked-to-market</b> and adjusted. <b>Margin</b> = cost of trade vs current marked-to-market price; <b>variation margin</b> calls are made <b>daily</b> in exchange-traded derivatives.</li>
+    <li><b>Cash (payment) netting</b>: multiple cash flows in a day netted bilaterally to <b>one payment per currency</b> – reduces settlement risk, transaction and communication costs.</li>
+  </ul>
+  <figure class="dg"><figcaption>Figure 2.1 – replacement cost if party C defaults</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>No netting</h4><ul><li>Party A: <b>£4m</b></li><li>Party B: <b>£6m</b></li></ul></div>
+      <div class="cc"><h4>Netting agreement</h4><ul><li>Party A: <b>£2m</b></li><li>Party B: <b>£3m</b></li></ul></div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li><b>Diversification</b>: spread across <b>negatively correlated</b> sectors (and geographically) to avoid concentrations – sun cream shop + umbrella shop.</li>
+    <li><b>Asset securitisation</b>: pool loans/bonds and sell as a package – seller removes exposure; investors gain diversification.</li>
+    <li><b>Loan sales</b>: lender earns the fee, buyer assumes the credit risk – useful for large deals such as takeover financing.</li>
+    <li><b>Credit derivatives</b>: specialised <b>OTC</b> products (since the <b>1990s</b>) transferring credit exposure. Attractive because they: reduce concentrations/improve diversification; customise exposure <b>without a direct relationship</b>; transfer risk <b>without harming the customer relationship</b>.</li>
+    <li>But they expose users to <b>operational, counterparty, liquidity and legal</b> risk. Examples: <b>CDS</b>, total return swaps, credit spread swap options, credit-linked notes.</li>
+    <li><b>CDS</b>: protection buyer pays a fee (in <b>basis points</b> on notional) for a contingent payment by the protection seller after a <b>credit event</b> of a reference entity: bankruptcy, insolvency, receivership, material adverse restructuring of debt, failure to pay when due.</li>
+  </ul>
+  <figure class="dg"><figcaption>How a CDS hedges a loan</figcaption>
+    <svg viewBox="0 0 640 170" role="img" aria-label="Bank A pays a regular fee to Bank B; Bank B pays Bank A if the corporate client suffers a credit event">
+      <defs><marker id="ch2arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="s-line"/></marker></defs>
+      <rect x="20" y="50" width="170" height="60" rx="8" class="s-box2"/>
+      <text x="105" y="76" text-anchor="middle" class="s-text inv">Bank A</text>
+      <text x="105" y="96" text-anchor="middle" class="s-text inv">protection buyer</text>
+      <rect x="450" y="50" width="170" height="60" rx="8" class="s-box2"/>
+      <text x="535" y="76" text-anchor="middle" class="s-text inv">Bank B</text>
+      <text x="535" y="96" text-anchor="middle" class="s-text inv">protection seller</text>
+      <line x1="195" y1="65" x2="445" y2="65" class="s-line" marker-end="url(#ch2arr)"/>
+      <text x="320" y="56" text-anchor="middle" class="s-text">regular fee (bp of notional)</text>
+      <line x1="445" y1="98" x2="195" y2="98" class="s-line" marker-end="url(#ch2arr)"/>
+      <text x="320" y="120" text-anchor="middle" class="s-text">payout only on a credit event</text>
+      <rect x="205" y="132" width="230" height="32" rx="8" class="s-accent"/>
+      <text x="320" y="153" text-anchor="middle" class="s-text">Reference entity: corporate client</text>
+    </svg>
+  </figure>
+</section>
+
+<section class="ns">
+  <h3>3. Market Risk</h3>
+  <ul class="hy">
+    <li>Based on <b>price uncertainty</b>. <b>Direct (specific)</b> factors: company’s balance sheet, vision, management, policy. <b>Indirect (systemic)</b> factors: interest rates, economic, political, environmental events.</li>
+    <li><b>Definition</b>: risk of loss of earnings or capital from changes in the value of financial instruments; exposure starts on purchase, materialises if value falls. Intrinsic in all markets and products.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Type</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td><b>Price level</b></td><td>Adverse price changes: <b>FX/currency</b> (cash flows not in base currency), <b>interest rate</b> (fixed income, forward-looking derivatives), <b>credit</b> (market-wide, ‘flight to quality’), <b>equity price</b>, <b>commodity price</b></td></tr>
+      <tr><td><b>Volatility</b></td><td>Price moves more uncertain than usual; especially hits <b>options</b> – harder to price, more expensive</td></tr>
+      <tr><td><b>Liquidity</b></td><td>Cannot trade or obtain a price when required (lack of supply/demand or market makers)</td></tr>
+      <tr><td><b>Basis</b></td><td>Hedge with a similar but <b>not identical</b> instrument, eg, futures price diverging from the underlying cash instrument near expiry</td></tr>
+    </tbody>
+  </table>
+  <div class="mnemonic"><div class="mn-word">PVLB – “Please Value Lots of Bonds”</div><p>P = Price level, V = Volatility, L = Liquidity, B = Basis. The four types of market risk; price level then splits into FX, interest rate, credit, equity and commodity.</p></div>
+
+  <h4>3.2 Distribution analysis</h4>
+  <ul class="hy">
+    <li>Uses <b>historical data</b> to predict future events; probability on the vertical axis, possible outcome on the horizontal.</li>
+    <li><b>Normal distribution</b> (bell curve): <b>continuous</b>, <b>symmetrical about its mean</b>, defined by its <b>mean</b> and <b>standard deviation</b>.</li>
+    <li><b>Mean</b> = sum ÷ number; <b>median</b> = middle value (even count: average of the two middle); <b>mode</b> = most frequent. For 1,1,2,3,3,3,4,5,5,6: mean <span class="kn">3.3</span>, median <span class="kn">3</span>, mode <span class="kn">3</span>.</li>
+    <li><b>Standard deviation</b> measures dispersion/volatility – volatile equity = high SD. Returns from primary instruments (<b>not derivatives</b>) are often assumed normally distributed.</li>
+    <li><b>Confidence level</b>: mean price £1 → <span class="kn">50%</span> confident tomorrow is higher; SD lets you find the price for <span class="kn">95%</span> confidence.</li>
+  </ul>
+  <figure class="dg"><figcaption>Normal distribution (Figure 2.2: heights, mean 1.70m)</figcaption>
+    <svg viewBox="0 0 640 220" role="img" aria-label="Symmetrical bell curve centred on mean height 1.70 metres">
+      <line x1="40" y1="180" x2="600" y2="180" class="s-line"/>
+      <path d="M40,178 C180,176 230,30 320,30 C410,30 460,176 600,178" class="s-line"/>
+      <line x1="320" y1="30" x2="320" y2="180" class="s-line"/>
+      <line x1="250" y1="110" x2="250" y2="180" class="s-line"/>
+      <line x1="390" y1="110" x2="390" y2="180" class="s-line"/>
+      <text x="320" y="200" text-anchor="middle" class="s-text">Mean 1.70m</text>
+      <text x="320" y="20" text-anchor="middle" class="s-text">Number of events</text>
+      <text x="320" y="140" text-anchor="middle" class="s-text">±1 SD</text>
+      <text x="590" y="200" text-anchor="end" class="s-text">Height →</text>
+      <text x="110" y="160" text-anchor="middle" class="s-text">few very short</text>
+      <text x="530" y="160" text-anchor="middle" class="s-text">few very tall</text>
+    </svg>
+  </figure>
+  <div class="trap"><p><b>Mean</b> = average, <b>median</b> = middle, <b>mode</b> = most common (“MOde = MOst”). The bell curve is defined by <b>mean and SD</b> only – not median or mode.</p></div>
+
+  <h4>3.3 Value at Risk (VaR)</h4>
+  <ul class="hy">
+    <li>VaR: the <b>maximum loss that can occur with a specified confidence over a specified period</b>. Example: one-week VaR of £1m in 99 weeks out of 100 → loss below £1m in 99 of 100 weeks.</li>
+    <li>VaR is <b>prospective</b> (measures risk while being taken); historical volatility is <b>retrospective</b>.</li>
+    <li>Methods: <b>historical simulation</b> – simplest, uses actual historic returns, <b>least controversial</b>; <b>correlation (variance/covariance) simulation</b> – volatility of each risk factor combined into an overall estimate.</li>
+    <li><b>Expected shortfall</b> replaces or supplements VaR for market or credit risk; aka <b>CVaR</b>, average VaR, mean excess loss, expected tail loss.</li>
+    <li><b>Model risk</b>: model breaks down if assumptions are violated or data is wrong – tested via back testing and stress testing.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>VaR benefits</th><th>VaR limitations</th></tr></thead>
+    <tbody>
+      <tr><td>Statistical probability of potential loss</td><td><b>Ignores liquidity risk</b></td></tr>
+      <tr><td>Assesses <b>correlation</b> between assets</td><td>Needs accurate historical data – good for derivatives, bonds, currencies; poor for <b>loans and deposits</b> (long maturities)</td></tr>
+      <tr><td>Common standard (potential loss) for firm-wide, cross-product exposure</td><td>Poor predictions when conditions change dramatically (crisis)</td></tr>
+    </tbody>
+  </table>
+  <figure class="dg"><figcaption>Testing the VaR model</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>Back testing</h4><ul><li>Actual daily trading exposure vs predicted VaR</li><li>Tests reliability of the methodology</li><li>Usually <b>daily</b>, by financial reporting function</li><li>Unsatisfactory → model must be revised</li></ul></div>
+      <div class="cc"><h4>Stress testing</h4><ul><li>Model vs <b>extreme</b> scenarios (exceptional but plausible)</li><li><b>Not</b> designed to give worst-case results</li><li>No standard method; BIS surveys practice</li><li>Mainly traded portfolios; loan books less often</li></ul></div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">BACK = Before, STRESS = Storms</div><p>Back testing looks <b>back</b> at what actually happened each day vs VaR. Stress testing imagines <b>storms</b> – extreme scenarios. Both <b>complement</b> (not supplement) VaR.</p></div>
+  <div class="trap"><p>Stress tests are <b>not</b> designed to generate worst-case results, and stress/back testing are a <b>complement</b> to VaR, not a supplement. VaR does <b>not</b> account for liquidity risk.</p></div>
+</section>
+
+<section class="ns">
+  <h3>4. Market Risk Management and Reporting</h3>
+  <ul class="hy">
+    <li>Techniques work at <b>portfolio (micro)</b> and <b>organisational (macro)</b> level. Mitigation: <b>hedging, diversification, risk limits</b>.</li>
+    <li><b>Hedging</b>: offsetting position in a related product – like car insurance. Main tools: <b>futures, options, swaps</b>. Eg, buy a <b>put option</b> (right to sell at the strike price) to protect a share holding.</li>
+    <li>Hedging is a trade-off between risk and <b>cost of the hedge</b>; perfect offset is hard as it introduces <b>basis, credit and operational</b> risk.</li>
+    <li><b>Diversification</b>: same principles as for credit risk.</li>
+    <li><b>Market risk limit / stop-loss limit</b>: maximum loss accepted on a portfolio or transaction, may be expressed in VaR. Market risk limits do <b>not</b> assume credit limits exist – set separately.</li>
+    <li>Oversimplified measures mean limits get <b>inflated</b> (hurting profit) and traders may <b>exploit</b> inaccuracies. Good limits are <b>empowering</b> – explicit authority to take risk.</li>
+    <li>Good practice framework: defined policy; proactive management; <b>escalation procedures</b> incl. limits; <b>VaR</b> as common measure; <b>independent daily</b> P&amp;L and front-office price review (reporting to senior management); independent validation of pricing and VaR models; scenario analysis; consider <b>position limits</b>.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>5. Liquidity Risk</h3>
+  <ul class="hy">
+    <li>Two main variables: <b>cash and time</b>. <b>Funding liquidity risk</b>: cannot meet liabilities as they fall due (or only at an uneconomic price); firm-specific or systemic.</li>
+    <li><b>Asset and liability management</b>: match timing of cash flows to liabilities, cash in &gt; liabilities due.</li>
+    <li><b>Maturity ladders</b>: invest in securities with varying maturities for regular income and capital flows.</li>
+    <li><b>Contractual</b> receipts = fixed amount on a set date; <b>actual</b> receipts = linked to performance of an index.</li>
+    <li><b>Asset liquidity risk</b>: cannot sell at or near market value; essentially a <b>subset of market risk</b>.</li>
+    <li><b>Fund liquidity risk</b>: not enough cash in a fund to pay redemptions; worse in non-daily dealing funds; may lead to <b>‘gating’</b> (temporary freeze on outflows) – serious reputational damage.</li>
+    <li><b>Northern Rock</b> (Sept 2007): over-exposed to sub-prime, <b>solvent but illiquid</b>; UK Government support; regulator now focuses more on liquidity, especially <b>high-impact retail firms</b>.</li>
+    <li><b>Basel III</b> ratios: <b>LCR</b> – highly liquid assets for short-term obligations, a generic stress test for market-wide shocks; <b>NSFR</b> – available stable funding ÷ required stable funding.</li>
+  </ul>
+  <div class="trap"><p><b>Funding</b> liquidity = firm cannot pay its liabilities. <b>Asset</b> liquidity = cannot sell an asset at fair value (subset of market risk). <b>Fund</b> liquidity = a fund cannot meet redemptions (→ gating).</p></div>
+  <h4>5.2 Measures of asset liquidity risk</h4>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Measure</th><th>What it shows</th><th>Liquid asset</th></tr></thead>
+    <tbody>
+      <tr><td><b>Bid-offer spread</b></td><td>Spread ÷ mid-price to compare products; covers costs + compensation for trading with a more informed trader</td><td>Smaller ratio</td></tr>
+      <tr><td><b>Market depth</b></td><td>Amount tradable at various spreads; liquidity cost = execution price vs initial execution price</td><td>Large orders absorbed</td></tr>
+      <tr><td><b>Immediacy</b></td><td>Time to trade a quantity at a prescribed cost</td><td>Lower (higher for illiquid)</td></tr>
+      <tr><td><b>Resilience</b></td><td>Time for prices to recover after a large trade; needs historic data over time</td><td>Higher resilience</td></tr>
+    </tbody>
+  </table>
+  <div class="mnemonic"><div class="mn-word">BRIM</div><p>B = Bid-offer spread, R = Resilience, I = Immediacy, M = Market depth. A liquid market is “full to the BRIM”.</p></div>
+</section>
+
+<section class="ns">
+  <h3>6. Liquidity Risk Management and Reporting</h3>
+  <ul class="hy">
+    <li>Contingency: sell near-cash assets (eg, government securities) – reserves must be <b>unencumbered</b> (not pledged as collateral) and easy to liquidate.</li>
+    <li>The function monitors the whole <b>liquidity profile</b>: adequate liquidity, prudent asset/liability management, inflows appropriately related to outflows.</li>
+    <li>Banks report liquidity as part of a <b>statutory duty</b>; these measures serve as <b>risk indicators</b> for investors and counterparties.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>Last-minute checklist</h3>
+  <ul class="hy">
+    <li>Credit risk = default risk: failure of a counterparty to meet obligations or repay monies due.</li>
+    <li>Loans = <b>direct</b>, bonds = <b>issuer</b>, trading = <b>counterparty</b> risk.</li>
+    <li>Credit exposure = <b>current + potential future exposure</b>.</li>
+    <li>Investment grade = <b>Baa/BBB and above</b>.</li>
+    <li>Board approves and reviews credit strategy <b>at least annually</b>.</li>
+    <li>CCP uses <b>novation</b>; collateral is unilateral, bilateral or netted.</li>
+    <li>CDS: protection buyer pays fee; seller pays on a <b>credit event</b>.</li>
+    <li>Market risk types: <b>price level, volatility, liquidity, basis</b>.</li>
+    <li>VaR = max loss, specified confidence, specified period; ignores liquidity risk.</li>
+    <li>Expected shortfall = <b>CVaR</b> = expected tail loss.</li>
+    <li>Asset liquidity measures: bid-offer spread, market depth, immediacy, resilience.</li>
+    <li>Basel III: <b>LCR</b> (short-term liquid assets) and <b>NSFR</b> (available ÷ required stable funding).</li>
+  </ul>
+</section>

@@ -1,0 +1,1405 @@
+{
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "C06-001",
+      "level": "intermediate",
+      "section": "1.1 Risk Governance",
+      "question": "Who is described as the highest-ranking individual member of staff within a company?",
+      "options": [
+        "The chief executive officer",
+        "The chair of the board risk committee",
+        "The head of internal audit",
+        "The chief risk officer"
+      ],
+      "answer": 0,
+      "explanation": "The CEO is the highest-ranking individual member of staff and typically advises and reports to the board, which sets the CEO's responsibilities."
+    },
+    {
+      "id": "C06-002",
+      "level": "intermediate",
+      "section": "1.1 Risk Governance",
+      "question": "To whom is the board of directors of a company accountable?",
+      "options": [
+        "The chief executive officer",
+        "The executive committee",
+        "The company's shareholders",
+        "The board risk committee"
+      ],
+      "answer": 2,
+      "explanation": "The board is accountable to the shareholders; in governance terms responsibility is essentially divided between the board and the shareholders."
+    },
+    {
+      "id": "C06-003",
+      "level": "advanced",
+      "section": "1.1 Risk Governance",
+      "question": "Which of the following are listed as responsibilities of the board of directors?\nI. Appointing the CEO\nII. Approving annual budgets for the organisation\nIII. Agreeing the salaries of senior management\nIV. Implementing the firm's ERM approach",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, III and IV only"
+      ],
+      "answer": 2,
+      "explanation": "Appointing the CEO, approving budgets and agreeing senior management salaries are board responsibilities; implementing the ERM approach is usually the CRO's responsibility in larger firms."
+    },
+    {
+      "id": "C06-004",
+      "level": "advanced",
+      "section": "1.1 Risk Governance",
+      "question": "Which statement best describes the typical composition of a board of directors?",
+      "options": [
+        "All members are non-executive, so that the board stays independent of management",
+        "Most members are executives, with a minority of independent or non-executive members",
+        "Some members are executives; typically the majority are independent or non-executive",
+        "Executive and non-executive members must be held in exactly equal numbers"
+      ],
+      "answer": 2,
+      "explanation": "Some board members will be executives and others, typically the majority, will be independent or non-executive."
+    },
+    {
+      "id": "C06-005",
+      "level": "advanced",
+      "section": "1.1 Risk Governance",
+      "question": "A UK company has a listing in the US. Which statement about the Sarbanes-Oxley Act 2002 is correct?",
+      "options": [
+        "It covers accounting crimes by employees but not by directors",
+        "It applies only to banks and insurance companies listed in the US",
+        "It applies only to companies that are incorporated in the United States",
+        "Its standards of board accountability apply because the company has a US listing"
+      ],
+      "answer": 3,
+      "explanation": "SOX introduced new standards of accountability for the boards of all companies with a US listing, and directors may face large fines and imprisonment for accounting-related crimes."
+    },
+    {
+      "id": "C06-006",
+      "level": "advanced",
+      "section": "1.1 Risk Governance",
+      "question": "Which of the following is NOT within the remit of the board risk committee?",
+      "options": [
+        "Approving the annual budgets for the organisation",
+        "Advising the board on the firm's future risk strategy",
+        "Advising on the levels of risk appetite and risk tolerance",
+        "Overseeing current and potential risk exposures"
+      ],
+      "answer": 0,
+      "explanation": "The board risk committee oversees and advises on risk exposures, future risk strategy and risk appetite and tolerance; approving annual budgets is a responsibility of the board itself."
+    },
+    {
+      "id": "C06-007",
+      "level": "intermediate",
+      "section": "1.1 Risk Governance",
+      "question": "The activities of the chief risk officer (CRO) are typically overseen by which body?",
+      "options": [
+        "The shareholders",
+        "The compliance function",
+        "The board risk committee",
+        "The audit committee of the board"
+      ],
+      "answer": 2,
+      "explanation": "The board risk committee typically oversees the activities of the CRO."
+    },
+    {
+      "id": "C06-008",
+      "level": "advanced",
+      "section": "1.1 Risk Governance",
+      "question": "To whom are chief risk officers described as accountable?",
+      "options": [
+        "The executive committee and the board of directors",
+        "The audit committee and the shareholders",
+        "The chief executive officer and the firm's shareholders",
+        "The regulator and the compliance function"
+      ],
+      "answer": 0,
+      "explanation": "CROs are accountable to the executive committee and the board; in larger firms they are often also responsible to a risk committee."
+    },
+    {
+      "id": "C06-009",
+      "level": "advanced",
+      "section": "1.1 Risk Governance",
+      "question": "Which of the following statements about the CRO role are correct?\nI. Not all firms are required to appoint a CRO\nII. It is an expectation of FTSE 100 firms and larger institutions such as banks and insurers\nIII. Its perceived importance may diminish during more profitable parts of the economic cycle\nIV. It became more common after the Basel Accord and the Sarbanes-Oxley Act",
+      "options": [
+        "II, III and IV only",
+        "I and II only",
+        "I, II, III and IV",
+        "I, II and IV only"
+      ],
+      "answer": 2,
+      "explanation": "All four statements are made in the workbook about the CRO role."
+    },
+    {
+      "id": "C06-010",
+      "level": "advanced",
+      "section": "1.1 Risk Governance",
+      "question": "In larger firms, which of the following is the CRO usually responsible for implementing?",
+      "options": [
+        "The firm's compliance monitoring plan",
+        "The firm's enterprise risk management (ERM) approach",
+        "The firm's annual budget and senior management salary policy",
+        "The firm's internal audit programme"
+      ],
+      "answer": 1,
+      "explanation": "In larger firms CROs are usually responsible for implementing the firm's ERM approach; internal audit and compliance are separate functions."
+    },
+    {
+      "id": "C06-011",
+      "level": "advanced",
+      "section": "1.1 Risk Governance",
+      "question": "Why can forming an enterprise-wide view of risk be challenging for a CRO?",
+      "options": [
+        "Regulators prohibit risk data being shared between departments",
+        "Enterprise-wide risk covers only market and credit risk",
+        "CROs are not permitted to report to the board of directors",
+        "Departments must provide key data and accept greater oversight, which may be unwelcome"
+      ],
+      "answer": 3,
+      "explanation": "An enterprise-wide view requires the agreement of many areas, which must provide key data and accept more oversight that may or may not be welcome."
+    },
+    {
+      "id": "C06-012",
+      "level": "intermediate",
+      "section": "1.1 Risk Governance",
+      "question": "The senior position of CRO entails enabling the organisation to do what?",
+      "options": [
+        "Replace the board risk committee",
+        "Balance risk and reward",
+        "Eliminate all operational risk",
+        "Maximise short-term profitability"
+      ],
+      "answer": 1,
+      "explanation": "The CRO role entails enabling the organisation to balance risk and reward."
+    },
+    {
+      "id": "C06-013",
+      "level": "advanced",
+      "section": "1.1 Risk Governance",
+      "question": "A small asset manager with a simple risk profile has neither a CRO nor a board risk committee. Which assessment is most consistent with the workbook?",
+      "options": [
+        "This is a breach, as every board must establish a risk committee",
+        "This can be acceptable, as smaller firms may choose not to based on risk profile",
+        "This is a breach, as UK MiFID requires every firm to appoint a CRO",
+        "This is acceptable only if internal audit formally takes on the CRO role"
+      ],
+      "answer": 1,
+      "explanation": "A CRO and this governance structure are an expectation of FTSE 100 firms and larger institutions; smaller firms may choose not to based on their risk profile or complexity."
+    },
+    {
+      "id": "C06-014",
+      "level": "intermediate",
+      "section": "1.2 Middle and Back Offices",
+      "question": "Which of the following is part of the front office of a financial services company?",
+      "options": [
+        "Settlement",
+        "Corporate finance",
+        "Portfolio revaluation",
+        "Record maintenance"
+      ],
+      "answer": 1,
+      "explanation": "The front office includes sales and trading personnel, investment managers and corporate finance; settlement and record maintenance are back office, revaluation is middle office."
+    },
+    {
+      "id": "C06-015",
+      "level": "intermediate",
+      "section": "1.2 Middle and Back Offices",
+      "question": "The back office of a financial services company is generally referred to as what?",
+      "options": [
+        "Risk management",
+        "The control office",
+        "Product control",
+        "Operations"
+      ],
+      "answer": 3,
+      "explanation": "The back office, generally referred to as 'operations', provides administrative and support services."
+    },
+    {
+      "id": "C06-016",
+      "level": "advanced",
+      "section": "1.2 Middle and Back Offices",
+      "question": "Which of the following are middle office activities?\nI. Ensuring trades are correctly booked onto the various systems\nII. Revaluing portfolios, including verification of market data inputs\nIII. Ensuring settlement instructions are rigorously maintained and checked\nIV. Reporting profit and loss positions, risk and process metrics",
+      "options": [
+        "I, II and IV only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I and III only"
+      ],
+      "answer": 0,
+      "explanation": "Booking checks, revaluation and P&L/risk reporting are middle office tasks; maintaining and checking settlement instructions is a back office task."
+    },
+    {
+      "id": "C06-017",
+      "level": "advanced",
+      "section": "1.2 Middle and Back Offices",
+      "question": "A firm needs to process rate re-fixes and trade unwinds on existing positions and oversee collateral management. Which function typically does this?",
+      "options": [
+        "The front office",
+        "The back office",
+        "The compliance function",
+        "The middle office"
+      ],
+      "answer": 3,
+      "explanation": "Monitoring existing trades, including rate re-fix amendments, unwinds, assignments and collateral oversight, is a middle office due diligence activity."
+    },
+    {
+      "id": "C06-018",
+      "level": "intermediate",
+      "section": "1.2 Middle and Back Offices",
+      "question": "Which function provides a point of contact as well as a point of control over an outsourced provider?",
+      "options": [
+        "The legal function",
+        "Internal audit",
+        "The back office",
+        "The middle office"
+      ],
+      "answer": 3,
+      "explanation": "The middle office supports the front office and acts as a point of control, including over an outsourced provider."
+    },
+    {
+      "id": "C06-019",
+      "level": "advanced",
+      "section": "1.2 Middle and Back Offices",
+      "question": "Which of the following is NOT described as a back office function?",
+      "options": [
+        "Asset servicing",
+        "Daily and monthly profit and loss calculations",
+        "Record maintenance",
+        "Settlement of trades with the firm's counterparties"
+      ],
+      "answer": 1,
+      "explanation": "The back office carries out settlement, clearing, record maintenance, asset servicing and interfaces with compliance and accounting; P&L calculations are part of the middle office's revaluation work."
+    },
+    {
+      "id": "C06-020",
+      "level": "advanced",
+      "section": "1.2 Middle and Back Offices",
+      "question": "Cash flows between a firm's nostro accounts and its deposit accounts at securities depositories are being mismanaged. Which function is responsible for these flows?",
+      "options": [
+        "The back office",
+        "The middle office",
+        "The front office",
+        "The financial reporting function"
+      ],
+      "answer": 0,
+      "explanation": "The back office ensures that flows between cash nostro accounts and deposit accounts at securities depositories are correctly managed."
+    },
+    {
+      "id": "C06-021",
+      "level": "intermediate",
+      "section": "1.2 Middle and Back Offices",
+      "question": "Through which channel does trade reporting take place in near-real time?",
+      "options": [
+        "The firm's own compliance and reporting function",
+        "An approved publication arrangement (APA)",
+        "A trade repository",
+        "An approved reporting mechanism (ARM)"
+      ],
+      "answer": 1,
+      "explanation": "Trade reporting takes place in near-real time via an APA; ARMs are used for transaction reporting."
+    },
+    {
+      "id": "C06-022",
+      "level": "intermediate",
+      "section": "1.2 Middle and Back Offices",
+      "question": "Within what timeframe does transaction reporting generally take place?",
+      "options": [
+        "In near-real time, as soon as possible after the deal",
+        "Within one week after the trade date",
+        "At the end of each calendar month",
+        "Within one business day after trade date (T+1)"
+      ],
+      "answer": 3,
+      "explanation": "Transaction reporting generally takes place within one business day after the trade date, referred to as T+1."
+    },
+    {
+      "id": "C06-023",
+      "level": "advanced",
+      "section": "1.2 Middle and Back Offices",
+      "question": "Which statement correctly distinguishes transaction reporting from trade reporting?",
+      "options": [
+        "Transaction reports are made public in near-real time via an APA",
+        "Transaction report data is not made available to other market participants",
+        "Trade reporting exists mainly to help regulators detect market abuse",
+        "Trade reports are submitted at T+1 through an approved reporting mechanism"
+      ],
+      "answer": 1,
+      "explanation": "Transaction reporting is for regulators to identify possible market abuse and the data is not made public; trade reporting makes trade details public in near-real time via an APA."
+    },
+    {
+      "id": "C06-024",
+      "level": "advanced",
+      "section": "1.2 Middle and Back Offices",
+      "question": "What is the main purpose for which regulatory authorities need transaction reporting?",
+      "options": [
+        "To give the market price transparency on each deal",
+        "To reconcile front-office and back office positions",
+        "To identify possible instances of market abuse",
+        "To verify the firm's financial accounts"
+      ],
+      "answer": 2,
+      "explanation": "Transaction reporting is needed by regulators to identify possible instances of market abuse; trade reporting provides market transparency."
+    },
+    {
+      "id": "C06-025",
+      "level": "advanced",
+      "section": "1.2 Middle and Back Offices",
+      "question": "Which of the following are details that trade-reporting regulations require firms to report?\nI. The date and time of the deal\nII. The price and the volume traded\nIII. The identifier of the firm transacting the deal\nIV. The name of the underlying client",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "I, II and IV only",
+        "II, III and IV only"
+      ],
+      "answer": 1,
+      "explanation": "Trade reports include date, time, price, volume, stock and the transacting firm's identifier, while complying with client confidentiality rules, so the client's name is not made public."
+    },
+    {
+      "id": "C06-026",
+      "level": "advanced",
+      "section": "1.2 Middle and Back Offices",
+      "question": "A firm uses a specialist service provider, approved by the regulator, to submit its T+1 reports used for market abuse surveillance. What is this provider called?",
+      "options": [
+        "A trade repository",
+        "An approved publication arrangement (APA)",
+        "A securities depository",
+        "An approved reporting mechanism (ARM)"
+      ],
+      "answer": 3,
+      "explanation": "Specialist reporting service providers approved by the regulator for transaction reporting are called ARMs; APAs handle near-real-time trade reporting."
+    },
+    {
+      "id": "C06-027",
+      "level": "intermediate",
+      "section": "1.3 Compliance",
+      "question": "Which legislation requires sufficiently large firms to have an independent and permanent compliance function?",
+      "options": [
+        "The Sarbanes-Oxley Act 2002",
+        "TUPE 2006",
+        "The Basel Accord",
+        "UK MiFID"
+      ],
+      "answer": 3,
+      "explanation": "Under UK MiFID, sufficiently large firms must have an independent and permanent compliance function."
+    },
+    {
+      "id": "C06-028",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "A small investment firm considers itself too small to have its own independent compliance function. Which statement is correct?",
+      "options": [
+        "It must instead appoint a CRO to oversee all of its regulatory compliance",
+        "Its internal audit function must then perform all of its compliance duties",
+        "It is exempt from compliance obligations until it becomes sufficiently large",
+        "Compliance is still mandatory, and it may use external compliance support services"
+      ],
+      "answer": 3,
+      "explanation": "In smaller firms compliance with regulation is also mandatory, and external compliance support services may be used to meet regulatory requirements."
+    },
+    {
+      "id": "C06-029",
+      "level": "intermediate",
+      "section": "1.3 Compliance",
+      "question": "Compliance risk is also referred to as what?",
+      "options": [
+        "Accounting risk",
+        "Regulatory risk",
+        "Legal risk",
+        "Governance and control risk"
+      ],
+      "answer": 1,
+      "explanation": "Compliance risk (or regulatory risk) is the risk to earnings or capital from violations of, or non-conformance with, laws, rules, regulations, prescribed practices or ethical standards."
+    },
+    {
+      "id": "C06-030",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "Which of the following is the best definition of compliance risk?",
+      "options": [
+        "The risk of inaccurate financial reporting leading to poor management decision-making",
+        "The risk to earnings or capital from breaching laws, rules, prescribed practices or ethics",
+        "The risk of loss from an inability to enforce contracts, licences, ownership rights or patents",
+        "The risk of loss from inadequate processes, people and systems in the back office"
+      ],
+      "answer": 1,
+      "explanation": "Compliance risk is the risk to earnings or capital from violations of, or non-conformance with, laws, rules, regulations, prescribed practices or ethical standards; contract enforceability is legal risk and inaccurate reporting is accounting risk."
+    },
+    {
+      "id": "C06-031",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "Which of the following is NOT listed as a consequence to which compliance risk exposes a firm?",
+      "options": [
+        "Mandatory appointment of a chief risk officer",
+        "Reputational damage",
+        "The voiding of contracts",
+        "Payment of damages to clients and other affected parties"
+      ],
+      "answer": 0,
+      "explanation": "Compliance risk exposes a firm to fines, payment of damages, the voiding of contracts and reputational damage."
+    },
+    {
+      "id": "C06-032",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "Why is compliance risk described as intimately tied up with operational risk?",
+      "options": [
+        "Regulators calculate compliance fines using operational risk capital",
+        "Process breakdowns and a weak control culture often allow it to be realised",
+        "Compliance risk only ever arises from failures in IT systems",
+        "Operational risk is managed by the compliance function alone"
+      ],
+      "answer": 1,
+      "explanation": "It is often the breakdown in processes, procedures and a weak control culture that allows compliance risk to be realised."
+    },
+    {
+      "id": "C06-033",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "In which of the following situations may compliance risk arise?\nI. Product-related legal regulations are not complied with\nII. Due diligence is not observed\nIII. Clients' interests are not protected\nIV. A trade is reported in near-real time via an APA",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "I, III and IV only",
+        "II, III and IV only"
+      ],
+      "answer": 1,
+      "explanation": "The first three are listed examples of how compliance risk may arise (along with market abuse and mis-selling); timely trade reporting is compliant behaviour."
+    },
+    {
+      "id": "C06-034",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "Developing ethics and integrity programmes, including self-assessment processes to motivate, measure and monitor ethical performance, supports which objective of the compliance function?",
+      "options": [
+        "Regulatory compliance",
+        "Employee conduct",
+        "Organisational integrity",
+        "Good corporate governance"
+      ],
+      "answer": 2,
+      "explanation": "Organisational integrity is achieved through ethics and integrity programmes, which define training, communication and accountability processes such as self-assessment."
+    },
+    {
+      "id": "C06-035",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "Defining the way the board and senior executives execute and govern the company's overall compliance strategy and ethical mission relates to which compliance objective?",
+      "options": [
+        "Good practice in the industry",
+        "Regulatory compliance",
+        "Organisational integrity",
+        "Good corporate governance"
+      ],
+      "answer": 3,
+      "explanation": "Good corporate governance concerns how the board and senior executives execute and govern the overall compliance strategy and ethical mission."
+    },
+    {
+      "id": "C06-036",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "A programme measures and monitors how far the firm adheres to existing laws, regulations, industry guidelines and general business norms. Which compliance objective does this serve?",
+      "options": [
+        "Organisational integrity",
+        "Regulatory compliance",
+        "Regulatory reporting",
+        "Good corporate governance"
+      ],
+      "answer": 1,
+      "explanation": "Regulatory compliance is achieved by programmes that measure and monitor adherence to laws, regulations, industry guidelines and business norms."
+    },
+    {
+      "id": "C06-037",
+      "level": "intermediate",
+      "section": "1.3 Compliance",
+      "question": "Staff registration and staff dealing approval are examples of what?",
+      "options": [
+        "Routine compliance duties",
+        "HR employee record-keeping",
+        "Internal audit testing",
+        "Middle office due diligence"
+      ],
+      "answer": 0,
+      "explanation": "Under good practice, the compliance function's policies include routine compliance duties such as staff registration and staff dealing approval."
+    },
+    {
+      "id": "C06-038",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "Which of the following is NOT listed among the regulatory reporting requirements for which compliance ensures the firm sets policies?",
+      "options": [
+        "Client money and client asset returns",
+        "Transaction and position reporting",
+        "Lists of authorised traders and products",
+        "Employee retention programmes"
+      ],
+      "answer": 3,
+      "explanation": "Regulatory reporting covers financial accounts, client money and asset returns, lists of authorised traders, counterparties and products, and transaction and position reporting; employee retention is an HR responsibility."
+    },
+    {
+      "id": "C06-039",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "Which of the following are employee conduct issues that compliance guidelines and training would address?\nI. Acceptance of gifts\nII. Relationship with the media\nIII. Compensation and benefits\nIV. Money laundering",
+      "options": [
+        "I, II and IV only",
+        "I, II and III only",
+        "I and IV only",
+        "II, III and IV only"
+      ],
+      "answer": 0,
+      "explanation": "Gifts, media relations and money laundering are listed employee conduct issues; compensation and benefits is an HR responsibility."
+    },
+    {
+      "id": "C06-040",
+      "level": "advanced",
+      "section": "1.3 Compliance",
+      "question": "Which statement about the compliance function's responsibilities is correct?",
+      "options": [
+        "It oversees adherence to regulation but not to internal policies",
+        "It is directly responsible for all of the firm's ethical issues",
+        "It may not be directly responsible for the firm's ethical issues",
+        "Its training covers regulatory requirements but not internal policies"
+      ],
+      "answer": 2,
+      "explanation": "The compliance function may not be directly responsible for ethical issues, but typically oversees adherence to both regulatory requirements and internal policies and provides training on both."
+    },
+    {
+      "id": "C06-041",
+      "level": "intermediate",
+      "section": "1.3 Compliance",
+      "question": "Which of the following is one of the ways in which regulators can censure firms and individuals?",
+      "options": [
+        "Mandatory sale of the business",
+        "Private warning",
+        "Compulsory change of auditor",
+        "Suspension of the board risk committee"
+      ],
+      "answer": 1,
+      "explanation": "Regulatory sanctions include private warning, public censure, fines, restrictions on new business, removal of permissions, individual bans and criminal prosecution."
+    },
+    {
+      "id": "C06-042",
+      "level": "intermediate",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "The financial reporting and regulatory function exists to ensure that which items are accurately compiled and reported on the financial statements?",
+      "options": [
+        "Trade and transaction reports",
+        "Risk appetite and risk tolerance",
+        "Settlement instructions and nostro balances",
+        "Assets, liabilities, and profit and loss"
+      ],
+      "answer": 3,
+      "explanation": "The function ensures the firm's assets, liabilities and P&L are accurately compiled and reported on its financial statements."
+    },
+    {
+      "id": "C06-043",
+      "level": "intermediate",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "What is accounting risk?",
+      "options": [
+        "The risk of being unable to enforce contracts",
+        "The risk of failing to report trades on time",
+        "The risk of breaching ethical standards",
+        "The risk of inaccurate financial reporting"
+      ],
+      "answer": 3,
+      "explanation": "Accounting risk is the risk of inaccurate financial reporting."
+    },
+    {
+      "id": "C06-044",
+      "level": "advanced",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "Which of the following are described as effects or consequences of accounting risk?\nI. Poor management decision-making\nII. Regulatory non-compliance\nIII. Fines and penalties\nIV. The voiding of trading contracts",
+      "options": [
+        "I, III and IV only",
+        "I, II and III only",
+        "I and II only",
+        "II, III and IV only"
+      ],
+      "answer": 1,
+      "explanation": "Accounting risk leads to poor decision-making and regulatory non-compliance, which can lead to direct and indirect losses such as fines and penalties; voiding of contracts is cited under compliance risk."
+    },
+    {
+      "id": "C06-045",
+      "level": "intermediate",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "Internal reporting by the financial reporting function is mainly concerned with what?",
+      "options": [
+        "Satisfying legal requirements to report accounts",
+        "Assessing the daily profitability of the firm",
+        "Reporting trade details to the market",
+        "Reporting transactions to regulators at T+1"
+      ],
+      "answer": 1,
+      "explanation": "Internal reporting assists management decision-making and assesses the daily P&L; external reporting satisfies legal and regulatory requirements."
+    },
+    {
+      "id": "C06-046",
+      "level": "advanced",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "A bank collects information at trader's book level to assess trader performance. At what level is it required to report externally?",
+      "options": [
+        "At legal entity level",
+        "At product level",
+        "At desk level",
+        "At individual trading book level"
+      ],
+      "answer": 0,
+      "explanation": "Institutions usually report internally by trading book but must report externally at legal entity level, so systems must aggregate to entity and group level."
+    },
+    {
+      "id": "C06-047",
+      "level": "advanced",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "A trader misreports a transaction in the trading book to make it look more profitable. What is the key control described?",
+      "options": [
+        "Having internal audit review the book every six months",
+        "Reporting the trade to an ARM at T+1 for checking",
+        "Daily reconciliation of front-office with back office positions",
+        "Requiring the trader to self-certify positions each month"
+      ],
+      "answer": 2,
+      "explanation": "The key control is daily validation of front-office positions by reconciling them with back office positions, which some firms call the product control function."
+    },
+    {
+      "id": "C06-048",
+      "level": "intermediate",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "What do some firms call the daily activity of validating front-office positions against back office positions?",
+      "options": [
+        "The change management function",
+        "The compliance monitoring function",
+        "The middle office function",
+        "The product control function"
+      ],
+      "answer": 3,
+      "explanation": "Some firms call this reconciliation activity the 'product control function'."
+    },
+    {
+      "id": "C06-049",
+      "level": "advanced",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "In the daily position reconciliation, which statement is correct?",
+      "options": [
+        "Settled back office positions should represent the external view of the world",
+        "Front-office positions represent the external view of the world",
+        "Unsettled positions represent the external view of the world",
+        "Back office positions represent the trader's view of the world"
+      ],
+      "answer": 0,
+      "explanation": "Front-office positions are the trader's view, while back office positions, once settled, should represent the external view of the world."
+    },
+    {
+      "id": "C06-050",
+      "level": "advanced",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "Aggregating trading book information to entity and group level can prove difficult in practice. Which operational risks are given as the reasons?",
+      "options": [
+        "High workloads and low staff experience levels",
+        "Changing accounting standards and new regulations",
+        "Inadequate netting and collateral arrangements",
+        "Poor system integration and no overall view of the business"
+      ],
+      "answer": 3,
+      "explanation": "Aggregation is difficult due to poor system integration and the lack of an overall view of the business, both operational risks."
+    },
+    {
+      "id": "C06-051",
+      "level": "advanced",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "What can create tension between the front office and the accounting function?",
+      "options": [
+        "Traders are responsible for the firm's external financial reporting",
+        "Accounting staff report directly to the traders on the desk",
+        "Traders focus on the future while accounting focuses on the past",
+        "Accounting focuses on predicting future market movements"
+      ],
+      "answer": 2,
+      "explanation": "A trader tries to predict what the market will do, while accounting ensures what has been traded is accurately reported, which can create tension."
+    },
+    {
+      "id": "C06-052",
+      "level": "advanced",
+      "section": "1.4 Financial Reporting and Regulation",
+      "question": "Which of the following is NOT given as an example of how accounting risk can be realised?",
+      "options": [
+        "Complex aggregation rules causing misreporting",
+        "Mergers and acquisitions",
+        "Netting terms not being contractually agreed",
+        "Changing accounting standards in the industry"
+      ],
+      "answer": 2,
+      "explanation": "Changing standards, complex aggregation and M&A are given as accounting risk examples; contractual netting terms are a legal area of operational risk."
+    },
+    {
+      "id": "C06-053",
+      "level": "intermediate",
+      "section": "1.5 Human Resources (HR)",
+      "question": "Which function is responsible for company-wide employee engagement initiatives and employee retention programmes?",
+      "options": [
+        "Compliance",
+        "The middle office",
+        "Human resources",
+        "Product development and marketing"
+      ],
+      "answer": 2,
+      "explanation": "These are listed among the HR function's responsibilities."
+    },
+    {
+      "id": "C06-054",
+      "level": "advanced",
+      "section": "1.5 Human Resources (HR)",
+      "question": "Which of the following is NOT listed as a responsibility of the HR function?",
+      "options": [
+        "Implementing performance management systems",
+        "Approving staff dealing",
+        "Maintaining employee records",
+        "Monitoring current HR regulations"
+      ],
+      "answer": 1,
+      "explanation": "Staff dealing approval is a routine compliance duty; the others are HR responsibilities."
+    },
+    {
+      "id": "C06-055",
+      "level": "advanced",
+      "section": "1.5 Human Resources (HR)",
+      "question": "When recruiting new employees, why must HR consider how potential hires fit with and affect the culture of the firm?",
+      "options": [
+        "The board risk committee must approve every single hire",
+        "Culture determines the firm's external reporting level",
+        "TUPE requires a cultural assessment of every new hire",
+        "Culture is important to how well operational risk is managed"
+      ],
+      "answer": 3,
+      "explanation": "HR must consider cultural fit because culture is important to how well operational risk is managed."
+    },
+    {
+      "id": "C06-056",
+      "level": "advanced",
+      "section": "1.5 Human Resources (HR)",
+      "question": "Which of the following may HR support as part of a merger or acquisition?\nI. Employee assessments\nII. Salary reviews and benchmarking\nIII. Observing employee consultation requirements in legislation\nIV. Reconciling the merged firms' trading books",
+      "options": [
+        "II, III and IV only",
+        "I and II only",
+        "I, II and III only",
+        "I, II and IV only"
+      ],
+      "answer": 2,
+      "explanation": "HR may support M&A through employee assessments, salary reviews, benchmarking and legal aspects such as TUPE and consultation requirements; reconciling trading books is not an HR task."
+    },
+    {
+      "id": "C06-057",
+      "level": "intermediate",
+      "section": "1.5 Human Resources (HR)",
+      "question": "Which regulations are cited as a legal aspect HR may need to consider when supporting a merger or acquisition?",
+      "options": [
+        "The Basel Accord",
+        "UK MiFID",
+        "TUPE 2006",
+        "The Sarbanes-Oxley Act 2002"
+      ],
+      "answer": 2,
+      "explanation": "The Transfer of Undertakings (Protection of Employment) Regulations 2006 (TUPE) are cited as a legal aspect HR may need to consider, alongside employee consultation requirements."
+    },
+    {
+      "id": "C06-058",
+      "level": "advanced",
+      "section": "1.5 Human Resources (HR)",
+      "question": "Establishing and maintaining a formal policies and procedures manual incorporating benefits for employees is a responsibility of which function?",
+      "options": [
+        "The legal function",
+        "Human resources",
+        "Internal audit",
+        "Compliance"
+      ],
+      "answer": 1,
+      "explanation": "Establishing and maintaining a formal policies and procedures manual, incorporating employee benefits, is an HR responsibility."
+    },
+    {
+      "id": "C06-059",
+      "level": "advanced",
+      "section": "1.5 Human Resources (HR)",
+      "question": "Which statement about operational risk and the HR function is most accurate?",
+      "options": [
+        "HR operational risk is managed entirely by compliance",
+        "HR is responsible for implementing the firm's ERM approach",
+        "Operational risk exists throughout the HR process",
+        "Operational risk arises in HR only during recruitment"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that operational risk exists throughout the HR process."
+    },
+    {
+      "id": "C06-060",
+      "level": "intermediate",
+      "section": "1.6 Internal Audit",
+      "question": "Internal audit represents which line of defence within an organisation?",
+      "options": [
+        "The first line",
+        "The third line",
+        "The fourth line",
+        "The second line"
+      ],
+      "answer": 1,
+      "explanation": "Internal audit represents the third line of defence and provides an independent internal assessment of controls."
+    },
+    {
+      "id": "C06-061",
+      "level": "intermediate",
+      "section": "1.6 Internal Audit",
+      "question": "To maintain independence, the internal audit function usually has a reporting line into which body?",
+      "options": [
+        "The chief risk officer",
+        "The executive committee",
+        "The audit committee of the board",
+        "The board's risk committee and the CRO"
+      ],
+      "answer": 2,
+      "explanation": "To maintain independence, internal audit usually reports into the audit committee of the board of directors."
+    },
+    {
+      "id": "C06-062",
+      "level": "advanced",
+      "section": "1.6 Internal Audit",
+      "question": "Which statement correctly compares the MiFID requirements for compliance and internal audit?",
+      "options": [
+        "Compliance: permanent in sufficiently large firms; internal audit: if appropriate and proportionate",
+        "Both functions are required in all firms regardless of size or proportionality",
+        "Internal audit: permanent in all firms; compliance: only if appropriate and proportionate",
+        "Neither function needs sufficient authority, provided that it is independent"
+      ],
+      "answer": 0,
+      "explanation": "Sufficiently large firms need an independent, permanent compliance function; an independent internal audit function is required if appropriate and proportionate, and both need sufficient authority and resources."
+    },
+    {
+      "id": "C06-063",
+      "level": "advanced",
+      "section": "1.6 Internal Audit",
+      "question": "When performing reviews, which questions does internal audit ask about an institution's processes and procedures?\nI. Are they adequately controlled?\nII. Are they up to date?\nIII. Are they practised in accordance with manuals and documentation?\nIV. Are they profitable on a daily basis?",
+      "options": [
+        "I, II and III only",
+        "I and II only",
+        "I, III and IV only",
+        "II, III and IV only"
+      ],
+      "answer": 0,
+      "explanation": "Internal audit asks whether processes are adequately controlled, up to date and practised in line with manuals and documentation; daily profitability is an internal reporting matter."
+    },
+    {
+      "id": "C06-064",
+      "level": "advanced",
+      "section": "1.6 Internal Audit",
+      "question": "How does the approach of internal audit differ from that of operational risk management?",
+      "options": [
+        "Audit monitors continuously; risk management uses periodic snapshots",
+        "Audit identifies risk issues, whereas risk management does not do so",
+        "Audit checks controls on a snapshot basis; risk management monitors continuously",
+        "Audit validates front-office positions daily as product control"
+      ],
+      "answer": 2,
+      "explanation": "Auditing checks the control environment on a snapshot basis (eg, every six months), while operational risk management monitors risk continuously, day to day."
+    },
+    {
+      "id": "C06-065",
+      "level": "advanced",
+      "section": "1.6 Internal Audit",
+      "question": "How should audit information be used in relation to operational risk management?",
+      "options": [
+        "As an input, with audit points also usable as risk indicators",
+        "Only once all remedial action has been completed",
+        "Only for the purpose of reporting to external auditors",
+        "As a full substitute for continuous day-to-day risk monitoring"
+      ],
+      "answer": 0,
+      "explanation": "Audit information should be used as an input to operational risk management, and audit points can also be used as risk indicators."
+    },
+    {
+      "id": "C06-066",
+      "level": "advanced",
+      "section": "1.6 Internal Audit",
+      "question": "The head of operations asks internal audit to exclude the settlement area from this year's review. Which principle does this conflict with?",
+      "options": [
+        "Internal audit must defer to the CRO on the scope of audits",
+        "Internal audit must have an unrestricted mandate over the transaction life cycle",
+        "Internal audit must review only the risk management process",
+        "Internal audit must report only to the board risk committee"
+      ],
+      "answer": 1,
+      "explanation": "Internal audit must have an unrestricted mandate to review all aspects of the transaction life cycle and be totally independent of the managers being reviewed."
+    },
+    {
+      "id": "C06-067",
+      "level": "advanced",
+      "section": "1.6 Internal Audit",
+      "question": "How does the independent periodic review by internal audit help ensure management information systems are operating effectively?",
+      "options": [
+        "Through daily reconciliation of positions",
+        "Through continuous day-to-day monitoring of risk",
+        "Through near-real-time trade reporting",
+        "Through independent testing and validation"
+      ],
+      "answer": 3,
+      "explanation": "The independent periodic review also ensures that management information systems are operating effectively through independent testing and validation."
+    },
+    {
+      "id": "C06-068",
+      "level": "advanced",
+      "section": "1.6 Internal Audit",
+      "question": "Where is the crossover between internal audit and the operational risk management process?",
+      "options": [
+        "Both report into the board risk committee",
+        "Both form part of the first line of defence",
+        "Both involve the identification of risk issues",
+        "Both monitor risk on a continuous, day-to-day basis"
+      ],
+      "answer": 2,
+      "explanation": "Both involve identifying risk issues, but audit works on a snapshot basis while operational risk management is continuous."
+    },
+    {
+      "id": "C06-069",
+      "level": "advanced",
+      "section": "1.6 Internal Audit",
+      "question": "Besides assessing the effectiveness of the firm's controls and procedures, what else does internal audit independently assess?",
+      "options": [
+        "The accuracy of the firm's daily profit and loss",
+        "The pricing of the firm's new products",
+        "The effectiveness of the risk management process",
+        "The accuracy of the firm's trade reporting to the APA"
+      ],
+      "answer": 2,
+      "explanation": "Internal audit provides an independent assessment of controls and procedures and also independently assesses the effectiveness of the risk management process."
+    },
+    {
+      "id": "C06-070",
+      "level": "advanced",
+      "section": "1.6 Internal Audit",
+      "question": "After highlighting audit points, what does internal audit do in relation to the business's remedial action?",
+      "options": [
+        "Reports, tracks and validates it",
+        "Carries out the remediation itself",
+        "Passes it to compliance to close",
+        "Leaves the board to track it alone"
+      ],
+      "answer": 0,
+      "explanation": "Auditing involves highlighting issues (audit points) and reporting, tracking and validating remedial action taken by the business."
+    },
+    {
+      "id": "C06-071",
+      "level": "intermediate",
+      "section": "1.7 Information Technology (IT)",
+      "question": "Which IT department provides an on-call service giving urgent assistance in the event of IT failures or problems?",
+      "options": [
+        "Support",
+        "Infrastructure",
+        "Architects",
+        "Project managers"
+      ],
+      "answer": 0,
+      "explanation": "The support department provides an on-call service for urgent assistance with IT failures or problems."
+    },
+    {
+      "id": "C06-072",
+      "level": "advanced",
+      "section": "1.7 Information Technology (IT)",
+      "question": "Within a typical IT function, which department is responsible for information security and access control?",
+      "options": [
+        "Infrastructure",
+        "Project managers",
+        "Support",
+        "Architects"
+      ],
+      "answer": 0,
+      "explanation": "Infrastructure is responsible for the smooth provision of day-to-day systems, including information security and access control."
+    },
+    {
+      "id": "C06-073",
+      "level": "advanced",
+      "section": "1.7 Information Technology (IT)",
+      "question": "A team in the IT function is designing, developing, testing and implementing a new settlement system. Which department is this?",
+      "options": [
+        "Project managers",
+        "Infrastructure",
+        "Support",
+        "Architects"
+      ],
+      "answer": 3,
+      "explanation": "Architects are involved in designing, developing, testing and implementing new systems."
+    },
+    {
+      "id": "C06-074",
+      "level": "advanced",
+      "section": "1.7 Information Technology (IT)",
+      "question": "Which IT department handles budgeting, timing estimation and progress monitoring, and liaises between IT and system users?",
+      "options": [
+        "Architects",
+        "Infrastructure",
+        "Support",
+        "Project managers"
+      ],
+      "answer": 3,
+      "explanation": "Project managers control specific IT projects, including budgeting, timing estimation and progress monitoring, and liaise with the other business functions."
+    },
+    {
+      "id": "C06-075",
+      "level": "intermediate",
+      "section": "1.7 Information Technology (IT)",
+      "question": "The IT function is typically responsible for maintaining an adequate day-to-day systems environment and what else?",
+      "options": [
+        "Delivering strategic change solutions",
+        "Negotiating legal agreements pre-trading",
+        "Approving the firm's risk appetite",
+        "Validating front-office positions daily"
+      ],
+      "answer": 0,
+      "explanation": "IT typically maintains an adequate day-to-day systems environment and delivers strategic change solutions that meet business needs."
+    },
+    {
+      "id": "C06-076",
+      "level": "advanced",
+      "section": "1.7 Information Technology (IT)",
+      "question": "Which of the following is NOT one of the IT function's broad risk management responsibilities?",
+      "options": [
+        "Setting the firm's risk appetite",
+        "Protecting the firm from viruses and hacking",
+        "Keeping system development in step with users",
+        "Ensuring that systems integrate effectively"
+      ],
+      "answer": 0,
+      "explanation": "IT's responsibilities include security, keeping development in step with user requirements and effective integration; setting risk appetite is a board responsibility."
+    },
+    {
+      "id": "C06-077",
+      "level": "advanced",
+      "section": "1.7 Information Technology (IT)",
+      "question": "Ensuring that systems integrate effectively helps the IT function to minimise which issues?",
+      "options": [
+        "Staff retention, recruitment and engagement problems",
+        "Manual intervention and data integrity issues",
+        "Netting and collateral enforceability",
+        "Market abuse and product mis-selling"
+      ],
+      "answer": 1,
+      "explanation": "Effective system integration minimises manual intervention and data integrity issues."
+    },
+    {
+      "id": "C06-078",
+      "level": "intermediate",
+      "section": "1.7 Information Technology (IT)",
+      "question": "For what purpose are banks increasingly using artificial intelligence (AI) and machine learning (ML)?",
+      "options": [
+        "Trade reporting via publication arrangements",
+        "Negotiating legal agreements before trading",
+        "Monitoring employee conduct and gifts",
+        "Credit scoring and improving loan book performance"
+      ],
+      "answer": 3,
+      "explanation": "The IT function has provided innovations such as AI and ML, used by banks for credit scoring and improving the performance of the loan book."
+    },
+    {
+      "id": "C06-079",
+      "level": "advanced",
+      "section": "1.7 Information Technology (IT)",
+      "question": "Within which function does the risk management responsibility for the technology causes of operational risk sit?",
+      "options": [
+        "The middle office",
+        "The IT function",
+        "Internal audit",
+        "The compliance function"
+      ],
+      "answer": 1,
+      "explanation": "The risk management responsibility for technology causes of operational risk sits within the IT function."
+    },
+    {
+      "id": "C06-080",
+      "level": "intermediate",
+      "section": "1.8 Legal",
+      "question": "Legal risk is the risk of loss due to legal issues brought about by what?",
+      "options": [
+        "An inability to enforce contracts, licences, rights or patents",
+        "Non-conformance with laws, prescribed practices or ethical standards",
+        "Inaccurate compilation of the firm's assets and liabilities",
+        "Weak integration between the firm's various IT systems"
+      ],
+      "answer": 0,
+      "explanation": "Legal risk arises from an inability to enforce legal contracts, licences, ownership rights, patents or documents."
+    },
+    {
+      "id": "C06-081",
+      "level": "advanced",
+      "section": "1.8 Legal",
+      "question": "A firm inadvertently agrees to provide an indemnity to a contracting party. What is the effect described?",
+      "options": [
+        "The contract becomes ultra vires",
+        "Risk is transferred away from the firm to the other party",
+        "The contract is automatically voided",
+        "Risk is transferred from the other party to the firm"
+      ],
+      "answer": 3,
+      "explanation": "Inadvertently agreeing to conditions such as an indemnity transfers risk from the other party to the firm, a source of legal risk."
+    },
+    {
+      "id": "C06-082",
+      "level": "advanced",
+      "section": "1.8 Legal",
+      "question": "The legal function manages risk by ensuring contracts have which characteristics?",
+      "options": [
+        "They reflect the firm's intentions and are enforceable and unambiguous",
+        "They are reported to the regulator within one business day",
+        "They transfer all of the contractual risk to the counterparty",
+        "They are approved by the board risk committee before they are signed"
+      ],
+      "answer": 0,
+      "explanation": "The legal function ensures that contracts accurately represent the firm's intentions and are enforceable and unambiguous."
+    },
+    {
+      "id": "C06-083",
+      "level": "intermediate",
+      "section": "1.8 Legal",
+      "question": "At which stage is the legal function described as critical?",
+      "options": [
+        "The settlement stage",
+        "The post-trade transaction reporting stage",
+        "The set-up stage, before trading",
+        "The internal audit stage"
+      ],
+      "answer": 2,
+      "explanation": "The legal function is critical at the set-up stage when legal agreements are negotiated prior to trading."
+    },
+    {
+      "id": "C06-084",
+      "level": "intermediate",
+      "section": "1.8 Legal",
+      "question": "A counterparty acting beyond its legal authority is legally known as acting what?",
+      "options": [
+        "In an advisory capacity",
+        "As a fiduciary",
+        "Ultra vires",
+        "At arm's length"
+      ],
+      "answer": 2,
+      "explanation": "Power to transact involves ensuring the counterparty is not acting beyond its legal authority, known as ultra vires."
+    },
+    {
+      "id": "C06-085",
+      "level": "advanced",
+      "section": "1.8 Legal",
+      "question": "Which statement about netting arrangements is correct?",
+      "options": [
+        "Netting reduces operational risk and needs no contractual agreement",
+        "Netting increases credit risk and so should generally be avoided",
+        "Netting reduces credit risk, but its terms must be contractually agreed",
+        "Netting terms are set by the regulator rather than by contract"
+      ],
+      "answer": 2,
+      "explanation": "Netting is used to reduce credit risk; its terms must be contractually agreed and care taken to ensure enforceability."
+    },
+    {
+      "id": "C06-086",
+      "level": "advanced",
+      "section": "1.8 Legal",
+      "question": "What is described as the best way to avoid legal risk in contract formation?",
+      "options": [
+        "Bespoke wording drafted afresh for each new counterparty",
+        "Contracts agreed verbally and documented later",
+        "Relying on each counterparty's own standard terms",
+        "Clear contracts relying on predefined, approved wording"
+      ],
+      "answer": 3,
+      "explanation": "The best way to avoid legal risk is to produce clear contracts relying on predefined, approved wording, with advice from the business area."
+    },
+    {
+      "id": "C06-087",
+      "level": "advanced",
+      "section": "1.8 Legal",
+      "question": "A firm checks that the individuals at a counterparty who are dealing have the appropriate authority to transact. Which legal area is this?",
+      "options": [
+        "Legal names",
+        "Power to transact",
+        "Jurisdiction",
+        "Employee authority"
+      ],
+      "answer": 3,
+      "explanation": "Employee authority concerns whether the counterparty's employees can transact; power to transact concerns the counterparty itself (ultra vires)."
+    },
+    {
+      "id": "C06-088",
+      "level": "advanced",
+      "section": "1.8 Legal",
+      "question": "Which legal area concerns maintaining clarity between an arm's length relationship and an advisory relationship?",
+      "options": [
+        "Client relationship",
+        "Fiduciary responsibilities",
+        "Contract formation",
+        "Employee authority"
+      ],
+      "answer": 0,
+      "explanation": "The client relationship area covers maintaining an arm's length relationship via the legal agreement, disclosing risks, and clarity versus an advisory relationship."
+    },
+    {
+      "id": "C06-089",
+      "level": "advanced",
+      "section": "1.8 Legal",
+      "question": "Which of the following are common legal areas where operational risk issues exist?\nI. Collateral arrangements\nII. Jurisdiction\nIII. Legal names\nIV. Trade reporting latency",
+      "options": [
+        "I, II and III only",
+        "I and II only",
+        "II, III and IV only",
+        "I, III and IV only"
+      ],
+      "answer": 0,
+      "explanation": "Collateral arrangements, jurisdiction and legal names are listed legal areas; trade reporting is a back office/reporting matter."
+    },
+    {
+      "id": "C06-090",
+      "level": "intermediate",
+      "section": "1.9 Product Development and Marketing",
+      "question": "The product development function deals with which activities?",
+      "options": [
+        "Maintaining the firm's employee records",
+        "Creating new products and adapting existing ones",
+        "Settling and clearing the firm's client trades each day",
+        "Reviewing the firm's control environment"
+      ],
+      "answer": 1,
+      "explanation": "Product development deals with creating new, and adapting or modifying existing, products and services that offer customers new or additional benefits."
+    },
+    {
+      "id": "C06-091",
+      "level": "advanced",
+      "section": "1.9 Product Development and Marketing",
+      "question": "Product development and marketing should ensure the business does not grow too rapidly. What is the risk of growing too rapidly?",
+      "options": [
+        "Insufficient staff, IT systems or infrastructure to meet demand",
+        "Breaching the terms of the firm's netting arrangements",
+        "Triggering more frequent internal audit reviews",
+        "Falling below the optimum level of business needed to survive"
+      ],
+      "answer": 0,
+      "explanation": "Growing too rapidly could leave the firm without enough resources, such as staff, IT systems or infrastructure, to cope with increased demand; this is balanced against an optimum level of business for survival."
+    },
+    {
+      "id": "C06-092",
+      "level": "advanced",
+      "section": "1.9 Product Development and Marketing",
+      "question": "Which of the following is NOT listed as a responsibility of the product development and marketing functions?",
+      "options": [
+        "Managing distribution and logistics strategies",
+        "Ensuring promotional material is appropriate and compliant",
+        "Reconciling front-office and back office positions",
+        "Establishing pricing that results in profitable transactions"
+      ],
+      "answer": 2,
+      "explanation": "Daily position reconciliation is the product control activity; the others are product development and marketing responsibilities."
+    },
+    {
+      "id": "C06-093",
+      "level": "intermediate",
+      "section": "1.9 Product Development and Marketing",
+      "question": "Which functions are described as linked in with product development and marketing?",
+      "options": [
+        "Internal audit and the compliance function",
+        "Communications and investor relations",
+        "Infrastructure and support",
+        "Settlement and clearing"
+      ],
+      "answer": 1,
+      "explanation": "Linked in with product development and marketing are a communications function (external and internal) and an investor relations function."
+    },
+    {
+      "id": "C06-094",
+      "level": "advanced",
+      "section": "1.9 Product Development and Marketing",
+      "question": "For which reasons may products or services need to be developed?\nI. To satisfy a newly defined customer need\nII. To compete with rival firms\nIII. To offer customers new or additional benefits\nIV. To reduce the firm's transaction reporting obligations",
+      "options": [
+        "I, II and III only",
+        "I and II only",
+        "II, III and IV only",
+        "I, III and IV only"
+      ],
+      "answer": 0,
+      "explanation": "Products are developed to satisfy newly defined customer needs, compete with rivals and offer new or additional benefits; reducing reporting obligations is not given."
+    },
+    {
+      "id": "C06-095",
+      "level": "advanced",
+      "section": "1.9 Product Development and Marketing",
+      "question": "Product development and marketing play a critical role in linking which parties?",
+      "options": [
+        "Sales, development, customers and potential customers",
+        "The front, middle and back offices of the firm",
+        "Internal audit, compliance and the legal function",
+        "The board, shareholders and the regulators"
+      ],
+      "answer": 0,
+      "explanation": "These functions link sales, development, customers and potential customers of a business."
+    },
+    {
+      "id": "C06-096",
+      "level": "intermediate",
+      "section": "1.10 Project Management and Change Management",
+      "question": "When multiple projects are managed in conjunction, what is this referred to as?",
+      "options": [
+        "Change management",
+        "Project control",
+        "Project portfolio management",
+        "Programme management"
+      ],
+      "answer": 3,
+      "explanation": "Where multiple projects are managed in conjunction, this is referred to as programme management."
+    },
+    {
+      "id": "C06-097",
+      "level": "advanced",
+      "section": "1.10 Project Management and Change Management",
+      "question": "Which statement best describes the change management team's role?",
+      "options": [
+        "Managing a number of separate projects in conjunction with each other",
+        "Implementing changes in a controlled way using a predefined framework",
+        "Testing and validating the firm's controls on a snapshot basis",
+        "Bringing about the completion of specific project goals and objectives"
+      ],
+      "answer": 1,
+      "explanation": "Change management ensures changes are implemented in a controlled manner following a predefined framework or model; completing project goals is project management."
+    },
+    {
+      "id": "C06-098",
+      "level": "advanced",
+      "section": "1.10 Project Management and Change Management",
+      "question": "Operational risk is likely to be highest during a transition in which of the following situations?",
+      "options": [
+        "A long-established system is run by an experienced team with low workloads",
+        "A policy change that has been bedded in for several years is reviewed",
+        "A new system is introduced in a team with high workloads and low experience",
+        "A new system is run by a well-trained team that has spare capacity"
+      ],
+      "answer": 2,
+      "explanation": "Operational risk may increase while a change is new and unfamiliar, and further where affected areas have high workloads and low experience."
+    },
+    {
+      "id": "C06-099",
+      "level": "advanced",
+      "section": "1.10 Project Management and Change Management",
+      "question": "During a parallel run, a reconciliation finds key fields incorrectly populated in the new system. What root cause does the workbook's example identify?",
+      "options": [
+        "Poor system integration between the legacy and new databases",
+        "Changing accounting standards across the industry",
+        "A failure by the vendor to test the new system",
+        "A lack of training and poor understanding of the key fields"
+      ],
+      "answer": 3,
+      "explanation": "In the example, investigation found the errors were due to a lack of training on the new system and an insufficient understanding of how the key fields are used."
+    },
+    {
+      "id": "C06-100",
+      "level": "advanced",
+      "section": "1.10 Project Management and Change Management",
+      "question": "Which of the following are given as examples of changes after which operational risk may increase during the transitional period?\nI. A change in regulation\nII. The introduction of a new system\nIII. A change in policy or procedure\nIV. A rise in the firm's share price",
+      "options": [
+        "I, II and IV only",
+        "II and III only",
+        "I, II and III only",
+        "I and II only"
+      ],
+      "answer": 2,
+      "explanation": "A change in regulation, a new system and a change in policy or procedure are given examples; share price movements are not mentioned."
+    }
+  ]
+}

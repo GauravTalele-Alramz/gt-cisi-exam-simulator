@@ -1,0 +1,245 @@
+<div class="numgrid">
+  <div class="n"><b>~4</b><span>exam questions out of 50 from this chapter</span></div>
+  <div class="n"><b>5 stages</b><span>portfolio management process (+ MiFID II suitability)</span></div>
+  <div class="n"><b>3 IDs</b><span>MiFID II order identifiers: client, firm, counterparty</span></div>
+  <div class="n"><b>Yearly</b><span>minimum review of best execution policy/venues</span></div>
+  <div class="n"><b>2 days</b><span>usual equity settlement cycle (trade date to value date)</span></div>
+  <div class="n"><b>0.5%</b><span>SDRT, paid by buyers only</span></div>
+  <div class="n"><b>£1 / £10,000</b><span>PTM levy on UK share deals over £10,000</span></div>
+  <div class="n"><b>1 bp</b><span>= 1/100th of 1%; 5bp per million on $1m = $500</span></div>
+  <div class="n"><b>99% / 95%</b><span>VaR confidence: Basel II AMA / internal-only minimum</span></div>
+  <div class="n"><b>1 or 10 days</b><span>typical VaR holding period (10 for CRD capital)</span></div>
+</div>
+
+<section class="ns">
+  <h3>1. Introduction</h3>
+  <ul class="hy">
+    <li>Chapters 4–6 follow a client order through execution and settlement using <b>STP</b> principles: order issued → executed → settlement instructions issued. Order flow detail is in section 3.3.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>2. The Investment Decision Process</h3>
+  <figure class="dg"><figcaption>Portfolio management process</figcaption>
+    <div class="flow">
+      <div class="step"><b>Objectives</b><br>understand client's aims</div>
+      <div class="step"><b>Policy &amp; strategy</b><br>amount, income, timescale, dependants</div>
+      <div class="step"><b>Asset allocation</b><br>cash, equities, fixed income, property</div>
+      <div class="step"><b>Asset selection</b><br>which bonds/equities, which regions</div>
+      <div class="step"><b>Performance</b><br>review regularly, adjust</div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">O P A S P (+S)</div><p>"<b>O</b>ld <b>P</b>eople <b>A</b>lways <b>S</b>elect <b>P</b>ensions" = Objectives, Policy, Allocation, Selection, Performance. Add <b>S</b>uitability (MiFID II) wrapped round the whole process. Allocation (broad classes) comes <b>before</b> selection (specific assets).</p></div>
+  <ul class="hy">
+    <li><b>Suitability</b> (MiFID II): for portfolio management/advice, gather knowledge and experience, financial situation and objectives. Applies to <b>retail and professional</b> clients; certain assumptions allowed for clients already classified as professional.</li>
+    <li><b>Buy orders</b>: clients have cash <b>and</b> a rise is expected (stock, exchange or sector). <b>Sell orders</b>: clients need cash (eg pensions), a fall is expected, or the portfolio no longer fits objectives/constraints.</li>
+    <li>Technology must supply: <b>cash flow forecasts</b> (incl. earmarked vs genuinely free cash), <b>forecasts and research</b>, <b>market data</b>, <b>performance measurement</b> (vs peers/indices; attribution), what-if tools and client restrictions.</li>
+  </ul>
+
+  <h4>ESG</h4>
+  <ul class="hy">
+    <li>ESG measures <b>sustainability and societal impact</b> with three <b>non-financial</b> measures. Investing in ESG-compliant firms = <b>responsible investing</b>.</li>
+    <li><b>Environmental</b>: climate change (emissions, pollution), depletion of natural resources.</li>
+    <li><b>Social</b>: diversity, human rights (incl. suppliers), consumer protection, animal welfare, local communities.</li>
+    <li><b>Governance</b>: management structure (chair, CEO, board), employee relations, executive and employee compensation, tax strategy, donations/lobbying, corruption and bribery.</li>
+    <li>Measurement challenges: subjective, hard-to-obtain, unreliable, non-comparable data; <span class="kn">100+</span> ESG data providers with different models, so firms combine sources and build their own models. <b>No single recognised method.</b></li>
+  </ul>
+  <div class="trap"><p><b>Tax strategy</b> and <b>executive pay</b> are <b>Governance</b>, not Social. <b>Animal welfare</b> and <b>consumer protection</b> are <b>Social</b>, not Environmental.</p></div>
+</section>
+
+<section class="ns">
+  <h3>3. The Technology Support Requirements of Order Placing and Filling</h3>
+  <h4>Placing the order</h4>
+  <ul class="hy">
+    <li>Buy-side must check the order against the client's <b>investment mandate</b> (objective, risk appetite, ethical stance, constraints) = <b>pre-trade compliance</b>. Nothing outside the mandate.</li>
+    <li>Price instructions: <b>at best / at market</b>; <b>limit</b> (selling: not below; buying: not above); <b>stop loss</b> (sell if price falls to level).</li>
+    <li>Time instructions: <b>good until cancelled</b> (open, no limit); <b>expiry date</b>; <b>fill or kill</b> (all or nothing).</li>
+    <li><b>MiFID II identifiers</b> (all three or the order cannot be processed): <b>client</b> – LEI for legal entities/trusts (not bare trusts), National Insurance number for natural persons, sole traders and partnerships; <b>firm</b> – executing firm's LEI; <b>counterparty</b> – broker's LEI.</li>
+    <li>Connectivity: phone/fax, sell-side secure web page, <b>SWIFT</b>, or direct entry into the sell-side OMS via <b>hub and spoke</b> order routing: DTCC/Omgeo (<b>TradeSuite ID</b>), Refinitiv (<b>Autex</b>), Bloomberg (<b>POMS/TOMS</b>). Many use the <b>FIX protocol</b> (public domain, owned by FIX Protocol Ltd).</li>
+  </ul>
+
+  <h4>Filling: agent vs principal</h4>
+  <figure class="dg"><figcaption>Agent vs principal</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>Agent</h4><ul><li>Forwards order to an exchange</li><li>Earns <b>commission</b></li><li>Confirmation names the exchange</li></ul></div>
+      <div class="cc"><h4>Principal</h4><ul><li>Deals from its <b>own book</b></li><li>Earns the <b>spread</b> (buy vs sell price)</li><li>No commission charged</li></ul></div>
+    </div>
+  </figure>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Instrument</th><th>Sell-side usually acts as</th></tr></thead>
+    <tbody>
+      <tr><td>Futures &amp; options</td><td><b>Always agent</b> (exchange-traded, contract unique to one exchange)</td></tr>
+      <tr><td>Bonds</td><td>Principal</td></tr>
+      <tr><td>Foreign exchange</td><td>Principal (eg Refinitiv FX Trading)</td></tr>
+      <tr><td>OTC derivatives (swaps)</td><td>Principal</td></tr>
+      <tr><td>Equities</td><td>Agent <b>or</b> principal (rules and client agreements)</td></tr>
+    </tbody>
+  </table>
+  <div class="mnemonic"><div class="mn-word">F &amp; O = ALWAYS AGENT</div><p>"<b>F</b>utures and <b>O</b>ptions go <b>O</b>n the exchange": always agency. Everything traditionally phoned round banks (bonds, FX, swaps) = principal. Equities sit on the fence: either.</p></div>
+
+  <h4>Best execution</h4>
+  <ul class="hy">
+    <li>Duty under <b>MiFID II</b> (scope extended January <span class="kn">2018</span>). FCA <b>COBS 11.2.1</b>: take all reasonable steps to obtain the best possible result, taking into account the execution factors.</li>
+    <li><b>Execution factors</b>: price, costs, speed, likelihood of execution and settlement, size, nature, any other relevant consideration.</li>
+    <li><b>Article 21</b> – four steps (in COBS <span class="kn">11.2.14–11.2.18</span>): (1) <b>establish</b> an execution policy naming venues; (2) <b>disclose</b> it and obtain client <b>consent</b>; (3) <b>monitor</b> and review venues at least <b>yearly</b>; (4) <b>demonstrate</b> on client request.</li>
+    <li>Same client type + same instrument type → executed the <b>same way</b> per predefined policy.</li>
+    <li>Single-exchange order-driven stock: placing the order on the queue usually suffices. Care needed for <b>very large orders</b> (split into parcels over days, or take as principal and prove price no worse than the order book) and <b>multi-listed stocks</b>.</li>
+    <li>Sony example: main market Tokyo (JPY); also LSE (JPY, GBP), NYSE (USD), Deutsche Börse (EUR). Weigh liquidity, time zone (Tokyo closed by US morning), FX costs, and whether a second broker (double commission) is needed.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">EDMD</div><p>Article 21: "<b>E</b>very <b>D</b>ealer <b>M</b>ust <b>D</b>emonstrate" = <b>E</b>stablish, <b>D</b>isclose (+consent), <b>M</b>onitor (yearly), <b>D</b>emonstrate on request. Execution factors: "<b>P</b>lease <b>C</b>all <b>S</b>oon, <b>L</b>ate <b>S</b>ettlement is <b>N</b>asty" = Price, Costs, Speed, Likelihood, Size, Nature.</p></div>
+  <div class="trap"><p><b>Best execution is not the same as best price.</b> Liquidity, time zone, currency and extra commission can make the cheapest quote the wrong choice.</p></div>
+  <ul class="hy">
+    <li><b>Treating Customers Fairly</b> arises from conflicts of interest (eg firm buying Sony for its own book while a client sells). <b>Principle 6</b> = customers' interests; <b>Principle 8</b> = conflicts of interest. Rules don't prescribe the method, but the firm must <b>demonstrate</b> compliance.</li>
+  </ul>
+
+  <h4>Pooling and allocation: order flow</h4>
+  <figure class="dg"><figcaption>Order flow from order to settlement instructions</figcaption>
+    <div class="flow">
+      <div class="step"><b>Order</b><br>fund manager → sell-side</div>
+      <div class="step"><b>Acknowledge</b><br>decide venue / own book</div>
+      <div class="step"><b>Execute</b><br>single or split</div>
+      <div class="step"><b>Confirm</b><br>parent trade, average price</div>
+      <div class="step"><b>Affirm + allocate</b><br>funds and quantities</div>
+      <div class="step"><b>Child trades</b><br>sell-side splits and re-confirms</div>
+      <div class="step"><b>Re-affirm</b><br>each fund trade</div>
+      <div class="step"><b>Settle</b><br>both instruct custodians</div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li>Confirmation contains: client name, stock and buy/sell, <b>trade date</b>, <b>value date</b>, price (<b>average</b> if split), net amount incl. fees and accrued interest on bonds, <b>agent or principal</b>, exchange (if agent).</li>
+    <li><b>Allocation</b> = fund manager telling the sell-side which underlying clients get how many shares.</li>
+    <li><b>Omgeo Central Trade Manager</b> (originally developed by Refinitiv; acquired by <b>DTCC</b> in <span class="kn">2013</span>) is the <b>de facto standard</b> for broker–institution trade communication (electronic trade confirmation).</li>
+  </ul>
+
+  <h4>Worked examples</h4>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Example</th><th>Key numbers</th><th>Lesson</th></tr></thead>
+    <tbody>
+      <tr><td>Simple agency: sell 10,000 HBOS at best</td><td>£11.69 → £116,900; less <span class="kn">0.75%</span> commission £876.75 = <b>£116,023.25</b></td><td>Daily turnover 5m+ so SETS queue gives best execution</td></tr>
+      <tr><td>Complex agency: buy 1m Sony, limit JPY6,725, GTC</td><td>10 parcels of 100,000 over 2 days; day 1 avg <b>JPY6,450</b>, day 2 avg <b>JPY6,684</b></td><td>Only Tokyo liquid enough; confirm/allocate each day to 5 investors</td></tr>
+      <tr><td>Principal: $1m Ford 4% bond</td><td>Buys at 98%, sells at 98.0625%; 182 days' accrued interest; spread <b>USD625</b></td><td>No commission; best price = best execution here</td></tr>
+    </tbody>
+  </table>
+
+  <h4>Dealing systems</h4>
+  <ul class="hy">
+    <li><b>Mission-critical</b>: high availability, handle volume surges. Equity settlement cycle usually <b>2 days</b>; some government bonds same day or next day → heavy automation needed.</li>
+    <li>For simple agency trades many brokers get the best price, so brokers compete on <b>service</b> (speed of notification, automation, connectivity options).</li>
+  </ul>
+  <figure class="dg"><figcaption>Dealing system features</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>Both sides</h4><ul><li>Automation compliance</li><li>MiFID II execution policy routing</li><li>All security types</li><li>Multi-currency</li><li>Algorithmic trading support</li></ul></div>
+      <div class="cc"><h4>Buy-side only</h4><ul><li>Decision support, what-if modelling</li><li>Customer reporting (SQL access)</li><li>Performance measurement</li><li>Income and CGT computation</li><li>Broker connectivity (SWIFT, FIX, eg OASYS)</li><li>Real-time market data feeds</li></ul></div>
+      <div class="cc"><h4>Sell-side only</h4><ul><li>Connectivity to exchanges</li><li>Many client connection options (FIX, SWIFT, Omgeo CTM, Autex, email, FTP)</li><li>Commission &amp; charges calculation, MI</li><li>Trading book and mark-to-market</li></ul></div>
+    </div>
+  </figure>
+
+  <h4>Charges, fees and expenses</h4>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Method</th><th>How it works</th><th>Typical use</th></tr></thead>
+    <tbody>
+      <tr><td>Flat fee</td><td>£x per trade regardless of size</td><td>Execution-only brokers, private investors</td></tr>
+      <tr><td>Percentage</td><td>x% of trade value</td><td>Professional equity trades</td></tr>
+      <tr><td>Basis points</td><td>x bp per million nominal (1bp = 0.01%)</td><td>Bonds, OTC derivatives</td></tr>
+      <tr><td>Per unit</td><td>£x per lot</td><td>Futures and options</td></tr>
+      <tr><td>Sliding scale</td><td>Rate falls with size of <b>each order</b> (eg 1% below £50,000; 0.85% to £100,000; 0.75% to £150,000)</td><td>% or bp based</td></tr>
+      <tr><td>Reducing scale</td><td>Rate set by <b>cumulative</b> value of orders over a period, applied to that total</td><td>Large clients</td></tr>
+      <tr><td>Exchange fees</td><td>Charged by the execution venue</td><td>All exchange trades</td></tr>
+    </tbody>
+  </table>
+  <div class="trap"><p><b>Sliding scale</b> = size of the <b>individual order</b> (not the execution) sets the rate. <b>Reducing scale</b> = <b>cumulative</b> business over a period sets the rate.</p></div>
+  <ul class="hy">
+    <li><b>Commission sharing</b>: (1) <b>cross-border</b> – local broker appointed, both charge; (2) <b>split research and execution</b> – research boutique shares commission with executing broker by agreed formula.</li>
+    <li><b>SDRT</b> <span class="kn">0.5%</span>: buyers only, on UK-incorporated shares, foreign shares with a UK register, and options on them.</li>
+    <li><b>Stamp duty</b>: paid by the <b>final investor</b>; member-firm to member-firm trades exempt. Avoided legitimately via listed futures/options and <b>CFDs</b> (no change of ownership; CFD default risk controlled by margin and collateral).</li>
+    <li><b>PTM levy</b>: <span class="kn">£1</span> on UK share deals over <span class="kn">£10,000</span>, collected by brokers for the Panel on Takeovers and Mergers.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>4. Algorithmic Trading</h3>
+  <ul class="hy">
+    <li><b>Algorithmic trading</b>: computer programs decide timing, price or quantity and often initiate orders without human intervention. Fund managers use it to split large trades to manage <b>market impact</b>; sell-side and hedge funds use it to provide liquidity.</li>
+    <li><b>HFT</b>: special class; decisions faster than humans, some within <b>milliseconds</b>.</li>
+    <li>Growth drivers: AI/ML and big data; fewer errors and lower costs; low-code/cloud access for retail and SMEs; MiFID II and SEC transparency; crypto, ETF rebalancing, Asia-Pacific.</li>
+    <li>Problems: hostile <b>feedback loops</b> (2010 <b>Flash Crash</b>, ~USD1tn lost in minutes); false liquidity from rapid cancels; algos withdrawing in stress; fake orders; bugs (<b>Knight Capital</b> lost <span class="kn">$440m</span> in <span class="kn">45 minutes</span>, 2012); herding; speed advantage over retail; front-running; <b>black-box</b> AI; regulators catching up late.</li>
+    <li>Remedies: <b>circuit breakers</b> and trading halts, <b>kill switches</b>, <b>stress testing</b>, minimum resting times, market maker obligations, bans on <b>spoofing and layering</b> (Dodd-Frank, MiFID II), real-time surveillance, audit trails, IEX's <b>speed bump</b>, algorithm registration and human accountability.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">FLASH vs KNIGHT</div><p>Two disasters, two lessons: <b>Flash</b> Crash <b>2010</b> (~$<b>1 trillion</b>, feedback loops → circuit breakers). <b>Knight</b> Capital <b>2012</b> ($<b>440m</b> in <b>45</b> minutes, a bug → kill switches). Flash first, Knight two years later.</p></div>
+  <ul class="hy">
+    <li><b>Direct market access (DMA)</b>: automated routing of an order <b>directly to an execution venue</b> (exchange, ATS, ECN), avoiding a third party. Needed because algo timing is critical to the second; also more <b>anonymous</b>, letting hedge funds offload large stock without moving the price.</li>
+  </ul>
+  <figure class="dg"><figcaption>Conventional routing vs DMA</figcaption>
+    <svg viewBox="0 0 640 210" role="img" aria-label="Conventional route goes investor to member firm to exchange; DMA goes investor directly to exchange order queue">
+      <defs><marker id="ch4arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="s-line"/></marker></defs>
+      <rect x="20" y="40" width="140" height="50" rx="8" class="s-box"/><text x="90" y="70" text-anchor="middle" class="s-text">Buy-side / investor</text>
+      <rect x="250" y="40" width="140" height="50" rx="8" class="s-box"/><text x="320" y="70" text-anchor="middle" class="s-text">Exchange member</text>
+      <rect x="480" y="40" width="140" height="50" rx="8" class="s-box2"/><text x="550" y="70" text-anchor="middle" class="s-text inv">Exchange queue</text>
+      <line x1="162" y1="65" x2="246" y2="65" class="s-line" marker-end="url(#ch4arr)"/>
+      <line x1="392" y1="65" x2="476" y2="65" class="s-line" marker-end="url(#ch4arr)"/>
+      <text x="320" y="24" text-anchor="middle" class="s-text">Conventional: slower, via member firm</text>
+      <rect x="20" y="130" width="140" height="50" rx="8" class="s-accent"/><text x="90" y="160" text-anchor="middle" class="s-text">Algo / investor</text>
+      <rect x="480" y="130" width="140" height="50" rx="8" class="s-box2"/><text x="550" y="160" text-anchor="middle" class="s-text inv">Exchange queue</text>
+      <line x1="162" y1="155" x2="476" y2="155" class="s-line" marker-end="url(#ch4arr)"/>
+      <text x="320" y="146" text-anchor="middle" class="s-text">DMA: direct, fast, anonymous</text>
+    </svg>
+  </figure>
+</section>
+
+<section class="ns">
+  <h3>5. Investor Self-Servicing</h3>
+  <ul class="hy">
+    <li>Evidence: <b>Nuance</b> – <span class="kn">67%</span> prefer self-service to a person; <b>Coleman Parks</b> – <span class="kn">40%</span> of contact-centre callers tried self-service first.</li>
+    <li>Drivers: tech-savvy customers prefer apps; technology advances; customers want to learn themselves and get <b>immediate</b> answers (esp. Millennials and Gen Z); <b>24-hour</b> access (manned 24h helplines hard to cost-justify); frees staff for complex work; lets firms monitor customer behaviour to fine-tune products and fees.</li>
+    <li>Suits <b>repeatable, rules-based</b> processes; complex issues still need a person.</li>
+    <li>Features: account administration, advice, payments, news/research, trading, reporting, FAQs/chat. Delivered by <b>website</b>, <b>mobile/tablet app</b>, or <b>automated phone with voice recognition</b>.</li>
+    <li>Challenges: investors' <b>financial literacy</b> and behavioural biases (herding, speculation); reliability, scalability, <b>cybersecurity</b>; suitability, transparent fees, fair treatment (gamification, order-routing conflicts, cross-border rules); balancing automation with human support.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>6. Trade Capture and Risk Management for Trade Capture Functions</h3>
+  <ul class="hy">
+    <li>Three risks: <b>credit</b> (counterparty), <b>market</b> (position), <b>operational</b>. Capital ratio = capital ÷ (credit + market + operational risk exposure).</li>
+    <li><b>Credit risk</b> examples: settlement failure (mitigated by CSD <b>DvP</b>; exchange-member order-driven trades novated by a CCP – but not their clients); derivative counterparty default (ETD always covered by a <b>CCP</b>; some OTC not); <b>bond issuer default</b> (holder stays exposed).</li>
+    <li><b>Market risk</b> causes: general price falls, sector/country falls, <b>rising interest rates</b> (bond prices fall), falling exchange rates for overseas investors.</li>
+    <li>Mitigation: <b>diversification</b> ("not all eggs in one basket") and <b>hedging</b> with derivatives, eg fear of index fall → <b>sell index futures or buy puts</b> (FTSE 100, DAX). Systems must trade, value and settle both cash and derivative instruments and link hedge to position.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">C M O</div><p>"<b>C</b>ounterparties <b>M</b>ove <b>O</b>ften": <b>C</b>redit = counterparty risk, <b>M</b>arket = position risk, <b>O</b>perational. The alternative names pair up: Credit–Counterparty (both C), Market–Position (what you hold).</p></div>
+
+  <h4>Measuring risk: MTM and VaR</h4>
+  <ul class="hy">
+    <li><b>Mark-to-market</b>: record assets at <b>current market value</b>; difference from book value adjusts <b>unrealised</b> P/L. Bonds also need <b>accrued interest</b>. UK private-client firms must calculate CGT per HMRC rules, often via a dedicated system (eg <b>CGiX</b>), and send at least an <b>annual CGT statement</b>.</li>
+    <li><b>VaR</b>: maximum expected loss under normal conditions over a holding period at a confidence level; converse of shortfall probability.</li>
+    <li>VaR <b>four parameters</b>: <b>time horizon</b> (typically <span class="kn">1 day</span>; <span class="kn">10 days</span> for CRD capital; sometimes 1 year), <b>confidence level</b> (<span class="kn">99%</span> for Basel II AMA; as low as <span class="kn">95%</span> internally), <b>volatility</b>, <b>currency unit</b>.</li>
+    <li>Limitations exposed by <b>Lehman (2008)</b> and the <b>Greek crisis</b>: at 99%, losses exceed VaR on 1% of days (2–3 days a year) and VaR says <b>nothing about their size</b> or the maximum loss. Successor: <b>CoVaR</b> (Contagion VaR) – how VaR changes if one entity is in distress.</li>
+    <li>VaR is part of Basel II <b>Pillar 1</b>; AMA firms need systems to compute it (build or buy). Post-2007 regulator <b>stress tests</b> (eg euro break-up, counterparty collapse) drove software upgrades.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">TCVC</div><p>VaR's four dials: "<b>T</b>he <b>C</b>at <b>V</b>isits <b>C</b>ambridge" = <b>T</b>ime horizon, <b>C</b>onfidence level, <b>V</b>olatility, <b>C</b>urrency. Number-peg: <b>99</b> for Basel, <b>95</b> for in-house; <b>1</b> day usual, <b>10</b> for CRD.</p></div>
+  <figure class="dg"><figcaption>VaR at 99%: what it does and doesn't tell you</figcaption>
+    <div class="tiers">
+      <div class="tier">1% tail<small>loss exceeds VaR; size unknown</small></div>
+      <div class="tier">VaR threshold<small>max loss at 99% confidence</small></div>
+      <div class="tier">99% of days<small>loss is within VaR under normal conditions</small></div>
+    </div>
+  </figure>
+  <div class="trap"><p>VaR is <b>not</b> the maximum possible loss. A 99% one-day VaR is expected to be breached on roughly <b>2–3 trading days a year</b>, and gives no information about how large those losses are.</p></div>
+</section>
+
+<section class="ns">
+  <h3>Last-minute checklist</h3>
+  <ul class="hy">
+    <li>Five stages: Objectives → Policy → <b>Allocation</b> → <b>Selection</b> → Performance; suitability applies to retail and professional.</li>
+    <li>Pre-trade compliance = checking the order against the <b>mandate</b>.</li>
+    <li>No client LEI / NI number, firm LEI or counterparty LEI = order <b>cannot</b> be processed.</li>
+    <li>Futures and options: sell-side <b>always agent</b>; bonds, FX, swaps usually principal.</li>
+    <li>Article 21: establish, disclose + consent, monitor <b>yearly</b>, demonstrate on request.</li>
+    <li>TCF links to FCA <b>Principle 6</b> (customers' interests) and <b>Principle 8</b> (conflicts).</li>
+    <li>Allocation = fund manager names the underlying funds; sell-side then books <b>child trades</b>.</li>
+    <li>Omgeo CTM: DTCC since <b>2013</b>, de facto broker–institution standard.</li>
+    <li>Sliding scale = per order; reducing scale = cumulative.</li>
+    <li>SDRT <b>0.5%</b> buyers only; PTM levy <b>£1</b> over <b>£10,000</b>.</li>
+    <li>DMA = order straight to the venue's queue; fast and anonymous.</li>
+    <li>VaR: 99% Basel AMA, 1/10-day horizon, silent on tail size; CoVaR = contagion.</li>
+  </ul>
+</section>

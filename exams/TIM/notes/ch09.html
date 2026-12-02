@@ -1,0 +1,271 @@
+<div class="numgrid">
+  <div class="n"><b>~6 / 50</b><span>exam questions from this chapter</span></div>
+  <div class="n"><b>9 stages</b><span>standard UK Systems Life Cycle (SLC)</span></div>
+  <div class="n"><b>1–4 weeks</b><span>length of one agile iteration</span></div>
+  <div class="n"><b>&gt; 20</b><span>developers: agile not usually recommended</span></div>
+  <div class="n"><b>1989</b><span>PRINCE first developed by the CCTA</span></div>
+  <div class="n"><b>44 / 5 / 10</b><span>PMBOK processes / process groups / knowledge areas</span></div>
+  <div class="n"><b>3 years</b><span>usual ISO certificate renewal interval</span></div>
+  <div class="n"><b>8 axioms</b><span>of software testing</span></div>
+  <div class="n"><b>91%</b><span>banks and insurers using cloud (Cap Gemini 2023)</span></div>
+  <div class="n"><b>21 million</b><span>maximum Bitcoin issuance</span></div>
+</div>
+
+<section class="ns">
+  <h3>1. Introduction</h3>
+  <ul class="hy">
+    <li>Purpose of the chapter: processes that <b>minimise the risks of introducing business change</b> in an investment firm.</li>
+    <li>A failed ICT project leaves the firm at a <b>strategic disadvantage</b> and is a source of <b>operational risk</b>.</li>
+    <li>Governance provides: documented <b>roles and responsibilities</b> (ownership); a <b>decision framework</b> (what the programme board decides vs what is delegated); <b>reporting and tracking</b> (weekly reports, monthly board meetings, cost reports); <b>change control</b> over scope, cost and timeline; and a structure to <b>manage resources</b> (money, people, technology).</li>
+    <li><b>Senior Responsible Owner (SRO)</b> – a senior executive appointed for each project/programme; also called the <b>project sponsor</b> in some methodologies. Owns the overall business change and takes <b>personal responsibility</b> for delivery of objectives and benefits.</li>
+    <li>SRO duties should be written into their <b>personal objectives</b>; they should stay for the whole project, or change only after a <b>distinct phase of benefit delivery</b> is complete.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>2. Software Development Life Cycles (SDLCs)</h3>
+  <ul class="hy">
+    <li><b>SDLC</b> = a standardised process for developing systems through defined steps/phases. Synonyms: Systems Development Life Cycle, Systems Implementation Life Cycle, Software Implementation Life Cycle.</li>
+    <li><b>Risk and uncertainty</b> are highest at the start and fall as the project nears completion.</li>
+    <li><b>Cost and resources</b> are low at the start, grow as the project progresses, then <b>taper off dramatically</b> at closing.</li>
+    <li><b>Changes</b> are easier, cheaper and lower-risk early on – so stakeholders must be happy with early deliverables.</li>
+    <li>The standard UK version is the <b>Systems Life Cycle (SLC)</b> with <span class="kn">9</span> stages (below). Many firms customise their own SDLC, emphasising early or later stages depending on their development methodology.</li>
+  </ul>
+  <figure class="dg"><figcaption>UK Systems Life Cycle – 9 stages</figcaption>
+    <div class="flow">
+      <div class="step"><b>Terms of Reference</b><br>management sets capabilities &amp; objectives</div>
+      <div class="step"><b>Feasibility Study</b><br>achievable in money, time, result? (maybe just update)</div>
+      <div class="step"><b>Fact-Finding &amp; Recording</b><br>questionnaires; watching staff is better</div>
+      <div class="step"><b>Analysis</b><br>no cost limits – ‘wonder systems’</div>
+      <div class="step"><b>Design</b><br>generic models, no brands</div>
+      <div class="step"><b>System Specification</b><br>exact models, brands, suppliers</div>
+      <div class="step"><b>Implementation &amp; Review</b><br>install, train, monitor; old system discarded</div>
+      <div class="step"><b>Use</b></div>
+      <div class="step"><b>Close</b><br>closed, migrated, or data moved – most often forgotten</div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">TFF-ADS-IUC</div><p>“<b>T</b>he <b>F</b>at <b>F</b>ox <b>A</b>te <b>D</b>inner, <b>S</b>o <b>I</b> <b>U</b>sually <b>C</b>ook” = Terms of reference, Feasibility, Fact-finding, Analysis, Design, System specification, Implementation &amp; review, Use, Close. Design is generic (“touchscreen”); Specification names brands.</p></div>
+  <div class="trap"><p><b>Design vs System Specification:</b> Design describes the system generically (eg, “GUI operating system”, no brands). System Specification chooses <b>exact models, brands and suppliers</b>. And “Close” is the stage most often forgotten at design time.</p></div>
+</section>
+
+<section class="ns">
+  <h3>3. Software Development Methodologies</h3>
+  <ul class="hy">
+    <li>Three categories: <b>traditional/waterfall</b>, <b>iterative/incremental</b>, and <b>other</b>. No approach is better in general – each suits different circumstances.</li>
+    <li><b>Waterfall</b>: sequential, linear phases starting with requirements-gathering. No design/development until requirements are <span class="kn">4</span>: gathered from users, understood by designers, fully documented, and <b>signed off by users</b>.</li>
+    <li>Basic waterfall = <b>‘classic life cycle’</b> or <b>‘linear sequence’</b> model; the first methodology. Output of each phase = input of the next; built like a building (foundations, walls, roof).</li>
+    <li>Returning to the previous phase for rework = <b>‘implied waterfall’</b> or <b>‘waterfall with backflow’</b>.</li>
+    <li><b>Fountain model</b>: adjacent phases can <b>overlap</b>; needs effective change control so work is not done on wrong assumptions.</li>
+    <li>Four waterfall drawbacks: users don’t know what they want up front; accurate time/cost estimates are hard (so use only for <b>stable projects</b> with clear early needs); paper designs may prove impractical; assumes an unrealistic division of labour (designers/programmers/testers).</li>
+    <li><b>Incremental</b> = parts built at different times/rates and integrated as completed; output is <b>released to users</b>. <b>Iterative</b> = time set aside to revise/improve; output is <b>examined for further modification</b> before release.</li>
+    <li><b>Prototyping</b>: quick working model to test design and gather early feedback; reduces risk and cost. Prototype technology need not be the production technology.</li>
+    <li><b>Spiral model</b>: combines <b>prototyping + waterfall</b>; for <b>large, expensive, complicated</b> projects. Each new prototype uses a <b>fourfold procedure</b> (evaluate previous for strengths/weaknesses/risks; define requirements; plan &amp; design; construct &amp; test). The customer may <b>abort</b> if risk is too great.</li>
+    <li><b>Agile</b>: family of methods (<b>Scrum, Lean, Kanban</b>); small packages of software in short time units. Each iteration (<span class="kn">1–4 weeks</span>) is a full project and should end with a <b>deployable, bug-free release</b>; priorities re-evaluated after each.</li>
+    <li>Agile favours <b>face-to-face communication</b> over documents – criticised as undisciplined; solution may ‘drift’ (eg, dominant personality); hard on large or dispersed teams.</li>
+    <li>Agile roles: <b>Product (system) owner</b> – most senior, represents stakeholders; <b>Scrum master</b> (team lead) – like a project manager; <b>team members</b>; <b>stakeholders</b>.</li>
+  </ul>
+  <figure class="dg"><figcaption>Waterfall vs Agile</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>Waterfall</h4><ul><li>Sequential, discrete phases</li><li>Heavy upfront requirements, signed off</li><li>Suits stable projects with clear early needs</li><li>Strong documentation</li></ul></div>
+      <div class="cc"><h4>Agile</h4><ul><li>Short iterations of 1–4 weeks</li><li>Each iteration a full mini-project, deployable</li><li>Face-to-face, little documentation</li><li>Risk of ‘drift’; hard to fix budget/end date</li></ul></div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">20 NEWBIES</div><p>Picture <b>20+</b> <b>new</b>bie developers, <b>scattered</b> across the globe, on a <b>life-or-death mission</b>, racing the <b>clock</b>. That is everywhere agile is <i>not</i> recommended: &gt;20 developers, mainly inexperienced, geographically dispersed, life/mission-critical systems, time-critical deadline.</p></div>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Other model</th><th>Key idea</th></tr></thead>
+    <tbody>
+      <tr><td>Joint Application Development (JAD)</td><td>Client/end-user involved via collaborative workshops – ‘JAD sessions’</td></tr>
+      <tr><td>Rapid Application Development (RAD)</td><td>Prototype quickly built to look/act like the product during requirements determination; may use different tools</td></tr>
+      <tr><td>Build and Fix / Fix on Fail</td><td>Modify code until customer is happy; risk of no planning and ‘fixes’ that are really enhancements – project runs indefinitely</td></tr>
+      <tr><td>End-User Development (EUD) / End-User Computing (EUC)</td><td>Non-professional developers create software, eg, Excel macros, web pages, Crystal Reports on SQL queries</td></tr>
+      <tr><td>Synchronise and Stabilise</td><td>Teams work in parallel on modules; regularly sync code and debug/stabilise</td></tr>
+    </tbody>
+  </table>
+  <ul class="hy">
+    <li><b>EUD benefit</b>: users apply business knowledge directly and quickly. <b>EUD risks</b> (technology may not know it exists): may miss the <b>BCP</b>, not be fully tested, be forgotten on outsourcing, miss <b>change control</b>, be undocumented, become unsupportable when its author leaves.</li>
+  </ul>
+  <div class="trap"><p><b>Spiral vs RAD vs Prototyping:</b> Spiral = prototyping <b>plus</b> waterfall, for large/expensive projects with a customer abort option. RAD = quick prototype built during requirements determination. <b>Incremental</b> output goes to users; <b>iterative</b> output is examined before release.</p></div>
+</section>
+
+<section class="ns">
+  <h3>4. Project Management Methodologies</h3>
+  <ul class="hy">
+    <li>A <b>project</b> is a <b>temporary, one-time</b> endeavour creating a unique product/service – contrast with <b>operations</b> (permanent, repetitive). Constraints: requirements, resources/costs, time.</li>
+    <li><b>Project management</b> = organising resources to finish within <b>scope, quality, time and cost</b>. All methodologies aim to reduce project risk (late, over budget, benefits not delivered).</li>
+    <li><b>PRINCE</b> = <b>PR</b>ojects <b>IN</b> <b>C</b>ontrolled <b>E</b>nvironments; developed <span class="kn">1989</span> by the <b>CCTA</b> (now part of the <b>OGC</b>) as a UK government standard. PRINCE2 is a more generic best-practice approach for all project types.</li>
+    <li>PRINCE2: project divided into manageable <b>stages</b>; the <b>business case</b> gives justification; the plan is <b>product-based</b> (focus on results).</li>
+    <li>Six PRINCE2 good-practice points: controlled <b>start, middle and end</b>; regular reviews against plan and business case; built-in <b>decision points</b>; management control of deviations; management/stakeholder involvement at the right time; good communication channels.</li>
+    <li><b>Starting up (SU)</b>: team appointed, <b>project brief</b> prepared, project board/sponsor/PM appointed. The board is usually <b>chaired by the project sponsor</b>; the PM is also a board member.</li>
+    <li><b>Initiating (IP)</b>: project brief augmented into the <b>business case</b> – the <b>non-technical</b> reason (eg, upgrade improves performance → business case is better customer satisfaction).</li>
+    <li><b>Controlling a stage (CS)</b>: authorises <b>work packages</b> (subsets of work assigned to a party). <b>Managing stage boundaries (SB)</b>: plan next stage, update plan/risk log/business case, handle stages outside <b>tolerance</b>.</li>
+    <li>Two qualifications: <b>Foundation</b> (principles/terminology understood) and <b>Practitioner</b> (competence to apply PRINCE2).</li>
+  </ul>
+  <figure class="dg"><figcaption>PRINCE2 processes</figcaption>
+    <div class="flow">
+      <div class="step"><b>SU</b><br>Starting up</div>
+      <div class="step"><b>PL</b><br>Planning (product-based)</div>
+      <div class="step"><b>IP</b><br>Initiating – business case</div>
+      <div class="step"><b>DP</b><br>Directing (board control)</div>
+      <div class="step"><b>CS</b><br>Controlling a stage</div>
+      <div class="step"><b>MP</b><br>Managing product delivery</div>
+      <div class="step"><b>SB</b><br>Managing stage boundaries</div>
+      <div class="step"><b>CP</b><br>Closing – de-commission, evaluate</div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">SPIDCMSC</div><p>“<b>S</b>ome <b>P</b>eople <b>I</b>n <b>D</b>ubai <b>C</b>an <b>M</b>ake <b>S</b>uperb <b>C</b>urry” = SU, PL, IP, DP, CS, MP, SB, CP. Remember IP is where the brief becomes the business case.</p></div>
+  <ul class="hy">
+    <li><b>PMI</b> formed <span class="kn">1969</span> in the US; over <span class="kn">700,000</span> members in <span class="kn">214</span> countries (2023). Premise: PM tools are common across industries.</li>
+    <li><b>PMBOK Guide</b> first published <span class="kn">1996</span>; two parts: ‘project initiation’ and ‘exam essentials’. <b>Edition 7</b> (Aug 2021) moved towards <b>principles</b> rather than processes.</li>
+    <li>Processes described by <b>inputs, tools &amp; techniques, outputs</b>. <span class="kn">44</span> processes, <span class="kn">5</span> process groups, <span class="kn">10</span> knowledge areas.</li>
+    <li>5 groups: <b>initiating, planning, executing, controlling &amp; monitoring, closing</b>. 10 knowledge areas: integration, scope, schedule, cost, quality, resource, communications, risk, procurement, stakeholder management.</li>
+    <li><b>ISO</b> established <span class="kn">1947</span>; members from over <span class="kn">120</span> national standards bodies; aims to facilitate international trade.</li>
+    <li><b>ISO 9000</b> – fundamentals &amp; vocabulary. <b>ISO 9001</b> – requirements (customer satisfaction via consistent products). <b>ISO 9004</b> – continual improvement. <b>ISO 19011</b> – auditing ISO certifications. Claiming “ISO 9000-compliant” actually means conforming to <b>ISO 9001:2000</b>.</li>
+    <li>Certificate renewed after an independent auditor review, usually every <span class="kn">3 years</span>. Criticism: consistent processes but harder to improve – <b>Toyota abandoned</b> it in <span class="kn">2000</span>.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">TELL · SHOW · PROVE</div><p>ISO compliance audit: <b>Tell</b> me what you do (process) → <b>Show</b> me where it says that (procedure manuals) → <b>Prove</b> the results (documented records).</p></div>
+  <div class="trap"><p><b>Dates and numbers:</b> PMI <b>1969</b>, PMBOK <b>1996</b>, ISO <b>1947</b>, PRINCE <b>1989</b>. ISO <b>9001</b> = requirements (the certifiable one); <b>9004</b> = improvement; <b>19011</b> = auditing.</p></div>
+</section>
+
+<section class="ns">
+  <h3>5. Software Testing and Quality Assurance</h3>
+  <ul class="hy">
+    <li>Testing measures quality; it is a <b>value judgment / risk management exercise</b>. Goal: an <b>‘acceptable defect rate’</b>, with known defects documented and workarounds available.</li>
+    <li>Acceptable rate depends on the software (arcade game vs operating theatre or flight control).</li>
+    <li>Problems are graded by <b>severity</b>; release rules sit in <b>change control</b> policies.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Grade</th><th>Meaning</th><th>Release policy</th></tr></thead>
+    <tbody>
+      <tr><td>A</td><td>Important part not working, <b>no workaround</b></td><td>Cannot go live with <b>any</b> outstanding</td></tr>
+      <tr><td>B</td><td>Important part not working, workaround exists</td><td>Very limited number + agreed fix timeframe</td></tr>
+      <tr><td>C</td><td>Minor part not working, workaround exists</td><td>A number allowed + agreed fix timeframe</td></tr>
+      <tr><td>D</td><td>Cosmetic (eg, spelling in a heading)</td><td>Can go live regardless</td></tr>
+    </tbody>
+  </table>
+  <ul class="hy">
+    <li><span class="kn">8</span> testing axioms: complete testing is impossible; testing is risk-based; testing <b>cannot show bugs do not exist</b>; the more bugs you find, the more there are; not all bugs will/need be fixed; specs are never final; an unrepeatable problem cannot be fixed; test environments rarely match production.</li>
+  </ul>
+  <figure class="dg"><figcaption>Test stages – usual order</figcaption>
+    <div class="flow">
+      <div class="step"><b>Unit</b><br>smallest module in isolation</div>
+      <div class="step"><b>Integration</b><br>interfaces between modules</div>
+      <div class="step"><b>Functional</b><br>vs specification</div>
+      <div class="step"><b>System</b><br>whole integrated system vs requirements</div>
+      <div class="step"><b>Volume / load</b><br>incl. breakpoint testing</div>
+      <div class="step"><b>System integration</b><br>external/third-party systems</div>
+      <div class="step"><b>UAT</b><br>end user; alpha then beta</div>
+      <div class="step"><b>Penetration</b><br>simulated malicious attack</div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li><b>Alpha</b> = at the <b>developer’s site</b> (internal acceptance, often for off-the-shelf software). <b>Beta</b> = after alpha, released to a <b>limited audience outside</b> the company. Both are really <b>‘user immersion’</b>, not rigorous testing.</li>
+    <li><b>Regression testing</b>: re-run previously successful tests after changes; can be done at any level.</li>
+    <li><b>Breakpoint testing</b>: add load until the system becomes unusable/breaks.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Technique</th><th>What the tester knows/does</th></tr></thead>
+    <tbody>
+      <tr><td>Code walkthrough</td><td>Manually traces logic with a small set of test cases</td></tr>
+      <tr><td>White box</td><td>Has the <b>source code</b>; tests the area of change</td></tr>
+      <tr><td>Black box (concrete box, functional)</td><td>Only the <b>user interfaces</b>; confirms functional spec</td></tr>
+      <tr><td>Grey box</td><td>Some internal knowledge + black-box inputs/outputs</td></tr>
+      <tr><td>Smoke / sanity / skim</td><td>Cursory check that components hang together; verifies a build (from electronics – “if it smokes…”)</td></tr>
+      <tr><td>Handshake / rattle</td><td>Messages can be sent/received between systems – <b>not</b> that they understand each other</td></tr>
+      <tr><td>Agile testing</td><td>Test-driven: unit tests written <b>first</b> and fail until code is written</td></tr>
+    </tbody>
+  </table>
+  <figure class="dg"><figcaption>Agile (test-driven) development cycle</figcaption>
+    <svg viewBox="0 0 520 270" role="img" aria-label="Cycle: write the test, write the code, run the automated tests, re-factor, repeat">
+      <defs><marker id="ch9arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10" class="s-line"/></marker></defs>
+      <rect x="185" y="10" width="150" height="40" rx="8" class="s-box2"/>
+      <text x="260" y="35" text-anchor="middle" class="s-text inv">1 Write the test</text>
+      <rect x="360" y="115" width="150" height="40" rx="8" class="s-box"/>
+      <text x="435" y="140" text-anchor="middle" class="s-text">2 Write the code</text>
+      <rect x="160" y="220" width="200" height="40" rx="8" class="s-box"/>
+      <text x="260" y="245" text-anchor="middle" class="s-text">3 Run automated tests</text>
+      <rect x="10" y="115" width="150" height="40" rx="8" class="s-box"/>
+      <text x="85" y="140" text-anchor="middle" class="s-text">4 Re-factor</text>
+      <circle cx="260" cy="135" r="38" class="s-accent"/>
+      <text x="260" y="140" text-anchor="middle" class="s-text">Repeat</text>
+      <path d="M335,35 Q430,40 435,110" class="s-line" marker-end="url(#ch9arr)"/>
+      <path d="M435,155 Q430,235 365,240" class="s-line" marker-end="url(#ch9arr)"/>
+      <path d="M160,240 Q90,235 85,160" class="s-line" marker-end="url(#ch9arr)"/>
+      <path d="M85,115 Q90,40 180,32" class="s-line" marker-end="url(#ch9arr)"/>
+    </svg>
+  </figure>
+  <ul class="hy">
+    <li><b>Test cycle</b>: requirements analysis (testing starts in the requirements phase) → test planning → test development.</li>
+    <li>Test planning outputs: <b>test strategy</b> (stages, techniques, success criteria), <b>test bed</b> (hardware/OS/database configuration), <b>test plan</b> (resources; how issues are reported, actioned, retested).</li>
+    <li><b>Test case</b> = conditions to judge if a requirement is met; <b>test script</b> = inputs and expected results for a case; <b>test scenario</b> = connected test cases.</li>
+    <li><b>Test automation</b>: ‘record and playback’ tools and unit-test tools; especially useful for <b>regression</b> (and volume) tests. Expensive to set up, automates only well-thought-through scripts – an <b>addition to, not a replacement for</b>, manual testing.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">WHITE SEES, BLACK DOESN’T</div><p>White box = you can see inside (source code). Black box = only the user’s view. Grey = a bit of both. Handshake = “we can shake hands” but not that we speak the same language.</p></div>
+  <div class="trap"><p><b>Handshake vs integration:</b> a handshake/rattle test proves messages arrive, <b>not</b> that systems understand each other. <b>Alpha</b> is at the developer’s site; <b>beta</b> goes to a limited outside audience.</p></div>
+</section>
+
+<section class="ns">
+  <h3>6. Disruptive Innovation</h3>
+  <ul class="hy">
+    <li><b>Disruptive innovation</b> improves a product/service in ways the market does not expect (lower price, different consumers, different delivery), creating new demand and reducing demand for existing services. Term coined by <b>Clayton Christensen</b> (Harvard) in <span class="kn">1997</span>.</li>
+    <li><b>Cloud computing</b>: technology resources on demand via a network – like electricity or gas. Major providers: <b>Microsoft, Google, Amazon Web Services</b>.</li>
+    <li>Cloud moves a firm from a <b>fixed/step cost</b> model to a <b>variable</b> one; traditional data centres always run with excess or inadequate capacity.</li>
+    <li>Cap Gemini 2023: <span class="kn">91%</span> of banks/insurers use cloud (main motive: <b>reduce costs</b>); <span class="kn">44%</span> of firms entrust critical applications to cloud. A UK fund manager with <span class="kn">£6bn</span> runs everything in the cloud. Capital One + AWS in <span class="kn">2018</span>.</li>
+    <li>Cloud concerns are mainly <b>data security</b>: supplier compliance, <b>data proximity</b> to competitors, unknown <b>country</b> of storage (regulators), segregation; plus total vendor reliance, little contract negotiation, and costly return in-house.</li>
+  </ul>
+  <figure class="dg"><figcaption>Cloud service models – each builds on the one below</figcaption>
+    <div class="tiers">
+      <div class="tier">SaaS<small>+ all application software</small></div>
+      <div class="tier">PaaS<small>+ operating system, security, backups</small></div>
+      <div class="tier">IaaS<small>network, servers, storage, processing power</small></div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li><b>Big data background</b>: ~<span class="kn">7 billion</span> US securities traded daily, about <b>two-thirds</b> by algorithms; ~<span class="kn">33,000</span> trades per second on the NYSE; IBM: <span class="kn">90%</span> of today’s data created in the last two years.</li>
+    <li>Gartner <span class="kn">2001</span>: the problem is <b>volume, velocity and variety</b>. A <b>trade repository</b> is an example big data set.</li>
+    <li>Workbook definition (4 parts): large amount (minimum ~<span class="kn">1 billion</span> items); <b>many formats</b>; <b>constantly changing</b>; <b>traditional analysis techniques inadequate</b>.</li>
+    <li>Examples: Google statistical machine translation; Tesco – <span class="kn">70 million</span> refrigerator data points; Macy’s – real-time pricing for <span class="kn">73 million</span> items.</li>
+    <li>Big data issues: <b>data quality</b>; cost of storage/processing/software; analysis may find no or <b>misleading patterns</b>.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">3 Vs</div><p><b>V</b>olume, <b>V</b>elocity (33,000 ordered trades a second), <b>V</b>ariety (unstructured text, video, pictures) – Gartner 2001’s big data problem.</p></div>
+  <ul class="hy">
+    <li><b>Cryptocurrency</b>: virtual medium of exchange using cryptography; no physical coins; <b>decentralised</b>, peer-to-peer, no central bank. Examples: LiteCoin, PeerCoin, NameCoin, <b>Bitcoin</b>.</li>
+    <li><b>Crypto tokens</b>: assets stored on <b>another cryptocurrency’s blockchain</b>; can represent physical (art, real estate) or digital assets; tradable.</li>
+    <li>Bitcoin: created <span class="kn">2009</span> by <b>Satoshi Nakamoto</b> (left 2010); jumped $22 → $266 in two months in 2014; controlled by <b>all its users</b> (changes need majority consensus); accessed via a <b>wallet</b> app; bought on a <b>Bitcoin exchange</b>.</li>
+    <li>Pros: no government/central bank interference, first mover, limited issuance of <span class="kn">21 million</span> (19 million available), low transaction costs.</li>
+    <li>Cons: clearing up to <span class="kn">40 minutes</span>; low shop take-up; no central body to approve changes; volatile; complex; no legal status for regulation. Dark-net spend rose <span class="kn">60%</span> to <span class="kn">$601m</span> in Q4 2019 (Chainalysis).</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Jurisdiction</th><th>Crypto regulation</th></tr></thead>
+    <tbody>
+      <tr><td>EU</td><td><b>MiCA</b> – adopted April 2023, applicable 30 Dec 2024; harmonised framework incl. stablecoins and CASPs</td></tr>
+      <tr><td>US</td><td><b>GENIUS Act</b> (July 2025) – stablecoins backed 1:1 by USD/low-risk assets; <b>FIT21</b> (House, May 2024) – CFTC for decentralised commodities, SEC for securities</td></tr>
+      <tr><td>UK</td><td>FSMA 2000 updated via the <b>Cryptoassets Order 2025</b> – trading, custody, staking, stablecoin issuance in the perimeter</td></tr>
+    </tbody>
+  </table>
+  <ul class="hy">
+    <li><b>AI</b>: programming computers to behave like humans; term coined <span class="kn">1956</span> by <b>John McCarthy</b>. Spin-off uses include speech and handwriting recognition, vision systems, robotics and <b>expert systems</b>.</li>
+    <li>AI in asset management: <b>HFT algorithms</b>, <b>fraud/crime detection</b>, <b>personalised service</b>. Growth drivers: customer demands, tailored products, complex regulation, cost control.</li>
+    <li><b>Distributed ledger</b>: database shared and synchronised across sites; each node has an identical copy; changes copied within seconds. <b>Blockchain</b> is a type of DLT: blocks with a <b>timestamp</b> and <b>link to the previous block</b>; cannot be altered retrospectively. Other uses: reward points, digital keys, copyright rights data.</li>
+    <li><b>Machine learning</b>: AI discipline that learns from experience without explicit programming and with minimal human interaction; algorithms include decision trees, naïve Bayes, K-means clustering, random forests. <b>Deep learning</b> uses <b>neural networks</b> – needs massive data and processing power.</li>
+    <li><b>Open finance</b>: extends <b>open banking</b> data-sharing to savings, investments and other sectors. FCA: easier to compare, decide on suitability and <b>switch</b>; enables a dashboard of a client’s total wealth (investments, pensions, ISAs).</li>
+  </ul>
+  <div class="trap"><p><b>Crypto token vs cryptocurrency:</b> a token lives on <b>another</b> cryptocurrency’s blockchain. <b>Blockchain</b> is one <b>type</b> of distributed ledger, not a synonym. <b>Deep learning</b> is a subset of machine learning, which is a discipline of AI.</p></div>
+</section>
+
+<section class="ns">
+  <h3>Last-minute checklist</h3>
+  <ul class="hy">
+    <li>SRO = senior owner of the business change; also called project sponsor.</li>
+    <li>UK SLC has 9 stages, ending with Close (the forgotten one).</li>
+    <li>Waterfall needs requirements gathered, understood, documented and signed off before design.</li>
+    <li>Spiral = prototyping + waterfall, for large expensive projects.</li>
+    <li>Agile iteration 1–4 weeks; avoid for &gt;20 developers or mission-critical systems.</li>
+    <li>PRINCE = Projects IN Controlled Environments, CCTA, 1989; board chaired by the sponsor.</li>
+    <li>PMBOK: 44 processes, 5 process groups, 10 knowledge areas.</li>
+    <li>ISO 9001 certificate usually renewed every 3 years; ISO 19011 covers auditing.</li>
+    <li>Grade A defect outstanding = release cannot go live.</li>
+    <li>Testing cannot show that bugs do not exist.</li>
+    <li>IaaS → PaaS (+OS) → SaaS (+applications); cloud = fixed to variable cost.</li>
+    <li>Blockchain blocks: timestamp + link to previous block; unalterable.</li>
+  </ul>
+</section>

@@ -1,0 +1,1405 @@
+{
+ "chapter": 7,
+ "questions": [
+  {
+   "id": "C07-001",
+   "level": "intermediate",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "In the context of the Abu Dhabi Securities Exchange, what is meant by ‘E-Trading’?",
+   "options": [
+    "A system used by a brokerage company that lets customers enter buy or sell orders directly over the internet, which are then sent automatically to the ADX trading system",
+    "A direct link allowing investors to place orders on the ADX trading system without using a brokerage company",
+    "The ADX’s internal system for clearing and settling trades between clearing members",
+    "A facility allowing foreign brokerage companies to access the ADX remotely from their home country"
+   ],
+   "answer": 0,
+   "explanation": "E-Trading is the brokerage company’s system through which customers enter orders over the internet; the system verifies them and automatically routes them to the ADX’s electronic trading system. It may only be provided through a brokerage company."
+  },
+  {
+   "id": "C07-002",
+   "level": "intermediate",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "When did the ADX issue its regulations in relation to E-Trading?",
+   "options": [
+    "December 2016",
+    "December 2017",
+    "November 2005",
+    "December 2015"
+   ],
+   "answer": 1,
+   "explanation": "The E-Trading regulations were issued by the Exchange in December 2017; 2016 is when the ADX Broker and Trading Rules were issued."
+  },
+  {
+   "id": "C07-003",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "A brokerage company submits an application to the ADX for approval to offer E-Trading services. Which combination of deadlines applies?",
+   "options": [
+    "The ADX decides within 30 days of submission, and the brokerage must register the approval with the SCA within five working days of approval",
+    "The ADX decides within 30 days of submission, and the brokerage must register the approval with the SCA within 30 days of approval",
+    "The ADX decides within 45 days of submission, and the brokerage must register the approval with the SCA within five working days of approval",
+    "The ADX decides within 15 days of submission, and the brokerage must register the approval with the SCA within ten working days of approval"
+   ],
+   "answer": 0,
+   "explanation": "A decision on the application is given within 30 days of submission, and the approval must then be registered with the Authority within a period not exceeding five working days."
+  },
+  {
+   "id": "C07-004",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "A brokerage company is granted its first ADX approval to provide E-Trading services on 1 September. When does this first approval period expire?",
+   "options": [
+    "On 31 August of the following year",
+    "At the end of December of the following year",
+    "At the end of December of the same year",
+    "At the end of the fiscal quarter in which it was granted"
+   ],
+   "answer": 2,
+   "explanation": "Approval runs for one year expiring at the end of December each year, but the first period runs only from the date of grant until the end of December of the same year."
+  },
+  {
+   "id": "C07-005",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "What must a brokerage company do to renew its ADX approval to provide E-Trading services?",
+   "options": [
+    "Apply to the SCA at least three months before expiry and pay the renewal fee",
+    "Apply to the ADX at least one month before expiry and pay the renewal fee",
+    "Apply to the ADX within five working days after expiry",
+    "Nothing, as approval renews automatically each January unless the ADX objects"
+   ],
+   "answer": 1,
+   "explanation": "Renewal is by application to the ADX submitted at least one month before expiry, together with payment of the renewal fee."
+  },
+  {
+   "id": "C07-006",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "When providing E-Trading services, a brokerage company is obliged to do all of the following EXCEPT:",
+   "options": [
+    "obtain a special username for the service assigned by the Exchange",
+    "provide the ADX with an external auditor’s report assessing its information security and programs",
+    "provide clients with detailed quarterly statements of their E-Trading activity and cash balance",
+    "appoint a compliance officer to deal with client complaints"
+   ],
+   "answer": 2,
+   "explanation": "Statements showing E-Trading activity and cash balances must be provided monthly, not quarterly. The other three are listed obligations of the brokerage company."
+  },
+  {
+   "id": "C07-007",
+   "level": "intermediate",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "For how long must a brokerage company retain back-up copies of all data and documents relating to its E-Trading service?",
+   "options": [
+    "Five years",
+    "Fifteen years",
+    "Seven years",
+    "Ten years"
+   ],
+   "answer": 3,
+   "explanation": "The E-Trading obligations require back-up copies of all data and documents relating to the service to be retained for ten years. Fifteen years is the CSD Department’s period for ownership-transfer records."
+  },
+  {
+   "id": "C07-008",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "Which of the following are operational requirements for a brokerage company’s E-Trading system?\nI. Automatically obtaining the IP address for all orders\nII. A second factor of authentication for the login session of orders issued using the internet protocol\nIII. Automatic termination of the trading session if the client performs no activity\nIV. Recording of all client telephone calls relating to E-Trading orders",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "Automatic IP capture, second-factor authentication and automatic session termination on inactivity are all listed operational requirements; recording of telephone calls is not among them."
+  },
+  {
+   "id": "C07-009",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "The ADX may suspend or cancel a brokerage company’s E-Trading service in each of the following events EXCEPT where:",
+   "options": [
+    "the number of the brokerage company’s E-Trading clients falls below a minimum set by the ADX",
+    "there is a technical defect in the Exchange’s trading system or the brokerage company’s electronic systems",
+    "the ADX finds that an investor has violated the applicable legislation",
+    "the brokerage company requests suspension of the service to its clients due to a violation of the applicable legislation"
+   ],
+   "answer": 0,
+   "explanation": "The three grounds for suspension or cancellation are a technical defect, an investor’s violation of legislation, and a request by the brokerage company due to a violation. Client numbers are not a stated ground."
+  },
+  {
+   "id": "C07-010",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "The E-Trading agreement, whose form must be approved in advance by the ADX, must include all of the following EXCEPT:",
+   "options": [
+    "an undertaking by the brokerage company to compensate the client for any losses caused by technical delays in executing orders",
+    "the charges incurred by the customer for use of the service",
+    "the customer’s responsibility for maintaining the user number, password and details of orders executed",
+    "a statement that the client alone bears the responsibilities resulting from their activities on the system"
+   ],
+   "answer": 0,
+   "explanation": "The agreement must record that the client understands the risk of losses from delays or non-execution for technical reasons, unless due to the brokerage company’s mistake or negligence. There is no general compensation undertaking."
+  },
+  {
+   "id": "C07-011",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "Which of the following are conditions a brokerage company must meet to gain ADX approval to provide E-Trading services?\nI. Paying the required fee to the ADX\nII. Having qualified technical personnel in operating systems, networks, databases and information protection\nIII. Obtaining the ADX’s prior approval of the form of the E-Trading agreement\nIV. Being a member of the International Organization of Securities Commissions (IOSCO)",
+   "options": [
+    "I and III only",
+    "II and IV only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Statements I to III are approval conditions for E-Trading. IOSCO membership relates to the home regulator of a foreign brokerage company seeking remote access, not to E-Trading approval."
+  },
+  {
+   "id": "C07-012",
+   "level": "intermediate",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "To gain ADX approval for remote access, a foreign brokerage company’s home regulator must be a member of which body?",
+   "options": [
+    "The Financial Action Task Force (FATF)",
+    "The World Federation of Exchanges (WFE)",
+    "The International Association of Insurance Supervisors (IAIS)",
+    "The International Organization of Securities Commissions (IOSCO)"
+   ],
+   "answer": 3,
+   "explanation": "The foreign brokerage company must be licensed by a regulator similar to the SCA that is a member of IOSCO and applies KYC, CDD and AML/CFT rules at least similar to the UAE’s."
+  },
+  {
+   "id": "C07-013",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "Under the ADX Foreign Brokerage Companies Remote Access Regulations, for what period before the date of application must the applicant’s professional record be free of suspension decisions and serious violations?",
+   "options": [
+    "Twelve months",
+    "Six months",
+    "Three years",
+    "90 days"
+   ],
+   "answer": 1,
+   "explanation": "The foreign brokerage company’s professional record must not, within the six months preceding the application, include suspension decisions or serious violations such as breaches of financial creditworthiness criteria or separation of accounts."
+  },
+  {
+   "id": "C07-014",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "Which of the following correctly states the reporting obligations of a foreign brokerage company with ADX remote access approval?",
+   "options": [
+    "Quarterly reports within 30 days, and an annual compliance report prepared by the external auditor within 90 days of the fiscal year end",
+    "Quarterly reports within 45 days, and an annual compliance report prepared by the internal auditor within 30 days of the fiscal year end",
+    "Quarterly reports within 45 days, and an annual compliance report prepared by the internal auditor within 90 days of the fiscal year end",
+    "Quarterly reports within 90 days, and an annual report within 45 days of the fiscal year end"
+   ],
+   "answer": 2,
+   "explanation": "The foreign brokerage must provide an annual compliance report by its internal auditor within 90 days of year end, quarterly reports within 45 days and an annual report within 90 days."
+  },
+  {
+   "id": "C07-015",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "A foreign brokerage company breaches the ADX remote access regulations. What is the maximum period for which the ADX may suspend it from remote access trading?",
+   "options": [
+    "Six months",
+    "One year",
+    "Two years",
+    "Three months"
+   ],
+   "answer": 1,
+   "explanation": "The ADX’s measures include suspension from remote access trading for a period of no more than one year, alongside warnings, use of collateral, financial penalties, cancellation and referral to the SCA."
+  },
+  {
+   "id": "C07-016",
+   "level": "advanced",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "Each of the following is a condition for a foreign brokerage company to obtain ADX remote access approval EXCEPT:",
+   "options": [
+    "its home regulator must treat UAE-licensed brokerage companies reciprocally",
+    "it must provide the ADX with collateral in accordance with the ADX’s conditions and procedures",
+    "it must contract with a clearing member of the Exchange if it wishes to act as a trading member",
+    "it must maintain a licensed physical branch office in the UAE"
+   ],
+   "answer": 3,
+   "explanation": "Reciprocity, collateral and a contract with a clearing member (for trading member status) are all listed conditions; a UAE branch office is not."
+  },
+  {
+   "id": "C07-017",
+   "level": "intermediate",
+   "section": "1. Abu Dhabi Securities Market (ADX)",
+   "question": "After the ADX approves a foreign brokerage company’s application for remote access, with which body must the approval be registered?",
+   "options": [
+    "The Central Bank of the UAE",
+    "The Dubai Gold & Commodities Exchange (DGCX)",
+    "The home country regulator of the foreign brokerage company",
+    "The Securities and Commodities Authority (SCA)"
+   ],
+   "answer": 3,
+   "explanation": "The applicant must register the ADX approval with the Authority (SCA) within no more than five working days of the date of issue; renewals must also be registered with the Authority."
+  },
+  {
+   "id": "C07-018",
+   "level": "intermediate",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "In which year were the ADX ‘Broker and Trading Rules’ issued?",
+   "options": [
+    "2017",
+    "2016",
+    "2015",
+    "2005"
+   ],
+   "answer": 1,
+   "explanation": "The ADX Broker and Trading Rules were issued in 2016. The E-Trading regulations followed in December 2017."
+  },
+  {
+   "id": "C07-019",
+   "level": "intermediate",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "Under Article 11 of the ADX Broker and Trading Rules, within what period must a broker provide the ADX with its audited annual financial statements?",
+   "options": [
+    "Within 45 days of the end of the fiscal period",
+    "Within 30 days of the end of the fiscal period",
+    "Within 120 days of the end of the fiscal period",
+    "Within 90 days of the end of the fiscal period"
+   ],
+   "answer": 3,
+   "explanation": "Audited annual financial statements are due within 90 days, while audited quarterly reports are due within 45 days of the end of the relevant period (Article 11)."
+  },
+  {
+   "id": "C07-020",
+   "level": "advanced",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "Under Article 11, a broker operating on the ADX must provide the Exchange with approvals issued by the SCA or other competent authorities concerning which of the following?\nI. Increasing or decreasing the brokerage firm’s capital\nII. Changing the address of its headquarters or a branch\nIII. Changing partners or modifying their ownership\nIV. Appointing new trading staff",
+   "options": [
+    "I and III only",
+    "I, II and III only",
+    "II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 1,
+   "explanation": "Approvals regarding capital changes, address changes and changes in partners or ownership must be provided (alongside licence activity changes, constitutional amendments and mergers or acquisitions). Appointing trading staff is not listed."
+  },
+  {
+   "id": "C07-021",
+   "level": "advanced",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "A broker has a personal interest in a transaction it is about to execute for a client, creating a potential conflict of interest. What do Articles 17–19 require?",
+   "options": [
+    "The broker must refuse the order outright and refer the client to another broker",
+    "The broker may proceed without disclosure as long as the order is executed at the market price",
+    "The broker must obtain prior ADX approval before executing the order",
+    "The broker must take appropriate procedures to ensure fair treatment, including informing the client of its interest, and the client may refuse the transaction"
+   ],
+   "answer": 3,
+   "explanation": "Where the broker has an interest or link that may lead to a conflict, it must ensure fair treatment, including informing the client of its interest, and the client then has the right to refuse the transaction."
+  },
+  {
+   "id": "C07-022",
+   "level": "advanced",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "An order executed by a broker is found to breach the regulations, and the ADX orders the broker to repurchase the securities to restore the previous position. The repurchase produces a profit. What happens to that profit?",
+   "options": [
+    "The broker may retain it to offset its costs",
+    "The broker must transfer it to the ADX",
+    "It must be returned to the client",
+    "It must be paid to the SCA as a penalty"
+   ],
+   "answer": 1,
+   "explanation": "For orders breaching the law or regulations, any profit on the resale or repurchase must be transferred by the broker to the ADX (Articles 17–19)."
+  },
+  {
+   "id": "C07-023",
+   "level": "advanced",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "The ADX orders a broker to resell securities bought in breach of the regulations, and the resale produces a loss. It is proved that the breach was caused by the client. Who bears the loss?",
+   "options": [
+    "The ADX bears the loss through the Investor Protection Fund",
+    "The broker bears the loss but may have recourse against the client",
+    "The client bears the loss directly and the broker has no liability",
+    "The loss is shared equally between the broker and the client"
+   ],
+   "answer": 1,
+   "explanation": "If a loss is incurred, the broker suffers it but may have recourse against the client where it is proved that the breach was caused by the client."
+  },
+  {
+   "id": "C07-024",
+   "level": "advanced",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "A broker has assumed full responsibility for a client’s buy order. The client fails to pay the value of the securities plus commissions during the settlement period. What may the broker do?",
+   "options": [
+    "Sell the securities immediately without any approval",
+    "Sell the securities within five working days of the settlement date, after notifying the SCA",
+    "Sell the securities within one business day of the settlement date, after obtaining ADX approval",
+    "Cancel the original purchase and return the securities to the seller"
+   ],
+   "answer": 2,
+   "explanation": "Where the broker has assumed full responsibility and the client does not pay during the settlement period, the broker may sell the securities within one business day of the settlement date after gaining ADX approval."
+  },
+  {
+   "id": "C07-025",
+   "level": "advanced",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "A broker sells securities that a defaulting client failed to pay for (the broker having assumed full responsibility for the order), and the sale produces a profit. How is the profit dealt with?",
+   "options": [
+    "It is retained by the broker to cover its administrative costs",
+    "It is returned to the client after deducting commissions",
+    "It is paid to the SCA as a financial penalty",
+    "It is transferred to the ADX and allocated to the Investor Protection Fund"
+   ],
+   "answer": 3,
+   "explanation": "Any profit on such a sale must be transferred to the ADX, where it is allocated to the Investor Protection Fund; any loss is borne by the broker."
+  },
+  {
+   "id": "C07-026",
+   "level": "intermediate",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "Unless the transaction meets the SCA’s regulations on short selling, what must a broker ensure before entering a client’s sell order on the ADX?",
+   "options": [
+    "That the client has deposited cash equal to the value of the securities",
+    "That the client already owns the securities",
+    "That the ADX has approved the sale",
+    "That the securities are held in the client’s deposit account at the CSD Department"
+   ],
+   "answer": 1,
+   "explanation": "Before entering a sell order the broker must ensure the client already owns the securities, unless the trade meets the Authority’s short selling regulations. It must then pay the client the proceeds, less commissions and fees, within the agreed period."
+  },
+  {
+   "id": "C07-027",
+   "level": "intermediate",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "How are prices of debt instruments shown on the ADX E-Trading system?",
+   "options": [
+    "At the unit price including accumulated interest (the ‘dirty’ price)",
+    "At the unit price without any accumulated interest (the ‘clean’ price)",
+    "As a yield to maturity rather than a price",
+    "At the nominal value of the issue, regardless of supply and demand"
+   ],
+   "answer": 1,
+   "explanation": "Debt instrument orders are shown at the unit price without accumulated interest, also called the ADX price or ‘clean’ price (Article 47)."
+  },
+  {
+   "id": "C07-028",
+   "level": "advanced",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "An investor buys debt instruments on the ADX. What amount will the investor pay?",
+   "options": [
+    "The ADX price of the units only, as interest is settled separately by the issuer",
+    "The ADX price of the units plus interest accumulated until the settlement date, calculated by the E-Trading system",
+    "The nominal value of the units plus interest accumulated until the trade date",
+    "The clean price less interest accumulated since the last coupon date"
+   ],
+   "answer": 1,
+   "explanation": "Buyers pay the ADX (clean) price plus accumulated interest until settlement date, commonly called the ‘dirty’ price; the E-Trading system calculates the accrued interest (Article 47)."
+  },
+  {
+   "id": "C07-029",
+   "level": "advanced",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "Which of the following proposed big block deals on the ADX would meet the standard Article 48 requirements without the ADX needing to grant a waiver?",
+   "options": [
+    "0.8% of the issuer’s capital, one seller and one buyer, at the previous session’s closing price",
+    "2% of the issuer’s capital, one seller and twelve buyers, at the previous session’s closing price",
+    "1% of the issuer’s capital, one seller and one buyer, at a price 30% below the previous session’s closing price",
+    "1.5% of the issuer’s capital, one seller and eight buyers, at a price 20% above the previous session’s closing price"
+   ],
+   "answer": 3,
+   "explanation": "A big block deal must be at least 1% of the issuer’s capital, have one person on one side and up to ten persons on the other, and be priced within 25% of the previous session’s closing price."
+  },
+  {
+   "id": "C07-030",
+   "level": "advanced",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "A big block deal is executed at AED 9.00 per share. The company’s closing price in the previous trading session was AED 10.00. On what price are trading commissions calculated?",
+   "options": [
+    "AED 9.00, the execution price, in all cases",
+    "AED 9.50, the average of the two prices",
+    "AED 10.00, the previous session’s closing price, because it is higher",
+    "AED 9.00, because it is the lower of the two prices"
+   ],
+   "answer": 2,
+   "explanation": "Commissions on big block trades are calculated on the execution price or the previous session’s closing price, whichever is higher (Article 48)."
+  },
+  {
+   "id": "C07-031",
+   "level": "advanced",
+   "section": "2. Broker and Trading Rules of the ADX",
+   "question": "Which of the following statements about ADX big block deals is correct?",
+   "options": [
+    "They are exempt from the ADX’s disclosure procedures",
+    "They do not affect the listed company’s closing price, the price index, or the highest and lowest prices of the session or the last 52 weeks",
+    "They may be executed without Exchange approval if they are below 5% of the issuer’s capital",
+    "ADX management may never waive the minimum percentage, the number of parties or the price limits"
+   ],
+   "answer": 1,
+   "explanation": "Big block deals do not affect closing prices, the index or session and 52-week highs and lows. They require Exchange approval, are subject to disclosure, and ADX may waive the limits in d, e and f."
+  },
+  {
+   "id": "C07-032",
+   "level": "intermediate",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "For what minimum period must the ADX CSD Department keep data, documents and records relating to the transfer of ownership of securities?",
+   "options": [
+    "Ten years",
+    "Five years",
+    "15 years",
+    "20 years"
+   ],
+   "answer": 2,
+   "explanation": "The CSD Department keeps ownership transfer data and related records for a period of not less than 15 years. Ten years is the period for E-Trading back-ups and commodities CCP records."
+  },
+  {
+   "id": "C07-033",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "In which of the following cases may the CSD Department disclose confidential information about entities, issuers and investors?\nI. With the approval of the party concerned, unless this contravenes applicable law\nII. At the request of the SCA or judicial bodies\nIII. At the request of an entity inside the State engaged in combating money laundering and terrorist financing\nIV. At the request of any clearing member of the ADX",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "Disclosure is allowed with the concerned party’s approval or at the request of the Authority, judicial bodies, competent government entities, AML/CFT bodies or a market or clearing and depository entity. A clearing member is not listed."
+  },
+  {
+   "id": "C07-034",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "All of the following entities must register with the ADX CSD Department EXCEPT:",
+   "options": [
+    "custodians",
+    "market makers",
+    "settlement banks",
+    "entities pledging securities"
+   ],
+   "answer": 2,
+   "explanation": "Brokerage firms, issuers of ADX-listed securities, custodians, market makers, entities pledging securities and other entities accepted by ADX must register. Settlement banks act under an agreement with the ADX instead."
+  },
+  {
+   "id": "C07-035",
+   "level": "intermediate",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "A broker trading on the ADX is not itself a clearing member. How are its trades cleared and settled?",
+   "options": [
+    "The CSD Department clears and settles its trades directly",
+    "It must contract the services of a clearing member to clear and settle its trades on its behalf",
+    "Its settlement bank clears and settles its trades directly",
+    "It must become a clearing member before it can execute any trades"
+   ],
+   "answer": 1,
+   "explanation": "The CSD Department’s systems interact with clearing members, so a broker that is not a clearing member must contract a clearing member to clear and settle its trades."
+  },
+  {
+   "id": "C07-036",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An issuer has received approval to list its shares on the ADX. Within what period must it update and provide a copy of its shareholders’ register?",
+   "options": [
+    "30 days from the date of listing approval",
+    "Ten working days from the first day of trading",
+    "Five working days from the date of listing approval",
+    "15 days from the date of listing approval"
+   ],
+   "answer": 2,
+   "explanation": "The issuer must update and provide a copy of the register within five working days of the listing approval and is responsible for its validity, accuracy and completeness (Articles 11 & 12)."
+  },
+  {
+   "id": "C07-037",
+   "level": "intermediate",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "What must an investor obtain before opening a trading account with any broker and trading securities listed on the ADX?",
+   "options": [
+    "A securities certificate",
+    "A clearing member registration",
+    "An investor number",
+    "An allotment letter"
+   ],
+   "answer": 2,
+   "explanation": "No investor can open a trading account with any broker and trade ADX-listed securities without first obtaining an investor number (Articles 13–20)."
+  },
+  {
+   "id": "C07-038",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "Usually only one investor number is assigned to each investor. In which of the following situations may an additional investor number be assigned?",
+   "options": [
+    "To an investor for each separate broker with whom they hold a trading account",
+    "To an investor for their margin trading account",
+    "To a foreign resident who wishes to be classed as both a national and a foreign investor",
+    "To each sub-fund of a parent investment fund"
+   ],
+   "answer": 3,
+   "explanation": "The exceptions are an investor-owned individual institution, linked to the owner’s accounts, and each sub-fund of a parent investment fund."
+  },
+  {
+   "id": "C07-039",
+   "level": "intermediate",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "To whom is a ‘national’ individual investor number assigned on the ADX?",
+   "options": [
+    "Any natural person who has been resident in the UAE for at least five years",
+    "A UAE national natural person, holding an Emirati passport and family book, or considered a UAE national under the laws and royal decrees",
+    "Any natural person holding a UAE residence visa and Emirates ID",
+    "Any legal entity registered in the UAE"
+   ],
+   "answer": 1,
+   "explanation": "National individual investor numbers go to UAE national natural persons (Emirati passport and family book) or those considered UAE nationals by law and royal decree; non-Emiratis receive foreign individual numbers."
+  },
+  {
+   "id": "C07-040",
+   "level": "intermediate",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "Into which three forms are ADX investor numbers divided?",
+   "options": [
+    "Retail, professional and institutional",
+    "Resident, non-resident and government",
+    "Individual, institutional and government",
+    "National, GCC and foreign"
+   ],
+   "answer": 2,
+   "explanation": "Investor numbers take one of three forms (individual, institutional or government), each subdivided into national and foreign."
+  },
+  {
+   "id": "C07-041",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "Which of the following investor number classifications are correct?\nI. A UAE national natural person: national individual\nII. A legal entity registered in a UAE free zone: national institutional\nIII. A ministry of a foreign government: foreign government\nIV. A UAE local government department: national government",
+   "options": [
+    "I, III and IV only",
+    "I and II only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "Statement II is wrong because a legal entity registered outside the UAE or in a UAE free zone receives a foreign institutional investor number. The other classifications are correct."
+  },
+  {
+   "id": "C07-042",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An investor already holds a trading account with Broker X and asks to open a second trading account with Broker X. What is the position?",
+   "options": [
+    "This is permitted if the second account is held in a different currency",
+    "This is not permitted, as only one trading account may be opened for each investor with a single broker",
+    "This is permitted with prior approval from the SCA",
+    "This is permitted, as the only limit is one investor number per investor"
+   ],
+   "answer": 1,
+   "explanation": "Only one trading account may be opened for each investor with a single broker. The investor may, however, open accounts with other brokers unless restricted, for example for margin or securities lending and borrowing accounts."
+  },
+  {
+   "id": "C07-043",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "A custodian receives an investor’s application for an investor number and submits it to the CSD Department. Who is responsible for the accuracy of the data submitted and for verifying the customer’s identity and signature?",
+   "options": [
+    "The CSD Department, as it issues the investor number",
+    "The ADX, as operator of the electronic systems",
+    "The custodian, as recipient of the application",
+    "The investor alone"
+   ],
+   "answer": 2,
+   "explanation": "The recipient of the application (such as a broker, custodian, issuer or registrar) is responsible for the accuracy of the data, the valid signature and verifying identity and capacity. It must also keep stamped true copies of documents. The CSD examines applications and issues the number."
+  },
+  {
+   "id": "C07-044",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "The information captured by an ADX investor number includes all of the following EXCEPT the investor’s:",
+   "options": [
+    "legal capacity",
+    "annual income and source of wealth",
+    "IBAN, or equivalent outside the UAE, for transfer of cash profits",
+    "gender"
+   ],
+   "answer": 1,
+   "explanation": "The listed data include full name, nationality, ID and passport numbers, date of birth, investor type, legal capacity, gender, contact details, IBAN and authorised signatories. Income and source of wealth are not listed."
+  },
+  {
+   "id": "C07-045",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An individual ADX investor dies. Who is required to notify the CSD Department, and why?",
+   "options": [
+    "The investor’s broker, so that the account can be closed and the securities sold",
+    "The issuing company, so that it can update its shareholders’ register",
+    "The heirs or any person enjoying legal capacity, to prevent any transaction in the account thereafter",
+    "The SCA, so that it can freeze the investor number"
+   ],
+   "answer": 2,
+   "explanation": "The heirs or any person with legal capacity must notify the CSD Department of the investor’s death or loss of capacity to prevent further transactions. The ADX takes no responsibility for delays in notification."
+  },
+  {
+   "id": "C07-046",
+   "level": "intermediate",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An investor holds share certificates in an issuer whose securities are listed on the ADX. What must happen before the investor can trade those shares?",
+   "options": [
+    "The certificates must be endorsed by the issuer’s external auditor",
+    "The certificates must be lodged with the investor’s broker",
+    "The certificates must be deposited in the deposit account at the CSD Department",
+    "The certificates must be registered with the SCA"
+   ],
+   "answer": 2,
+   "explanation": "Owners of certificated securities may not trade until the certificates have been deposited in the deposit account at the CSD Department (Articles 21–24)."
+  },
+  {
+   "id": "C07-047",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "In the procedure for depositing securities certificates with the CSD Department, which party verifies the validity and ownership of the securities and then dematerialises the certificates?",
+   "options": [
+    "The CSD Department",
+    "The investor’s broker",
+    "The investor’s custodian",
+    "The issuing company or its registrar"
+   ],
+   "answer": 3,
+   "explanation": "The issuer or its registrar verifies validity, ownership and the requester’s identity, dematerialises the certificates and notifies the CSD, which then deposits them in the investor’s deposit account by electronic book entry."
+  },
+  {
+   "id": "C07-048",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An investor asks their broker to transfer a specific number of securities to the investor’s deposit account at the CSD Department. Which statement is correct?",
+   "options": [
+    "The broker has five working days to complete the transfer and may refuse if the investor owes commission",
+    "The broker must enter and perform the transfer before the opening of the trading session on the next working day, and is responsible for any delay",
+    "The CSD Department must perform the transfer itself within the same trading session",
+    "The broker may refuse the transfer for commercial reasons, provided it notifies the ADX"
+   ],
+   "answer": 1,
+   "explanation": "The broker or custodian must perform the transfer before the next working day’s trading session opens, cannot abstain unless there are legal reasons, and is responsible for any delay (Articles 26–29)."
+  },
+  {
+   "id": "C07-049",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "A clearing member’s registration at the CSD Department is cancelled. What happens to the securities of investors held through that clearing member?",
+   "options": [
+    "The CSD Department transfers them to the investors’ deposit accounts at the CSD Department, at the investors’ request or by order of the SCA",
+    "They are automatically sold and the proceeds paid to the investors",
+    "They are transferred to another clearing member chosen by the ADX",
+    "They remain frozen until the clearing member’s registration is restored"
+   ],
+   "answer": 0,
+   "explanation": "On cancellation or temporary or permanent suspension of a clearing member, the CSD Department transfers investors’ securities to their deposit accounts at the CSD, either at the investors’ request or by order of the Authority."
+  },
+  {
+   "id": "C07-050",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An ADX-listed company issues bonus shares, and an investor’s entitlement works out at 10.6 shares. How is this dealt with?",
+   "options": [
+    "Ten shares are credited to the investor; the fraction goes to the issuer’s account and the issuer must sell total fractions within 30 days of registration",
+    "Eleven shares are credited to the investor, as entitlements are rounded up",
+    "10.6 shares are credited, as the CSD records fractional holdings",
+    "Ten shares are credited and the fraction is cancelled with no compensation"
+   ],
+   "answer": 0,
+   "explanation": "The CSD registers only whole bonus shares. Total fractions are registered in the issuer’s account, and the issuer must sell them in the market within 30 days of registration."
+  },
+  {
+   "id": "C07-051",
+   "level": "intermediate",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "In what form must an ADX clearing member provide settlement collateral?",
+   "options": [
+    "A bank guarantee, a cash guarantee, or a combination of the two",
+    "A parent company guarantee or an insurance bond",
+    "Pledged government bonds only",
+    "A letter of comfort issued by the SCA"
+   ],
+   "answer": 0,
+   "explanation": "Settlement collateral includes a guarantee in the form of a bank guarantee, a cash guarantee or a combination, with ADX management setting its maximum and minimum value (Articles 31–34)."
+  },
+  {
+   "id": "C07-052",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An ADX clearing member pledges listed securities with a market value of AED 10 million to increase its trading ceiling. What is the maximum value at which these securities can be counted?",
+   "options": [
+    "AED 10 million",
+    "AED 7.5 million",
+    "AED 2.5 million",
+    "AED 5 million"
+   ],
+   "answer": 3,
+   "explanation": "Securities pledged as a guarantee are valued at a maximum of 50% of market value, so AED 10 million of securities count for at most AED 5 million."
+  },
+  {
+   "id": "C07-053",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "Who decides the permitted trading ceiling of an ADX clearing member?",
+   "options": [
+    "The SCA alone, based on the clearing member’s capital",
+    "The CSD Department, subject to the settlement bank’s approval",
+    "The clearing member’s settlement bank, based on its overdraft limit",
+    "ADX management, subject to the SCA’s approval, in proportion to the value of guarantee deposited"
+   ],
+   "answer": 3,
+   "explanation": "ADX management, subject to the Authority’s approval, sets the trading ceiling in proportion to the value of the guarantee deposited."
+  },
+  {
+   "id": "C07-054",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An ADX clearing member may increase its permitted trading ceiling by any of the following methods EXCEPT:",
+   "options": [
+    "arranging an overdraft facility with its settlement bank",
+    "increasing the value of its bank guarantee or submitting an additional one",
+    "pledging securities in favour of ADX that meet the CSD Department’s liquidity or turnover criteria",
+    "depositing a specific customer’s cash in the bank account designated by the CSD Department"
+   ],
+   "answer": 0,
+   "explanation": "The three methods are increasing or adding bank guarantees, pledging securities, and depositing a specific customer’s cash. An overdraft is required for settlement shortfalls but does not raise the trading ceiling."
+  },
+  {
+   "id": "C07-055",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "At the end of each trading day the CSD Department electronically provides each clearing member with its net amount payable or receivable. By when must the clearing member object, failing which the amounts are deemed approved?",
+   "options": [
+    "08:00 on the settlement day",
+    "09:00 on the settlement day",
+    "The end of the next working day",
+    "3pm on the trading day"
+   ],
+   "answer": 3,
+   "explanation": "The amounts are considered approved and accepted by the clearing member if there is no objection by 3pm on the trading day."
+  },
+  {
+   "id": "C07-056",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "Which sequence of deadlines on an ADX settlement day is correct?",
+   "options": [
+    "Settlement report to settlement bank by 08:00; clearing member funds its settlement account by 09:00; settlement bank transfers funds by 09:30",
+    "Settlement report to settlement bank by 09:00; clearing member funds its settlement account by 09:30; settlement bank transfers funds by 10:00",
+    "Settlement report to settlement bank by 08:00; clearing member funds its settlement account by 09:30; settlement bank transfers funds by 09:00",
+    "Settlement report to settlement bank by 07:30; clearing member funds its settlement account by 08:00; settlement bank transfers funds by 09:00"
+   ],
+   "answer": 0,
+   "explanation": "The CSD sends the settlement report by 08:00, the clearing member must provide funds by 09:00, and the settlement bank transfers amounts to and from the ADX settlement account by 09:30."
+  },
+  {
+   "id": "C07-057",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An ADX clearing member fails to provide the amount payable in its settlement account by the settlement-day deadline. What happens next?",
+   "options": [
+    "The trade is cancelled and the securities are returned to the seller",
+    "The settlement bank uses the overdraft facility, and the clearing member must settle the amount plus the bank’s interest and fees by 09:00 on the following day",
+    "The CSD Department immediately sells the clearing member’s pledged securities before using any other guarantee",
+    "The settlement is postponed by one business day without any interest or fees"
+   ],
+   "answer": 1,
+   "explanation": "The settlement bank uses the overdraft facility, and the settlement bank or CSD then requires the member to settle the amount plus interest and fees by 09:00 on the day after settlement day."
+  },
+  {
+   "id": "C07-058",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "To recover an amount owed by a defaulting ADX clearing member, in what order does the CSD Department use the available resources?",
+   "options": [
+    "Bank guarantee first, then the cash guarantee, and finally the pledged securities",
+    "Pledged securities first, then the cash guarantee, and finally the bank guarantee",
+    "Cash guarantee first, then the bank guarantee, and finally the pledged securities",
+    "Cash guarantee first, then the pledged securities, and finally the bank guarantee"
+   ],
+   "answer": 2,
+   "explanation": "The CSD first uses any cash guarantee, then if necessary liquidates the bank guarantee, and finally if necessary sells the pledged securities. The ADX may also suspend the member from trading."
+  },
+  {
+   "id": "C07-059",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An ADX clearing member’s guarantee falls below the minimum required by the CSD Department. What action may the ADX take?",
+   "options": [
+    "Suspend the clearing member from purchases until the required guarantee is presented",
+    "Immediately cancel the clearing member’s registration",
+    "Suspend the clearing member from sales only",
+    "Transfer all the clearing member’s clients to another clearing member"
+   ],
+   "answer": 0,
+   "explanation": "If the guarantee falls below the minimum for any reason, the ADX may suspend the clearing member from purchases until the required guarantee is presented to the CSD Department."
+  },
+  {
+   "id": "C07-060",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "A finance company that is not a bank asks the CSD Department to place a pledge on an investor’s deposited securities. It has no power of attorney from the investor. What is the position?",
+   "options": [
+    "The CSD may place the pledge if the creditor provides a copy of the loan agreement",
+    "The CSD may place the pledge once the SCA approves the request",
+    "The CSD cannot place the pledge on this request, as a creditor’s request is accepted only from a bank with evidence of the owner’s approval or a creditor holding a power of attorney",
+    "The CSD must place the pledge, as any registered creditor may request one"
+   ],
+   "answer": 2,
+   "explanation": "The CSD puts a pledge on at the owner’s request, or at the creditor’s request only if the creditor is a bank with evidence of the owner’s approval, or has legal capacity under a power of attorney from the debtor (Articles 49–56)."
+  },
+  {
+   "id": "C07-061",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "A pledge request submitted to the CSD Department must contain, at least, all of the following EXCEPT:",
+   "options": [
+    "the creditor on mortgage",
+    "the market value of the securities on the date of the request",
+    "the securities subject to the pledge, including issuing company and quantity",
+    "the party entitled to profits"
+   ],
+   "answer": 1,
+   "explanation": "The minimum content is the creditor, the debtor (owner), the securities (issuer and quantity) and the party entitled to profits. Market value is not required."
+  },
+  {
+   "id": "C07-062",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "When does a pledge of securities deposited with the ADX CSD Department become effective?",
+   "options": [
+    "On signature of the mortgage contract by creditor and debtor",
+    "When the issuing company is notified of the pledge",
+    "Only upon its registration on the automated clearing system",
+    "When the SCA approves the pledge"
+   ],
+   "answer": 2,
+   "explanation": "The pledging of securities deposited with the CSD Department is effective only upon its registration on the automated clearing system."
+  },
+  {
+   "id": "C07-063",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "An investor repays in full a loan secured by a pledge over their ADX securities and asks the CSD Department to release the pledge. What is the position?",
+   "options": [
+    "The CSD must release the pledge immediately on proof of repayment from the investor",
+    "The pledge lapses automatically after 30 days from repayment",
+    "The CSD cannot release the pledge on the investor’s request; the creditor on mortgage must immediately request release, unless a competent court orders it",
+    "The investor’s broker may release the pledge on the investor’s instructions"
+   ],
+   "answer": 2,
+   "explanation": "A pledge is released on a request by the creditor on mortgage or a competent court order. Once the secured debt is settled, the creditor must immediately request release."
+  },
+  {
+   "id": "C07-064",
+   "level": "advanced",
+   "section": "3. Clearing, Depository and Registry Rules",
+   "question": "A court issues a writ of seizure and sale over pledged securities. The claimant is not the creditor mortgagee. What does the CSD Department do?",
+   "options": [
+    "Executes the seizure without selling the securities, then notifies the court in writing of the mortgage and its data",
+    "Executes the court order in full, including sale, and pays the proceeds to the claimant",
+    "Refuses to act until the pledge is released by the creditor",
+    "Releases the pledge and executes the seizure and sale"
+   ],
+   "answer": 0,
+   "explanation": "Where the claimant is not the creditor mortgagee, the CSD executes the precautionary or executive seizure without selling, and notifies the court in writing of the mortgage over the securities."
+  },
+  {
+   "id": "C07-065",
+   "level": "intermediate",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "Why is a clearing house often referred to as a central counterparty (CCP)?",
+   "options": [
+    "Because it is owned centrally by the exchange’s members",
+    "Because it is the central depository for all securities",
+    "Because it guarantees both sides of the trades it clears",
+    "Because it acts as counterparty only for the buyer in each trade"
+   ],
+   "answer": 2,
+   "explanation": "The clearing house sits between the two parties to a transaction and guarantees both sides of the trades it clears, hence the term central counterparty."
+  },
+  {
+   "id": "C07-066",
+   "level": "intermediate",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "In the context of clearing, what is the purpose of ‘margin’ deposited by participants with the clearing house?",
+   "options": [
+    "To act as a good faith deposit towards their obligations",
+    "To pay the clearing house’s licence fee to the SCA",
+    "To fund the clearing house’s ‘skin-in-the-game’",
+    "To cover the brokerage commission on each trade"
+   ],
+   "answer": 0,
+   "explanation": "Participants are often required to deposit margin with the clearing house as a good faith deposit towards their obligations, helping to manage the risk the clearing house takes on."
+  },
+  {
+   "id": "C07-067",
+   "level": "intermediate",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "Which SCA resolution regulates clearing operations in commodities markets?",
+   "options": [
+    "Resolution No. (11) of 2017",
+    "Resolution No. (15) of 2011",
+    "Resolution No. (2) of 2015",
+    "Resolution No. (11) of 2015"
+   ],
+   "answer": 3,
+   "explanation": "Clearing operations in commodities markets are governed by the Authority’s Resolution No. (11) of 2015, which covers licence conditions, CCP obligations and risk management."
+  },
+  {
+   "id": "C07-068",
+   "level": "intermediate",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "What is the minimum paid-up share capital and reserves required to obtain an SCA licence to practise clearing activity in a commodities market?",
+   "options": [
+    "AED 10 million",
+    "AED 50 million",
+    "AED 200 million",
+    "AED 30 million"
+   ],
+   "answer": 1,
+   "explanation": "The paid-up share capital and reserves must not be less than AED 50 million. AED 10 million is the minimum ‘skin-in-the-game’ in the default waterfall."
+  },
+  {
+   "id": "C07-069",
+   "level": "intermediate",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "What licence fee must an applicant for a commodities clearing licence pay to the SCA in advance?",
+   "options": [
+    "AED 50,000",
+    "AED 500,000",
+    "AED 1 million",
+    "AED 200,000"
+   ],
+   "answer": 3,
+   "explanation": "The licence fee of AED 200,000 must be paid to the Authority in advance under the licence conditions (Article 3)."
+  },
+  {
+   "id": "C07-070",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "A licensed commodities CCP has a board of three directors. What is the minimum number of directors who must be independent?",
+   "options": [
+    "One",
+    "Three",
+    "None, provided the chairman is approved by the SCA",
+    "Two"
+   ],
+   "answer": 3,
+   "explanation": "At least one third of the board must be independent, subject to a minimum of two members. One third of three is one, so the minimum of two applies."
+  },
+  {
+   "id": "C07-071",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "Each of the following is a licence condition for a commodities CCP EXCEPT:",
+   "options": [
+    "it must be a UAE joint-stock company or a free zone company whose core business is clearing",
+    "shareholders’ voting rights must be commensurate with their ownership percentage",
+    "at least 51% of its shares must be held by UAE nationals",
+    "the appointment and compensation of the chairman, board members and CEO must be approved by the SCA"
+   ],
+   "answer": 2,
+   "explanation": "The listed conditions include company form, voting rights in line with ownership, and SCA approval of appointments and pay. A UAE-national ownership threshold is not among them."
+  },
+  {
+   "id": "C07-072",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "How is a commodities CCP’s compliance with the relevant IOSCO Principles on Clearing monitored?",
+   "options": [
+    "IOSCO assesses compliance every three years and reports to the SCA",
+    "The CCP’s external auditor certifies compliance quarterly",
+    "The SCA assesses compliance annually and releases the results",
+    "The CCP self-certifies compliance to its board, and the results are kept confidential"
+   ],
+   "answer": 2,
+   "explanation": "A commodities CCP must ensure compliance with the IOSCO Principles on Clearing; the Authority assesses compliance on an annual basis and releases the results."
+  },
+  {
+   "id": "C07-073",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "A commodities CCP must provide the SCA with a periodic, updated report on the equity of shareholders or clearing members holding more than what percentage of its capital?",
+   "options": [
+    "5%",
+    "15%",
+    "10%",
+    "1%"
+   ],
+   "answer": 2,
+   "explanation": "The CCP’s reporting obligations include a periodic, updated report on shareholders or clearing members holding more than 10% of the clearing company’s capital (Article 10)."
+  },
+  {
+   "id": "C07-074",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "Which of the following actions requires a commodities CCP to obtain the SCA’s PRIOR approval, rather than merely notifying it immediately?",
+   "options": [
+    "A change in the members of its board of directors",
+    "An intention to place a clearing member in default",
+    "A lien or mortgage placed on its assets",
+    "Selling a stake to a strategic partner"
+   ],
+   "answer": 3,
+   "explanation": "Prior approval is needed for constitutional amendments or selling a stake to a strategic partner, capital changes, mergers and similar actions. Board changes, default intentions and liens require immediate notification."
+  },
+  {
+   "id": "C07-075",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "Which pairing of minimum record-keeping periods is correct?",
+   "options": [
+    "ADX CSD Department ownership-transfer records: not less than 15 years; commodities CCP clearing records: at least ten years",
+    "ADX CSD Department ownership-transfer records: ten years; commodities CCP clearing records: 15 years",
+    "ADX CSD Department ownership-transfer records: not less than 15 years; commodities CCP clearing records: at least five years",
+    "ADX CSD Department ownership-transfer records: five years; commodities CCP clearing records: at least ten years"
+   ],
+   "answer": 0,
+   "explanation": "The CSD Department keeps ownership-transfer data for at least 15 years, while a commodities CCP must keep its clearing records and back-ups for a minimum of ten years."
+  },
+  {
+   "id": "C07-076",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "A commodities CCP’s margin requirements must be sufficient to cover which of the following?",
+   "options": [
+    "A 95% confidence level, closing out positions within two days, and the maximum risks over the preceding three years (back-tested)",
+    "A 99% confidence level, closing out positions within five days, and the maximum risks over the preceding year",
+    "A 97.5% confidence level, closing out positions within one day, and the maximum risks over the preceding five years (back-tested)",
+    "A 99% confidence level, closing out positions within one day, and the maximum risks over the preceding three years (back-tested)"
+   ],
+   "answer": 3,
+   "explanation": "Margin must be set at the minimum level agreed with the Authority and be sufficient to cover 99% confidence, closing of positions within one day and the maximum risks of the preceding three years, back-tested."
+  },
+  {
+   "id": "C07-077",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "A commodities CCP’s fully funded default fund must be sufficient to cover what, and how often must its adequacy be stress tested?",
+   "options": [
+    "The default of the two biggest clearing members; stress tested at least daily",
+    "The default of the single biggest clearing member; stress tested at least weekly",
+    "The default of the two biggest clearing members; stress tested at least monthly",
+    "The default of the three biggest clearing members; stress tested at least daily"
+   ],
+   "answer": 0,
+   "explanation": "The default fund must cover the default of the two biggest clearing members, with adequacy established through stress testing done at least daily (Article 10)."
+  },
+  {
+   "id": "C07-078",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "When a commodities CCP covers a defaulting member’s liabilities, which resource is used LAST?",
+   "options": [
+    "Contributions by non-defaulting members, with prior SCA approval",
+    "The margins of the defaulting member",
+    "The guarantee deposited by the defaulting member",
+    "The CCP’s own ‘skin-in-the-game’"
+   ],
+   "answer": 0,
+   "explanation": "The order is the defaulting member’s margins, its guarantee, default fund contributions, the CCP’s skin-in-the-game, and finally contributions by non-defaulting members with prior Authority approval."
+  },
+  {
+   "id": "C07-079",
+   "level": "intermediate",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "What is the minimum ‘skin-in-the-game’ that a commodities CCP must contribute in the default waterfall?",
+   "options": [
+    "AED 50 million",
+    "AED 200,000",
+    "AED 20 million",
+    "AED 10 million"
+   ],
+   "answer": 3,
+   "explanation": "The CCP’s skin-in-the-game must be a minimum of AED 10 million. AED 50 million is the minimum capital and reserves, and AED 200,000 is the licence fee."
+  },
+  {
+   "id": "C07-080",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "A clearing member of a commodities CCP offers a bank guarantee to meet its margin and default fund contributions. How should the CCP respond?",
+   "options": [
+    "Accept it, as bank guarantees are the preferred form of collateral",
+    "Accept it, valued at a maximum of 50% of its face value",
+    "Accept it only with prior approval from the SCA",
+    "Refuse it, as margin and default fund contributions must be collected in cash or securities"
+   ],
+   "answer": 3,
+   "explanation": "For a commodities CCP, margin and default fund contributions must be in cash or securities, and bank guarantees are not acceptable. This contrasts with ADX settlement collateral, where bank guarantees are accepted."
+  },
+  {
+   "id": "C07-081",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "Which of the following are prudential requirements for a commodities CCP?\nI. Stress testing the adequacy of the default fund at least daily\nII. Assessing its liquidity requirements on a daily basis\nIII. Monitoring its exposure to clearing members on a real-time basis\nIV. Sizing the default fund to cover the default of the single largest clearing member only",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "II, III and IV only",
+    "I, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Daily default fund stress tests, daily liquidity assessment and real-time exposure monitoring are required. The default fund must cover the two biggest clearing members, not just the largest."
+  },
+  {
+   "id": "C07-082",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "The board of a commodities CCP wishes to dismiss its internal auditor. Which requirement applies?",
+   "options": [
+    "Dismissal may be decided by the CEO, provided the SCA is notified within five working days afterwards",
+    "Dismissal must be by a board decision, with the SCA and the internal auditor notified at least 30 days beforehand with the reasons",
+    "Dismissal requires a shareholders’ resolution and SCA approval at least 90 days beforehand",
+    "Dismissal may be by board decision, with the SCA notified at least 15 days beforehand"
+   ],
+   "answer": 1,
+   "explanation": "The internal auditor may only be dismissed by a board decision, and both the Authority and the internal auditor must be notified at least 30 days before dismissal, explaining the reasons (Article 11)."
+  },
+  {
+   "id": "C07-083",
+   "level": "advanced",
+   "section": "4. Clearing in Commodities Markets",
+   "question": "Settlement of a transaction cleared by a commodities CCP is delayed, and the delay is caused by the seller. Who is entitled to the rights and benefits arising?",
+   "options": [
+    "The seller, until settlement actually takes place",
+    "The buyer, as of the date scheduled for settlement",
+    "The commodities CCP, which credits them to the default fund",
+    "The seller’s clearing member, as compensation for the delay"
+   ],
+   "answer": 1,
+   "explanation": "Where the delay in settlement is due to the seller, the arising rights and benefits belong to the buyer as of the date scheduled for settlement."
+  },
+  {
+   "id": "C07-084",
+   "level": "intermediate",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "When did the Dubai Gold & Commodities Exchange (DGCX) commence trading?",
+   "options": [
+    "December 2017",
+    "November 2005",
+    "November 2015",
+    "December 2005"
+   ],
+   "answer": 1,
+   "explanation": "DGCX commenced trading in November 2005 as the region’s first commodity derivatives exchange."
+  },
+  {
+   "id": "C07-085",
+   "level": "intermediate",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "What is the contract size of the DGCX Gold Futures contract?",
+   "options": [
+    "1,000 grammes of refined gold",
+    "100 troy ounces of refined gold",
+    "32 troy ounces of refined gold",
+    "One lot"
+   ],
+   "answer": 2,
+   "explanation": "Gold Futures are 32 troy ounces of refined gold (I.4). One kilogram is the Shanghai Gold contract, and one lot is India Gold Quanto."
+  },
+  {
+   "id": "C07-086",
+   "level": "advanced",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "Which DGCX contract has delivery months every two months starting in February, with FIVE delivery months available for trading at all times?",
+   "options": [
+    "Gold Futures",
+    "Shanghai Gold Futures",
+    "Silver Futures",
+    "India Gold Quanto Futures"
+   ],
+   "answer": 2,
+   "explanation": "Silver Futures have five delivery months available at all times, whereas Gold, India Gold Quanto and Shanghai Gold Futures each have six."
+  },
+  {
+   "id": "C07-087",
+   "level": "advanced",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "Which DGCX crude oil contract offers 18 monthly delivery months plus an additional ten semi-annual (June and December) delivery months?",
+   "options": [
+    "Brent Crude Oil Futures",
+    "Mini WTI Crude Oil Futures",
+    "Dubai India Quanto Crude Oil Futures",
+    "West Texas Intermediate (WTI) Crude Oil Futures"
+   ],
+   "answer": 3,
+   "explanation": "WTI has 18 monthly delivery months plus ten semi-annual ones. Brent has 18 monthly, Mini WTI 12, and Dubai India Quanto two."
+  },
+  {
+   "id": "C07-088",
+   "level": "intermediate",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "How many delivery months are available for trading on the DGCX Mini WTI Crude Oil Futures contract?",
+   "options": [
+    "12",
+    "18",
+    "Two",
+    "Six"
+   ],
+   "answer": 0,
+   "explanation": "Mini WTI Crude Oil Futures have monthly delivery with 12 delivery months available. Brent and WTI have 18, and Dubai India Quanto has two."
+  },
+  {
+   "id": "C07-089",
+   "level": "advanced",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "Which DGCX gold contract has its last trading day on the 15th calendar day of the delivery month?",
+   "options": [
+    "Gold Futures",
+    "India Gold Quanto Futures",
+    "All three DGCX gold contracts",
+    "Shanghai Gold Futures"
+   ],
+   "answer": 3,
+   "explanation": "Shanghai Gold Futures stop trading on the 15th calendar day of the delivery month. Gold Futures and India Gold Quanto Futures stop two business days before the last business day of the delivery month."
+  },
+  {
+   "id": "C07-090",
+   "level": "intermediate",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "What is the minimum price movement on the DGCX Gold Futures contract?",
+   "options": [
+    "US$0.005 per troy ounce",
+    "US$0.01 per troy ounce",
+    "US$1.00 per lot",
+    "US$0.10 per troy ounce"
+   ],
+   "answer": 3,
+   "explanation": "Gold Futures move in minimum increments of US$0.10 per troy ounce. US$0.005 is for Silver, and US$1.00 per lot is for India Gold Quanto."
+  },
+  {
+   "id": "C07-091",
+   "level": "advanced",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "Which combination correctly describes the DGCX Silver Futures contract?",
+   "options": [
+    "1,000 troy ounces of refined silver (plus or minus 10%), minimum price movement US$0.005 per troy ounce",
+    "1,000 troy ounces of refined silver (plus or minus 10%), minimum price movement US$0.10 per troy ounce",
+    "32 troy ounces of refined silver, minimum price movement US$0.005 per troy ounce",
+    "100 troy ounces of refined silver, minimum price movement US$0.01 per troy ounce"
+   ],
+   "answer": 0,
+   "explanation": "Silver Futures are 1,000 troy ounces (plus or minus 10%) of 0.999 fineness silver, with a minimum price movement of US$0.005 per troy ounce (J.4)."
+  },
+  {
+   "id": "C07-092",
+   "level": "advanced",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "What is the last trading day of the DGCX Brent Crude Oil Futures contract?",
+   "options": [
+    "The second last business day of the second month preceding the delivery month",
+    "Four business days prior to the 25th calendar day of the month preceding the delivery month",
+    "Two business days prior to the last business day of the delivery month",
+    "The 15th calendar day of the delivery month"
+   ],
+   "answer": 0,
+   "explanation": "Brent stops trading on the second last business day of the second month before the delivery month. The four-business-days-before-the-25th rule applies to WTI, Mini WTI and Dubai India Quanto crude."
+  },
+  {
+   "id": "C07-093",
+   "level": "advanced",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "How is the final cash settlement price of the DGCX Dubai India Quanto Crude Oil Futures contract determined?",
+   "options": [
+    "The WTI Light Sweet Crude Oil Futures final cash settlement price, converted using the Reserve Bank of India’s official US Dollar reference rate on the last trading day",
+    "The Shanghai Gold Benchmark Price published on the last trading day",
+    "The daily settlement price on the last trading day",
+    "The Brent Crude Oil Futures final cash settlement price, converted using the UAE Central Bank’s dirham reference rate"
+   ],
+   "answer": 0,
+   "explanation": "Dubai India Quanto Crude Oil Futures settle at the WTI final cash settlement price converted using the Reserve Bank of India’s official US Dollar reference rate, or a successor rate set by the Exchange (N.8.4)."
+  },
+  {
+   "id": "C07-094",
+   "level": "intermediate",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "What is the contract size of the DGCX Mini WTI Crude Oil Futures contract?",
+   "options": [
+    "1,000 barrels",
+    "Three barrels",
+    "500 barrels",
+    "100 barrels"
+   ],
+   "answer": 3,
+   "explanation": "The Mini WTI contract is 100 barrels, against 1,000 barrels for WTI and Brent and three barrels for Dubai India Quanto Crude Oil Futures."
+  },
+  {
+   "id": "C07-095",
+   "level": "intermediate",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "What is the minimum price movement on the DGCX Shanghai Gold Futures contract?",
+   "options": [
+    "CNH 0.01",
+    "US$0.10 per troy ounce",
+    "CNH 0.10",
+    "US$1.00 per lot"
+   ],
+   "answer": 0,
+   "explanation": "Shanghai Gold Futures, with a contract size of 1,000 grammes, have a minimum price movement of CNH 0.01 (I.6.2)."
+  },
+  {
+   "id": "C07-096",
+   "level": "advanced",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "For which DGCX contract is the final cash settlement price the daily settlement price on the last trading day?",
+   "options": [
+    "Shanghai Gold Futures",
+    "Gold Futures",
+    "Silver Futures",
+    "India Gold Quanto Futures"
+   ],
+   "answer": 1,
+   "explanation": "Gold Futures settle at the daily settlement price on the last trading day. Shanghai Gold uses the Shanghai Gold Benchmark Price, and Silver and India Gold Quanto use benchmark reference futures prices."
+  },
+  {
+   "id": "C07-097",
+   "level": "intermediate",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "What is the last trading day of the DGCX MSCI India Index Futures contract?",
+   "options": [
+    "The last Friday of the delivery month, or the following business day if that Friday is not a business day",
+    "The 15th calendar day of the delivery month",
+    "The last Thursday of the delivery month, or the preceding business day if that Thursday is not a business day",
+    "Two business days prior to the last business day of the delivery month"
+   ],
+   "answer": 2,
+   "explanation": "MSCI India Index Futures stop trading on the last Thursday of the delivery month; if that is not a business day, the preceding business day applies (P.6.3)."
+  },
+  {
+   "id": "C07-098",
+   "level": "advanced",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "A DGCX member notifies the Exchange of an apparent error in the closing price of an equity index 45 minutes after the final cash settlement price was published. The error is not related to constituent weighting. What happens?",
+   "options": [
+    "No correction of the final cash settlement price will be made, as the notification came after the 30-minute period",
+    "The Exchange must ask the index provider to investigate, as the notification was within 60 minutes",
+    "The Exchange itself corrects the closing price and re-determines the settlement price",
+    "The Exchange compensates affected members for any loss arising from the error"
+   ],
+   "answer": 0,
+   "explanation": "Only errors notified or noticed no later than 30 minutes after publication of the final cash settlement price can be investigated and corrected. After that, no correction is made and the Exchange accepts no liability (P.5)."
+  },
+  {
+   "id": "C07-099",
+   "level": "advanced",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "Within 30 minutes of publication of the final cash settlement price, an error in an equity index closing price comes to the DGCX’s attention. Which type of error is excluded from the correction procedure?",
+   "options": [
+    "An error in the calculation of the closing index level",
+    "An error in the weighting of the price of a constituent stock",
+    "An error in the price of a constituent stock reported by its exchange",
+    "An error identified by the Exchange itself rather than by a member"
+   ],
+   "answer": 1,
+   "explanation": "The procedure applies to errors due to anything other than an error in the weighting of a constituent stock’s price. Errors noticed by the Exchange itself, not only those notified by members, are covered."
+  },
+  {
+   "id": "C07-100",
+   "level": "intermediate",
+   "section": "5. Dubai Gold & Commodities Exchange",
+   "question": "If the benchmark reference gold futures price is not available on the last trading day of the DGCX India Gold Quanto Futures contract, who determines the final cash settlement price?",
+   "options": [
+    "The SCA",
+    "The index provider",
+    "The Clearing Corporation, at its absolute discretion",
+    "The DGCX members by majority vote"
+   ],
+   "answer": 2,
+   "explanation": "If the benchmark price is unavailable, the Clearing Corporation determines the final cash settlement price as it considers appropriate, at its absolute discretion (I.5.4)."
+  }
+ ]
+}

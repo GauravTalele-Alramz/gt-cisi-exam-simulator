@@ -1,0 +1,1405 @@
+{
+ "chapter": 2,
+ "questions": [
+  {
+   "id": "C02-001",
+   "level": "intermediate",
+   "section": "1. Credit Risk",
+   "question": "By what other name is credit risk sometimes known?",
+   "options": [
+    "Basis risk",
+    "Volatility risk",
+    "Default risk",
+    "Model risk"
+   ],
+   "answer": 2,
+   "explanation": "Credit risk, also sometimes known as default risk, is the risk of loss caused by a counterparty failing to meet its obligations or repay monies due."
+  },
+  {
+   "id": "C02-002",
+   "level": "intermediate",
+   "section": "1. Credit Risk",
+   "question": "What term describes the firm that has the financial obligation under a loan or other obligation to pay?",
+   "options": [
+    "The counterparty",
+    "The protection buyer",
+    "The obligor",
+    "The issuer"
+   ],
+   "answer": 2,
+   "explanation": "The firm that has the financial obligation is called an obligor; a counterparty is simply either party to a transaction."
+  },
+  {
+   "id": "C02-003",
+   "level": "intermediate",
+   "section": "1. Credit Risk",
+   "question": "What kind of risk do loans carry when money is lent to a customer?",
+   "options": [
+    "Issuer risk",
+    "Direct risk",
+    "Settlement risk",
+    "Basis risk"
+   ],
+   "answer": 1,
+   "explanation": "Loans carry 'direct risk', the simple risk of loan default; issuer risk relates to holding debt securities such as bonds."
+  },
+  {
+   "id": "C02-004",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "An investment firm holds a corporate bond and is concerned that the company may fail to pay its coupons or repay the principal at redemption. Which type of credit risk is this?",
+   "options": [
+    "Direct risk",
+    "Issuer risk",
+    "Pre-settlement risk",
+    "Settlement risk"
+   ],
+   "answer": 1,
+   "explanation": "Securities carry issuer risk: the risk of default by the issuer on interest servicing or redemption. Direct risk is the term used for loans."
+  },
+  {
+   "id": "C02-005",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "When considering issuer risk on a bond, which of the following must an investor assess?\nI. The likelihood of a default taking place\nII. The severity of such a default\nIII. When a default might occur\nIV. The bid-offer spread on the bond",
+   "options": [
+    "I and II only",
+    "I, II and IV only",
+    "I, II and III only",
+    "II, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "The investor must assess the likelihood, severity and timing of a default; the bid-offer spread is a measure of asset liquidity, not issuer risk."
+  },
+  {
+   "id": "C02-006",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "A broker fails to deliver stock as part of an equities transaction and subsequently becomes insolvent. Which of the following does the workbook say reduces this type of risk?",
+   "options": [
+    "Asset securitisation",
+    "A unilateral collateral arrangement",
+    "Delivery versus payment (DVP)",
+    "Loan sales"
+   ],
+   "answer": 2,
+   "explanation": "This is counterparty risk, which is reduced by DVP, the simultaneous exchange of securities and cash."
+  },
+  {
+   "id": "C02-007",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "Which of the following is NOT given as an example of an off-balance sheet transaction?",
+   "options": [
+    "Loans",
+    "Securitisation products",
+    "Forwards",
+    "OTC derivatives"
+   ],
+   "answer": 0,
+   "explanation": "Loans and the buying and selling of securities are on-balance sheet; securitisation products, forwards and OTC derivatives are off-balance sheet."
+  },
+  {
+   "id": "C02-008",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "What is described as one of the main advantages of using off-balance sheet products?",
+   "options": [
+    "Removal of all counterparty risk, as the deals are bilateral",
+    "Different capital adequacy treatment, reducing balance sheet liabilities",
+    "Simultaneous exchange of cash and securities on settlement",
+    "Exemption from pre-settlement and settlement risk"
+   ],
+   "answer": 1,
+   "explanation": "Off-balance sheet products are treated differently from a capital adequacy perspective and allow a firm to reduce its balance sheet liabilities; being bilateral, they still carry counterparty risk."
+  },
+  {
+   "id": "C02-009",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "Which risk is defined as the risk that an institution defaults before a transaction settles, at a time when the traded instrument has a positive economic value to the other party?",
+   "options": [
+    "Pre-settlement risk",
+    "Settlement risk",
+    "Issuer risk",
+    "Funding liquidity risk"
+   ],
+   "answer": 0,
+   "explanation": "That is pre-settlement risk; settlement risk arises during a non-simultaneous exchange of value when one party defaults."
+  },
+  {
+   "id": "C02-010",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "An investment company pays euros on the maturity date of a forward contract, but because of time differences the foreign firm's corresponding dollar payment is delayed. What risk does the investment company face?",
+   "options": [
+    "Pre-settlement credit risk",
+    "Issuer credit risk",
+    "Basis risk",
+    "Settlement credit risk"
+   ],
+   "answer": 3,
+   "explanation": "A non-simultaneous exchange of value where one party could default during the exchange is settlement risk."
+  },
+  {
+   "id": "C02-011",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "Firm A and Firm B trade an interest rate swap. Rates move in Firm A's favour so that Firm B owes a net obligation. What risk does Firm A face before the swap settles?",
+   "options": [
+    "Settlement credit risk",
+    "Pre-settlement credit risk",
+    "Direct credit risk",
+    "Government issuer credit risk"
+   ],
+   "answer": 1,
+   "explanation": "Firm B could fail to perform while the swap has positive value to Firm A, which is pre-settlement credit risk."
+  },
+  {
+   "id": "C02-012",
+   "level": "intermediate",
+   "section": "1. Credit Risk",
+   "question": "Of which two elements does credit exposure consist?",
+   "options": [
+    "Current exposure and potential future exposure",
+    "The probability of default and loss given default",
+    "Initial margin and variation margin",
+    "Direct risk and issuer risk"
+   ],
+   "answer": 0,
+   "explanation": "Credit exposure consists of current exposure (the obligation outstanding) and potential future exposure."
+  },
+  {
+   "id": "C02-013",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "Which of the following statements about potential future exposure is correct?",
+   "options": [
+    "It is the current obligation outstanding to the counterparty at today's prices",
+    "It is generally smaller than a portfolio's current exposure",
+    "It is usually calculated statistically and forms part of VaR calculations",
+    "It is the premium paid over a default-free security"
+   ],
+   "answer": 2,
+   "explanation": "Potential future exposure estimates the likely maximum future loss using statistical techniques as part of VaR; it is generally greater than current exposure."
+  },
+  {
+   "id": "C02-014",
+   "level": "intermediate",
+   "section": "1. Credit Risk",
+   "question": "The credit risk premium is the difference between the interest rate a firm pays when it borrows and which other rate?",
+   "options": [
+    "The rate on a default-free security",
+    "The rate paid by its main competitors",
+    "The rate on its own previous borrowing",
+    "The central bank's overnight deposit rate"
+   ],
+   "answer": 0,
+   "explanation": "The credit risk premium is measured against the interest rate on a default-free security, such as an investment grade government bond."
+  },
+  {
+   "id": "C02-015",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "A company's external credit rating is downgraded. What is the most likely effect on its credit risk premium and borrowing costs?",
+   "options": [
+    "The premium falls but borrowing costs increase",
+    "The premium rises but borrowing costs are unchanged",
+    "The premium is unchanged as ratings do not affect it",
+    "The premium rises and borrowing costs increase"
+   ],
+   "answer": 3,
+   "explanation": "The lower a firm's rating the higher the premium lenders demand, so a downgrade can significantly increase borrowing costs."
+  },
+  {
+   "id": "C02-016",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "Using the workbook's rule for investment grade, a bond with which of the following ratings would be classed as non-investment grade?",
+   "options": [
+    "BBB+ (Standard & Poor's)",
+    "BB+ (Standard & Poor's)",
+    "Baa2 (Moody's)",
+    "A- (Fitch)"
+   ],
+   "answer": 1,
+   "explanation": "Anything up to and including Baa or BBB is investment grade; BB+ is below that level, so it is non-investment grade ('junk' or 'high yield')."
+  },
+  {
+   "id": "C02-017",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "Which of the following are given as criticisms of credit rating agencies?\nI. Not downgrading companies promptly enough\nII. Too familiar a relationship with companies' management\nIII. Assigning AAA ratings to structured debt that was later downgraded or defaulted\nIV. Being paid by investors rather than by the companies they rate",
+   "options": [
+    "I and III only",
+    "II, III and IV only",
+    "I, II and IV only",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Statements I-III are all cited; the conflict of interest arises because the companies being rated pay the fees, so IV is the reverse of the workbook's point."
+  },
+  {
+   "id": "C02-018",
+   "level": "intermediate",
+   "section": "1. Credit Risk",
+   "question": "In modern credit risk measurement techniques, what do the abbreviations PD and LGD stand for?",
+   "options": [
+    "Potential default; loss given delivery",
+    "Probability of delivery; loss given downgrade",
+    "Payment default; liquidity gap duration",
+    "Probability of default; loss given default"
+   ],
+   "answer": 3,
+   "explanation": "Modern models measure the probability of default (PD) and calculate the loss given default (LGD), from which a VaR estimate can be made."
+  },
+  {
+   "id": "C02-019",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "Which of the following is NOT cited as an issue affecting the quality of historical data used in modern credit risk models?",
+   "options": [
+    "A lack of available data, for instance for emerging markets",
+    "A change in political ideology in a country",
+    "The use of netting agreements between counterparties",
+    "Major market events such as the introduction of the euro"
+   ],
+   "answer": 2,
+   "explanation": "Data quality is affected by lack of data, significant economic or political change and major market events; netting is a mitigation technique, not a data issue."
+  },
+  {
+   "id": "C02-020",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "Under the BCBS's original capital adequacy guidelines, South Korean and German banks were treated as carrying equivalent risk. Which modelling problem does this illustrate?",
+   "options": [
+    "A lack of recognition of portfolio diversification",
+    "Using simplified calculations of a portfolio's potential future exposure",
+    "A lack of recognition of the time period of credit risk",
+    "Assuming exposures have equal credit risk when they do not"
+   ],
+   "answer": 3,
+   "explanation": "The workbook uses this example to show the inaccuracy of assuming that some exposures have equal credit risk."
+  },
+  {
+   "id": "C02-021",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "Which of the following statements about the assumptions behind credit risk models are correct?\nI. The potential future exposure of a portfolio is generally greater than its current exposure\nII. Default risk decreases as the time of exposure increases\nIII. Overall, credit risk is significantly reduced by diversification\nIV. Notional amounts are always true measures of the underlying credit risk",
+   "options": [
+    "I and II only",
+    "II and IV only",
+    "I, III and IV only",
+    "I and III only"
+   ],
+   "answer": 3,
+   "explanation": "Default risk increases with the time of exposure, and notionals are not always true measures of credit risk, so II and IV are false."
+  },
+  {
+   "id": "C02-022",
+   "level": "advanced",
+   "section": "1. Credit Risk",
+   "question": "Which of the following correctly describes the Basel Committee on Banking Supervision (BCBS)?",
+   "options": [
+    "A BIS committee formed in 1998, now with some 60 member central banks",
+    "An SEC committee formed at the end of 1974, with some 60 member central banks",
+    "A BIS committee formed at the end of 1974, with some 60 member central banks",
+    "A BIS committee formed in 2002, now with some 100 member central banks"
+   ],
+   "answer": 2,
+   "explanation": "The BCBS is a committee of the Bank for International Settlements, established at the end of 1974, with some 60 member central banks."
+  },
+  {
+   "id": "C02-023",
+   "level": "intermediate",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "What is the key objective of the credit risk management function?",
+   "options": [
+    "To eliminate all credit exposure arising from lending and trading",
+    "To maximise lending volumes so that interest revenue grows as fast as possible",
+    "To maximise risk-adjusted return within acceptable credit exposure limits",
+    "To set the firm's market risk limits and stop-loss limits"
+   ],
+   "answer": 2,
+   "explanation": "The function aims to maximise the institution's risk-adjusted rate of return by maintaining credit risk exposure within acceptable limits."
+  },
+  {
+   "id": "C02-024",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Which of the following correctly allocates responsibility for an institution's credit risk strategy?",
+   "options": [
+    "Board approves and reviews it at least annually; senior management implements it",
+    "Senior management approves it annually; the board implements it",
+    "The credit risk function approves it; the board reviews it every two years",
+    "The board approves it once on launch; the trading desks then implement it day to day"
+   ],
+   "answer": 0,
+   "explanation": "The board has ultimate responsibility for approving and, at least annually, reviewing the strategy; senior management implements it."
+  },
+  {
+   "id": "C02-025",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Which of the following are included in a sound firm-wide credit risk management policy?\nI. Credit analysis by counterparty, country and sector, including KYC checks\nII. Decisions on granting credit made independently of the trading areas\nIII. Integration of the credit risk policy with the firm's general business strategy\nIV. Reliance on external agency ratings in place of the firm's own analysis",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "II, III and IV only",
+    "I, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "I-III are listed; external ratings are of limited value to a sophisticated credit risk function, so IV is not part of the policy."
+  },
+  {
+   "id": "C02-026",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Which of the following is NOT a reason given for external agency ratings being of limited value to a sophisticated credit risk management function?",
+   "options": [
+    "They are often too historic",
+    "They are not detailed enough for the firm's needs",
+    "They are less sensitive to change than the firm's own analysis",
+    "They are updated too frequently to be relied on"
+   ],
+   "answer": 3,
+   "explanation": "External ratings are criticised as too historic, insufficiently detailed and not as sensitive to changes; frequency of updating is not a criticism raised."
+  },
+  {
+   "id": "C02-027",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "A bank is deciding which credit mitigation tools fall within its portfolio-level, rather than individual-level, techniques. Which of the following is a portfolio-level technique?",
+   "options": [
+    "Credit limits",
+    "Netting",
+    "Underwriting standards",
+    "Loan sales"
+   ],
+   "answer": 3,
+   "explanation": "Portfolio-level techniques are diversification, asset securitisation, loan sales and credit derivatives; the others are individual-level techniques."
+  },
+  {
+   "id": "C02-028",
+   "level": "intermediate",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "By what process does a central counterparty (CCP) become the counterparty to a trade?",
+   "options": [
+    "Netting",
+    "Securitisation",
+    "Gating",
+    "Novation"
+   ],
+   "answer": 3,
+   "explanation": "CCPs become the counterparty through novation, becoming the buyer to each seller and the seller to each buyer."
+  },
+  {
+   "id": "C02-029",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "How does a central counterparty (CCP) differ from a clearing house acting only as an intermediary between buyer and seller?",
+   "options": [
+    "The CCP guarantees the contract only after a member defaults",
+    "The CCP nets payments but leaves the counterparty risk with the members",
+    "The CCP only facilitates completion without assuming any risk",
+    "The CCP itself becomes buyer to every seller and seller to every buyer"
+   ],
+   "answer": 3,
+   "explanation": "Through novation the CCP assumes the counterparty risk, protecting the transacting parties from the default of others."
+  },
+  {
+   "id": "C02-030",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Which of the following form part of the evaluation carried out under underwriting standards?\nI. A review of the borrower's cash flow and financial statements\nII. Consideration of earnings, profit margin and outstanding debt\nIII. Analysis of industry variables such as competitive pressures and product cycles\nIV. Controlling the terms of the loan, eg, limiting loan size",
+   "options": [
+    "I, II, III and IV",
+    "I and II only",
+    "I, II and III only",
+    "II, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "All four items are listed as part of the evaluation of a borrower's creditworthiness under underwriting standards."
+  },
+  {
+   "id": "C02-031",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "A lender restricts the size of a loan, sets a repayment schedule and demands extra collateral because the borrower is higher risk. Under which mitigation technique does the workbook list these controls on loan terms?",
+   "options": [
+    "Credit limits",
+    "Underwriting standards",
+    "Diversification",
+    "Credit derivatives"
+   ],
+   "answer": 1,
+   "explanation": "Controlling the terms of the loan (size, repayment schedule, additional collateral) is listed as part of underwriting standards."
+  },
+  {
+   "id": "C02-032",
+   "level": "intermediate",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "What are credit limits?",
+   "options": [
+    "Minimum ratings that a borrower must hold before receiving a loan from the firm",
+    "The maximum loss a firm will accept on a trading position",
+    "Daily margin calls made by a clearing house on its members",
+    "Maximum limits on all aspects of credit exposure to a particular counterparty"
+   ],
+   "answer": 3,
+   "explanation": "Credit limits are maximum limits for all aspects of credit exposure, including lending, set to prevent too much exposure to a particular counterparty; a maximum trading loss is a stop-loss limit."
+  },
+  {
+   "id": "C02-033",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Two firms trade a swap and each posts collateral for the value of its total obligation to the other. What type of collateral arrangement is this?",
+   "options": [
+    "Bilateral",
+    "Unilateral",
+    "Netted",
+    "Novated"
+   ],
+   "answer": 0,
+   "explanation": "A bilateral arrangement allows two-sided obligations such as a swap, with both parties posting collateral for their total obligation."
+  },
+  {
+   "id": "C02-034",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Under a collateral arrangement, at any point in time only the party that is the net obligor posts collateral, and only for the value of the net obligation. What is this arrangement called?",
+   "options": [
+    "Netted",
+    "Bilateral",
+    "Unilateral",
+    "Initial margin"
+   ],
+   "answer": 0,
+   "explanation": "In a netted arrangement the net obligor posts collateral for just the net obligation; under a bilateral arrangement both parties post for their total obligation."
+  },
+  {
+   "id": "C02-035",
+   "level": "intermediate",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "In a typical collateral arrangement, what is the collateral provided upfront by the buyer to the seller known as?",
+   "options": [
+    "Variation margin",
+    "Initial margin",
+    "Credit risk premium",
+    "Liquidity reserve"
+   ],
+   "answer": 1,
+   "explanation": "Collateral provided upfront by the buyer to the seller is known as initial margin; variation margin reflects later changes in value."
+  },
+  {
+   "id": "C02-036",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Which of the following are benefits of cash (payment) netting?\nI. Reduced settlement risk\nII. Reduced transaction costs\nIII. Reduced communication expenses\nIV. Removal of the need for collateral",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "I, III and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 1,
+   "explanation": "Netting cash flows to one payment per currency reduces settlement risk, transaction costs and communication expenses; it does not remove the need for collateral."
+  },
+  {
+   "id": "C02-037",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "In the workbook's cash netting illustration, party C defaults. With no netting party B's replacement cost would be £6 million. What would it be once a netting agreement exists between each party?",
+   "options": [
+    "£3 million",
+    "£6 million",
+    "£2 million",
+    "£4 million"
+   ],
+   "answer": 0,
+   "explanation": "With netting the replacement costs fall to £2 million for party A and £3 million for party B (from £4 million and £6 million)."
+  },
+  {
+   "id": "C02-038",
+   "level": "intermediate",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "An efficient or optimal portfolio is one that does which of the following?",
+   "options": [
+    "Holds only investment grade bonds and government securities",
+    "Contains loans to borrowers in a single industry sector",
+    "Gives the highest possible return regardless of the level of risk taken",
+    "Gives the greatest expected return for a given level of risk"
+   ],
+   "answer": 3,
+   "explanation": "An efficient portfolio provides either the greatest expected return for a given level of risk or the lowest risk for a given expected return."
+  },
+  {
+   "id": "C02-039",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "An investor holding a sun cream retailer adds an umbrella shop to the portfolio. On what principle does this reduce risk?",
+   "options": [
+    "The two businesses' earnings are positively correlated",
+    "The two businesses' earnings are negatively correlated",
+    "Both businesses carry the same credit rating",
+    "The umbrella shop guarantees the sun cream shop's debts"
+   ],
+   "answer": 1,
+   "explanation": "Diversification spreads investment across negatively correlated sectors, so combined earnings are less volatile than either business alone."
+  },
+  {
+   "id": "C02-040",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Why is asset securitisation attractive to both seller and investor?",
+   "options": [
+    "It lets the seller keep the credit risk while earning a fee",
+    "It gives investors a guarantee from a central counterparty against any default",
+    "It converts the loans into exchange-traded derivatives",
+    "It removes the seller's exposure and diversifies investors across many loans"
+   ],
+   "answer": 3,
+   "explanation": "Pooling and selling loans removes the seller's credit exposure, while investors' diversification across many loans reduces their overall credit risk."
+  },
+  {
+   "id": "C02-041",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "A bank arranges a large loan to finance a takeover and then sells the loan to other investors. What is the main attraction of this loan sale for the bank?",
+   "options": [
+    "It keeps the credit risk but removes the liquidity risk",
+    "It converts the loan into a credit default swap",
+    "It transfers the risk while keeping the interest income",
+    "It earns a fee on the loan while the buyer assumes the credit risk"
+   ],
+   "answer": 3,
+   "explanation": "With loan sales the firm earns a fee from the original loan but the new investor assumes the credit risk."
+  },
+  {
+   "id": "C02-042",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Like other OTC products, credit derivatives expose the user to which of the following risks?\nI. Operational risk\nII. Counterparty risk\nIII. Basis risk\nIV. Legal risk",
+   "options": [
+    "I and II only",
+    "II, III and IV only",
+    "I, II and IV only",
+    "I, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "The workbook lists operational, counterparty, liquidity and legal risk; basis risk is not among those named."
+  },
+  {
+   "id": "C02-043",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Credit derivatives are attractive for each of the following reasons EXCEPT:",
+   "options": [
+    "They help reduce undesirable credit risk concentrations",
+    "They remove the need for a credit risk management function",
+    "They allow exposure to a party without a direct relationship with it",
+    "They transfer credit risk without harming the customer relationship"
+   ],
+   "answer": 1,
+   "explanation": "The three stated attractions are better mitigation and diversification, customising exposure without a direct relationship, and transferring risk without affecting the customer relationship."
+  },
+  {
+   "id": "C02-044",
+   "level": "intermediate",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "In a credit default swap (CDS), which party makes the contingent payment following a credit event of the reference entity?",
+   "options": [
+    "The protection buyer",
+    "The protection seller",
+    "The reference entity",
+    "The clearing house"
+   ],
+   "answer": 1,
+   "explanation": "The protection buyer pays a periodic or one-off fee; the protection seller makes the contingent payment after a credit event."
+  },
+  {
+   "id": "C02-045",
+   "level": "advanced",
+   "section": "2. Credit Risk Management and Reporting",
+   "question": "Which of the following is NOT part of the common definition of a credit event in a credit default swap?",
+   "options": [
+    "Receivership",
+    "A fall in the reference entity's share price",
+    "Material adverse restructuring of debt",
+    "Failure to meet payment obligations when due"
+   ],
+   "answer": 1,
+   "explanation": "A credit event is commonly defined as bankruptcy, insolvency, receivership, material adverse restructuring of debt or failure to meet payment obligations when due."
+  },
+  {
+   "id": "C02-046",
+   "level": "intermediate",
+   "section": "3. Market Risk",
+   "question": "How is market risk defined?",
+   "options": [
+    "The risk of loss caused by a counterparty failing to meet its obligations or repay monies due",
+    "The risk that liabilities cannot be met when they fall due",
+    "The risk that a model breaks down because its assumptions are violated",
+    "The risk of loss of earnings or capital from changes in the value of financial instruments"
+   ],
+   "answer": 3,
+   "explanation": "Market risk is the risk of loss of earnings or capital arising from changes in the value of financial instruments; the others describe credit, funding liquidity and model risk."
+  },
+  {
+   "id": "C02-047",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "When investing in a company's shares, which of the following is a direct (specific) market risk factor?",
+   "options": [
+    "The level of interest rates",
+    "Political events affecting the company's home market",
+    "The strength of the company's management team",
+    "Environmental effects on the wider economy"
+   ],
+   "answer": 2,
+   "explanation": "Direct factors directly reflect the company's performance, such as its balance sheet, vision, management and policy; the others are indirect (systemic) factors."
+  },
+  {
+   "id": "C02-048",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "What is the stated aim of managing market risk in the financial services sector?",
+   "options": [
+    "To eradicate market risk from all trading portfolios",
+    "To transfer all market risk to central counterparties via novation",
+    "To avoid any product whose price is uncertain",
+    "To understand and quantify the risk rather than eradicate it"
+   ],
+   "answer": 3,
+   "explanation": "The sector uses market risk to make profit, so the aim is not to eradicate it but to understand and quantify it."
+  },
+  {
+   "id": "C02-049",
+   "level": "intermediate",
+   "section": "3. Market Risk",
+   "question": "Foreign exchange risk affects any portfolio with cash flows denominated in which currency?",
+   "options": [
+    "The base currency of the business",
+    "Any currency subject to negative interest rates",
+    "The currency of the portfolio's largest counterparty",
+    "A currency other than the base currency of the business"
+   ],
+   "answer": 3,
+   "explanation": "FX risk arises from adverse exchange rate movements and affects cash flows in a currency other than the business's base currency."
+  },
+  {
+   "id": "C02-050",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "During a market shock, investors flock to government bonds and the debt of private issuers falls in value. Under which category of market risk does the workbook describe this 'flight to quality'?",
+   "options": [
+    "Basis risk",
+    "Credit risk, as a form of price level risk",
+    "Volatility risk",
+    "Liquidity risk"
+   ],
+   "answer": 1,
+   "explanation": "Market-wide credit risk, listed under price level risk, typically rises during market shocks and periods of 'flight to quality'."
+  },
+  {
+   "id": "C02-051",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "Which of the following are listed as forms of price level risk?\nI. Foreign exchange rate risk\nII. Interest rate risk\nIII. Basis risk\nIV. Commodity price risk",
+   "options": [
+    "I and II only",
+    "I, II and IV only",
+    "I, II and III only",
+    "II, III and IV only"
+   ],
+   "answer": 1,
+   "explanation": "Price level risk includes FX, interest rate, credit, equity price and commodity price risk; basis risk is a separate type of market risk."
+  },
+  {
+   "id": "C02-052",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "Markets become much more volatile than usual. What effect does the workbook say this has on options?",
+   "options": [
+    "Pricing becomes easier and options become cheaper for buyers",
+    "Options cease to carry any basis risk",
+    "Options become fully liquid at all strike prices",
+    "Pricing becomes harder and options become more expensive"
+   ],
+   "answer": 3,
+   "explanation": "Volatility risk particularly affects options: when the market is volatile, pricing an option is more difficult and options become more expensive."
+  },
+  {
+   "id": "C02-053",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "A trader hedges a cash position with a futures contract, but as expiry approaches the futures price moves away from the price of the underlying cash instrument. Which type of market risk is this?",
+   "options": [
+    "Volatility risk",
+    "Basis risk",
+    "Liquidity risk",
+    "Price level risk"
+   ],
+   "answer": 1,
+   "explanation": "Basis risk arises when an exposure is offset with an instrument that behaves similarly but not identically, as in the futures/cash example."
+  },
+  {
+   "id": "C02-054",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "Which of the following is NOT one of the main types of market risk described in the workbook?",
+   "options": [
+    "Price level risk",
+    "Volatility risk",
+    "Settlement risk",
+    "Basis risk"
+   ],
+   "answer": 2,
+   "explanation": "The main types of market risk are price level, volatility, liquidity and basis risk; settlement risk is a form of credit risk."
+  },
+  {
+   "id": "C02-055",
+   "level": "intermediate",
+   "section": "3. Market Risk",
+   "question": "When a probability distribution is depicted as a graph, what is shown on the vertical axis?",
+   "options": [
+    "Probability of occurrence",
+    "Possible outcome",
+    "Standard deviation",
+    "Confidence level"
+   ],
+   "answer": 0,
+   "explanation": "Probability distributions show the probability of occurrence on the vertical axis and the possible outcome on the horizontal axis."
+  },
+  {
+   "id": "C02-056",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "Which of the following is NOT an attribute of a normal distribution curve?",
+   "options": [
+    "It is continuous",
+    "It is skewed towards its mode",
+    "It is symmetrical about its mean",
+    "It is defined by its mean and standard deviation"
+   ],
+   "answer": 1,
+   "explanation": "A normal distribution is continuous, symmetrical about its mean and defined by its mean and standard deviation; it is not skewed."
+  },
+  {
+   "id": "C02-057",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "What is the median of the following data set: 2, 4, 4, 5, 7, 8?",
+   "options": [
+    "4.5",
+    "4",
+    "5",
+    "5.5"
+   ],
+   "answer": 0,
+   "explanation": "With an even number of entries the median is the sum of the two middle numbers (4 and 5) divided by two, ie, 4.5; 4 is the mode and 5 the mean."
+  },
+  {
+   "id": "C02-058",
+   "level": "intermediate",
+   "section": "3. Market Risk",
+   "question": "Which measure of central value is the value with the greatest frequency of occurrence?",
+   "options": [
+    "The mean",
+    "The median",
+    "The mode",
+    "The standard deviation"
+   ],
+   "answer": 2,
+   "explanation": "The mode is the most frequently occurring value; the median is the middle value and the mean is the average."
+  },
+  {
+   "id": "C02-059",
+   "level": "intermediate",
+   "section": "3. Market Risk",
+   "question": "An equity is highly volatile. What would you expect of its standard deviation?",
+   "options": [
+    "It will be low",
+    "It will be high",
+    "It will equal the mean",
+    "It will be zero"
+   ],
+   "answer": 1,
+   "explanation": "Standard deviation measures dispersion from the mean, so a highly volatile equity will have a high SD."
+  },
+  {
+   "id": "C02-060",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "The mean historical price of an instrument is £1. Assuming a normal distribution, how confident can we be that tomorrow's price will be more than £1?",
+   "options": [
+    "50%",
+    "95%",
+    "99%",
+    "68%"
+   ],
+   "answer": 0,
+   "explanation": "As the normal distribution is symmetrical about the mean, we are 50% confident tomorrow's price will exceed the £1 mean; knowledge of SD is needed for a 95% level."
+  },
+  {
+   "id": "C02-061",
+   "level": "intermediate",
+   "section": "3. Market Risk",
+   "question": "How is value at risk (VaR) formally defined?",
+   "options": [
+    "The average loss in the tail of the distribution beyond a specified confidence level",
+    "The difference between actual daily trading exposure and predicted loss",
+    "The maximum loss that can occur with a specified confidence over a specified period",
+    "The current obligation outstanding plus potential future exposure"
+   ],
+   "answer": 2,
+   "explanation": "VaR is the maximum loss that can occur with a specified confidence over a specified period; the tail average describes expected shortfall."
+  },
+  {
+   "id": "C02-062",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "A portfolio's one-week VaR is stated as £1 million in 99 weeks out of 100. How should this be interpreted?",
+   "options": [
+    "It will lose exactly £1m in one week out of every 100",
+    "It cannot lose more than £1m in any week",
+    "It is predicted to lose less than £1m in 99 weeks out of 100",
+    "It is predicted to lose more than £1m in 99 weeks out of 100"
+   ],
+   "answer": 2,
+   "explanation": "The estimate means losses are predicted to be less than £1 million over 99 weeks out of 100, based on current composition and recent conditions."
+  },
+  {
+   "id": "C02-063",
+   "level": "intermediate",
+   "section": "3. Market Risk",
+   "question": "Which method of calculating VaR is described as the simplest and the least controversial?",
+   "options": [
+    "Correlation simulation",
+    "Variance/covariance simulation",
+    "Stress testing",
+    "Historical simulation"
+   ],
+   "answer": 3,
+   "explanation": "Historical simulation uses actual historic returns and is least controversial because it is based on actual data."
+  },
+  {
+   "id": "C02-064",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "Which of the following is a limitation, rather than a benefit, of VaR?",
+   "options": [
+    "It provides a statistical probability of potential loss",
+    "It can assess the correlation between different assets",
+    "It translates portfolio risks into a common standard",
+    "It does not account for liquidity risk"
+   ],
+   "answer": 3,
+   "explanation": "Not accounting for liquidity risk is a limitation; the other three are listed benefits of VaR."
+  },
+  {
+   "id": "C02-065",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "For which of the following would VaR be least useful, according to the workbook?",
+   "options": [
+    "Derivative instruments",
+    "Bonds",
+    "Currency instruments",
+    "Loans and deposits"
+   ],
+   "answer": 3,
+   "explanation": "VaR depends on accurate historical market values, so it is less useful for loans and deposits because of their long-term maturities."
+  },
+  {
+   "id": "C02-066",
+   "level": "intermediate",
+   "section": "3. Market Risk",
+   "question": "Expected shortfall is also known by which of the following names?",
+   "options": [
+    "Potential future exposure",
+    "Conditional value at risk (CVaR)",
+    "Loss given default",
+    "Credit risk premium"
+   ],
+   "answer": 1,
+   "explanation": "Expected shortfall is also known as CVaR, average VaR, mean excess loss and expected tail loss."
+  },
+  {
+   "id": "C02-067",
+   "level": "intermediate",
+   "section": "3. Market Risk",
+   "question": "What is the risk that a mathematical model breaks down because its assumptions are violated or its data is incorrect?",
+   "options": [
+    "Model risk",
+    "Basis risk",
+    "Volatility risk",
+    "Issuer risk"
+   ],
+   "answer": 0,
+   "explanation": "This is model risk, which is tested through back testing and stress testing."
+  },
+  {
+   "id": "C02-068",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "Which of the following statements about back testing is correct?",
+   "options": [
+    "It compares actual daily trading exposure with the predicted VaR figure",
+    "It tests the VaR model against extreme but plausible market event scenarios",
+    "It is usually performed monthly by the front office",
+    "It is designed to generate worst-case results"
+   ],
+   "answer": 0,
+   "explanation": "Back testing compares actual exposure with predicted VaR, usually daily by the financial reporting function; testing against extreme scenarios is stress testing."
+  },
+  {
+   "id": "C02-069",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "Which of the following statements about stress testing is correct?",
+   "options": [
+    "Stress tests are designed to generate worst-case results",
+    "There is no standard way of stress testing",
+    "Stress tests focus mainly on loan books",
+    "Stress test results cannot be fed back into VaR"
+   ],
+   "answer": 1,
+   "explanation": "There is no standard way of stress testing (though the BIS surveys common practice); stress tests are not designed to give worst-case results and focus mainly on traded portfolios."
+  },
+  {
+   "id": "C02-070",
+   "level": "advanced",
+   "section": "3. Market Risk",
+   "question": "How do stress testing and back testing relate to major risk management tools such as VaR?",
+   "options": [
+    "They work as a complement rather than a supplement",
+    "They work as a supplement rather than a complement",
+    "They replace VaR in the risk framework",
+    "They are only used where VaR cannot be calculated"
+   ],
+   "answer": 0,
+   "explanation": "The workbook states that stress testing and back testing work as a complement, rather than a supplement, to tools such as VaR."
+  },
+  {
+   "id": "C02-071",
+   "level": "intermediate",
+   "section": "4. Market Risk Management and Reporting",
+   "question": "At which two levels do market risk management techniques operate?",
+   "options": [
+    "Portfolio (micro) and organisational (macro)",
+    "Individual (micro) and portfolio (macro)",
+    "Trade (micro) and portfolio (macro)",
+    "Desk (micro) and market-wide (macro)"
+   ],
+   "answer": 0,
+   "explanation": "Market risk techniques operate at the portfolio (micro) and organisational (macro) levels."
+  },
+  {
+   "id": "C02-072",
+   "level": "intermediate",
+   "section": "4. Market Risk Management and Reporting",
+   "question": "Which instruments are described as the main financial instruments used in hedging?",
+   "options": [
+    "Bonds, equities and loans",
+    "Credit-linked notes and gilts",
+    "Futures, options and swaps",
+    "Securitisation products and SPVs"
+   ],
+   "answer": 2,
+   "explanation": "The main instruments used in hedging are derivatives, in particular futures, options and swaps."
+  },
+  {
+   "id": "C02-073",
+   "level": "advanced",
+   "section": "4. Market Risk Management and Reporting",
+   "question": "An investor holds an equity and fears a market decline. Which hedge does the workbook use as an example?",
+   "options": [
+    "Selling a put option on the stock",
+    "Buying a call option on the stock",
+    "Buying a put option on the stock",
+    "Entering a credit default swap"
+   ],
+   "answer": 2,
+   "explanation": "A put option gives the buyer the right to sell the stock at the strike price, protecting against adverse market movements."
+  },
+  {
+   "id": "C02-074",
+   "level": "advanced",
+   "section": "4. Market Risk Management and Reporting",
+   "question": "What trade-off does the decision to hedge involve?",
+   "options": [
+    "The level of VaR against the level of expected shortfall on the position",
+    "Credit limits against market risk limits",
+    "The risk of adverse movement against the cost of the hedge",
+    "The bid-offer spread against market depth"
+   ],
+   "answer": 2,
+   "explanation": "The decision to hedge is a trade-off between the risk of adverse movement and the cost of the hedge, such as the option premium."
+  },
+  {
+   "id": "C02-075",
+   "level": "advanced",
+   "section": "4. Market Risk Management and Reporting",
+   "question": "Why is it difficult to achieve a perfect offset of risk through hedging?",
+   "options": [
+    "It removes credit risk but leaves all market risk in place",
+    "Hedges can only be executed on exchange-traded markets",
+    "It introduces or exacerbates basis, credit and operational risk",
+    "Derivatives cannot be used to hedge currency risk"
+   ],
+   "answer": 2,
+   "explanation": "Hedging introduces or exacerbates other risks such as basis risk, credit risk and operational risk."
+  },
+  {
+   "id": "C02-076",
+   "level": "advanced",
+   "section": "4. Market Risk Management and Reporting",
+   "question": "A firm has set market risk limits for its trading desks. What can be concluded about its credit limits?",
+   "options": [
+    "Credit limits are automatically set at the same level",
+    "Nothing; credit limits are established separately",
+    "Credit limits are no longer needed for those desks",
+    "Credit limits must be expressed in VaR terms"
+   ],
+   "answer": 1,
+   "explanation": "The existence of market risk limits does not assume the existence of credit limits; they are established separately, and vice versa."
+  },
+  {
+   "id": "C02-077",
+   "level": "intermediate",
+   "section": "4. Market Risk Management and Reporting",
+   "question": "What is the maximum loss an organisation is prepared to make on a portfolio or transaction called?",
+   "options": [
+    "A credit limit or counterparty limit",
+    "A market risk limit or stop-loss limit",
+    "An initial margin or variation margin",
+    "A position limit or concentration limit"
+   ],
+   "answer": 1,
+   "explanation": "This is the market risk limit or stop-loss limit, which may be expressed in terms of VaR."
+  },
+  {
+   "id": "C02-078",
+   "level": "advanced",
+   "section": "4. Market Risk Management and Reporting",
+   "question": "Which of the following is a potential problem of setting risk limits using oversimplified risk measurements?",
+   "options": [
+    "Traders may take risks they know the measure ignores",
+    "Limits must be tightened, which raises the firm's profit",
+    "Limits become unnecessary once VaR is reported",
+    "Credit limits must then be set at the same level"
+   ],
+   "answer": 0,
+   "explanation": "Oversimplified measures mean limits are inflated (hurting potential profit) and traders may exploit the inaccuracy of the risk measurement."
+  },
+  {
+   "id": "C02-079",
+   "level": "advanced",
+   "section": "4. Market Risk Management and Reporting",
+   "question": "In the good practice market risk framework, what does 'independent' monitoring and reporting mean?",
+   "options": [
+    "A separately accountable function reporting directly to senior management",
+    "A function staffed by the front office but audited annually by internal audit",
+    "An external firm appointed by the regulator",
+    "A committee of traders reporting to the board"
+   ],
+   "answer": 0,
+   "explanation": "'Independent' means a separately accountable function reporting directly to senior management."
+  },
+  {
+   "id": "C02-080",
+   "level": "advanced",
+   "section": "4. Market Risk Management and Reporting",
+   "question": "Which of the following are features of a good practice framework for market risk?\nI. A clearly defined market risk management policy\nII. VaR as a common measure of market risk exposure, adequately reported\nIII. Independent validation of market pricing and of VaR models\nIV. Front-office traders validating their own closing prices",
+   "options": [
+    "I and II only",
+    "II, III and IV only",
+    "I, II and III only",
+    "I, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "The framework requires independent review of front-office closing prices, so IV contradicts good practice."
+  },
+  {
+   "id": "C02-081",
+   "level": "intermediate",
+   "section": "5. Liquidity Risk",
+   "question": "Liquidity risk management is predominantly concerned with which two main variables?",
+   "options": [
+    "Price and volatility",
+    "Capital and earnings",
+    "Cash and time",
+    "Credit and collateral"
+   ],
+   "answer": 2,
+   "explanation": "Liquidity risk concerns itself predominantly with cash and time."
+  },
+  {
+   "id": "C02-082",
+   "level": "intermediate",
+   "section": "5. Liquidity Risk",
+   "question": "What is funding liquidity risk?",
+   "options": [
+    "The risk that an asset cannot be sold at or near its current market value when required",
+    "The risk that a fund cannot pay out redeemed units in time",
+    "The risk that an institution cannot meet its liabilities as they fall due",
+    "The risk that market makers withdraw from a market"
+   ],
+   "answer": 2,
+   "explanation": "Funding liquidity risk is a shortfall of available cash to meet liabilities as they become due; the others describe asset and fund liquidity risk."
+  },
+  {
+   "id": "C02-083",
+   "level": "intermediate",
+   "section": "5. Liquidity Risk",
+   "question": "What does asset and liability management aim to do?",
+   "options": [
+    "Match cash flow timings so receipts exceed liabilities due",
+    "Invest in securities with identical maturity dates",
+    "Hold only assets that can be pledged as collateral",
+    "Link all cash receipts to the performance of an index"
+   ],
+   "answer": 0,
+   "explanation": "Asset and liability management matches the timings of cash flows against liabilities, ensuring cash received exceeds liabilities due."
+  },
+  {
+   "id": "C02-084",
+   "level": "advanced",
+   "section": "5. Liquidity Risk",
+   "question": "A firm invests in a range of securities with varying maturity dates so that it receives regular flows of income and maturing capital. Which liquidity technique is this?",
+   "options": [
+    "Gating",
+    "Asset securitisation",
+    "A maturity ladder",
+    "Netting"
+   ],
+   "answer": 2,
+   "explanation": "Maturity ladders involve investing in securities with varying maturity dates to ensure regular cash flows of income and capital."
+  },
+  {
+   "id": "C02-085",
+   "level": "advanced",
+   "section": "5. Liquidity Risk",
+   "question": "A firm expects a cash receipt from an investment whose amount is linked to the performance of an index. How would this receipt be classified?",
+   "options": [
+    "As an actual cash receipt",
+    "As a contractual cash receipt",
+    "As a liquidity reserve",
+    "As an unencumbered asset"
+   ],
+   "answer": 0,
+   "explanation": "Contractual receipts are predetermined, fixed amounts on a set date; receipts linked to the performance of an index are actual."
+  },
+  {
+   "id": "C02-086",
+   "level": "advanced",
+   "section": "5. Liquidity Risk",
+   "question": "Asset liquidity risk is described as essentially a subset of which other risk?",
+   "options": [
+    "Credit risk",
+    "Operational risk",
+    "Funding liquidity risk",
+    "Market risk"
+   ],
+   "answer": 3,
+   "explanation": "Asset liquidity risk, the inability to sell an asset at or near its market value, is essentially a subset of market risk."
+  },
+  {
+   "id": "C02-087",
+   "level": "advanced",
+   "section": "5. Liquidity Risk",
+   "question": "A fund manager cannot satisfy redemption requests and temporarily freezes outflows from the fund. What is this practice called, and what is its main drawback?",
+   "options": [
+    "Gating; it destroys the remaining value of the fund",
+    "Netting; it has serious reputational consequences",
+    "Gating; it has serious reputational consequences",
+    "Novation; it increases the fund's settlement risk"
+   ],
+   "answer": 2,
+   "explanation": "Freezing outflows is known as gating; it may help preserve remaining asset value but has serious reputational consequences for the manager."
+  },
+  {
+   "id": "C02-088",
+   "level": "advanced",
+   "section": "5. Liquidity Risk",
+   "question": "Which of the following statements about Northern Rock in September 2007 is correct?",
+   "options": [
+    "It was insolvent but had no short-term liquidity issues",
+    "It failed because of a sovereign bond default",
+    "It suffered short-term liquidity issues despite being solvent",
+    "It received no financial assistance from the UK Government"
+   ],
+   "answer": 2,
+   "explanation": "Over-exposed to sub-prime mortgages, Northern Rock suffered short-term liquidity issues despite being solvent and received huge UK Government assistance."
+  },
+  {
+   "id": "C02-089",
+   "level": "intermediate",
+   "section": "5. Liquidity Risk",
+   "question": "Which two standardised liquidity measures were introduced by Basel III?",
+   "options": [
+    "Value at risk and expected shortfall",
+    "The liquidity coverage ratio and net stable funding ratio",
+    "The bid-offer spread and market depth",
+    "Potential future exposure and loss given default"
+   ],
+   "answer": 1,
+   "explanation": "Basel III introduced the LCR and the NSFR to help assess liquidity risks on a common basis across banking institutions."
+  },
+  {
+   "id": "C02-090",
+   "level": "advanced",
+   "section": "5. Liquidity Risk",
+   "question": "Which of the following correctly distinguishes the two Basel III liquidity measures?",
+   "options": [
+    "LCR compares available with required stable funding; NSFR covers short-term obligations only",
+    "NSFR compares available with required stable funding; LCR covers short-term obligations",
+    "Both ratios measure the same highly liquid assets over different periods",
+    "LCR measures market depth; NSFR measures bid-offer spreads"
+   ],
+   "answer": 1,
+   "explanation": "The NSFR is available stable funding relative to required stable funding; the LCR relates to highly liquid assets held to meet short-term obligations."
+  },
+  {
+   "id": "C02-091",
+   "level": "intermediate",
+   "section": "5. Liquidity Risk",
+   "question": "In the bid-offer spread, what is the 'bid price'?",
+   "options": [
+    "The price at which the institution will sell an asset",
+    "The midpoint between buying and selling prices",
+    "The price at which the last trade was executed",
+    "The price at which the institution will buy an asset"
+   ],
+   "answer": 3,
+   "explanation": "The bid price is the price at which the institution will buy; the offer price is the price at which it will sell."
+  },
+  {
+   "id": "C02-092",
+   "level": "advanced",
+   "section": "5. Liquidity Risk",
+   "question": "Asset P has a smaller ratio of bid-offer spread to mid-price than Asset Q. What can be concluded?",
+   "options": [
+    "Asset Q is more liquid than Asset P",
+    "Asset P has the lower resilience",
+    "Asset Q has the greater market depth",
+    "Asset P is more liquid than Asset Q"
+   ],
+   "answer": 3,
+   "explanation": "When comparing products using the ratio of spread to mid-price, the smaller the ratio, the more liquid the asset."
+  },
+  {
+   "id": "C02-093",
+   "level": "advanced",
+   "section": "5. Liquidity Risk",
+   "question": "Which measure of asset liquidity evaluates the time needed to trade a certain quantity of an asset at a prescribed cost, and would be expected to be higher for illiquid assets?",
+   "options": [
+    "Immediacy",
+    "Resilience",
+    "Market depth",
+    "Bid-offer spread"
+   ],
+   "answer": 0,
+   "explanation": "Immediacy measures the time needed to trade a quantity at a prescribed cost and would be higher in illiquid assets."
+  },
+  {
+   "id": "C02-094",
+   "level": "advanced",
+   "section": "5. Liquidity Risk",
+   "question": "Which of the following statements about resilience as a measure of asset liquidity is correct?",
+   "options": [
+    "It would be expected to be higher for liquid assets than illiquid ones",
+    "It measures the time needed to trade a quantity at a set cost",
+    "It can be determined from a single day's closing prices without historic data",
+    "It is the amount that can be traded at various spreads"
+   ],
+   "answer": 0,
+   "explanation": "Resilience measures how quickly prices recover after a large transaction; it is higher for liquid assets and needs historic data over a period of time."
+  },
+  {
+   "id": "C02-095",
+   "level": "advanced",
+   "section": "5. Liquidity Risk",
+   "question": "Which of the following is NOT one of the key measures of asset liquidity risk?",
+   "options": [
+    "Market depth",
+    "Net stable funding ratio",
+    "Immediacy",
+    "Resilience"
+   ],
+   "answer": 1,
+   "explanation": "The key measures of asset liquidity risk are the bid-offer spread, market depth, immediacy and resilience; the NSFR is a Basel III funding measure."
+  },
+  {
+   "id": "C02-096",
+   "level": "intermediate",
+   "section": "6. Liquidity Risk Management and Reporting",
+   "question": "What is described as the most readily available source of liquidity for financial firms?",
+   "options": [
+    "New equity issues",
+    "Sales of loan portfolios",
+    "Operating cash flows",
+    "Long-term debt issuance"
+   ],
+   "answer": 2,
+   "explanation": "The most readily available source is operating cash flows from interest and principal on existing assets, service fees and funds from transactions."
+  },
+  {
+   "id": "C02-097",
+   "level": "advanced",
+   "section": "6. Liquidity Risk Management and Reporting",
+   "question": "A firm holds government securities as a liquidity reserve, but some have been pledged as collateral for another transaction. Why can those pledged securities not serve as part of the reserve?",
+   "options": [
+    "Government securities are not cash equivalents",
+    "Reserve assets must be unencumbered",
+    "Reserve assets must be held at a CCP",
+    "Pledged securities carry no market risk"
+   ],
+   "answer": 1,
+   "explanation": "Liquidity reserves must be unencumbered (not pledged as collateral for any other transaction) and easy to liquidate under adverse conditions."
+  },
+  {
+   "id": "C02-098",
+   "level": "advanced",
+   "section": "6. Liquidity Risk Management and Reporting",
+   "question": "On what basis does the workbook say firms typically sell near-term cash equivalents, such as government securities, to meet liquidity needs?",
+   "options": [
+    "On a contingency basis to meet unexpected needs",
+    "On a daily basis to fund routine operating payments",
+    "Only when instructed by the regulator",
+    "Only at the maturity of each security"
+   ],
+   "answer": 0,
+   "explanation": "Selling near-term cash equivalents is typically done on a contingency basis to meet unexpected cash needs."
+  },
+  {
+   "id": "C02-099",
+   "level": "advanced",
+   "section": "6. Liquidity Risk Management and Reporting",
+   "question": "The liquidity risk management function monitors the liquidity profile of an institution to ensure each of the following EXCEPT:",
+   "options": [
+    "That market risk limits are set in VaR terms",
+    "That an appropriate level of liquidity is maintained",
+    "That assets and liabilities are prudently managed",
+    "That inflows bear an appropriate relationship to outflows"
+   ],
+   "answer": 0,
+   "explanation": "The function ensures appropriate liquidity, prudent asset and liability management and an appropriate relationship between inflows and outflows; VaR-based limits belong to market risk management."
+  },
+  {
+   "id": "C02-100",
+   "level": "advanced",
+   "section": "6. Liquidity Risk Management and Reporting",
+   "question": "Why are the reported liquidity levels of banks and larger financial institutions important to outside parties?",
+   "options": [
+    "They replace the need for external credit ratings",
+    "They directly determine the institution's credit risk premium and external rating",
+    "They show the profit earned on trading portfolios",
+    "They are risk indicators for those investing or contracting with them"
+   ],
+   "answer": 3,
+   "explanation": "Liquidity measures are reported as part of a statutory duty and are used as risk indicators by those investing in, or contracting with, the institution."
+  }
+ ]
+}

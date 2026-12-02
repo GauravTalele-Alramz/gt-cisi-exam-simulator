@@ -1,0 +1,239 @@
+<div class="numgrid">
+  <div class="n"><b>5 / 50</b><span>exam questions from this chapter</span></div>
+  <div class="n"><b>T+2</b><span>default settlement for most securities markets</span></div>
+  <div class="n"><b>8 or 11</b><span>characters in a BIC (SWIFT) code</span></div>
+  <div class="n"><b>20</b><span>characters in an LEI (ISO 17442)</span></div>
+  <div class="n"><b>1 min</b><span>RTS 1 equity trade report deadline</span></div>
+  <div class="n"><b>5 min</b><span>RTS 2 non-equity trade report deadline</span></div>
+  <div class="n"><b>T+1 close</b><span>RTS 22 transaction report deadline</span></div>
+  <div class="n"><b>6 / 3 months</b><span>retail statement frequency (minimum / on request)</span></div>
+  <div class="n"><b>Act/365</b><span>GBP &amp; JPY money market day count</span></div>
+</div>
+
+<section class="ns">
+<h3>1. Reference Information</h3>
+<ul class="hy">
+  <li><b>Reference data = static data.</b> Its accuracy is a major factor in achieving automation; bad or incomplete reference data is a <b>common cause of trade processing errors</b>.</li>
+  <li>The reference data challenge has <span class="kn">4</span> steps: <b>gather</b> from disparate sources, <b>store</b> securely, <b>update</b> when necessary, <b>utilise</b> appropriately.</li>
+  <li>Covers instruments, clients/counterparties, <b>internal</b> entities (structure of the firm) and <b>external</b> entities (countries, exchanges, clearing houses, custodians).</li>
+  <li>Every instrument is denominated in a <b>currency</b>; each currency has a <b>public holiday calendar</b> &ndash; no trade in that currency can settle on its holidays.</li>
+  <li><b>Trading parties</b> = exchanges, counterparties and clients. <b>Settlement agents</b> = CCPs, CSDs and custodians.</li>
+  <li>Accurate reference data is needed to <b>calculate trade amounts</b> (principal, interest, commission, fees, taxes) and to <b>enrich trades</b> (value dates, settlement agents, account codes).</li>
+</ul>
+
+<div class="mnemonic"><div class="mn-word">GSUU</div><p><b>G</b>ather &middot; <b>S</b>tore &middot; <b>U</b>pdate &middot; <b>U</b>tilise &ndash; &ldquo;Get it, Stash it, Update it, Use it&rdquo;: the four parts of the reference data challenge, in order.</p></div>
+
+<h4>Reference data repositories (RDRs)</h4>
+<ul class="hy">
+  <li>Problem: many applications each hold copies of reference data, so <b>duplication causes inconsistencies</b> (eg, every system needs all currencies).</li>
+  <li>Solution: an <b>RDR</b> takes data from reliable external sources (eg, <b>Bloomberg, Refinitiv</b>) plus manual internal updates, and <b>feeds all other systems</b>.</li>
+</ul>
+<figure class="dg"><figcaption>RDR as a single hub</figcaption>
+<svg viewBox="0 0 640 220" role="img" aria-label="External sources and manual updates feed a reference data repository which feeds all business systems">
+  <defs><marker id="ch5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10" class="s-line"/></marker></defs>
+  <rect x="10" y="30" width="170" height="50" rx="8" class="s-box"/><text x="95" y="52" text-anchor="middle" class="s-text">External feeds</text><text x="95" y="70" text-anchor="middle" class="s-text">Bloomberg, Refinitiv</text>
+  <rect x="10" y="130" width="170" height="50" rx="8" class="s-box"/><text x="95" y="152" text-anchor="middle" class="s-text">Manual internal</text><text x="95" y="170" text-anchor="middle" class="s-text">updates (data team)</text>
+  <rect x="250" y="75" width="140" height="60" rx="10" class="s-box2"/><text x="320" y="101" text-anchor="middle" class="s-text inv">RDR</text><text x="320" y="120" text-anchor="middle" class="s-text inv">one golden copy</text>
+  <line x1="180" y1="55" x2="248" y2="95" class="s-line" marker-end="url(#ch5-arr)"/>
+  <line x1="180" y1="155" x2="248" y2="118" class="s-line" marker-end="url(#ch5-arr)"/>
+  <rect x="470" y="10" width="160" height="40" rx="8" class="s-accent"/><text x="550" y="35" text-anchor="middle" class="s-text">Trade capture</text>
+  <rect x="470" y="85" width="160" height="40" rx="8" class="s-accent"/><text x="550" y="110" text-anchor="middle" class="s-text">Settlement</text>
+  <rect x="470" y="160" width="160" height="40" rx="8" class="s-accent"/><text x="550" y="185" text-anchor="middle" class="s-text">Accounting / risk</text>
+  <line x1="390" y1="95" x2="468" y2="32" class="s-line" marker-end="url(#ch5-arr)"/>
+  <line x1="390" y1="105" x2="468" y2="105" class="s-line" marker-end="url(#ch5-arr)"/>
+  <line x1="390" y1="115" x2="468" y2="178" class="s-line" marker-end="url(#ch5-arr)"/>
+</svg>
+</figure>
+<table class="table table-sm table-bordered">
+  <thead><tr><th>RDR advantages</th><th>RDR disadvantages</th></tr></thead>
+  <tbody>
+    <tr><td>Consistent data across all applications</td><td>Costly to build/buy, then complex and costly to maintain</td></tr>
+    <tr><td>Fed from reliable external sources (Bloomberg, Refinitiv, exchanges, clearing houses)</td><td>Every other system must be enhanced to integrate &ndash; may be impractical for packaged software (no source code), so those need manual updates</td></tr>
+    <tr><td>Dedicated expert data team; large firms compare multiple price feeds to find the &lsquo;best&rsquo; price and spot feed errors</td><td>Team is costly to recruit/retain and hard to justify to senior management</td></tr>
+  </tbody>
+</table>
+
+<h4>Instrument reference data</h4>
+<ul class="hy">
+  <li><b>Market rules</b> give the <b>default settlement date</b> (usually <span class="kn">T+2</span>) and <b>fees/charges</b> (eg, UK <b>stamp duty</b> and <b>PTM levy</b> on qualifying LSE trades &ndash; not levied by the LSE itself). Also store normal <b>trade</b> and <b>settlement currency</b> per market.</li>
+  <li>Each instrument needs a <b>market code</b>; a <b>markets table</b> holds settlement period, settlement currency and fees.</li>
+  <li>Currencies are identified by the <span class="kn">3</span>-letter <b>ISO currency code</b> (USD, GBP, EUR).</li>
+  <li>One instrument may have many codes, so systems must support a <b>one-to-many</b> instrument-to-code relationship. A firm trading across many markets may not find ISIN the best internal identifier.</li>
+</ul>
+<table class="table table-sm table-bordered">
+  <thead><tr><th>Code</th><th>Key fact</th><th>Listed F&amp;O?</th></tr></thead>
+  <tbody>
+    <tr><td><b>ISIN</b></td><td><b>One</b> code per security even if listed on several exchanges; used by most custodians/clearing houses on messages</td><td>Some coverage</td></tr>
+    <tr><td><b>SEDOL</b></td><td>LSE system but allocated for all commonly traded securities; <b>one code per country</b> traded (4 countries = 4 SEDOLs)</td><td>Some coverage</td></tr>
+    <tr><td><b>CUSIP</b></td><td>US and Canadian exchanges/clearing houses</td><td>North America only</td></tr>
+    <tr><td><b>Ticker</b></td><td>Short description on US/Canada trading systems; UK equivalent = <b>EPIC</b>; used by Bloomberg</td><td>Yes (Bloomberg)</td></tr>
+    <tr><td><b>RIC</b></td><td>Refinitiv Instrument Code</td><td>Yes (Refinitiv)</td></tr>
+  </tbody>
+</table>
+<div class="trap"><p><b>ISIN vs SEDOL:</b> ISIN = one code for the security worldwide; SEDOL = a separate code for each country where it trades. The question &ldquo;unique identifier for each security <i>and country</i> combination&rdquo; = <b>SEDOL</b>.</p></div>
+
+<ul class="hy">
+  <li><b>Principal = quantity &times; price &times; price multiplier / price divisor.</b> Shares may be priced in pounds or pence; bonds as a <b>% of face value</b>; futures by reference to the underlying.</li>
+</ul>
+<table class="table table-sm table-bordered">
+  <thead><tr><th>Instrument</th><th>Qty</th><th>Price</th><th>Multiplier</th><th>Divisor</th><th>Principal</th></tr></thead>
+  <tbody>
+    <tr><td>Pound share</td><td>1,000</td><td>98</td><td>1</td><td>1</td><td>98,000</td></tr>
+    <tr><td>Bond</td><td>1,000,000</td><td>98</td><td>1</td><td>100</td><td>980,000</td></tr>
+    <tr><td>Treasury future</td><td>10</td><td>98</td><td>1,000,000</td><td>400 (4 quarters &times; 100%)</td><td>2,450,000</td></tr>
+  </tbody>
+</table>
+
+<h4>Interest and accrued interest</h4>
+<ul class="hy">
+  <li>For bonds store: <b>interest start date</b>, <b>next payment date</b> (together give days in period), <b>maturity date</b>, <b>rate</b>, <b>calculation method</b>.</li>
+  <li><b>30/360</b> &ndash; all months 30 days; <b>Actual/360</b> &ndash; real days, 360-day year; <b>Actual/365</b> &ndash; real days (366 in a leap year); <b>Actual/Actual</b> &ndash; conventional calendar throughout.</li>
+  <li>Pre-euro (before <span class="kn">1 Jan 1999</span>) bonds (other than US Treasuries) mostly 30/360 or Act/360; virtually all post-EMU bonds use <b>Act/Act</b>.</li>
+  <li>Act/Act formula: <b>Accrued interest = t/s &times; c/n</b> (t = days from last coupon to value date, s = days in period, c = annual rate, n = payments per year).</li>
+  <li>The <b>buyer pays the seller accrued interest</b> from the last coupon date to value date, because the buyer receives the whole next coupon.</li>
+  <li>Money markets: <b>most currencies use Actual/360</b>; exceptions <b>GBP and JPY use Actual/365</b>.</li>
+</ul>
+<table class="table table-sm table-bordered">
+  <thead><tr><th colspan="4">$1m bond, 5% coupon paid 1 Jan &amp; 1 Jul, value date 15 Feb</th></tr><tr><th>Method</th><th>Days</th><th>Divisor</th><th>Accrued (USD)</th></tr></thead>
+  <tbody>
+    <tr><td>30/360</td><td>44</td><td>360</td><td>6,111.11</td></tr>
+    <tr><td>Actual/360</td><td>45</td><td>360</td><td>6,250.00</td></tr>
+    <tr><td>Actual/365</td><td>45</td><td>365</td><td>6,164.38</td></tr>
+    <tr><td>Actual/Actual</td><td>45</td><td>181 (&times; 2 payments)</td><td>6,215.47</td></tr>
+  </tbody>
+</table>
+<div class="mnemonic"><div class="mn-word">POUNDS &amp; YEN GET 365</div><p>In wholesale money markets the <b>Pound</b> and the <b>Yen</b> count the full year (Act/365); nearly everyone else uses Act/360.</p></div>
+<ul class="hy">
+  <li>Other instrument data: name, issue date, maturity/expiry, default trading book, minimum trade size, units in issue, <b>issuer</b> (to apply an issuer-wide credit limit).</li>
+</ul>
+
+<h4>Trading party identifiers</h4>
+<ul class="hy">
+  <li><b>BIC</b> &ndash; ISO-approved Bank Identifier Code, registered by <b>SWIFT</b> (hence &ldquo;SWIFT address&rdquo;); used for professional parties. Over <span class="kn">7,500</span> live codes plus about <span class="kn">10,000</span> for manual use.</li>
+  <li><b>UK National Insurance Number</b> &ndash; needed if offering tax-sheltered products (pensions, ISAs) to UK private investors.</li>
+  <li><b>IBAN</b> &ndash; adopted by the EU in <span class="kn">2003</span>; country code + <span class="kn">2</span> check digits + up to <span class="kn">30</span> alphanumeric BBAN characters (fixed length per country). <b>No spaces when stored</b>; printed in groups of four. Not yet a messaging standard &ndash; used with BIC (ISO 9362). US is outside the system.</li>
+  <li><b>LEI</b> &ndash; created by the <b>G20</b> after the crisis, backed by ESMA; <b>non-natural persons only</b>; <span class="kn">20</span> characters, <b>ISO 17442</b>. Overseen by <b>LEI ROC</b>; issuers accredited by <b>GLEIF</b>, which keeps the global database; issued by <b>Local Operating Units</b> (eg, <b>LSE, DTCC</b>) on a cost-recovery basis.</li>
+  <li><b>MiFID II</b>: no LEI, no trade &ndash; firms cannot execute for an eligible client without its LEI. Firms must keep <b>their own</b> LEIs up to date; they have <b>no legal obligation</b> to maintain clients&rsquo; LEIs.</li>
+</ul>
+<figure class="dg"><figcaption>Anatomy of a BIC (DEUTDEFF500)</figcaption>
+<div class="flow nonum">
+  <div class="step"><b>DEUT</b><br>4 &ndash; bank code</div>
+  <div class="step"><b>DE</b><br>2 &ndash; ISO country</div>
+  <div class="step"><b>FF</b><br>2 &ndash; location (Frankfurt)</div>
+  <div class="step"><b>500</b><br>3 &ndash; branch, optional (XXX = primary office)</div>
+</div>
+</figure>
+<figure class="dg"><figcaption>Anatomy of an LEI (549300QKDHYRRQH2MB86)</figcaption>
+<div class="flow nonum">
+  <div class="step"><b>1&ndash;4</b><br>issuing LOU (5493)</div>
+  <div class="step"><b>5&ndash;6</b><br>reserved (00)</div>
+  <div class="step"><b>7&ndash;18</b><br>entity string from LOU</div>
+  <div class="step"><b>19&ndash;20</b><br>checksum (86)</div>
+</div>
+</figure>
+<div class="mnemonic"><div class="mn-word">4-2-2-3 vs 4-2-12-2</div><p>BIC: <b>B</b>ank 4, <b>C</b>ountry 2, <b>L</b>ocation 2, <b>B</b>ranch 3 &ndash; &ldquo;Big Cats Love Bananas&rdquo; (8 or 11). LEI: LOU 4, reserved 2, entity 12, check 2 = <b>20</b>. An 8-character BIC means the primary office.</p></div>
+
+<h4>Other party data, SSIs and internal/external data</h4>
+<ul class="hy">
+  <li>Per party: name/address, extra confirmation addresses, country, <b>credit limit</b>, <b>commission scale</b>, party type, contacts. Private investors also: relationship type (execution-only/advisory/discretionary), <b>risk appetite</b>, <b>connected accounts</b> (KYC data).</li>
+  <li><b>SSIs</b> are the <b>main driver of automation</b> from trade agreement to settlement; they say which settlement agents each side uses. Used by <b>institutional clients only</b>.</li>
+  <li>Where a fund manager acts for many investors, <b>the investors &ndash; not the fund manager &ndash; choose the settlement agent</b>.</li>
+  <li>SSI fields: trading party, asset class, settlement currency, <b>stock depot</b> + depot account (securities), <b>cash nostro</b> + nostro account (cash), instruction method (eg, EUI, Euclid, SWIFT).</li>
+  <li>Internal data: <b>base currency</b> (P&amp;L currency), commission rates, credit limits, <b>trading book hierarchy</b> (each node: manager, authorised dealers, credit limits).</li>
+  <li>External data: <b>country table</b> (2-letter ISO code, eg, GB, FR) for exposure, limits and rules; <b>bank holiday</b> table; a <b>working days</b> table for markets (mainly Middle East) that work weekends but not Fridays.</li>
+  <li><b>Key risk indicators</b> of poor reference data: high <b>failed/unmatched trades</b>; many <b>queries on P&amp;L and interest income</b>.</li>
+</ul>
+<div class="trap"><p><b>Depot vs nostro:</b> the <b>depot</b> account holds <b>stock</b>; the <b>nostro</b> account holds <b>cash</b>. Both are named in an SSI.</p></div>
+
+<h4>Client and counterparty agreements</h4>
+<ul class="hy">
+  <li><b>Clients</b> get more regulatory protection; <b>counterparties</b> (other sell-side firms, central banks, governments in bonds) are fellow professionals.</li>
+  <li>OTC derivatives: <b>ISDA Master Agreement</b> &ndash; pre-printed, not amended; options chosen in a manually produced <b>schedule</b>. Bonds: <b>ICMA GMRA 2011</b> template.</li>
+  <li>UK definition: client agreement = <b>terms of business signed by, or consented to in writing by, the client</b>; terms must be on a <b>durable medium</b> (paper, CD-ROM, DVD, recipient&rsquo;s hard drive &ndash; <b>not websites</b> unless they meet the test).</li>
+</ul>
+<div class="mnemonic"><div class="mn-word">SPICO</div><p>A client agreement must describe <b>S</b>ervices, <b>P</b>ay (remuneration), <b>I</b>nformation supplied (contract notes, statements), client <b>C</b>onsent (signature) and <b>O</b>bjectives/constraints.</p></div>
+</section>
+
+<section class="ns">
+<h3>2. The Trade Agreement Process</h3>
+<figure class="dg"><figcaption>Trade agreement depends on who you deal with</figcaption>
+<div class="compare">
+  <div class="cc"><h4>Buy-side firm</h4><ul><li>Confirmation &rarr; affirmation &rarr; allocation</li><li>Institutional equities</li></ul></div>
+  <div class="cc"><h4>Retail investor</h4><ul><li>Firm sends a confirmation</li><li>Client normally does not reply unless there is a problem</li></ul></div>
+  <div class="cc"><h4>Market counterparty</h4><ul><li>Mutual exchange of confirmations, or</li><li>a matching engine</li></ul></div>
+</div>
+</figure>
+<ul class="hy">
+  <li><b>MiFID II Article 59</b>: after executing a client order (not portfolio management) send a confirmation on a durable medium <b>no later than the first business day</b> after execution.</li>
+  <li><b>Mutual exchange</b>: each side sends its own confirmation and checks the other&rsquo;s; used for <b>FX, money markets and OTC derivatives (swaps)</b>. Post, telex, fax until the late 1980s; from about <span class="kn">1990</span> SWIFT messages plus matching software, with mismatches queued as <b>exceptions</b>.</li>
+  <li><b>Traditional matching engines</b> (exchanges/clearing houses): both parties input trades in real time; engine compares and reports back. Example: <b>TRAX</b> (Xtrakter, now MarketAxess Post Trade) for <b>bonds and repo</b>. Most also facilitate regulatory trade reporting.</li>
+  <li>Traditional engines did <b>not</b> link members to non-members, support confirm/affirm/allocate, or store SSIs.</li>
+  <li><span class="kn">2002</span>: <b>Omgeo Central Trade Manager (CTM)</b> &ndash; central matching including the buy-side, block trades and allocations; lets fund managers, brokers and custodians <b>share SSIs automatically</b>.</li>
+</ul>
+<table class="table table-sm table-bordered">
+  <thead><tr><th>Sell-side technology needs</th><th>Buy-side technology needs</th></tr></thead>
+  <tbody><tr>
+    <td>Send confirmations for all asset classes; support confirm/affirm/allocate (possibly via Omgeo); link to exchange matching engines; auto-match FX/money market confirmations; track matching and raise exceptions</td>
+    <td>Match confirmations for all asset classes; send affirmations and allocations; track confirmations and trap errors</td>
+  </tr></tbody>
+</table>
+</section>
+
+<section class="ns">
+<h3>3. Reporting to Regulators</h3>
+<ul class="hy">
+  <li><b>MiFIR</b> (Regulation (EU) No 600/2014) in force <span class="kn">3 Jan 2018</span>.</li>
+  <li><b>Trade reports</b> (RTS 1 &amp; RTS 2): near real-time, <b>public</b>, for <b>price transparency</b>. On-exchange trades published by the venue; off-exchange trades reported to an <b>APA</b>. <b>Single-sided</b> &ndash; only one counterparty reports.</li>
+  <li><b>Transaction reports</b> (RTS 22): <b>private</b>, to the regulator, to detect <b>market abuse</b>; due <b>no later than close of the following working day</b>; apply on or off venue, retail or wholesale. Sent to the NCA directly or via an <b>ARM</b>.</li>
+  <li>Transaction reports identify the instrument, quantity, date/time, price, client, and the <b>persons and algorithms</b> responsible for the decision and execution.</li>
+  <li>Technology: capture all required data (decision-makers, traders, ISINs); <b>business rules</b> to report the right trades; <b>integration</b> with APA/ARM; operational processes to trap <b>rejections</b>.</li>
+</ul>
+<table class="table table-sm table-bordered">
+  <thead><tr><th></th><th>Trade report</th><th>Transaction report</th></tr></thead>
+  <tbody>
+    <tr><td>Rule</td><td>RTS 1 (equity), RTS 2 (non-equity)</td><td>RTS 22</td></tr>
+    <tr><td>Audience</td><td>Public</td><td>Regulator only</td></tr>
+    <tr><td>Purpose</td><td>Price transparency</td><td>Market abuse surveillance</td></tr>
+    <tr><td>Deadline</td><td>Equity &le; <span class="kn">1 min</span>; non-equity &le; <span class="kn">5 min</span></td><td>Close of next working day</td></tr>
+    <tr><td>Via</td><td>APA (Bloomberg, Cboe Europe, LSE, Tradeweb, MarketAxess)</td><td>ARM (Bloomberg, LSE &lsquo;UnaVista&rsquo;, Xtrakter)</td></tr>
+  </tbody>
+</table>
+<div class="mnemonic"><div class="mn-word">ONE-ONE, TWO-FIVE, 22-TOMORROW</div><p>RTS <b>1</b> = <b>1</b> minute (equity); RTS <b>2</b> = <b>5</b> minutes (non-equity); RTS <b>22</b> = by close of tomorrow (transaction reports). <b>A</b>PA = <b>A</b>nnounce to the public; A<b>R</b>M = <b>R</b>egulator.</p></div>
+<div class="trap"><p><b>Trade report &ne; transaction report.</b> Trade reports are public and near real time (APA); transaction reports are private to the regulator, by next working day (ARM or direct to NCA).</p></div>
+</section>
+
+<section class="ns">
+<h3>4. Reporting to Customers</h3>
+<ul class="hy">
+  <li>What, how often and by which media is set by the <b>client or counterparty agreement</b>. Retail-facing firms face <b>more regulatory demands</b> than wholesale.</li>
+  <li><b>COBS 16.3.1</b> (with Annex 2R): minimum periodic statement contents &ndash; firm name, account name, holdings and valuation (market or fair value), opening/closing cash, performance, fees and charges (at least management and execution costs), comparison to agreed <b>benchmark</b>, dividends/interest received, other corporate actions.</li>
+  <li><b>COBS 16.3.3</b>: retail trade confirmations by <b>close of the business day after trade date</b>.</li>
+  <li>Commercial demands (professional and HNW clients): valuations vs <b>benchmarks</b> (eg, FTSE 100, DAX), <b>performance attribution</b> (asset allocation, sector, security selection), capital cash statement, income statement, corporate actions statement, <b>CGT reports and tax vouchers</b>.</li>
+</ul>
+<figure class="dg"><figcaption>COBS 16.3.2 retail statement frequency</figcaption>
+<ol class="timeline">
+  <li><span class="t">6 months</span> minimum &ndash; must be sent at least this often</li>
+  <li><span class="t">3 months</span> if the client insists &ndash; firm must tell clients of this right</li>
+  <li><span class="t">12 months</span> annual statement still required even with no transactions</li>
+</ol>
+</figure>
+<div class="trap"><p><b>Two &ldquo;next business day&rdquo; rules:</b> MiFID II Art 59 confirmation (first business day after execution) and COBS 16.3.3 retail confirmation (close of business day after trade date). Do not confuse with the 6-month statement rule.</p></div>
+</section>
+
+<section class="ns">
+<h3>Last-minute checklist</h3>
+<ul class="hy">
+  <li>Reference data = static data; errors drive failed and unmatched trades.</li>
+  <li>RDR: consistency + reliable feeds vs cost and hard integration with packaged systems.</li>
+  <li>ISIN one per security; SEDOL one per country; CUSIP North America.</li>
+  <li>Principal = qty &times; price &times; multiplier / divisor.</li>
+  <li>Accrued interest (Act/Act) = t/s &times; c/n; buyer pays seller.</li>
+  <li>GBP and JPY money markets: Act/365; most others Act/360.</li>
+  <li>BIC 8 or 11 characters, registered by SWIFT; LEI 20 characters, ISO 17442, non-natural persons.</li>
+  <li>IBAN: EU 2003, 2 check digits, BBAN up to 30, no spaces when stored.</li>
+  <li>SSIs drive automation; investors (not fund managers) choose settlement agents; depot = stock, nostro = cash.</li>
+  <li>Mutual exchange of confirmations: FX, money markets, OTC derivatives; Omgeo CTM 2002.</li>
+  <li>RTS 1 = 1 min, RTS 2 = 5 min (APA); RTS 22 = next working day (ARM).</li>
+  <li>Retail statements: 6-monthly, 3-monthly on request, annual if no transactions.</li>
+</ul>
+</section>

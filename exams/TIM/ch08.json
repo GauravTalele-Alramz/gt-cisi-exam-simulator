@@ -1,0 +1,1406 @@
+{
+ "chapter": 8,
+ "title": "Technology in Investment Management",
+ "questions": [
+  {
+   "id": "C08-001",
+   "level": "intermediate",
+   "section": "1. Technology Infrastructure",
+   "question": "Which individual in the technology department usually sets the company's technology strategy, in conjunction with the rest of the business?",
+   "options": [
+    "The Chief Information Security Officer (CISO)",
+    "The Chief Information Officer (CIO)",
+    "The Head of Production Support",
+    "The Head of Change"
+   ],
+   "answer": 1,
+   "explanation": "The CIO (sometimes CTO) is usually a board-level appointment who manages the division and sets the technology strategy with the business."
+  },
+  {
+   "id": "C08-002",
+   "level": "intermediate",
+   "section": "1. Technology Infrastructure",
+   "question": "Which of the following roles normally reports to the Head of Production Support?",
+   "options": [
+    "Test analysts",
+    "Database administrators (DBAs)",
+    "Project managers",
+    "Business analysts"
+   ],
+   "answer": 1,
+   "explanation": "DBAs and help desk analysts report to the Head of Production Support; business analysts report to Development and Implementation, test analysts to Testing and project managers to Change."
+  },
+  {
+   "id": "C08-003",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "Which of the following is NOT one of the responsibilities of a database administrator (DBA) described in the workbook?",
+   "options": [
+    "Reviewing SQL performance and tuning",
+    "Reviewing migration plans and promoting database changes into production",
+    "Discovering and documenting current and target business processes",
+    "Reviewing back-up and recovery strategies"
+   ],
+   "answer": 2,
+   "explanation": "Documenting business processes is the role of the business analyst; the other tasks are listed DBA responsibilities."
+  },
+  {
+   "id": "C08-004",
+   "level": "intermediate",
+   "section": "1. Technology Infrastructure",
+   "question": "What is the main responsibility of a business analyst within the technology department?",
+   "options": [
+    "Discovering and documenting business processes (current and target) and business requirements",
+    "Writing the application code as specified by the designers",
+    "Designing systems to meet the documented needs of the business",
+    "Designing and performing testing and reviewing the results"
+   ],
+   "answer": 0,
+   "explanation": "Business analysts discover and document processes and requirements; design is done by application designers/solution architects, coding by programmers and testing by test analysts."
+  },
+  {
+   "id": "C08-005",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "A firm decides to buy a packaged settlement system rather than build one in-house. Which head of function is usually responsible for commissioning this new application?",
+   "options": [
+    "Head of Testing",
+    "Head of Business Continuity and Recovery",
+    "Head of Production Support",
+    "Head of Development and Implementation"
+   ],
+   "answer": 3,
+   "explanation": "The Head of Development and Implementation commissions new applications, whether developed internally, developed by others or purchased as packages."
+  },
+  {
+   "id": "C08-006",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "Which of the following roles normally report to the Head of Development and Implementation?\nI. Business analysts\nII. Application designers/solution architects\nIII. Programmers (developers)\nIV. Test analysts",
+   "options": [
+    "I, II, III and IV",
+    "II, III and IV only",
+    "I and II only",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Business analysts, designers/solution architects and programmers report to Development and Implementation; test analysts report to the Head of Testing."
+  },
+  {
+   "id": "C08-007",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "Which statement most accurately describes the Head of Change?",
+   "options": [
+    "They are responsible for testing new software releases and implementing change control procedures",
+    "They are responsible for day-to-day running and support of the live production systems",
+    "They manage major change programmes and projects, often running matrix teams, and may report outside technology, eg, to the COO",
+    "They direct all security functions for applications, voice and data communications"
+   ],
+   "answer": 2,
+   "explanation": "The Head of Change manages programmes and projects using matrix teams and may report to someone like the COO; testing and change control procedures belong to the Head of Testing."
+  },
+  {
+   "id": "C08-008",
+   "level": "intermediate",
+   "section": "1. Technology Infrastructure",
+   "question": "The Head of Information Security (CISO) must be aware of the implications of which regulation?",
+   "options": [
+    "The Markets in Financial Instruments Directive (MiFID II)",
+    "The EU's General Data Protection Regulation (GDPR)",
+    "Basel III",
+    "The FSA Business Continuity Management Practice Guide"
+   ],
+   "answer": 1,
+   "explanation": "The workbook states the CISO must be aware of GDPR (and previously the Data Protection Act 1998 in the UK, or equivalents elsewhere)."
+  },
+  {
+   "id": "C08-009",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "Which of the following areas should a technology strategy contain, according to the workbook?\nI. Ensuring the infrastructure can support the corporate strategy\nII. Encouraging innovation, including identifying emerging technologies such as AI, blockchain and IoT\nIII. Data management covering governance, quality, storage and accessibility\nIV. A management structure covering decision-making, staff development, budget management and vendor oversight",
+   "options": [
+    "I, II, III and IV",
+    "I and II only",
+    "I, II and III only",
+    "I, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "All four are listed areas of a technology strategy, alongside suitable applications and a cybersecurity and risk management framework."
+  },
+  {
+   "id": "C08-010",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "A firm sets a corporate vision of increasing its AUM by £40 billion over four years, with interim annual targets. How should the technology strategy relate to this?",
+   "options": [
+    "Only sales and operations need departmental strategies; technology simply responds to requests",
+    "Technology strategy is limited to replacing hardware at the end of the four-year period",
+    "Technology, like each other department, sets its own strategy beneath the corporate strategy to support the vision",
+    "Technology sets its strategy independently and the corporate vision is then adjusted to fit it"
+   ],
+   "answer": 2,
+   "explanation": "The workbook says each department and function, including technology, sets its own strategy beneath the corporate strategy to support the vision."
+  },
+  {
+   "id": "C08-011",
+   "level": "intermediate",
+   "section": "1. Technology Infrastructure",
+   "question": "In the client component of a technology infrastructure, what is a 'thin client'?",
+   "options": [
+    "A PC on which an application other than a browser is installed",
+    "A dedicated terminal such as a Bloomberg terminal",
+    "A 'green screen' used by older systems",
+    "A laptop or PC running just an internet browser"
+   ],
+   "answer": 3,
+   "explanation": "A thin client runs just a browser; a PC with another application installed is a 'fat client'."
+  },
+  {
+   "id": "C08-012",
+   "level": "intermediate",
+   "section": "1. Technology Infrastructure",
+   "question": "Which component of the technology infrastructure is sometimes called the logic engine or business rules, and will, for example, validate a trade?",
+   "options": [
+    "Database",
+    "Middleware/real-time messaging layer",
+    "Client",
+    "Application"
+   ],
+   "answer": 3,
+   "explanation": "The application component holds the programs for processing and the rules for the system, eg, validating a trade or creating a customer."
+  },
+  {
+   "id": "C08-013",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "A firm needs a component that distributes and obtains real-time data to and from internal systems and external parties such as banks, clearing houses and SWIFT. Which component is this?",
+   "options": [
+    "Relational database",
+    "Application",
+    "Fat client",
+    "Middleware/real-time messaging layer"
+   ],
+   "answer": 3,
+   "explanation": "Middleware consists of software products that distribute and obtain real-time data to and from other internal or external parties."
+  },
+  {
+   "id": "C08-014",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "A dealing system has customer, holding and trade tables, with the relationships 'a trade must have a holding' and 'a holding must have a customer'. What is the effect of these relationships?",
+   "options": [
+    "Each trade becomes a column on the customer table",
+    "Holdings can be created freely but trades require SQL approval",
+    "It is not possible to create a trade without a holding, or a holding without a customer",
+    "A customer cannot be created until at least one trade exists"
+   ],
+   "answer": 2,
+   "explanation": "Relationships determine how tables link; here a trade cannot exist without a holding and a holding cannot exist without a customer."
+  },
+  {
+   "id": "C08-015",
+   "level": "intermediate",
+   "section": "1. Technology Infrastructure",
+   "question": "What is the standard method used to interface with relational databases?",
+   "options": [
+    "Real-time messaging middleware",
+    "Log shipping",
+    "Structured Query Language (SQL)",
+    "Version control systems"
+   ],
+   "answer": 2,
+   "explanation": "SQL is the standard method, with statements to obtain, insert, update and delete rows and to create, delete and alter tables and columns."
+  },
+  {
+   "id": "C08-016",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "Which type of database is becoming increasingly popular because it can cater for the massive data sets needed for newer technologies such as big data?",
+   "options": [
+    "Hierarchical model databases",
+    "Network model databases",
+    "Relational databases",
+    "Object Oriented Databases (OODBs)"
+   ],
+   "answer": 3,
+   "explanation": "Relational databases are the most common, but OODBs are becoming popular because they can handle massive data sets such as big data."
+  },
+  {
+   "id": "C08-017",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "A user enters details on the 'Create Customer' screen and the information is passed to the Application component. What happens next?",
+   "options": [
+    "The Middleware component emails the customer their new details",
+    "The Client component displays 'Customer name must be entered'",
+    "The Application component checks that all the data entered is correct and present",
+    "The Database component inserts a row into the customer table"
+   ],
+   "answer": 2,
+   "explanation": "The Application validates the data first; only if valid does it pass data to the Database (and possibly Middleware), and errors go back to the client."
+  },
+  {
+   "id": "C08-018",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "When a valid trade is entered, which of the following most accurately describes what the Application component does?",
+   "options": [
+    "Waits for the matching service to confirm before writing anything to the Database",
+    "Creates a matched trade row and then notifies the client by email",
+    "Sends the trade directly from the Middleware to the Trade table without involving the Database component",
+    "Passes data to the Database to create an unmatched trade row and to the Middleware to send details to the matching service"
+   ],
+   "answer": 3,
+   "explanation": "A valid trade creates an unmatched row on the Trade table and is sent via Middleware to the matching service; the row is updated later when the match result returns."
+  },
+  {
+   "id": "C08-019",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "Which of the following are reasons given for implementing a system in a distributed fashion?\nI. To ensure processing power is as close to the users as possible\nII. To ensure a high degree of robustness, eg, through data replication\nIII. To enable hardware to be easily added as resource demands increase\nIV. To keep all the clocks in the system synchronised",
+   "options": [
+    "II and IV only",
+    "I and II only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "explanation": "The three reasons are proximity, robustness and scalability; keeping clocks synchronised is listed as a problem facing designers, not a reason."
+  },
+  {
+   "id": "C08-020",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "Data replication achieved by executing the same computing task many times on different devices is known as:",
+   "options": [
+    "log shipping",
+    "a hot site",
+    "a distributed denial of service",
+    "computation replication"
+   ],
+   "answer": 3,
+   "explanation": "Data replication can store the same data on multiple devices, or run the same task on different devices, which is called computation replication."
+  },
+  {
+   "id": "C08-021",
+   "level": "advanced",
+   "section": "1. Technology Infrastructure",
+   "question": "Which of the following is NOT listed in the workbook as a challenge created by a 'patch quilt' of separate systems?",
+   "options": [
+    "The possible need to employ offshored and/or outsourcing firms to support older technology",
+    "A large overhead for operating system, application and database upgrades",
+    "A reduced need for vendor management skills",
+    "Difficulty integrating newer technologies such as AI robustly, quickly or cheaply"
+   ],
+   "answer": 2,
+   "explanation": "Separate systems require superior vendor management skills, which is costly; the other options are listed challenges."
+  },
+  {
+   "id": "C08-022",
+   "level": "intermediate",
+   "section": "1. Technology Infrastructure",
+   "question": "When firms moved to remote or hybrid working in March 2020 due to COVID-19, what was described as the crucial technology issue?",
+   "options": [
+    "Outsourcing all help desk functions to a single vendor",
+    "Ensuring the remote-working infrastructure could support remote working for nearly all staff",
+    "Moving all databases from relational to object oriented models",
+    "Replacing all thin clients with green screens"
+   ],
+   "answer": 1,
+   "explanation": "The crucial issue was ensuring remote-working infrastructure could support almost all staff, while also managing problems such as cyber risks."
+  },
+  {
+   "id": "C08-023",
+   "level": "intermediate",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "Which Basel operational risk event type does the workbook describe as having no specific technology-related issues, being a company-wide issue?",
+   "options": [
+    "Execution, delivery and process management",
+    "Internal fraud",
+    "Business disruption and systems failures",
+    "Employment practices and workplace safety"
+   ],
+   "answer": 3,
+   "explanation": "Employment practices and workplace safety (discrimination, compensation, health and safety) has no specific technology-related issues."
+  },
+  {
+   "id": "C08-024",
+   "level": "advanced",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "Which measures does the workbook cite as mitigating internal fraud?",
+   "options": [
+    "Application password control, systems supporting segregation of duties, and full audit checking",
+    "Configuration management and change control procedures only",
+    "Hot, warm and cold standby sites",
+    "Proper business recovery plans and off-site back-ups"
+   ],
+   "answer": 0,
+   "explanation": "Internal fraud is facilitated by unauthorised access and mitigated by password control, segregation of duties and full audit checking."
+  },
+  {
+   "id": "C08-025",
+   "level": "advanced",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "In addition to the controls used against internal fraud, which of the following does the workbook say can mitigate external fraud?\nI. Anti-virus software\nII. Firewalls\nIII. Remote access controls\nIV. Business recovery plans",
+   "options": [
+    "I, II, III and IV",
+    "II, III and IV only",
+    "I and II only",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "External fraud is additionally mitigated by anti-virus, anti-spyware, firewalls and remote access controls; business recovery plans address business disruption."
+  },
+  {
+   "id": "C08-026",
+   "level": "advanced",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "Under the Basel event type 'clients, products and business practice', what does the term 'product defects' include in the workbook's context?",
+   "options": [
+    "Damage to buildings caused by natural disasters",
+    "Data entry and accounting errors by staff",
+    "Only defects in financial products sold to retail clients",
+    "Defects in the software and hardware used to process the firm's data"
+   ],
+   "answer": 3,
+   "explanation": "The workbook states product defects here include defects in software and hardware; good practice uses standardised methodologies, configuration management and change control."
+  },
+  {
+   "id": "C08-027",
+   "level": "advanced",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "A utility disruption causes a firm's hardware to fail. Under which Basel event type does this fall, and how does the workbook say it may be mitigated?",
+   "options": [
+    "Damage to physical assets; mitigated by firewalls",
+    "External fraud; mitigated by anti-spyware",
+    "Execution, delivery and process management; mitigated by segregation of duties",
+    "Business disruption and systems failures; mitigated by proper Business Recovery Plans"
+   ],
+   "answer": 3,
+   "explanation": "Utility disruptions, software and hardware failures are business disruption and systems failures, mitigated by proper Business Recovery Plans (section 4)."
+  },
+  {
+   "id": "C08-028",
+   "level": "intermediate",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "Into which two categories can the governance of IT risk management in securities companies generally be divided?",
+   "options": [
+    "Internal fraud and external fraud",
+    "Disaster recovery and change control",
+    "Hardware risk and software risk",
+    "Maintaining 'business as usual' activity and introducing business change"
+   ],
+   "answer": 3,
+   "explanation": "The workbook divides IT risk governance into maintaining business as usual and introducing business change."
+  },
+  {
+   "id": "C08-029",
+   "level": "intermediate",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "Who is responsible for maintaining 'business as usual' activity?",
+   "options": [
+    "The planning committee",
+    "Operations, which in this context includes technology, settlements and finance",
+    "Business change project teams",
+    "The Head of Change only"
+   ],
+   "answer": 1,
+   "explanation": "Maintaining business as usual is the responsibility of operations, broadly defined to include technology, settlements and finance."
+  },
+  {
+   "id": "C08-030",
+   "level": "advanced",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "Which of the following are areas of risk management within 'business as usual' activity?\nI. Ensuring applications and configurations are stable and can cope with normal volumes\nII. Recording system deficiencies and documenting the workarounds\nIII. Protecting the organisation from unauthorised access\nIV. Managing scope expansion ('scope creep')",
+   "options": [
+    "I and IV only",
+    "II, III and IV only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "I to III are BAU risk areas; scope creep is a risk of delivering business change."
+  },
+  {
+   "id": "C08-031",
+   "level": "intermediate",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "What is the day on which a business change occurs known as?",
+   "options": [
+    "The value date",
+    "The 'go live' date",
+    "The roll-back date",
+    "The impact tolerance date"
+   ],
+   "answer": 1,
+   "explanation": "The workbook calls the day the business change occurs the 'go live' date."
+  },
+  {
+   "id": "C08-032",
+   "level": "intermediate",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "In the context of delivering business change, what is a programme?",
+   "options": [
+    "A single piece of application code",
+    "A collection of related projects",
+    "A weekly change control meeting",
+    "A service level agreement with a vendor"
+   ],
+   "answer": 1,
+   "explanation": "Business change is delivered by a project or a programme, which is a collection of related projects."
+  },
+  {
+   "id": "C08-033",
+   "level": "advanced",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "During a project, stakeholders keep adding requirements so that the work required grows and grows. Which risk of delivering business change does this illustrate?",
+   "options": [
+    "The risk of 'reinventing the wheel'",
+    "Delivery risk",
+    "Complexity risk",
+    "Scope expansion risk"
+   ],
+   "answer": 3,
+   "explanation": "Scope expansion risk, also called 'scope creep', is when the scope grows and grows; complexity risk is when the solution becomes so complex it increases cost."
+  },
+  {
+   "id": "C08-034",
+   "level": "advanced",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "A business change project ends up implementing a system that duplicates one the firm already has. Which risk has materialised?",
+   "options": [
+    "The risk of 'reinventing the wheel'",
+    "Scope expansion risk",
+    "Complexity risk",
+    "Risk of under-spend"
+   ],
+   "answer": 0,
+   "explanation": "'Reinventing the wheel' is defined in the workbook as implementing duplicate systems."
+  },
+  {
+   "id": "C08-035",
+   "level": "advanced",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "What do proponents of the 'change as usual' concept argue?",
+   "options": [
+    "Firms should be managed to deal with constant change, as the split between business as usual and change is too simplistic",
+    "Regulatory change is rare, so business as usual should be the main focus",
+    "Business as usual and change should always be governed by a single project team",
+    "Business change should be frozen until business as usual is fully stable"
+   ],
+   "answer": 0,
+   "explanation": "They argue that a never-ending series of external changes (Basel II and III, MiFID II, Brexit) makes 'business as usual' an oversimplification."
+  },
+  {
+   "id": "C08-036",
+   "level": "advanced",
+   "section": "2. Measuring Performance and Managing Risk",
+   "question": "Which of the following are requirements of benefits realisation for a new project?\nI. Intended benefits are documented, understood and agreed by senior management at the outset\nII. Benefits are expressed in financial terms if possible\nIII. The business units that will enjoy the benefits are identified at the outset\nIV. Benefits are measured only if resources happen to remain after go-live",
+   "options": [
+    "II and IV only",
+    "I, II, III and IV",
+    "I and II only",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Benefits realisation also requires time and resources to be set aside in the change plan to measure benefits, so statement IV is wrong."
+  },
+  {
+   "id": "C08-037",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "According to the workbook, cyber security protects computer systems' hardware, software and data from which of the following?",
+   "options": [
+    "Damage, theft, unauthorised use and disruption",
+    "Scope creep, complexity and delivery risk",
+    "Natural disasters and loss of key personnel only",
+    "Obsolescence, licence breaches and vendor failure"
+   ],
+   "answer": 0,
+   "explanation": "Cyber security is defined as the methods and processes used to protect hardware, software and data from damage, theft, unauthorised use and disruption."
+  },
+  {
+   "id": "C08-038",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "What does the workbook identify as the main criminal purposes of hacking?",
+   "options": [
+    "To support legitimate keylogging studies",
+    "To test vulnerability scanners and firewalls",
+    "To cause damage to physical assets and terrorism",
+    "To facilitate identity fraud and cyber espionage"
+   ],
+   "answer": 3,
+   "explanation": "The main criminal purposes of hacking are identity fraud and cyber espionage; phishing, malware, botnets and DDoS attacks are all forms of hacking."
+  },
+  {
+   "id": "C08-039",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "A defence contractor is repeatedly attacked by a nation state seeking details of new weapons technology. What type of activity is this?",
+   "options": [
+    "Cyber espionage",
+    "Scamming",
+    "Identity fraud",
+    "Hacktivism"
+   ],
+   "answer": 0,
+   "explanation": "Cyber espionage aims to steal valuable confidential information such as product designs, patents and other intellectual property."
+  },
+  {
+   "id": "C08-040",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "Identity fraud is more commonly known by which less accurate name?",
+   "options": [
+    "Form grabbing",
+    "Phishing",
+    "Identity theft",
+    "Cyber espionage"
+   ],
+   "answer": 2,
+   "explanation": "The workbook notes identity fraud is more commonly called identity theft, a less accurate name."
+  },
+  {
+   "id": "C08-041",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "Which of the following most accurately describes spyware?",
+   "options": [
+    "Software that blocks access to a system until a ransom is paid",
+    "A network of computers controlled by criminals to launch attacks",
+    "A program that replicates and spreads but does not infect other files",
+    "Software that gathers information about a person or organisation without their knowledge and may send it to a third party"
+   ],
+   "answer": 3,
+   "explanation": "Spyware covertly gathers information and may pass it on, often installed by bundling with desirable software; the distractors describe ransomware, worms and botnets."
+  },
+  {
+   "id": "C08-042",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "A member of staff receives a phone call from someone with a plausible story who persuades them to disclose a customer's bank details. What is this?",
+   "options": [
+    "Keylogging",
+    "Form grabbing",
+    "Phishing",
+    "Scamming"
+   ],
+   "answer": 3,
+   "explanation": "Scamming is a low-tech alternative to phishing, usually by phone; phishing uses fake websites, typically via emails with hyperlinks."
+  },
+  {
+   "id": "C08-043",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "A criminal blocks a firm's access to its systems and threatens to publish private data unless a payment is made. What type of threat is this?",
+   "options": [
+    "A botnet",
+    "Spyware",
+    "A worm",
+    "Ransomware"
+   ],
+   "answer": 3,
+   "explanation": "Ransomware involves blocking access, threatening to publish data or destroy systems unless a ransom is paid."
+  },
+  {
+   "id": "C08-044",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "Which statement correctly distinguishes a worm from other computer viruses?",
+   "options": [
+    "A worm appears to be legitimate software and invites the user to run it",
+    "A worm replicates but does not infect other files; it installs itself once and looks for a way to spread to other computers",
+    "A worm records the keys struck on a keyboard without the user knowing",
+    "A worm infects multiple files on a computer but cannot spread to other computers"
+   ],
+   "answer": 1,
+   "explanation": "Worms are a subset of viruses that replicate without infecting other files; appearing legitimate describes a Trojan."
+  },
+  {
+   "id": "C08-045",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "A user downloads a free utility that appears useful but conceals malicious code, which then deletes files and installs further harmful software. What is this?",
+   "options": [
+    "Form grabbing",
+    "A worm",
+    "A Trojan horse",
+    "A DDoS attack"
+   ],
+   "answer": 2,
+   "explanation": "A Trojan is any program that invites the user to run it while concealing harmful code; it is disguised as something desirable."
+  },
+  {
+   "id": "C08-046",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "How does form grabbing differ from keylogging?",
+   "options": [
+    "Form grabbing infects other files, whereas keylogging spreads between computers",
+    "Form grabbing intercepts data submitted to web browsers before it passes over the internet, whereas keylogging records keys struck on a keyboard",
+    "Form grabbing floods a server with requests, whereas keylogging steals passwords",
+    "Form grabbing is always legitimate, whereas keylogging is always illegal"
+   ],
+   "answer": 1,
+   "explanation": "Both have the same purpose, but form grabbing intercepts browser-submitted data, while keylogging records keystrokes (which also has legitimate uses in testing)."
+  },
+  {
+   "id": "C08-047",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "What is the primary difference between anti-keylogger software and conventional anti-virus software?",
+   "options": [
+    "An anti-keylogger only scans incoming network data in real time",
+    "An anti-keylogger only detects keyloggers that are on a known malware list",
+    "An anti-keylogger does not distinguish between legitimate and illegitimate keylogging programs, so legitimate ones will also be immobilised or deleted",
+    "An anti-keylogger is used only by ethical hackers during penetration tests"
+   ],
+   "answer": 2,
+   "explanation": "Because keyloggers can be legitimate, anti-spyware may fail to flag them; anti-keyloggers treat all keylogging programs alike."
+  },
+  {
+   "id": "C08-048",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "What is a botnet?",
+   "options": [
+    "A fake website that looks like a bank's website",
+    "A network of computers controlled by cybercriminals using a Trojan or other malicious program",
+    "A group of ethical hackers testing network entry points",
+    "A firewall rule set that blocks unusual IP addresses"
+   ],
+   "answer": 1,
+   "explanation": "A botnet is a network of computers controlled by cybercriminals via a Trojan or other malicious program."
+  },
+  {
+   "id": "C08-049",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "Politically motivated hacking, such as the 2010 attacks by 'Anonymous' on Amazon, PayPal and MasterCard, has become known as:",
+   "options": [
+    "hacktivism",
+    "scamming",
+    "cyber espionage",
+    "form grabbing"
+   ],
+   "answer": 0,
+   "explanation": "The workbook says this type of politically motivated hacking has become known as 'hacktivism'."
+  },
+  {
+   "id": "C08-050",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "Which of the following statements about DDoS attacks is NOT consistent with the workbook?",
+   "options": [
+    "They try to make a machine or network unavailable by bombarding it with requests",
+    "A DDoS attack can only be launched from a botnet of infected computers",
+    "Victims are usually high-profile web servers such as banks and payment gateways",
+    "Criminals may use them to stop a target informing customers of a security breach"
+   ],
+   "answer": 1,
+   "explanation": "An attack may come from a botnet, but it can also be launched from a single computer; 17 different methods have been identified."
+  },
+  {
+   "id": "C08-051",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "What is the first recommended step in preventing and detecting cyber attacks?",
+   "options": [
+    "Perform attack and penetration tests",
+    "Benchmark anti-virus software against competing products",
+    "Conduct an impact analysis of the systems the firm is using",
+    "Install vulnerability scanners"
+   ],
+   "answer": 2,
+   "explanation": "Step 1 is an impact analysis to identify which systems are most likely to be attacked and the consequences, so effort can be concentrated there."
+  },
+  {
+   "id": "C08-052",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "The Chelsea (Bradley) Manning case is used in the workbook mainly to highlight which risk that staff training should address?",
+   "options": [
+    "Distributed denial of service attacks",
+    "Phishing emails with fake hyperlinks",
+    "The 'insider threat' from a disgruntled employee",
+    "Failure of encryption key management"
+   ],
+   "answer": 2,
+   "explanation": "Manning simply burned files to a CD and walked out, showing that a disgruntled insider can steal vast amounts of data."
+  },
+  {
+   "id": "C08-053",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "What is a firewall, as described in the workbook?",
+   "options": [
+    "Software that records and organises encryption keys",
+    "A program that scans the registry for known malware",
+    "A system that controls incoming and outgoing network traffic by analysing data packets against a rule set",
+    "A spare server configured like the primary server"
+   ],
+   "answer": 2,
+   "explanation": "Firewalls analyse data packets and decide whether to allow them based on a rule set; if badly configured they can act like an open door."
+  },
+  {
+   "id": "C08-054",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "What is encryption key management?",
+   "options": [
+    "The administration of tasks involved with protecting, storing, backing up and organising encryption keys",
+    "Replacing all encryption tools with a single product",
+    "Encrypting data on personal devices before they connect to the network",
+    "Deciding which data does not need to be encrypted"
+   ],
+   "answer": 0,
+   "explanation": "Firms may use dozens of encryption tools with thousands of keys, so encryption key management administers protecting, storing, backing up and organising them."
+  },
+  {
+   "id": "C08-055",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "What is an 'infrastructure catalogue'?",
+   "options": [
+    "A list of all cyber threats facing the firm",
+    "The table of contents of the disaster recovery plan",
+    "Information collated when setting up a help desk, giving full details of the users, applications and hardware it supports",
+    "The register of all versions of source code"
+   ],
+   "answer": 2,
+   "explanation": "When a help desk is established, full details of users, applications and hardware are collated into an infrastructure catalogue."
+  },
+  {
+   "id": "C08-056",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "Which of the following are key details of an APPLICATION recorded in the infrastructure catalogue?\nI. Its role in the business and who supports it\nII. Full details of any SLAs if it is supported by an external vendor\nIII. Licence details such as the number of simultaneous users\nIV. Whether the server is used for development, production, testing or disaster recovery",
+   "options": [
+    "I and II only",
+    "II, III and IV only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "I to III are application details; whether a server is used for development, production, testing or DR is a hardware detail."
+  },
+  {
+   "id": "C08-057",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "A user asks the help desk to move two PCs to another floor next week. How would this request be categorised?",
+   "options": [
+    "A planned administrative or preventative maintenance activity",
+    "A level 3 service specialist incident",
+    "A business change programme",
+    "An unplanned emergency activity"
+   ],
+   "answer": 0,
+   "explanation": "Moving PCs or servers within the office is listed as a planned administrative or preventative maintenance activity."
+  },
+  {
+   "id": "C08-058",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "Once the help desk has received an issue from a user and prioritised it, what is its next role?",
+   "options": [
+    "Pass it to the appropriate individuals for action",
+    "Escalate it to management",
+    "Add it to the FAQ database",
+    "Close the issue"
+   ],
+   "answer": 0,
+   "explanation": "The help desk receives issues, prioritises them, passes them to the right people, then monitors and closes or escalates them."
+  },
+  {
+   "id": "C08-059",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "A global firm provides support from Europe during European hours, then from North America, then from Asia. Which support model is this?",
+   "options": [
+    "Partial outsourcing",
+    "Follow-the-Sun",
+    "Level 4 management review",
+    "Extended working hours"
+   ],
+   "answer": 1,
+   "explanation": "Follow-the-Sun moves support between centres in different time zones for firms with users worldwide."
+  },
+  {
+   "id": "C08-060",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "A firm expects very few out-of-hours help desk calls, but those it gets may be critical. Which round-the-clock support model is most appropriate?",
+   "options": [
+    "Follow-the-Sun across three continents",
+    "Extended working hours with two fully staffed shifts",
+    "Partial outsourcing of overnight manning to a third-party specialist",
+    "Closing the help desk overnight and handling calls the next day"
+   ],
+   "answer": 2,
+   "explanation": "Where out-of-hours calls are few but may be critical, overnight manning can be outsourced to a specialist firm."
+  },
+  {
+   "id": "C08-061",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "In a help desk management system workflow for a software enhancement, the business analyst decides on the change and a developer makes it. Who is the issue directed to next?",
+   "options": [
+    "Level 4 management, to approve it",
+    "A test analyst, to test the change",
+    "The user who reported the issue, to sign it off",
+    "The database administrator, to promote it"
+   ],
+   "answer": 1,
+   "explanation": "The workflow is business analyst, then developer, then test analyst, then the reporting user for sign-off."
+  },
+  {
+   "id": "C08-062",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "Which of the following is NOT one of the actions an assignee may take on receiving an issue through a help desk management system?",
+   "options": [
+    "Diarise it for action at a later date",
+    "Split it into two or more issues or create sub-issues",
+    "Close the issue without informing the requestor",
+    "Provide an estimate of the effort required"
+   ],
+   "answer": 2,
+   "explanation": "Listed actions include actioning, diarising, requesting clarification, delegating, estimating, splitting and attaching documents; each action generates an email to the requestor."
+  },
+  {
+   "id": "C08-063",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "What is a service level agreement (SLA)?",
+   "options": [
+    "A dashboard giving a health evaluation of systems",
+    "A regulatory limit on maximum disruption to a business service",
+    "A software tool that manages revisions of programs",
+    "That part of a service contract in which a level of service, covering quality and time deadlines, is agreed"
+   ],
+   "answer": 3,
+   "explanation": "An SLA is the part of a service contract agreeing the level of service, meaning quality and time deadlines, and may include penalties."
+  },
+  {
+   "id": "C08-064",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "Which of the following are typical sections of an SLA?\nI. Compensation and service credits\nII. Warranties and remedies\nIII. Intellectual property rights and confidential information\nIV. Source code version history",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "I, II, III and IV",
+    "II and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Compensation and service credits, warranties and remedies, and IP rights are listed SLA sections; source code version history is a version control matter."
+  },
+  {
+   "id": "C08-065",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "What is the difference between an internal SLA and an external SLA?",
+   "options": [
+    "An internal SLA covers hardware; an external SLA covers software",
+    "An internal SLA is between two groups within the same organisation; an external SLA involves external parties",
+    "An internal SLA has no performance levels; an external SLA does",
+    "An internal SLA is set by the regulator; an external SLA by the vendor"
+   ],
+   "answer": 1,
+   "explanation": "Internal SLAs are between groups in the same organisation, while external SLAs involve external parties such as customers or vendors."
+  },
+  {
+   "id": "C08-066",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "KPIs in an SLA are often categorised into areas such as supportability, recoverability and scalability. Which of the following is NOT one of the categories listed in the workbook?",
+   "options": [
+    "Durability",
+    "Profitability",
+    "Flexibility",
+    "Reliability"
+   ],
+   "answer": 1,
+   "explanation": "The listed categories are supportability, recoverability, durability, performance, reliability, functionality, scalability and flexibility."
+  },
+  {
+   "id": "C08-067",
+   "level": "intermediate",
+   "section": "3. The Management and Support of Applications",
+   "question": "What is service level management (SLM)?",
+   "options": [
+    "The management of SLAs to ensure they are up to date, maintaining and gradually improving services through monitoring, reporting and agreeing new targets",
+    "The review of all outstanding escalated problems by management",
+    "The tiering of support teams into levels 1 to 4",
+    "The process of logging issues directly into a help desk system"
+   ],
+   "answer": 0,
+   "explanation": "SLM keeps SLAs current; its goal is to maintain and gradually improve services through a continuous cycle of monitoring, reporting and periodic target setting."
+  },
+  {
+   "id": "C08-068",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "Which of the following are responsibilities of the level 1 (help desk) support resource?\nI. Receiving, recording, prioritising and tracking service calls\nII. Ensuring SLA time targets are met\nIII. Closing incidents with confirmation from the requestor\nIV. Informing analysts of problem repercussions and the likely timescale for returning to normal production",
+   "options": [
+    "I, II and III only",
+    "II, III and IV only",
+    "I, II, III and IV",
+    "I and II only"
+   ],
+   "answer": 0,
+   "explanation": "I to III are level 1 tasks; informing analysts of repercussions and timescales is a level 3 service specialist responsibility."
+  },
+  {
+   "id": "C08-069",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "When a problem previously escalated to level 3 returns to the analysts, what must the analysts do with the solution?",
+   "options": [
+    "Send it to level 4 for approval before release",
+    "Edit it so it is clear for the user and stripped of internal comments between support lines",
+    "Return it to the help desk to complete the core aspects",
+    "Pass it directly to the user with the service specialist's details"
+   ],
+   "answer": 1,
+   "explanation": "Level 2 analysts edit returning level 3 solutions to make them clear to users and remove internal comments."
+  },
+  {
+   "id": "C08-070",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "Which statement about level 3 service specialists is correct?",
+   "options": [
+    "They send incidents lacking core details back to the help desk",
+    "They are the first point of contact for users and record all service calls",
+    "They should normally be hidden from the user, with level 2 escalating to them via impersonal email accounts or service boxes",
+    "They review support requirements where a business area has too many problems per week"
+   ],
+   "answer": 2,
+   "explanation": "Specialists are hidden from users; analysts handle user interaction and escalate through impersonal channels."
+  },
+  {
+   "id": "C08-071",
+   "level": "advanced",
+   "section": "3. The Management and Support of Applications",
+   "question": "A business area has recorded far more problems per week than is deemed acceptable. Which support level reviews this, and what should follow?",
+   "options": [
+    "Level 4 management; a review of support requirements within the business should be arranged",
+    "Level 2 analysts; the incidents should be sent back to the help desk",
+    "Level 3 service specialists; the users should be told the specialist's identity",
+    "Level 1 help desk; the issues should be closed and re-logged"
+   ],
+   "answer": 0,
+   "explanation": "Level 4 management reviews service levels, statistics and escalated problems, and arranges a review of support requirements where problems are excessive."
+  },
+  {
+   "id": "C08-072",
+   "level": "intermediate",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "How does the workbook define disaster recovery (DR)?",
+   "options": [
+    "The process of preventing software being amended without control",
+    "The process of regaining access to the data, hardware and software needed to resume critical business operations after a natural or human-induced disaster",
+    "The ranking of operations as essential, important and non-essential",
+    "The setting of impact tolerances for important business services"
+   ],
+   "answer": 1,
+   "explanation": "DR is about regaining access to data, hardware and software to resume critical operations after a disaster."
+  },
+  {
+   "id": "C08-073",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "Which statement most accurately describes the relationship between a disaster recovery plan (DRP) and business continuity planning (BCP)?",
+   "options": [
+    "The DRP replaces BCP once a hot site has been established",
+    "The DRP is part of the larger process of BCP, and should also cover the sudden loss of key personnel",
+    "BCP is part of the larger DRP process and covers only IT hardware",
+    "They are unrelated: BCP covers cyber attacks and DRP covers natural disasters"
+   ],
+   "answer": 1,
+   "explanation": "The workbook states that DRP is part of the larger BCP process and should include plans for the unexpected loss of key personnel."
+  },
+  {
+   "id": "C08-074",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "The workbook ranks 'disasters' by increasing severity. Which of the following is the LEAST severe?",
+   "options": [
+    "Loss of one of the firm's own applications through a software or hardware failure, affecting only that firm",
+    "A natural disaster such as an earthquake or typhoon",
+    "Loss of access to a key building through fire, flood or terrorism",
+    "Loss of an external exchange or clearing house application on which other firms also depend"
+   ],
+   "answer": 0,
+   "explanation": "The ranking runs from loss of the firm's own application (only it affected), to an external application, to loss of a building, to a natural disaster."
+  },
+  {
+   "id": "C08-075",
+   "level": "intermediate",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "Which bodies published shared policy summaries and coordinated consultation papers on operational resilience in March 2020?",
+   "options": [
+    "The Basel Committee and the FSA",
+    "The Bank of England, the PRA and the FCA",
+    "The Bank of England and SWIFT",
+    "The FCA and the European Banking Authority only"
+   ],
+   "answer": 1,
+   "explanation": "The Bank of England, PRA and FCA published coordinated papers in March 2020 to strengthen operational resilience."
+  },
+  {
+   "id": "C08-076",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "Under the March 2020 operational resilience proposals, which of the following were firms expected to do?\nI. Identify important business services whose disruption could cause harm to consumers or market integrity\nII. Set impact tolerances for each important business service\nIII. Identify and document the people, processes, technology, facilities and information supporting them\nIV. Guarantee that no disruption ever occurs to any business service",
+   "options": [
+    "II, III and IV only",
+    "I and II only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "explanation": "Firms must also be able to remain within impact tolerances through severe but plausible scenarios, not guarantee zero disruption."
+  },
+  {
+   "id": "C08-077",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "Under the operational resilience requirements, what does an 'impact tolerance' quantify?",
+   "options": [
+    "The number of critical suppliers involved in annual testing",
+    "The maximum time between back-ups at a warm site",
+    "The maximum level of disruption a firm would tolerate for an important business service",
+    "The financial loss covered by the firm's insurance policy"
+   ],
+   "answer": 2,
+   "explanation": "Impact tolerances are set for each important business service and quantify the maximum level of disruption the firm would tolerate."
+  },
+  {
+   "id": "C08-078",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "Which of the following is NOT an objective of disaster recovery planning given in the workbook?",
+   "options": [
+    "Maximising the number of decisions taken during a disaster",
+    "Minimising the risk of delays",
+    "Providing a standard for testing the plan",
+    "Guaranteeing the reliability of standby systems"
+   ],
+   "answer": 0,
+   "explanation": "One objective is to minimise decision-making during a disaster; the primary objective is protecting the organisation, with preparedness the key."
+  },
+  {
+   "id": "C08-079",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "In the disaster recovery planning methodology, after obtaining top management commitment and establishing a planning committee, what is the next step?",
+   "options": [
+    "Test the plan",
+    "Perform a risk assessment",
+    "Determine recovery strategies",
+    "Organise and document a written plan"
+   ],
+   "answer": 1,
+   "explanation": "The sequence is management commitment, planning committee, risk assessment, priorities, recovery strategies, data collection, written plan, testing criteria, test, approve, update."
+  },
+  {
+   "id": "C08-080",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "When performing a risk assessment for DR planning, which statement is correct according to the workbook?",
+   "options": [
+    "Only technical threats need to be included in the business impact analysis",
+    "The plan should provide for the most likely case rather than the worst case",
+    "Fire has traditionally posed the greatest threat, and the plan should provide for the worst case: destruction of the main building",
+    "Cyber attack has traditionally posed the greatest threat, so physical threats can be ignored"
+   ],
+   "answer": 2,
+   "explanation": "The risk assessment covers natural, technical and human threats; fire is traditionally the greatest threat and the worst case is loss of the main building."
+  },
+  {
+   "id": "C08-081",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "Which of the following are leading-practice recommendations in the FSA's 2006 Business Continuity Management Practice Guide?\nI. Planning considers wide area destruction involving significant loss of staff\nII. Local authority and emergency services plans are taken into account\nIII. Procedures agreed with the firm's insurers are included in the plans\nIV. Insurance cover is relied on in place of a written plan",
+   "options": [
+    "II and IV only",
+    "I, II and III only",
+    "I and II only",
+    "I, II, III and IV"
+   ],
+   "answer": 1,
+   "explanation": "I to III are BCMP Guide recommendations; the workbook stresses that insurance alone is not adequate."
+  },
+  {
+   "id": "C08-082",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "When establishing priorities for processing and operations, how should a department's operations and processes be ranked once its primary functions are identified?",
+   "options": [
+    "Level 1, level 2, level 3 and level 4",
+    "Essential, important and non-essential",
+    "Planned, unplanned and emergency",
+    "Hot, warm and cold"
+   ],
+   "answer": 1,
+   "explanation": "Functions are documented and then operations are ranked as essential, important and non-essential."
+  },
+  {
+   "id": "C08-083",
+   "level": "intermediate",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "Which recovery alternative writes all transactions to the production server and a standby server at a different location simultaneously, so the standby can take over instantaneously?",
+   "options": [
+    "Hot site",
+    "Cold site",
+    "Service bureau",
+    "Warm site"
+   ],
+   "answer": 0,
+   "explanation": "A hot site writes all transactions to both servers simultaneously, so the standby is ready to take over instantly."
+  },
+  {
+   "id": "C08-084",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "A firm uses log shipping to keep its standby database an identical copy of the primary, apart from a time latency of 5 to 15 minutes. Which recovery alternative is this?",
+   "options": [
+    "Computation replication",
+    "Cold site",
+    "Warm site",
+    "Hot site"
+   ],
+   "answer": 2,
+   "explanation": "Warm sites use automated synchronisation such as log shipping, leaving a small latency of 5 to 15 minutes."
+  },
+  {
+   "id": "C08-085",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "After a server failure, a firm restores its database to a similarly configured standby server from the previous evening's back-up, re-enters lost data, and restores service a few hours later. Which recovery alternative is this?",
+   "options": [
+    "Warm site",
+    "Cold site",
+    "Hot site",
+    "Follow-the-Sun"
+   ],
+   "answer": 1,
+   "explanation": "A cold standby is restored from back-up files that may not be up to date, so data may need re-entering and service may take a few hours to restore."
+  },
+  {
+   "id": "C08-086",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "Which of the following is NOT included in the workbook's list of recommended DR data-gathering materials and documentation?",
+   "options": [
+    "Notification checklist",
+    "Master vendor list",
+    "Off-site storage location inventory",
+    "Impact tolerance statement"
+   ],
+   "answer": 3,
+   "explanation": "The data collection list includes the master vendor list, notification checklist and off-site storage inventory, among others; impact tolerances belong to operational resilience."
+  },
+  {
+   "id": "C08-087",
+   "level": "intermediate",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "How often does the workbook say the disaster recovery plan should be thoroughly tested and evaluated?",
+   "options": [
+    "At least annually",
+    "Only when a new application is deployed",
+    "Monthly, in the last week of the accounting month",
+    "At least every three years"
+   ],
+   "answer": 0,
+   "explanation": "The plan should be tested and evaluated on a regular basis, at least annually."
+  },
+  {
+   "id": "C08-088",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "How should the initial test of a disaster recovery plan be performed?",
+   "options": [
+    "As a structured walk-through test, done in sections and after normal business hours",
+    "By switching all users to the hot site without notice",
+    "As a full interruption test during peak trading hours",
+    "As a cross-industry test with all suppliers before any internal testing"
+   ],
+   "answer": 0,
+   "explanation": "The initial test is a structured walk-through; testing is initially done in sections and after hours to minimise disruption."
+  },
+  {
+   "id": "C08-089",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "Which of the following are key testing recommendations in the FCA's BCMP Guide?\nI. Critical suppliers are involved in tests at least annually\nII. The firm should be prepared to supply evidence of its testing to customers, suppliers and regulators\nIII. Testing should only be carried out by the firm's own staff\nIV. Tests should be confined to checklist tests",
+   "options": [
+    "II and IV only",
+    "I, II and III only",
+    "I, III and IV only",
+    "I and II only"
+   ],
+   "answer": 3,
+   "explanation": "The BCMP Guide recommends annual involvement of critical suppliers and readiness to evidence testing; exchanges and clearing houses offer facilities to test back-up connectivity."
+  },
+  {
+   "id": "C08-090",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "If a firm receives information processing from a service bureau, which additional responsibility does its management have regarding the DR plan?",
+   "options": [
+    "Transfer all DR responsibility to the service bureau",
+    "Ask the bureau to approve the firm's annual contingency plan",
+    "Evaluate the adequacy of the bureau's contingency plans and ensure its own plan is compatible with them",
+    "Stop testing its own plan, as the bureau tests on its behalf"
+   ],
+   "answer": 2,
+   "explanation": "Management must evaluate the bureau's plans, ensure compatibility and approve the budget for the DR test, in addition to annual review and approval."
+  },
+  {
+   "id": "C08-091",
+   "level": "advanced",
+   "section": "4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience",
+   "question": "Why does the workbook say that insurance alone is not adequate in place of a disaster recovery plan?",
+   "options": [
+    "Insurance only covers cyber attacks and not physical disasters",
+    "It may not compensate for the incalculable loss of business during the interruption, or business that never returns",
+    "Insurers will not cover firms located in the City of London",
+    "Insurance is not permitted by the BCMP Guide"
+   ],
+   "answer": 1,
+   "explanation": "A DR plan is likened to liability insurance, but insurance alone may not compensate for lost business during and after the interruption."
+  },
+  {
+   "id": "C08-092",
+   "level": "intermediate",
+   "section": "5. Change Control",
+   "question": "What are change control procedures designed to prevent?",
+   "options": [
+    "Software or hardware being amended without control, auditability and review of the impact by all interested parties",
+    "Firms outsourcing their data centres",
+    "Users logging issues directly into the help desk system",
+    "Developers using SQL to update database rows"
+   ],
+   "answer": 0,
+   "explanation": "Change control procedures prevent uncontrolled, unauditable or unreviewed changes to software or hardware."
+  },
+  {
+   "id": "C08-093",
+   "level": "advanced",
+   "section": "5. Change Control",
+   "question": "Which are the two aspects of change management described in the workbook?",
+   "options": [
+    "Penetration testing and vulnerability scanning",
+    "Benefits realisation and service level management",
+    "Version control systems to control access to items being changed, and procedures ensuring only authorised changes are made",
+    "Hot sites and cold sites"
+   ],
+   "answer": 2,
+   "explanation": "Change management combines version control systems with procedures ensuring only authorised changes are made."
+  },
+  {
+   "id": "C08-094",
+   "level": "advanced",
+   "section": "5. Change Control",
+   "question": "Which of the following are symptoms of poor change control?\nI. A difficult defect that was fixed at great expense suddenly reappears\nII. The wrong version of the code was deployed\nIII. There is no traceability between requirements, documentation and code\nIV. Change control meetings are held weekly",
+   "options": [
+    "I, II and III only",
+    "II and IV only",
+    "I and II only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "I to III are listed symptoms; weekly change control meetings are a good practice in large organisations, not a symptom."
+  },
+  {
+   "id": "C08-095",
+   "level": "intermediate",
+   "section": "5. Change Control",
+   "question": "Which of the following is a function of a version control system (VCS)?",
+   "options": [
+    "Providing an audit trail of who is modifying a program and the ability to roll back to a prior version",
+    "Automatically approving changes for release into production",
+    "Recording the time a help desk responder spends on an issue",
+    "Synchronising databases between primary and secondary servers"
+   ],
+   "answer": 0,
+   "explanation": "VCSs prevent unknown concurrent changes, provide an audit trail, ensure the right version is changed and allow roll-back; approval comes from change control procedures."
+  },
+  {
+   "id": "C08-096",
+   "level": "advanced",
+   "section": "5. Change Control",
+   "question": "Why is implementing version control software on its own not enough to guarantee effective change control?",
+   "options": [
+    "Firms also need change control procedures, eg, to evaluate and approve or reject changes and notify all affected parties",
+    "Version control software cannot roll back to a prior version",
+    "Version control software cannot record who is modifying a program",
+    "Version control is only relevant to hardware changes"
+   ],
+   "answer": 0,
+   "explanation": "Change control procedures allow changes to be assessed, approved or rejected, notify affected and peripheral parties, and control deployment."
+  },
+  {
+   "id": "C08-097",
+   "level": "advanced",
+   "section": "5. Change Control",
+   "question": "A firm's change management policy bans major changes to critical systems in the last four weeks of its financial year. What is the main reason?",
+   "options": [
+    "To avoid destabilising the production of the annual accounts because of problems with new software",
+    "Because regulators prohibit all software changes at year-end",
+    "To give developers time to update the infrastructure catalogue",
+    "To allow the annual DR test to take place"
+   ],
+   "answer": 0,
+   "explanation": "Firms avoid major changes at year-end so the annual accounts are not destabilised; many also avoid them in the last week of each accounting month."
+  },
+  {
+   "id": "C08-098",
+   "level": "advanced",
+   "section": "6. Technology Risk",
+   "question": "Which of the following are layers of complexity in an investment firm's technology configuration that create technology risk?\nI. Multiple in-house or third-party systems integrated to support business functions\nII. External integration with industry platforms, clients and data providers\nIII. Outsourced business functions such as fund accounting and transfer agency\nIV. Spreadsheets and manual processes used to bridge gaps in functionality",
+   "options": [
+    "I and II only",
+    "II, III and IV only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 3,
+   "explanation": "All four layers are listed; the complexity makes the configuration costly to run and challenging to change."
+  },
+  {
+   "id": "C08-099",
+   "level": "advanced",
+   "section": "6. Technology Risk",
+   "question": "According to the workbook, why is technology risk always increasing?",
+   "options": [
+    "Firms are steadily reducing their number of applications",
+    "There is a constant need to cater for new products, more accurate and timely data, more complex regulation and changing customer needs, while keeping costs down",
+    "Regulators require all systems to be replaced every four years",
+    "Spreadsheets are being removed from all core processes"
+   ],
+   "answer": 1,
+   "explanation": "The configuration must keep changing to meet new products, data, regulation and customer demands while controlling costs."
+  },
+  {
+   "id": "C08-100",
+   "level": "advanced",
+   "section": "6. Technology Risk",
+   "question": "Which of the following is NOT one of the governance areas the workbook lists for managing technology risk?",
+   "options": [
+    "Management of applications",
+    "A rigorously reinforced change control process",
+    "Eliminating all outsourcing of business functions",
+    "Solid processes for DR and BCP"
+   ],
+   "answer": 2,
+   "explanation": "Technology risk is managed through application management, DR/BCP, change control and an organisation-wide business change process."
+  }
+ ]
+}

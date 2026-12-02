@@ -1,0 +1,1405 @@
+{
+ "chapter": 8,
+ "questions": [
+  {
+   "id": "C08-001",
+   "level": "intermediate",
+   "section": "1. Brokerage Firms",
+   "question": "When the Executive Council of Dubai transformed the DFM into a public shareholding company, what capital structure was adopted?",
+   "options": [
+    "AED 8 billion divided into 800 million shares",
+    "AED 8 billion divided into 8 billion shares",
+    "AED 2 billion divided into 2 billion shares",
+    "AED 10 billion divided into 8 billion shares"
+   ],
+   "answer": 1,
+   "explanation": "The DFM was transformed into a public shareholding company with a capital of AED 8 billion divided into 8 billion shares."
+  },
+  {
+   "id": "C08-002",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "Which of the following statements about the DFM are correct?\nI. It launched as a public institution in March 2000.\nII. 20% of its capital was offered through an IPO.\nIII. It is regulated by the DFM’s own board rather than a federal authority.\nIV. It operates according to Shariah principles.",
+   "options": [
+    "I, II and III only",
+    "II, III and IV only",
+    "I and IV only",
+    "I, II and IV only"
+   ],
+   "answer": 3,
+   "explanation": "The DFM launched in March 2000, offered 20% of its capital through an IPO and operates according to Shariah principles; it is regulated by the UAE Securities and Commodities Authority (SCA), so statement III is false."
+  },
+  {
+   "id": "C08-003",
+   "level": "intermediate",
+   "section": "1. Brokerage Firms",
+   "question": "Under Article 7, brokerage firms must maintain the level of financial solvency necessary for their activities in accordance with criteria issued by which body?",
+   "options": [
+    "The DFM’s board of directors",
+    "The firm’s clearing member",
+    "The firm’s external auditor",
+    "The Securities and Commodities Authority"
+   ],
+   "answer": 3,
+   "explanation": "Article 7 requires brokerage firms to maintain financial solvency in accordance with the criteria issued by the Authority (SCA)."
+  },
+  {
+   "id": "C08-004",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "Under Article 7, a brokerage firm must notify the market of each of the following EXCEPT:",
+   "options": [
+    "Any change or adjustment made to the orders system used by the company",
+    "Any change in the members of its board of directors or management board",
+    "Any acts committed by its employees in violation of laws, regulations or circulars applied by the Authority or DFM",
+    "A change in the commission rates it charges individual clients"
+   ],
+   "answer": 3,
+   "explanation": "The required market notifications include material changes or deficits, changes to licence application data, changes to the orders system, board or management changes, attachment or pledging of assets and lawsuits, and employee violations; changes to individual commission rates are not on the list."
+  },
+  {
+   "id": "C08-005",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "A brokerage firm operating on the DFM is licensed to carry out more than one activity. What does Article 7 require of it?",
+   "options": [
+    "A separate SCA licence application for each department every year",
+    "A single combined department, provided a compliance officer approves each transaction",
+    "Autonomous, dedicated departments for each activity, with the departments and activities segregated to avoid conflicts of interest",
+    "Separate trading accounts on the DFM for each activity, with one designated as the principal account"
+   ],
+   "answer": 2,
+   "explanation": "Article 7 requires a firm licensed for more than one activity to have autonomous, dedicated departments for each activity and to segregate between them to avoid conflicts of interest."
+  },
+  {
+   "id": "C08-006",
+   "level": "intermediate",
+   "section": "1. Brokerage Firms",
+   "question": "For how long must a brokerage firm retain client orders, whether written, recorded by phone or received electronically, together with back-up copies?",
+   "options": [
+    "Five years",
+    "Seven years",
+    "Fifteen years",
+    "Ten years"
+   ],
+   "answer": 3,
+   "explanation": "Article 7 requires client orders and back-up copies of such data and documents to be retained for a period of ten years."
+  },
+  {
+   "id": "C08-007",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "A client emails a sell order to his DFM broker and it is executed later that morning. Which of the following best describes the broker’s obligations under Article 7?",
+   "options": [
+    "Refuse the order until the client attends the office to sign a written order form",
+    "Verify the emailed order, keep a copy of it and issue the client a confirmation of the executed order on the same day of execution",
+    "Keep a copy of the order and include the confirmation in the next quarterly statement of account",
+    "Verify the order and issue a confirmation within two settlement days"
+   ],
+   "answer": 1,
+   "explanation": "Brokers must verify orders received by fax, email or other electronic means, keep copies and issue a confirmation for all executed orders on the same day of execution."
+  },
+  {
+   "id": "C08-008",
+   "level": "intermediate",
+   "section": "1. Brokerage Firms",
+   "question": "Brokerage firms must maintain their commercial books and records in accordance with which standards, as well as rules issued by the Authority?",
+   "options": [
+    "Generally accepted accounting principles of the client’s home country",
+    "International Financial Reporting Standards (IFRS)",
+    "Accounting standards set by the DFM’s clearing department",
+    "Standards set by the firm’s clearing member"
+   ],
+   "answer": 1,
+   "explanation": "Article 7 requires commercial books and records to be maintained in accordance with IFRS and the rules issued by the Authority."
+  },
+  {
+   "id": "C08-009",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "Which of the following is NOT one of the obligations of brokerage firms towards the DFM and the SCA under Article 7?",
+   "options": [
+    "Refraining from executing buying or selling orders outside trading sessions unless allowed by applicable laws",
+    "Requiring each new client to place a minimum advance deposit before an account is opened",
+    "Verifying the eligibility of clients and the soundness of transactions executed",
+    "Having the necessary number of employees in its offices within the DFM trading floor"
+   ],
+   "answer": 1,
+   "explanation": "The other three are Article 7 obligations; by contrast, Article 8 requires firms to open a trading account for any investor without requiring a minimum advance deposit."
+  },
+  {
+   "id": "C08-010",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "Before a broker trades in securities for a new client, a client agreement must be in place. Which of the following is NOT listed as a matter the agreement sets out?",
+   "options": [
+    "The minimum value of each order the client may place",
+    "The method of terminating the agreement",
+    "The client’s investment goals",
+    "Where the securities will be held"
+   ],
+   "answer": 0,
+   "explanation": "Under Article 8 the dated and signed agreement sets out both parties’ rights and obligations, the termination method, the client’s investment goals, the means of receiving orders and notifications, and where securities will be held."
+  },
+  {
+   "id": "C08-011",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "A client’s brother telephones a broker and asks to sell shares from the client’s account, saying the client has agreed verbally. Under Article 8, the broker may deal with the brother only if:",
+   "options": [
+    "He holds an authenticated power of attorney defining his limits and authorities over the account",
+    "The client confirms the instruction by email within the same trading session",
+    "The brother is a registered client of the same brokerage firm",
+    "The DFM approves the transaction in advance"
+   ],
+   "answer": 0,
+   "explanation": "Brokers must not deal with third parties on behalf of clients unless authorised by an authenticated power of attorney, which defines the agent’s limits and authorities regarding the account."
+  },
+  {
+   "id": "C08-012",
+   "level": "intermediate",
+   "section": "1. Brokerage Firms",
+   "question": "What does Article 8 say about blank orders that have been signed by a client?",
+   "options": [
+    "They may be kept only if stored in the firm’s compliance department",
+    "They may be used only for sell orders on the client’s account",
+    "Brokers must not receive or keep any blank and signed orders from clients",
+    "They may be kept for up to ten years with the client’s written consent"
+   ],
+   "answer": 2,
+   "explanation": "Article 8 states plainly that brokers must not receive or keep any blank and signed orders from clients."
+  },
+  {
+   "id": "C08-013",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "Which of the following are obligations of brokerage firms towards their clients under Article 8?\nI. Opening a trading account for any investor seeking to trade without requiring a minimum advance deposit.\nII. Opening a separate account for each investment strategy of the same investor.\nIII. Obtaining a client-signed statement of the bank account to which cash dividends will be transferred.\nIV. Executing clients’ orders on a first received, first served basis.",
+   "options": [
+    "I, II and III only",
+    "II, III and IV only",
+    "I, III and IV only",
+    "I and IV only"
+   ],
+   "answer": 2,
+   "explanation": "Statements I, III and IV reflect Article 8; a firm is not allowed to open more than one account for the same investor, so II is wrong."
+  },
+  {
+   "id": "C08-014",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "Under Article 8, executed transactions must be notified to the client and the custodian. Which of the following is correct?",
+   "options": [
+    "Notification is made in the quarterly statement, and objections must be lodged with the SCA",
+    "Notification is made in writing or by the agreed means upon execution, and the client or custodian may object under the delivery versus payment procedures",
+    "Notification is made to the client only, and objections must be made within 30 minutes of the session’s close",
+    "Notification is made by the DFM, and the custodian cannot object to any transaction"
+   ],
+   "answer": 1,
+   "explanation": "Article 8 requires notification to the client and custodian in writing or by agreed means upon execution, and either may object in accordance with the procedures of delivery versus payment."
+  },
+  {
+   "id": "C08-015",
+   "level": "intermediate",
+   "section": "1. Brokerage Firms",
+   "question": "How often must a brokerage firm provide a client with a detailed statement of account under Article 8, where trading orders were executed during the period?",
+   "options": [
+    "Quarterly",
+    "Monthly",
+    "Semi-annually",
+    "Annually"
+   ],
+   "answer": 0,
+   "explanation": "Article 8 requires a detailed quarterly statement of account when trading orders were executed in that period, without prejudice to the client’s right to request one at any time."
+  },
+  {
+   "id": "C08-016",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "A DFM brokerage firm wishes to trade in the shares of its own parent company. Under Article 8, this is:",
+   "options": [
+    "Prohibited in all circumstances",
+    "Not allowed unless carried out in accordance with the applicable Authority regulations and DFM rules",
+    "Permitted freely as the shares are listed on the DFM",
+    "Permitted only through a different brokerage firm with the approval of the CEO of the DFM"
+   ],
+   "answer": 1,
+   "explanation": "Trading in the broker’s portfolio or in the shares of a parent, subsidiary, sister or affiliate company is not allowed unless carried out in accordance with the applicable Authority regulations and DFM rules."
+  },
+  {
+   "id": "C08-017",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "A brokerage firm is a trading member only of the DFM. Which of the following statements is correct?",
+   "options": [
+    "It must contract with a clearing member, submit a copy of the signed contract to both the Authority and the DFM, and must not receive cash from its clients",
+    "It must contract with a clearing member and may receive client cash provided it passes it to the clearing member the same day",
+    "It must submit its contract with a clearing member to the DFM only, and clients pay the trading member",
+    "It may settle its clients’ accounts directly with the DFM once the SCA approves"
+   ],
+   "answer": 0,
+   "explanation": "A trading-only member must contract with a clearing member, file a copy with both the Authority and the DFM, and must not receive any cash from clients, who pay the clearing member instead."
+  },
+  {
+   "id": "C08-018",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "A client of a firm that is both a trading and clearing member deposits a post-dated cheque and asks for the amount to be credited to his account immediately. What should the firm do?",
+   "options": [
+    "Credit the account only after the cheque has been cashed",
+    "Credit the account immediately, as long as margin trading regulations are observed",
+    "Credit the account immediately but block withdrawals until the cheque date",
+    "Refuse the cheque, since clients may pay only by bank transfer"
+   ],
+   "answer": 0,
+   "explanation": "Trading and clearing members must not add credit to clients’ accounts via post-dated cheques except after the cheques have been cashed."
+  },
+  {
+   "id": "C08-019",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "A trading and clearing member wishes to sell shares belonging to a client with a debit balance. Under Article 11, it may do so only:",
+   "options": [
+    "With the approval of the DFM",
+    "With the approval of the client’s custodian",
+    "After giving the client ten days’ written notice",
+    "With the approval of the firm’s compliance officer"
+   ],
+   "answer": 0,
+   "explanation": "Trading and clearing members are not permitted to sell shares of debtor clients without DFM approval."
+  },
+  {
+   "id": "C08-020",
+   "level": "advanced",
+   "section": "1. Brokerage Firms",
+   "question": "A client fails to pay for securities bought on his behalf within the two settlement days. Under Article 9, what must the brokerage firm do?",
+   "options": [
+    "Sell the securities at market price no later than one working day from the settlement date, upon DFM approval",
+    "Sell the securities at the original purchase price within two working days, without needing approval",
+    "Hold the securities for ten days and then sell them at market price",
+    "Cancel the trade and return the securities to the seller"
+   ],
+   "answer": 0,
+   "explanation": "Under the failed settlement rules the firm must sell the securities no later than one working day from the settlement date, upon DFM approval, at market price, with the client bearing any losses."
+  },
+  {
+   "id": "C08-021",
+   "level": "intermediate",
+   "section": "1. Brokerage Firms",
+   "question": "Under the failed settlement rules, where must any profit from the forced sale of an unpaid client’s securities be deposited?",
+   "options": [
+    "The client’s cash account",
+    "The brokerage firm’s own account",
+    "The Investor Protection Fund’s account",
+    "The DFM’s general reserve account"
+   ],
+   "answer": 2,
+   "explanation": "Any profits arising from the sale must be deposited in the Investor Protection Fund’s account, while losses are borne by the client."
+  },
+  {
+   "id": "C08-022",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "When proving to the DFM that it has obtained a client order, a broker must show that the order states each of the following EXCEPT:",
+   "options": [
+    "The issuer",
+    "The type of transaction (buying or selling)",
+    "The date and validity of the order",
+    "The client’s nationality"
+   ],
+   "answer": 3,
+   "explanation": "The order must state the client’s name, the issuer, the type of transaction, the number of securities, price, date and validity; nationality is a due diligence item, not an order requirement."
+  },
+  {
+   "id": "C08-023",
+   "level": "intermediate",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "Who is allowed to enter buying and selling orders into the DFM trading system on behalf of a brokerage firm?",
+   "options": [
+    "Any employee of the brokerage firm",
+    "Persons registered in the brokerage firm’s representatives register",
+    "The firm’s compliance officer only",
+    "Persons approved by the CEO of the DFM"
+   ],
+   "answer": 1,
+   "explanation": "Only persons registered in the brokerage firm’s representatives register may enter orders, although clients may still enter orders online through the broker’s platform."
+  },
+  {
+   "id": "C08-024",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "A broker receives a client buy order for a security at the same time as it wishes to buy the same security for an account in which the broker holds an interest. How should the orders be handled?",
+   "options": [
+    "The orders are handled strictly by time of receipt, regardless of whose account they are for",
+    "The client’s order has priority over the order for the account in which the broker holds an interest",
+    "The broker’s order has priority because it was decided first",
+    "Both orders must be cancelled and referred to the DFM"
+   ],
+   "answer": 1,
+   "explanation": "Clients’ orders and transactions executed on their behalf have priority over orders executed for the broker or any other account in which the broker holds an interest."
+  },
+  {
+   "id": "C08-025",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "Which of the following statements on order handling under Articles 2 and 3 are correct?\nI. Client orders are binding on the brokerage firm.\nII. A client may enter orders online through an electronic platform provided by the broker.\nIII. The broker may share undisclosed information with clients provided it does not trade on it itself.\nIV. The broker is responsible for the orders it enters into the trading system.",
+   "options": [
+    "I, II and III only",
+    "II, III and IV only",
+    "I, II and IV only",
+    "I and IV only"
+   ],
+   "answer": 2,
+   "explanation": "Orders are binding, clients may enter orders online and the broker is responsible for orders it enters; the broker may not share any undisclosed information that came to its knowledge, so III is false."
+  },
+  {
+   "id": "C08-026",
+   "level": "intermediate",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "Under Article 5, when must a broker notify a client of transactions executed on the client’s account?",
+   "options": [
+    "By the end of the following trading day",
+    "Within the settlement period",
+    "Upon execution",
+    "In the next statement of account"
+   ],
+   "answer": 2,
+   "explanation": "Article 5 requires the broker to notify the client of executed transactions upon execution."
+  },
+  {
+   "id": "C08-027",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "A client agreement with a DFM broker says nothing about how often statements of account will be sent. Under Article 5, the broker must send a statement showing the client’s securities and cash balances and all transactions:",
+   "options": [
+    "Every month",
+    "Every six months",
+    "Every three months",
+    "Only when the client requests one"
+   ],
+   "answer": 2,
+   "explanation": "Unless a shorter period is stipulated in the client agreement, the broker must submit a statement of account every three months."
+  },
+  {
+   "id": "C08-028",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "A broker has an interest in a transaction it is about to execute in a client’s account that may lead to a conflict of interest. Under Article 6, the broker:",
+   "options": [
+    "May not execute it unless appropriate measures are taken to ensure the client’s interests are met and the client is treated fairly",
+    "May execute it once the conflict is disclosed to the DFM",
+    "May never execute it under any circumstances",
+    "May execute it only after obtaining the approval of the SCA"
+   ],
+   "answer": 0,
+   "explanation": "Article 6 bars execution of such a transaction unless appropriate measures ensure the client’s interests are met and that the client was treated fairly."
+  },
+  {
+   "id": "C08-029",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "Which of the following is considered internal/insider information under the DFM trading rules?\nI. Information on a person’s intention to buy a specific security in large volumes.\nII. Information that a person has executed sales of a specific security in large volumes.\nIII. A financial consultation prepared by the broker, before it is published.\nIV. A listed company’s financial statements after they have been disclosed to the market.",
+   "options": [
+    "I and III only",
+    "II, III and IV only",
+    "I, II and IV only",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Information on intentions to trade, or trades executed, in large volumes and the broker’s financial consultations prior to publication are insider information; disclosed financial statements are public."
+  },
+  {
+   "id": "C08-030",
+   "level": "intermediate",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "When dealing for a board member of a listed company, how many days before the disclosure of financial statements does the closed period begin?",
+   "options": [
+    "5 days",
+    "10 days",
+    "30 days",
+    "15 days"
+   ],
+   "answer": 3,
+   "explanation": "The closed period is the ten days leading up to the announcement of material information, or the 15 days leading up to the disclosure of financial statements."
+  },
+  {
+   "id": "C08-031",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "The general manager of a listed company asks his broker to buy shares in the company. The company will announce material information in eight days’ time, and its financial statements are not due for another two months. How should the broker respond?",
+   "options": [
+    "Execute, because the closed period applies only in the 15 days before financial statements",
+    "Execute, because the closed period only applies to board members, not general managers",
+    "Decline, because insiders may never trade in their company’s shares",
+    "Decline, because the client is within the ten-day closed period before the announcement of material information"
+   ],
+   "answer": 3,
+   "explanation": "The broker must ensure that board members, the general manager and insider employees are not dealing in the closed period, which includes the ten days leading up to the announcement of material information."
+  },
+  {
+   "id": "C08-032",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "A broker executes a client buy order that violates the issuer’s articles of association. The DFM compels the broker to re-sell the shares, and the re-sale proceeds exceed the amount the client paid. What happens to the excess?",
+   "options": [
+    "The broker must transfer it to the DFM",
+    "It is returned to the client",
+    "It is deposited in the Investor Protection Fund’s account",
+    "The broker keeps it to offset its costs"
+   ],
+   "answer": 0,
+   "explanation": "Under Article 9, if the re-selling or re-buying amount exceeds what the client paid, the broker must transfer the resulting amount to the DFM; the Investor Protection Fund is the destination for forced-sale profits in failed settlement, not here."
+  },
+  {
+   "id": "C08-033",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "Following the unravelling of an order that violated an issuer’s articles of association, the re-sale proceeds are less than the amount the client paid. Which of the following is correct?",
+   "options": [
+    "The client suffers the loss, and no further action can be taken once the trade is unravelled",
+    "The broker suffers the loss, and the DFM may still take disciplinary action against the broker",
+    "The loss is shared equally between the client and the broker",
+    "The loss is met by the Investor Protection Fund, and the broker is protected from disciplinary action"
+   ],
+   "answer": 1,
+   "explanation": "If the resulting amount is less than what the client paid, the broker suffers the loss, and unravelling the transaction does not prevent the DFM taking disciplinary action."
+  },
+  {
+   "id": "C08-034",
+   "level": "intermediate",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "A trade is booked to the wrong client account by mistake. Within what period must the broker normally submit a request to the DFM to adjust the trading account number?",
+   "options": [
+    "15 minutes after conclusion of the trading session",
+    "30 minutes after conclusion of the trading session",
+    "One working day after the trade date",
+    "Before the end of the settlement period"
+   ],
+   "answer": 1,
+   "explanation": "Under Article 11 the adjustment request must normally be submitted within 30 minutes after conclusion of the trading session."
+  },
+  {
+   "id": "C08-035",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "A broker discovers an account-allocation mistake two hours after the trading session has closed. Under Article 11, how may the late adjustment request be accepted?",
+   "options": [
+    "Automatically, provided both clients agree in writing",
+    "In exceptional cases, by the CEO of the market on approval from the Authority",
+    "By the broker’s compliance officer, with notification to the DFM",
+    "It can never be accepted once 30 minutes have passed"
+   ],
+   "answer": 1,
+   "explanation": "In exceptional cases the CEO of the market may accept adjustment requests submitted after the 30-minute window, on approval from the Authority."
+  },
+  {
+   "id": "C08-036",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "On which of the following grounds may the CEO of the market (or the person acting on the CEO’s behalf) cancel buying or selling orders under Article 12?\nI. The orders were in violation of the law or the regulations and procedures applicable in the market.\nII. The transactions resulted from a technical glitch in the market’s systems.\nIII. A written request from the buying broker alone, citing a pricing error.\nIV. A written request from both brokers, at the market’s discretion, where valid and serious reasons justify it.",
+   "options": [
+    "I, II and III only",
+    "I and IV only",
+    "I, II and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "Cancellation on request requires a written request from both brokers of the transaction, accepted at the market’s discretion for valid and serious reasons; a request from one broker alone is not a listed ground."
+  },
+  {
+   "id": "C08-037",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "Which of the following statements about the Authority’s power to cancel DFM trading transactions is correct?",
+   "options": [
+    "It can cancel transactions only following a written request from both brokers involved",
+    "It can cancel transactions only when they resulted from a technical glitch in the market’s systems",
+    "It has no power to cancel; only the CEO of the market can do so",
+    "It can cancel transactions in violation of the law, regulations, resolutions or circulars and may order the position restored in accordance with DFM’s procedure, without harming others"
+   ],
+   "answer": 3,
+   "explanation": "Under Article 12 the Authority can cancel trading transactions that violate the law, regulations, resolutions or circulars and may instruct that the situation be restored to what it was before, without harming others."
+  },
+  {
+   "id": "C08-038",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "An employee of a DFM brokerage firm wants to trade DFM-listed securities for himself through a different brokerage firm. Under the trading rules on brokers representatives (Article 15), whose approval is required?",
+   "options": [
+    "The manager of his own brokerage firm only",
+    "The CEO of the DFM",
+    "The compliance officer of the other brokerage firm",
+    "The SCA"
+   ],
+   "answer": 1,
+   "explanation": "Representatives and employees may trade only through their own brokerage firm with DFM approval; trading through other brokerage firms requires the approval of the CEO of the DFM."
+  },
+  {
+   "id": "C08-039",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "A broker sells shares on behalf of a client. Under Article 10, by when must the broker pay the client the value of the securities sold?",
+   "options": [
+    "Within one working day of the trade, before deducting commissions and fees",
+    "Within 30 minutes after the end of the trading session",
+    "Within ten days, in the next statement of account",
+    "Before the end of two days or the end of the settlement period set by the DFM, after deducting commissions and fees"
+   ],
+   "answer": 3,
+   "explanation": "Article 10 requires the broker to pay the value of securities sold, after deducting commissions and fees, before the end of two days or the settlement period set by the DFM."
+  },
+  {
+   "id": "C08-040",
+   "level": "intermediate",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "A client whose shares have been sold does not ask to receive the sale proceeds. What must the broker do with the value?",
+   "options": [
+    "Add it to the client’s balance before the end of the settlement period",
+    "Transfer it to the Investor Protection Fund",
+    "Hold it in the broker’s own account until the client requests it",
+    "Return it to the DFM clearing account"
+   ],
+   "answer": 0,
+   "explanation": "If the client does not request the value of sold securities, the broker must add it to the client’s balance before the end of the settlement period."
+  },
+  {
+   "id": "C08-041",
+   "level": "advanced",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "A client wishes to buy and then sell the same shares within the same DFM trading session. What does Article 10 require?",
+   "options": [
+    "The client must hold the shares overnight before selling them",
+    "The client must have enough credit in its cash account to cover the value of the purchase",
+    "The broker must obtain DFM approval for each round trip",
+    "The client must pay only the net difference between the buy and sell values"
+   ],
+   "answer": 1,
+   "explanation": "Where securities are bought and sold during the same trading session, the client must have enough credit in its cash account to cover the value of the purchase."
+  },
+  {
+   "id": "C08-042",
+   "level": "intermediate",
+   "section": "2. Rules of Securities Trading in the DFM",
+   "question": "When dealing in cash with its clients, a DFM broker must always comply with which regulations?",
+   "options": [
+    "Margin trading regulations only",
+    "Foreign exchange control regulations",
+    "The DFM’s price limit rules",
+    "The applicable anti-money laundering regulations"
+   ],
+   "answer": 3,
+   "explanation": "Article 10 provides that a broker dealing in cash with its clients must always comply with the applicable anti-money laundering regulations."
+  },
+  {
+   "id": "C08-043",
+   "level": "intermediate",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "To whom does the DFM’s Professional Code of Conduct apply?",
+   "options": [
+    "All DFM brokerage firms and their employees",
+    "Only the directors of DFM brokerage firms",
+    "Only DFM-listed companies and their insiders",
+    "Only employees registered in the representatives register"
+   ],
+   "answer": 0,
+   "explanation": "The Professional Code of Conduct is required of all DFM brokerage firms and their employees."
+  },
+  {
+   "id": "C08-044",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "A trainee at a DFM brokerage firm, who is not licensed or registered, asks to borrow a senior dealer’s username to enter orders into the electronic trading system while the dealer is at lunch. Under Article 2 of the Code of Conduct:",
+   "options": [
+    "It is acceptable if the senior dealer supervises the trainee’s orders afterwards",
+    "The firm must not allow this, as unlicensed persons may not use the trading system and usernames may not be used by unauthorised persons",
+    "It is acceptable for client orders but not for the firm’s own account",
+    "It is acceptable provided the trainee is registered within ten days"
+   ],
+   "answer": 1,
+   "explanation": "Article 2 prohibits a firm from allowing any unlicensed or unregistered person to use the electronic trading or clearing system, or allowing its username to be used by unauthorised persons."
+  },
+  {
+   "id": "C08-045",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "An employee of a DFM brokerage firm makes a negligent error while entering a client order, causing the client a loss. Under the Code of Conduct, who is held responsible?",
+   "options": [
+    "The employee alone, as the error was personal negligence",
+    "The DFM, as operator of the trading system",
+    "The client, as the order was executed on the client’s account",
+    "The brokerage firm, which is responsible for any acts, mistakes or negligence of its employees while performing their jobs"
+   ],
+   "answer": 3,
+   "explanation": "Article 2 states that in all cases the brokerage firm is held responsible for any acts, mistakes or negligence committed by its employees while performing their jobs."
+  },
+  {
+   "id": "C08-046",
+   "level": "intermediate",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "Without market approval, a broker’s representative must not execute orders for the benefit of relatives who are ascendants or descendants up to which degree?",
+   "options": [
+    "The second degree",
+    "The first degree",
+    "The third degree",
+    "The fourth degree"
+   ],
+   "answer": 0,
+   "explanation": "Representatives must not execute orders for themselves, their employers, board members, employees or their spouses, ascendants or descendants to the second degree, except upon approval of the market."
+  },
+  {
+   "id": "C08-047",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "Under Article 2 of the Code of Conduct, a representative of a DFM brokerage firm who wishes to trade for his own account must do so:",
+   "options": [
+    "Only through his own firm and upon written approval of the brokerage firm manager and the DFM",
+    "Through any licensed firm, with verbal approval from the DFM",
+    "Only through his own firm, with approval of the compliance officer alone",
+    "Through any firm, provided the trades are disclosed in the quarterly statement"
+   ],
+   "answer": 0,
+   "explanation": "Representatives and other employees may not trade for their own accounts except through their own firms and upon a written approval of the brokerage firm manager and the DFM."
+  },
+  {
+   "id": "C08-048",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "Which of the following are Article 2 obligations of a DFM brokerage firm in relation to its employees and representatives?\nI. Ensuring persons dealing with clients have the necessary qualifications, professional experience and training.\nII. Having the resources for effective and constant supervision of employees dealing with clients, other firms or the market.\nIII. Ensuring each employee holds a minimum personal investment in DFM-listed securities.\nIV. Not allowing unlicensed or unregistered persons to use the electronic clearing system.",
+   "options": [
+    "I and II only",
+    "I, II and IV only",
+    "I, III and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 1,
+   "explanation": "Statements I, II and IV are Article 2 obligations; there is no requirement for employees to hold investments in listed securities."
+  },
+  {
+   "id": "C08-049",
+   "level": "intermediate",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "Under Article 3 of the Code of Conduct, brokerage firms must take reasonable steps to determine which of the following about their clients?",
+   "options": [
+    "Identity, credit rating, tax residence and employer",
+    "Identity, religion, nationality and family status",
+    "Identity, contact details, financial solvency and investment goals",
+    "Contact details, trading history at other firms and annual income only"
+   ],
+   "answer": 2,
+   "explanation": "Article 3 requires reasonable steps to determine the identity, contact details, financial solvency and investment goals of clients."
+  },
+  {
+   "id": "C08-050",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "A DFM broker is onboarding a corporate client. Which of the following is NOT among the minimum information required under Article 3?",
+   "options": [
+    "A copy of the memorandum of association for the founding company",
+    "The commercial register number and commercial licence, with place and date of issuance",
+    "The name, nationality and passport details of the person authorised to manage the account, with an authorisation letter",
+    "The latest audited financial statements of the company"
+   ],
+   "answer": 3,
+   "explanation": "For corporate persons Article 3 lists the name and nationality, commercial register and licence details, memorandum of association, headquarters contact details and the authorised person’s details with an authorisation letter; audited financial statements are not listed."
+  },
+  {
+   "id": "C08-051",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "For an individual (natural person) client, which of the following is required as a minimum under Article 3 of the Code of Conduct?\nI. Full name as in the passport, with passport number and date and place of issuance.\nII. Nationality and place of residence.\nIII. Profession, exact address, PO Box and phone number.\nIV. A copy of the client’s memorandum of association.",
+   "options": [
+    "I and II only",
+    "I, II and IV only",
+    "I, II and III only",
+    "II and III only"
+   ],
+   "answer": 2,
+   "explanation": "For natural persons the minimum is passport name and details, nationality and residence, and profession and contact details; a memorandum of association applies to corporate persons and investment funds."
+  },
+  {
+   "id": "C08-052",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "A licensed investment manager opens an account at a DFM broker for a securities portfolio it manages. Which information does Article 3 specifically require?",
+   "options": [
+    "The memorandum of association of each underlying investor",
+    "The legal form, type and capital of the portfolio",
+    "The portfolio manager’s full passport name, passport number, date and place of issuance, nationality, residence and contact details",
+    "The commercial licence of each investor in the portfolio"
+   ],
+   "answer": 2,
+   "explanation": "For portfolios managed by a licensed investment manager, Article 3 requires the portfolio manager’s passport details, nationality, place of residence, address, PO Box and other contact details."
+  },
+  {
+   "id": "C08-053",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "A long-standing client telephones a DFM brokerage firm on a line that does not use the call recording system and gives an oral order. Under Article 4 of the Code of Conduct, the firm should:",
+   "options": [
+    "Accept it if the dealer makes a written note of the time and details",
+    "Accept it, then obtain the client’s signature within the settlement period",
+    "Not accept it, as oral orders are not allowed and should not be approved nor taken into account",
+    "Accept it only if the order is below a set value"
+   ],
+   "answer": 2,
+   "explanation": "Orders must be written and signed by the client, or received through the call recording system, fax or email; oral orders are not allowed."
+  },
+  {
+   "id": "C08-054",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "A brokerage firm is asked to disclose information about a client’s transactions. Under the Code of Conduct, in which of the following cases may it disclose?\nI. With the client’s permission.\nII. In compliance with an order issued by the Authority.\nIII. At the request of another brokerage firm verifying the client’s solvency.\nIV. In compliance with an order of a competent judicial authority.",
+   "options": [
+    "I, II and IV only",
+    "I and II only",
+    "I, III and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Confidential client information may be disclosed only with the client’s permission or in compliance with orders issued by the Authority, the DFM or competent judicial authorities."
+  },
+  {
+   "id": "C08-055",
+   "level": "intermediate",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "Under Article 4 of the Code of Conduct, a brokerage firm must segregate its own accounts from its clients’ accounts in accordance with regulations issued by:",
+   "options": [
+    "The DFM’s clearing department",
+    "The firm’s board of directors",
+    "The firm’s clearing member",
+    "The Authority"
+   ],
+   "answer": 3,
+   "explanation": "The segregation obligation requires the firm to segregate its accounts from clients’ accounts in accordance with the regulations issued by the Authority."
+  },
+  {
+   "id": "C08-056",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "Which of the following is NOT one of the things a DFM brokerage firm’s internal complaints system must ensure at all times?",
+   "options": [
+    "Every complaint is referred to the SCA before the firm responds",
+    "All client complaints related to its business are handled in a proper and timely manner",
+    "Steps are taken to verify and respond immediately to complaints",
+    "The client is informed of the other steps available if the complaint was not handled immediately"
+   ],
+   "answer": 0,
+   "explanation": "The complaints system must ensure proper and timely handling, immediate verification and response, and that the client knows the other available steps; information is submitted to market management for investigation, not automatically to the SCA."
+  },
+  {
+   "id": "C08-057",
+   "level": "intermediate",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "If a DFM brokerage firm senses that a person is manipulating or trying to manipulate the market, what must it do?",
+   "options": [
+    "Notify the SCA within ten days",
+    "Cancel all of the person’s orders",
+    "Record the suspicion and report it in its quarterly return",
+    "Immediately notify the DFM"
+   ],
+   "answer": 3,
+   "explanation": "Under Article 4, if the firm senses that a person is manipulating or trying to manipulate the market, it shall immediately notify the DFM."
+  },
+  {
+   "id": "C08-058",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "A dealer hears from a contact that a DFM-listed company is about to announce a large contract and wants to circulate this to clients. Under the market data rule in Article 4, the firm:",
+   "options": [
+    "May publish it if it is labelled as unconfirmed",
+    "May share it with selected clients only",
+    "May publish it after notifying the DFM of the source",
+    "Must not publish or promote it unless the information is verified and made public by the concerned entity"
+   ],
+   "answer": 3,
+   "explanation": "The firm must not publish or promote any market data or status of listed entities unless such information is verified and made public by the concerned entity."
+  },
+  {
+   "id": "C08-059",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "A DFM brokerage firm gives a group of favoured clients early sight of its research while other clients with similar dealings receive it later. Which Code of Conduct obligation is most directly breached?",
+   "options": [
+    "Segregation",
+    "Call recording",
+    "Record keeping",
+    "Fairness"
+   ],
+   "answer": 3,
+   "explanation": "The fairness obligation requires the firm to act fairly where clients’ dealings are similar, avoiding acts that give some, and not all, clients an advantage, incentive or special information."
+  },
+  {
+   "id": "C08-060",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "Which of the following is NOT listed as a prohibited action under Article 5 of the DFM Code of Conduct?",
+   "options": [
+    "Entering, adjusting or cancelling orders to delude investors that a security is active",
+    "Spreading rumours about other brokerage firms",
+    "Refusing to open an account for a client who fails to provide due diligence information",
+    "Trading for an account in which the firm holds an interest based on knowledge of future trading for its clients"
+   ],
+   "answer": 2,
+   "explanation": "Article 5 prohibits manipulative order activity, trading on prior knowledge of clients’ future trading and harming other firms’ reputation; declining an account where due diligence is incomplete is consistent with Article 3."
+  },
+  {
+   "id": "C08-061",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "A DFM brokerage firm decides to stop providing its consultation services. Under Article 5 of the Code of Conduct, which of the following must it do first?",
+   "options": [
+    "Obtain the written consent of every affected client",
+    "Ensure immediate notification of all affected clients and take the necessary measures for outstanding work on their accounts",
+    "Obtain the approval of the CEO of the DFM",
+    "Give six months’ notice to the SCA"
+   ],
+   "answer": 1,
+   "explanation": "A firm must not, fully or partially, refrain from providing consultation or other services before ensuring immediate notification of affected clients and taking the necessary measures for unfinished business on their accounts."
+  },
+  {
+   "id": "C08-062",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "A dealer sees a large client buy order arriving and buys the same security for his own account just before executing the client’s order. Which DFM Code of Conduct prohibition does this most directly breach?",
+   "options": [
+    "Harming the reputation of another brokerage firm",
+    "Publishing unverified market data",
+    "Taking advantage of knowledge of a client’s orders to execute transactions for their own or other accounts",
+    "Withdrawing services without notifying affected clients"
+   ],
+   "answer": 2,
+   "explanation": "Article 5 prohibits brokerage firms or their employees from taking advantage of their knowledge of a client’s orders to trade for their own or other accounts."
+  },
+  {
+   "id": "C08-063",
+   "level": "advanced",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "Under Article 8 of the Code of Conduct, which of the following must a brokerage firm’s records include as a minimum?\nI. All concluded client agreements.\nII. All orders received by phone, as well as orders executed.\nIII. All securities owned by the brokerage firm and its employees.\nIV. All accounting entries and transactions.",
+   "options": [
+    "I, II and IV only",
+    "I, II, III and IV",
+    "I and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 1,
+   "explanation": "The minimum records are client agreements, executed orders and phone orders, securities owned by the firm and its employees, client securities and assets, and all accounting entries and transactions."
+  },
+  {
+   "id": "C08-064",
+   "level": "intermediate",
+   "section": "3. The Professional Code of Conduct (DFM)",
+   "question": "Under Article 8 of the DFM Code of Conduct, in what form may a brokerage firm keep its up-to-date records?",
+   "options": [
+    "Physical or electronic, with the DFM having the right to access and review them",
+    "Electronic only, held on the DFM’s servers",
+    "Physical only, held at the firm’s head office",
+    "Any form, but they may be reviewed only by the SCA"
+   ],
+   "answer": 0,
+   "explanation": "Article 8 requires up-to-date records, physical or electronic, and gives the DFM the right to access and review them."
+  },
+  {
+   "id": "C08-065",
+   "level": "intermediate",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "A newly listed share is trading on the DFM for the first time. Which statement about price limits is correct?",
+   "options": [
+    "Price limits do not apply until the end of the session in which at least one transaction in the share is executed",
+    "Price limits apply from the first trade, based on the IPO price",
+    "Price limits are set at the issuer’s request for the first week",
+    "Price limits are based on the price of the first order entered in the pre-opening session"
+   ],
+   "answer": 0,
+   "explanation": "Price limits do not apply on a share’s very first trading session; the price floats from listing until the conclusion of the session in which at least one transaction is executed."
+  },
+  {
+   "id": "C08-066",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "On the DFM, what is used as the benchmark for calculating the change limits at the start of the next trading session?",
+   "options": [
+    "The share’s opening price for the session",
+    "The share’s closing price at the end of the trading session",
+    "The theoretical auction price of the pre-opening session",
+    "The highest price traded during the session"
+   ],
+   "answer": 1,
+   "explanation": "The closing price at the end of the trading session is the benchmark used to calculate change limits at the start of the next trading session."
+  },
+  {
+   "id": "C08-067",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "A foreign company already traded on its home (principal) market becomes dual listed on the DFM. How is its opening price on its first DFM trading day determined?",
+   "options": [
+    "It floats freely until at least one transaction is executed on the DFM",
+    "It is set by the DFM’s pre-opening session with no reference price",
+    "It is based on the last closing price of the security in the principal market",
+    "It is the average of the last five closing prices on the principal market"
+   ],
+   "answer": 2,
+   "explanation": "For dual listed foreign companies the opening price on the first DFM trading day is based on the last closing price in the principal market, and daily price limits apply from that first day."
+  },
+  {
+   "id": "C08-068",
+   "level": "intermediate",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "What is the purpose of the DFM’s pre-opening session?",
+   "options": [
+    "To execute market orders carried forward from the previous day",
+    "To allow brokers to adjust the previous day’s trades booked to wrong accounts",
+    "To determine the opening price for listed securities for the subsequent trading session",
+    "To print reports and answer enquiries before trading begins"
+   ],
+   "answer": 2,
+   "explanation": "The pre-opening session aims to determine the opening price that will be used in the subsequent trading session."
+  },
+  {
+   "id": "C08-069",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "Which of the following statements about the DFM pre-opening session is correct?",
+   "options": [
+    "Market orders may be entered but are not displayed to the market",
+    "Order prices entered are considered general knowledge, and the indicative opening price is updated every time orders are entered",
+    "Trades are executed continuously as soon as prices match",
+    "Orders from the previous day are cancelled and must be re-entered"
+   ],
+   "answer": 1,
+   "explanation": "Pre-opening order prices are general knowledge and displayed, and the indicative opening price updates with each order; market orders are not permitted, no trading takes place and valid orders may be carried over."
+  },
+  {
+   "id": "C08-070",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "At the end of the DFM pre-opening session, two prices produce the same largest executable trading volume and the same least inexecutable volume. Which criterion is applied next?",
+   "options": [
+    "The highest price",
+    "The mid-point of the two prices, rounded up to the nearest price tick",
+    "The price of the earliest order entered",
+    "The price with the least possible change from the previous trading day’s closing price"
+   ],
+   "answer": 3,
+   "explanation": "The opening price criteria are applied in order: largest executable volume, then least inexecutable volume, then least change from the previous closing price, and finally the highest price."
+  },
+  {
+   "id": "C08-071",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "If all of the earlier opening price criteria fail to separate two candidate prices, which price becomes the DFM opening price?",
+   "options": [
+    "The lowest price",
+    "The highest price",
+    "The mid-point rounded up to the nearest price tick",
+    "The previous day’s closing price"
+   ],
+   "answer": 1,
+   "explanation": "The fourth and final criterion for the opening price is the highest price; the rounded mid-point is the last step of the pre-closing theoretical auction price, not the opening price."
+  },
+  {
+   "id": "C08-072",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "In the final five minutes of the DFM pre-opening session, which of the following actions is still permitted?",
+   "options": [
+    "A buyer increasing the buying price of an existing order",
+    "A seller increasing the selling price of an existing order",
+    "A buyer reducing the number of shares in an existing order",
+    "Cancelling an existing buying order"
+   ],
+   "answer": 0,
+   "explanation": "In the final five minutes orders cannot be cancelled, buyers cannot reduce price, sellers cannot increase price and order quantities cannot be reduced; raising a buy price is not restricted."
+  },
+  {
+   "id": "C08-073",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "During the DFM pre-opening session, how does the trading system display entered orders relative to the indicative opening price?",
+   "options": [
+    "Buying orders are shown at an equal or lower price and selling orders at an equal or higher price",
+    "Only orders at exactly the indicative opening price are shown",
+    "Buying orders are shown at an equal or higher price and selling orders at an equal or lower price than the indicative opening price",
+    "Orders are hidden until the opening price is calculated"
+   ],
+   "answer": 2,
+   "explanation": "No trading takes place in pre-opening, but the system shows buy orders at an equal or higher price and sell orders at an equal or lower price than the indicative opening price."
+  },
+  {
+   "id": "C08-074",
+   "level": "intermediate",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "What happens to unexecuted orders, and the remaining parts of partially executed orders, at the end of the DFM opening session?",
+   "options": [
+    "They are carried forward into the trading session",
+    "They are cancelled automatically",
+    "They are moved into the pre-closing session",
+    "They are converted into market orders"
+   ],
+   "answer": 0,
+   "explanation": "In the opening session all executable volumes are executed at the opening price, and unexecuted or remaining partially executed orders are carried forward into the trading session."
+  },
+  {
+   "id": "C08-075",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "During the continuous DFM trading session, an investor enters a buy limit order at AED 5.20 when the best order on the selling side is at AED 5.10. At what price is the trade executed?",
+   "options": [
+    "AED 5.20",
+    "AED 5.15",
+    "The opening price for the day",
+    "AED 5.10"
+   ],
+   "answer": 3,
+   "explanation": "When a buying order is entered at an equal or higher price than the price on the selling side, the transaction is executed at the price set on the other side."
+  },
+  {
+   "id": "C08-076",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "During the DFM trading session a sell order for 5,000 shares is entered. On the buying side there are 2,000 shares bid at AED 10.10 and 2,000 shares at AED 10.05, both within the sell order’s conditions. What happens?",
+   "options": [
+    "2,000 shares trade at AED 10.10 and 2,000 at AED 10.05, with the remaining 1,000 staying on the system at AED 10.05",
+    "All 5,000 shares are held until a single buyer for the full volume arrives",
+    "4,000 shares trade at AED 10.05 and the remaining 1,000 is cancelled",
+    "4,000 shares trade at AED 10.10 and the remaining 1,000 stays at AED 10.10"
+   ],
+   "answer": 0,
+   "explanation": "Orders with executable volume at more than one price are executed along the available price chain in order of priority, and any unexecuted remainder stays on the system at the last executed price."
+  },
+  {
+   "id": "C08-077",
+   "level": "intermediate",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "Which of the following may brokerage firms do during the DFM trading session?",
+   "options": [
+    "Adjust, cancel, suspend or activate orders that are unexecuted or partially executed",
+    "Adjust or cancel orders that have already been fully executed",
+    "Enter orders only, with no adjustments allowed",
+    "Only print reports and make enquiries"
+   ],
+   "answer": 0,
+   "explanation": "During the continuous trading session firms can enter orders and adjust, cancel, suspend or activate any unexecuted or partially executed orders."
+  },
+  {
+   "id": "C08-078",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "Which of the following statements about the DFM pre-closing session are correct?\nI. Orders are collected in the central orders register without being executed.\nII. Orders may be adjusted or cancelled.\nIII. New market price orders may be entered.\nIV. Orders are matched at the end of the session on the basis of the theoretical auction price.",
+   "options": [
+    "I, II and III only",
+    "II, III and IV only",
+    "I and IV only",
+    "I, II and IV only"
+   ],
+   "answer": 3,
+   "explanation": "In pre-closing, orders are collected without execution, may be adjusted or cancelled, and are matched at the theoretical auction price; new orders may be entered only at determined prices, not at the market price."
+  },
+  {
+   "id": "C08-079",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "In calculating the theoretical auction price, two prices have the same maximum tradable volume. What is the next step?",
+   "options": [
+    "Choose the price with the minimum unexecuted volume (minimum surplus)",
+    "Take the mid-point of the two prices, rounded up to the nearest price tick",
+    "Choose the price closest to the previous closing price",
+    "Choose the higher of the two prices"
+   ],
+   "answer": 0,
+   "explanation": "Step 2 of the theoretical auction price, establishing the minimum surplus, selects the price with the minimum unexecuted volume; the rounded mid-point is only Step 3."
+  },
+  {
+   "id": "C08-080",
+   "level": "advanced",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "At Step 3 of the theoretical auction price calculation in the DFM pre-closing session, how is the price determined?",
+   "options": [
+    "The highest of the competing prices",
+    "The mid-point of the competing prices, rounded down to the nearest price tick",
+    "The price with the least change from the previous day’s closing price",
+    "The mid-point of the prices with the same maximum tradable volume and minimum surplus, rounded up to the nearest price tick"
+   ],
+   "answer": 3,
+   "explanation": "Step 3 takes the mid-point of the qualifying prices and rounds it up to the nearest price tick; the highest price and the least-change test belong to the opening price criteria."
+  },
+  {
+   "id": "C08-081",
+   "level": "intermediate",
+   "section": "4. Online Trading Regulations (DFM)",
+   "question": "Which of the following may take place during the DFM closing session?",
+   "options": [
+    "Entering new orders at determined prices",
+    "Cancelling unexecuted orders",
+    "Adjusting orders entered in the pre-closing session",
+    "Displaying data and information, making enquiries and printing reports"
+   ],
+   "answer": 3,
+   "explanation": "During the closing session data are displayed, enquiries made and reports printed; brokerage firms cannot adjust, cancel or enter orders."
+  },
+  {
+   "id": "C08-082",
+   "level": "intermediate",
+   "section": "5. Order Types (DFM)",
+   "question": "An investor instructs his broker to buy 100,000 shares in a company at AED 3.20. What type of order is this?",
+   "options": [
+    "A market order",
+    "A fill-or-kill order",
+    "A limit order",
+    "An at-the-close order"
+   ],
+   "answer": 2,
+   "explanation": "A limit order is an order to buy or sell a specific number of shares at a specific price."
+  },
+  {
+   "id": "C08-083",
+   "level": "intermediate",
+   "section": "5. Order Types (DFM)",
+   "question": "At what price is a market order executed on the DFM?",
+   "options": [
+    "The best price available on the other side",
+    "The previous day’s closing price",
+    "The indicative opening price",
+    "The price specified by the investor"
+   ],
+   "answer": 0,
+   "explanation": "A market order is to buy or sell a specific number of shares at the best price in the market and is executed at the best price available on the other side."
+  },
+  {
+   "id": "C08-084",
+   "level": "advanced",
+   "section": "5. Order Types (DFM)",
+   "question": "A broker tries to enter a market order on the DFM during the pre-closing session. Which statement is correct?",
+   "options": [
+    "It is accepted and executed at the theoretical auction price",
+    "It cannot be entered, as market orders may be entered only during the trading session",
+    "It is accepted and carried to the next day’s pre-opening session",
+    "It is accepted only if it is also a fill-or-kill order"
+   ],
+   "answer": 1,
+   "explanation": "Market orders can be entered only during the trading session and cannot be entered in the pre-opening or pre-closing sessions."
+  },
+  {
+   "id": "C08-085",
+   "level": "advanced",
+   "section": "5. Order Types (DFM)",
+   "question": "A market order to sell 200,000 shares is entered during the trading session, but only 120,000 shares are bid on the other side. What happens to the remaining 80,000 shares?",
+   "options": [
+    "They are cancelled immediately",
+    "They are displayed at the last execution price",
+    "They are converted to a day order at the previous closing price",
+    "They are held back for the pre-closing auction"
+   ],
+   "answer": 1,
+   "explanation": "If a market order is partially executed, the remaining part is displayed at the last execution price."
+  },
+  {
+   "id": "C08-086",
+   "level": "advanced",
+   "section": "5. Order Types (DFM)",
+   "question": "An investor enters a market order to buy shares in a security for which there are no orders on the selling side. What happens?",
+   "options": [
+    "The order waits at the last traded price until a seller appears",
+    "The order is converted into a good-till-cancelled order",
+    "The order is rejected",
+    "The order is executed at the previous closing price"
+   ],
+   "answer": 2,
+   "explanation": "Market orders are rejected if no orders exist on the other side."
+  },
+  {
+   "id": "C08-087",
+   "level": "intermediate",
+   "section": "5. Order Types (DFM)",
+   "question": "A broker enters an order without setting any time limit for its validity. How is the order treated?",
+   "options": [
+    "As a good-till-cancelled order",
+    "As an immediate-or-cancel order",
+    "As a good-till-date order",
+    "As a day order"
+   ],
+   "answer": 3,
+   "explanation": "If no time limit is set for the validity of an order, it is considered to be a day order."
+  },
+  {
+   "id": "C08-088",
+   "level": "advanced",
+   "section": "5. Order Types (DFM)",
+   "question": "An investor enters an immediate-or-cancel order for 10,000 shares during the trading session, and 7,000 shares can be executed immediately. What happens?",
+   "options": [
+    "No shares are executed, as the order must be filled in full",
+    "7,000 shares are executed and the remaining 3,000 are cancelled",
+    "7,000 shares are executed and the remaining 3,000 stay on the system until the end of the day",
+    "7,000 shares are executed and the remaining 3,000 stay until the investor cancels them"
+   ],
+   "answer": 1,
+   "explanation": "An immediate-or-cancel order is valid only during the trading session and must be executed immediately, with any remaining unexecuted parts cancelled."
+  },
+  {
+   "id": "C08-089",
+   "level": "advanced",
+   "section": "5. Order Types (DFM)",
+   "question": "An investor enters a fill-or-kill order to buy 10,000 shares, but only 6,000 shares are available on the selling side at the specified price or better. What happens?",
+   "options": [
+    "6,000 shares are bought and the remaining 4,000 are cancelled",
+    "No shares are bought, as a fill-or-kill order must be executed in full and cannot be partially executed",
+    "6,000 shares are bought and the remaining 4,000 stay on the system at the last execution price",
+    "6,000 shares are bought and the remaining 4,000 are carried to the next session"
+   ],
+   "answer": 1,
+   "explanation": "A fill-or-kill (FOK) order must be executed in full and cannot be partially executed; partial fill with cancellation of the rest describes a fill-and-kill order."
+  },
+  {
+   "id": "C08-090",
+   "level": "advanced",
+   "section": "5. Order Types (DFM)",
+   "question": "Which statement correctly distinguishes a fill-and-kill (FAK) order from a fill-or-kill (FOK) order on the DFM?",
+   "options": [
+    "A FAK order must be executed in full; a FOK order may be partially executed",
+    "A FAK order may be executed in full or in part, with any part not executed immediately cancelled; a FOK order cannot be partially executed",
+    "A FAK order remains on the system until cancelled; a FOK order expires at the end of the day",
+    "A FAK order can only be a market order; a FOK order can only be a limit order"
+   ],
+   "answer": 1,
+   "explanation": "FAK orders may be filled in full or in part at the specified price or better (limit or market), with any unfilled remainder cancelled, whereas FOK orders must be executed in full."
+  },
+  {
+   "id": "C08-091",
+   "level": "advanced",
+   "section": "5. Order Types (DFM)",
+   "question": "Match each order to its expiry: a good-till-cancelled order, a good-till-date order and an at-the-close order. Which description is correct?",
+   "options": [
+    "Good-till-cancelled expires at the end of a specified date; good-till-date remains until cancelled; at-the-close expires at the end of the trading session",
+    "Good-till-cancelled remains until the investor cancels it; good-till-date expires at the end of the trading session; at-the-close expires at the end of a specified date",
+    "Good-till-cancelled remains until the investor cancels it; good-till-date expires at the end of a specified date; at-the-close expires at the end of the trading session",
+    "Good-till-cancelled expires at the end of the trading session; good-till-date expires at the end of a specified date; at-the-close remains until cancelled"
+   ],
+   "answer": 2,
+   "explanation": "Under Article 9 a good-till-cancelled order stays until the investor cancels it, a good-till-date order expires at the end of the specified date and an at-the-close order expires at the end of the trading session."
+  },
+  {
+   "id": "C08-092",
+   "level": "intermediate",
+   "section": "5. Order Types (DFM)",
+   "question": "What happens to time-specified orders on the DFM once they have expired?",
+   "options": [
+    "They are converted into day orders",
+    "They remain on the system until the broker cancels them",
+    "They are transferred to the pre-opening session of the next day",
+    "They are automatically removed from the trading system"
+   ],
+   "answer": 3,
+   "explanation": "All time-specified orders are automatically removed from the trading system once expired."
+  },
+  {
+   "id": "C08-093",
+   "level": "intermediate",
+   "section": "6. Order Handling (DFM)",
+   "question": "Under the DFM’s price priority rules, which buying order has priority over other buying orders?",
+   "options": [
+    "The buying order at the lower price",
+    "The buying order for the larger volume",
+    "The buying order at the higher price",
+    "The buying order entered by a clearing member"
+   ],
+   "answer": 2,
+   "explanation": "Price priority gives the buying order at a higher price priority over other buying orders, and the selling order at a lower price priority over other selling orders."
+  },
+  {
+   "id": "C08-094",
+   "level": "advanced",
+   "section": "6. Order Handling (DFM)",
+   "question": "Three selling orders are on the DFM register: Order X at AED 10.00 entered today at 10:05; Order Y at AED 9.95 entered today at 10:10; Order Z at AED 10.00 carried over from the previous trading session. In what order of priority are they arranged?",
+   "options": [
+    "Z, X, Y",
+    "Y, X, Z",
+    "Y, Z, X",
+    "Z, Y, X"
+   ],
+   "answer": 2,
+   "explanation": "Price priority comes first, so the lowest-priced sell (Y) ranks first; between equal prices, orders entered during the previous trading session have priority over those entered during the current trading day, so Z ranks ahead of X."
+  },
+  {
+   "id": "C08-095",
+   "level": "advanced",
+   "section": "6. Order Handling (DFM)",
+   "question": "An investor amends an existing DFM order by reducing its declared volume and extending its validity date. What is the effect on the order’s priority?",
+   "options": [
+    "It loses priority and is re-ranked by the time of adjustment",
+    "It loses priority only for the extended validity period",
+    "It keeps its priority, because decreasing volume and changing validity do not cause a loss of priority",
+    "It is cancelled and must be re-entered"
+   ],
+   "answer": 2,
+   "explanation": "An order does not lose its priority if its declared volume is decreased or its validity duration is changed."
+  },
+  {
+   "id": "C08-096",
+   "level": "advanced",
+   "section": "6. Order Handling (DFM)",
+   "question": "Which of the following adjustments to a DFM order would give it a new time stamp and cause it to lose its priority?\nI. Changing the price.\nII. Increasing the declared volume.\nIII. Changing the investor’s account number.\nIV. Adding a special condition.",
+   "options": [
+    "I and II only",
+    "I, II and IV only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 3,
+   "explanation": "An adjusted order receives a new time stamp and line priority if the change affects the price, the investor’s account number, an increase in declared volume or the addition or cancellation of a special condition."
+  },
+  {
+   "id": "C08-097",
+   "level": "advanced",
+   "section": "6. Order Handling (DFM)",
+   "question": "An investor wishes to change an existing DFM limit order into a market order. How must this be done?",
+   "options": [
+    "The order must be cancelled and re-entered, as the order type cannot be changed",
+    "By adjusting the order, which then loses its priority",
+    "By adjusting the order, which keeps its priority",
+    "By asking the DFM to amend the order on the investor’s behalf"
+   ],
+   "answer": 0,
+   "explanation": "Changes cannot be made to the share type, market type or order type; if these need to change, the order must be cancelled and re-entered."
+  },
+  {
+   "id": "C08-098",
+   "level": "advanced",
+   "section": "6. Order Handling (DFM)",
+   "question": "A broker sends a cancellation for a DFM order that, unknown to him, has already been traded. Which statement is correct?",
+   "options": [
+    "The trade is reversed and the order cancelled",
+    "The order is cancelled but can be recovered later the same day",
+    "The cancellation is rejected",
+    "The cancellation is held until the end of the settlement period"
+   ],
+   "answer": 2,
+   "explanation": "If the order has been traded the cancellation is rejected; and once a cancellation is used, the original order cannot be recovered."
+  },
+  {
+   "id": "C08-099",
+   "level": "intermediate",
+   "section": "6. Order Handling (DFM)",
+   "question": "While a DFM order is in the process of being adjusted, what is its status?",
+   "options": [
+    "It is not deleted and can still be traded",
+    "It is suspended and cannot be traded",
+    "It is deleted and re-entered automatically",
+    "It is moved to the end of the queue and frozen"
+   ],
+   "answer": 0,
+   "explanation": "While being adjusted, the order is not deleted and can therefore still be traded."
+  },
+  {
+   "id": "C08-100",
+   "level": "advanced",
+   "section": "6. Order Handling (DFM)",
+   "question": "Two DFM buying orders are entered at the same price on the same trading day, one at 10:15 and one at 10:20. The 10:15 order is then adjusted at 10:30 to increase its volume. Which order now has priority?",
+   "options": [
+    "The order entered at 10:15, because adjustments do not affect priority",
+    "The order entered at 10:15, because volume increases keep the original time stamp",
+    "The order entered at 10:20, because increasing the volume gives the other order a new time stamp of 10:30",
+    "Neither; both are ranked by volume once prices are equal"
+   ],
+   "answer": 2,
+   "explanation": "At equal prices earlier orders have priority, but an adjustment increasing declared volume gives the order a new time stamp, so it is re-ranked as of 10:30, behind the 10:20 order."
+  }
+ ]
+}

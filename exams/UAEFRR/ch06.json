@@ -1,0 +1,1405 @@
+{
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "C06-001",
+      "level": "intermediate",
+      "section": "1. Suitability Standards",
+      "question": "Which SCA decision, entitled ‘Suitability and Appropriateness Standards’, sets out the standards that apply to complex financial products?",
+      "options": [
+        "Decision No. 05 of 2020",
+        "Decision No. 3 of 2017",
+        "Resolution No. 1/Chairman of 2022",
+        "Decision No. 05 of 2017"
+      ],
+      "answer": 0,
+      "explanation": "The Suitability and Appropriateness Standards are contained in SCA Decision No. 05 of 2020. Decision No. 3 of 2017 covers promotion and introduction, and Resolution No. 1/Chairman of 2022 covers SPACs."
+    },
+    {
+      "id": "C06-002",
+      "level": "advanced",
+      "section": "1. Suitability Standards",
+      "question": "A licensed firm executes, but does not advise on, a transaction in a financially complex product for a client. Under Article 3 of Decision No. 05 of 2020, what must the firm consider?",
+      "options": [
+        "Only the appropriateness standards, because the firm is not making a recommendation",
+        "Nothing further, as execution-only business in complex products is exempt from assessment",
+        "The suitability of the product for the client, using the client’s experience, financial circumstances and investment objectives",
+        "Only whether the client has signed an annual undertaking regarding their data"
+      ],
+      "answer": 2,
+      "explanation": "Article 3 applies the suitability parameters to firms either recommending or executing transactions in a financially complex product. The appropriateness standards cover execution-only business that excludes financially complex products."
+    },
+    {
+      "id": "C06-003",
+      "level": "intermediate",
+      "section": "1. Suitability Standards",
+      "question": "Which of the following is given as a reasonable example of a ‘complex’ financial product in the context of the SCA’s suitability standards?",
+      "options": [
+        "An ordinary listed share",
+        "A unit in a conventional mutual fund",
+        "A bond with the right to convert into shares",
+        "A plain fixed-rate bond"
+      ],
+      "answer": 2,
+      "explanation": "Complex products have complications beyond those of ordinary shares, bonds or mutual fund units; a bond with a right to convert into shares is the example given."
+    },
+    {
+      "id": "C06-004",
+      "level": "advanced",
+      "section": "1. Suitability Standards",
+      "question": "When assessing a client’s experience under Article 3 of Decision No. 05 of 2020, a firm would consider all of the following EXCEPT:",
+      "options": [
+        "The types of financial services, activities or investments the client has been involved in",
+        "The nature, size and frequency of transactions undertaken by the client",
+        "The source and amount of the client’s regular income",
+        "The client’s level of education and professional experience"
+      ],
+      "answer": 2,
+      "explanation": "The source and amount of regular income is part of the client’s financial circumstances, not their experience. The other three items are the measures of experience under Article 3."
+    },
+    {
+      "id": "C06-005",
+      "level": "advanced",
+      "section": "1. Suitability Standards",
+      "question": "Which of the following would a firm review when assessing a client’s financial circumstances under Article 3 of Decision No. 05 of 2020?\nI. The source and amount of the client’s regular income\nII. The client’s regular expenses and other financial obligations\nIII. The client’s assets, properties and investments\nIV. The client’s level of education",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, III and IV only",
+        "I, II and III only"
+      ],
+      "answer": 3,
+      "explanation": "Financial circumstances cover income, expenses and obligations, and assets, properties and investments, which together show how far the client can bear losses. Education is part of the experience parameter."
+    },
+    {
+      "id": "C06-006",
+      "level": "advanced",
+      "section": "1. Suitability Standards",
+      "question": "Under the ‘investment objectives’ parameter of Article 3, a firm must consider whether the complex product:",
+      "options": [
+        "Is of a type preferred by the client and meets the client’s investment in terms of period and value",
+        "Can be supported by the client’s regular income after expenses and other obligations",
+        "Matches the client’s level of education and professional experience",
+        "Is registered with the SCA and listed on a UAE market"
+      ],
+      "answer": 0,
+      "explanation": "The investment objectives parameter looks at whether the product is the type the client prefers and fits the client’s investment period and value. Income and obligations belong to financial circumstances, and education belongs to experience."
+    },
+    {
+      "id": "C06-007",
+      "level": "intermediate",
+      "section": "1. Suitability Standards",
+      "question": "How many parameters does Article 3 of Decision No. 05 of 2020 require a firm to use when considering the suitability of a financially complex product for a client?",
+      "options": [
+        "Two",
+        "Five",
+        "Three",
+        "Six"
+      ],
+      "answer": 2,
+      "explanation": "Article 3 uses three parameters: the client’s experience, financial circumstances and investment objectives."
+    },
+    {
+      "id": "C06-008",
+      "level": "advanced",
+      "section": "1. Suitability Standards",
+      "question": "All of the following must be included in a suitability report under Article 4 of Decision No. 05 of 2020 EXCEPT:",
+      "options": [
+        "A disclosure of the firm’s relationship with the product issuer during the preceding 12 months",
+        "Evidence that a correct and reliable assessment of the client’s knowledge, experience and ability to bear risks and losses has been performed",
+        "A statement of the mechanisms and tools used in the assessment",
+        "Evidence of the periodical updating and revision of the suitability standards for the product"
+      ],
+      "answer": 0,
+      "explanation": "A 12-month relationship disclosure is a promoter’s notification requirement under Decision No. 3 of 2017, not a suitability report item. The other three options are among the six items required by Article 4."
+    },
+    {
+      "id": "C06-009",
+      "level": "advanced",
+      "section": "1. Suitability Standards",
+      "question": "Under Article 4, the statement of reasons for the suitability or non-suitability of a recommendation must indicate which of the following?\nI. The method of meeting the client’s goals\nII. The client’s position towards the risks\nIII. The client’s ability to bear the risks and losses\nIV. The commission the firm will earn on the transaction",
+      "options": [
+        "I and III only",
+        "II and IV only",
+        "I, II and III only",
+        "I, II and IV only"
+      ],
+      "answer": 2,
+      "explanation": "Article 4 requires the statement of reasons to indicate how the client’s goals are met, the client’s position towards the risks and their ability to bear risks and losses. Commission is not one of the listed items."
+    },
+    {
+      "id": "C06-010",
+      "level": "advanced",
+      "section": "1. Suitability Standards",
+      "question": "A client asks a firm to buy a financially complex product but will not provide enough information for the firm to assess suitability. Under Article 5 of Decision No. 05 of 2020, the firm should:",
+      "options": [
+        "Execute the deal once the client signs evidence of their insistence",
+        "Refrain from recommending or implementing the deal and notify the client",
+        "Execute the deal, treating it as execution-only business",
+        "Execute the deal and complete the suitability report within three years"
+      ],
+      "answer": 1,
+      "explanation": "Article 5 requires firms to refrain from recommending or implementing deals in financially complex products where sufficient information to assess suitability has not been received, and to notify the client. Acting on insistence applies only where the client has been told the product is unsuitable."
+    },
+    {
+      "id": "C06-011",
+      "level": "advanced",
+      "section": "1. Suitability Standards",
+      "question": "A firm has told a retail client in writing that a financially complex product is not suitable, but the client insists on investing. Under Article 5, the firm must:",
+      "options": [
+        "Refuse the order, because an unsuitable complex product may never be sold to a retail client",
+        "Obtain the SCA’s approval before executing the order",
+        "Execute the order only after reclassifying the client as a professional client",
+        "Comply with the client’s orders and retain evidence of the client’s insistence"
+      ],
+      "answer": 3,
+      "explanation": "Article 5 requires the firm to comply with the client’s orders where the client insists despite being told the product is unsuitable, and to retain evidence of that insistence."
+    },
+    {
+      "id": "C06-012",
+      "level": "advanced",
+      "section": "1. Suitability Standards",
+      "question": "Under Article 5 of Decision No. 05 of 2020, how often must a firm obtain an undertaking from the client about their data, and how often must the suitability report be updated in any case?",
+      "options": [
+        "Undertaking every three years; report annually",
+        "Undertaking annually; report every three years",
+        "Undertaking six-monthly; report every two years",
+        "Undertaking annually; report every five years"
+      ],
+      "answer": 1,
+      "explanation": "Article 5 requires an annual undertaking from the client about their data, and in all cases the suitability report must be updated every three years. All undertakings and updates must be retained."
+    },
+    {
+      "id": "C06-013",
+      "level": "intermediate",
+      "section": "1. Suitability Standards",
+      "question": "Under Article 5 of Decision No. 05 of 2020, what must a licensed entity do with its clients’ suitability reports?",
+      "options": [
+        "File them with the SCA every quarter",
+        "Retain them and provide them to the SCA on request",
+        "Send them to the relevant market before each trade",
+        "Destroy them once the client relationship ends"
+      ],
+      "answer": 1,
+      "explanation": "Article 5 requires licensed entities to retain clients’ suitability reports and provide them to the SCA on request."
+    },
+    {
+      "id": "C06-014",
+      "level": "intermediate",
+      "section": "2. Appropriateness Standards",
+      "question": "The appropriateness standards in Article 6 of Decision No. 05 of 2020 apply when a licensed entity’s role is:",
+      "options": [
+        "Recommending financially complex products to retail clients",
+        "Limited to implementing transactions, excluding financially complex products, without making recommendations",
+        "Managing client portfolios on a discretionary basis",
+        "Promoting units in foreign funds in the UAE"
+      ],
+      "answer": 1,
+      "explanation": "Article 6 covers firms whose role is limited to implementing transactions (excluding financially complex products) without giving recommendations, often called execution-only business."
+    },
+    {
+      "id": "C06-015",
+      "level": "intermediate",
+      "section": "2. Appropriateness Standards",
+      "question": "Which Article of Decision No. 05 of 2020 sets out the appropriateness standards?",
+      "options": [
+        "Article 3",
+        "Article 7",
+        "Article 8",
+        "Article 6"
+      ],
+      "answer": 3,
+      "explanation": "Article 6 sets out the appropriateness standards; Article 3 covers suitability standards, Article 7 the appropriateness report and Article 8 the appropriateness obligations."
+    },
+    {
+      "id": "C06-016",
+      "level": "advanced",
+      "section": "2. Appropriateness Standards",
+      "question": "Firm X recommends a convertible bond to a retail client. Firm Y executes a client’s own order for ordinary shares without giving any recommendation. Which standards apply?",
+      "options": [
+        "Firm X: suitability standards; Firm Y: appropriateness standards",
+        "Firm X: appropriateness standards; Firm Y: suitability standards",
+        "Both firms: suitability standards",
+        "Both firms: appropriateness standards"
+      ],
+      "answer": 0,
+      "explanation": "Recommending a complex product, such as a bond convertible into shares, falls under the suitability standards (Article 3). Execution-only business in non-complex products falls under the appropriateness standards (Article 6)."
+    },
+    {
+      "id": "C06-017",
+      "level": "advanced",
+      "section": "2. Appropriateness Standards",
+      "question": "All of the following are factors considered under the appropriateness standards in Article 6 EXCEPT:",
+      "options": [
+        "The client’s knowledge and awareness of the financial services, activities and investments",
+        "The nature, size and frequency of the client’s transactions in related financial services and investments",
+        "The appropriateness of the financial markets the client is targeting, in light of the data obtained from the client",
+        "The source and amount of the client’s regular income and regular expenses"
+      ],
+      "answer": 3,
+      "explanation": "Income and expenses form part of the client’s financial circumstances, which is a suitability parameter under Article 3. The other options are listed appropriateness factors under Article 6."
+    },
+    {
+      "id": "C06-018",
+      "level": "advanced",
+      "section": "2. Appropriateness Standards",
+      "question": "Which of the following must an appropriateness report under Article 7 of Decision No. 05 of 2020 include?\nI. Details of the financial products or services to be implemented for the client\nII. The result of the appropriateness assessment\nIII. A statement of the reason behind the appropriateness or non-appropriateness of implementation\nIV. Evidence of the client’s annual undertaking regarding their data",
+      "options": [
+        "I and II only",
+        "II, III and IV only",
+        "I, II, III and IV",
+        "I, II and III only"
+      ],
+      "answer": 3,
+      "explanation": "Article 7 requires the three items in I to III. The annual undertaking is a suitability obligation under Article 5."
+    },
+    {
+      "id": "C06-019",
+      "level": "intermediate",
+      "section": "2. Appropriateness Standards",
+      "question": "Under Article 8 of Decision No. 05 of 2020, a licensed entity must exercise due diligence in order to:",
+      "options": [
+        "Verify the client’s income through bank statements every six months",
+        "Increase the client’s understanding of the financial service, activity or product by providing the necessary information",
+        "Obtain an independent valuation of each product before execution",
+        "Recommend the most appropriate product to each execution-only client"
+      ],
+      "answer": 1,
+      "explanation": "One of the Article 8 obligations is to exercise due diligence in increasing the client’s understanding of the service, activity or product by providing the necessary information."
+    },
+    {
+      "id": "C06-020",
+      "level": "advanced",
+      "section": "2. Appropriateness Standards",
+      "question": "Which of the following obligations applies under the suitability rules (Article 5) but is NOT listed among the appropriateness obligations in Article 8?",
+      "options": [
+        "Obtaining an annual undertaking from the client regarding their data",
+        "Retaining client reports and providing them to the SCA on request",
+        "Refraining from implementation where insufficient information has been received, and notifying the client",
+        "Updating internal procedures to ensure compliance with the relevant standards"
+      ],
+      "answer": 0,
+      "explanation": "The annual undertaking, with the report updated every three years, appears only in the suitability obligations in Article 5. The other three obligations appear in both Articles 5 and 8."
+    },
+    {
+      "id": "C06-021",
+      "level": "advanced",
+      "section": "2. Appropriateness Standards",
+      "question": "An execution-only client asks a firm to buy shares in a foreign market but gives too little information for the firm to assess appropriateness. Under Article 8, the firm should:",
+      "options": [
+        "Execute the order, as appropriateness is only assessed for complex products",
+        "Refrain from implementation and notify the client",
+        "Execute the order if the client insists, retaining evidence of the insistence",
+        "Assess the order under the suitability standards instead"
+      ],
+      "answer": 1,
+      "explanation": "Article 8 requires the firm to refrain from implementation where it has not received sufficient information to assess appropriateness, and to notify the client. Acting on the client’s insistence applies only after the client has been told the order is not appropriate."
+    },
+    {
+      "id": "C06-022",
+      "level": "advanced",
+      "section": "2. Appropriateness Standards",
+      "question": "Which of the following statements about the appropriateness regime under Decision No. 05 of 2020 is/are correct?\nI. The notice to the client of appropriateness or non-appropriateness must be retained\nII. Appropriateness reports must be provided to the SCA on request\nIII. The appropriateness standards apply to execution-only transactions in financially complex products",
+      "options": [
+        "I and III only",
+        "II and III only",
+        "I, II and III",
+        "I and II only"
+      ],
+      "answer": 3,
+      "explanation": "Article 8 requires the notice to be retained and reports to be provided to the SCA on request. The appropriateness standards cover execution-only transactions that exclude financially complex products."
+    },
+    {
+      "id": "C06-023",
+      "level": "intermediate",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "In relation to client money, what is described as the main objective of accepted practice?",
+      "options": [
+        "Ensuring that client money earns a market rate of interest",
+        "Ensuring that client money is segregated from the firm’s own money",
+        "Ensuring that client money is invested only in government securities",
+        "Ensuring that client money is reported to the SCA daily"
+      ],
+      "answer": 1,
+      "explanation": "The main objective for client money is to segregate it from the firm’s own money, usually by placing it promptly in a separately designated client money account with a bank."
+    },
+    {
+      "id": "C06-024",
+      "level": "advanced",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "Which of the following are aims of the adequate organisational arrangements a firm must make when holding client money?\nI. Preventing the firm from using the money for its own account\nII. Minimising the risk of loss due to misuse, fraud, poor administration, inadequate record keeping or negligence\nIII. Allowing the firm to use client money temporarily, provided it is repaid by close of business",
+      "options": [
+        "I and III only",
+        "II and III only",
+        "I and II only",
+        "I, II and III"
+      ],
+      "answer": 2,
+      "explanation": "The arrangements must prevent the firm from using client money for its own account and minimise the risk of loss from misuse, fraud, poor administration, inadequate record keeping or negligence. Temporary use by the firm is not allowed."
+    },
+    {
+      "id": "C06-025",
+      "level": "intermediate",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "Under accepted custody practice, in whose name is the registered title to a client’s registered investment typically held?",
+      "options": [
+        "The firm itself, in its own proprietary account",
+        "The client, or a nominee or trust company holding the investments for the client’s benefit",
+        "The SCA, as statutory trustee",
+        "The relevant market, until the investment is sold"
+      ],
+      "answer": 1,
+      "explanation": "Registered title is typically required to be in the name of the client, or of a nominee or trust company holding the investments for the client’s benefit."
+    },
+    {
+      "id": "C06-026",
+      "level": "advanced",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "A firm holds securities, not money, on behalf of clients. Under accepted custody practice, it may use those clients’ assets only:",
+      "options": [
+        "If the assets are reconciled on the same business day",
+        "If it has notified the SCA in advance",
+        "If its capital exceeds the value of the assets used",
+        "With the clients’ express consent"
+      ],
+      "answer": 3,
+      "explanation": "Custody rules must safeguard clients’ ownership rights, especially if the firm becomes insolvent, and prevent the use of clients’ assets except with the clients’ express consent."
+    },
+    {
+      "id": "C06-027",
+      "level": "advanced",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "According to accepted practice, who should ideally perform a reconciliation of client assets, where possible?",
+      "options": [
+        "The person who maintains the records, as they understand them best",
+        "An SCA inspector appointed for that purpose",
+        "The client’s own nominee company",
+        "Someone not involved in producing or maintaining the records being reconciled"
+      ],
+      "answer": 3,
+      "explanation": "Where possible, reconciliations should be done by someone who has not been involved in producing or maintaining the records being reconciled, which gives an independent check."
+    },
+    {
+      "id": "C06-028",
+      "level": "advanced",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "A reconciliation of client financial instruments shows a shortfall caused by a third party that holds some of the instruments. According to accepted practice, the firm should:",
+      "options": [
+        "Make good the shortfall from its own resources, as it is always responsible for third-party shortfalls",
+        "Write off the shortfall against the affected clients’ balances",
+        "Take no action until the next scheduled reconciliation",
+        "Take reasonable steps to resolve the position with that third party"
+      ],
+      "answer": 3,
+      "explanation": "The firm must make good any shortfall for which it is itself responsible. Where another person is responsible, it should take reasonable steps to resolve the position with that person."
+    },
+    {
+      "id": "C06-029",
+      "level": "intermediate",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "When must a firm inform the regulator of any failure to comply with the reconciliation requirements?",
+      "options": [
+        "Within ten business days",
+        "Without delay",
+        "At the next annual audit",
+        "Within one month"
+      ],
+      "answer": 1,
+      "explanation": "Firms must inform the regulator without delay of any failure to comply with the reconciliation requirements."
+    },
+    {
+      "id": "C06-030",
+      "level": "advanced",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "An internal client money reconciliation shows a shortfall in the client bank account. By when must the shortfall be paid in?",
+      "options": [
+        "By the end of the next business day",
+        "By close of business on the day the reconciliation is performed",
+        "Within five business days of the reconciliation",
+        "As soon as reasonably practicable after the date to which the reconciliation relates"
+      ],
+      "answer": 1,
+      "explanation": "For internal reconciliations, any shortfall must be paid in, or any excess withdrawn, by close of business on the day the reconciliation is performed. ‘As soon as reasonably practicable’ refers to when the reconciliation itself is done."
+    },
+    {
+      "id": "C06-031",
+      "level": "advanced",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "Which of the following best describes an EXTERNAL client money reconciliation?",
+      "options": [
+        "Cross-checking the firm’s internal client money accounts against the records of the third parties, such as banks, where client money is held",
+        "Cross-checking each client’s entitlement to client money against the client money held in client bank and client transaction accounts",
+        "A review of the firm’s client money records carried out by the SCA",
+        "Comparing the firm’s own money with its client money to confirm segregation"
+      ],
+      "answer": 0,
+      "explanation": "An external reconciliation compares the firm’s client money accounts with third-party records, such as bank statements. Comparing each client’s entitlement with client money held is an internal reconciliation."
+    },
+    {
+      "id": "C06-032",
+      "level": "advanced",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "An external reconciliation shows that a firm should be holding more client money than the bank records show, and the firm cannot correct the discrepancy immediately. What must the firm do?",
+      "options": [
+        "Withdraw the difference from the client bank account",
+        "Pay its own money into the client bank account pending resolution",
+        "Wait for the bank to correct its records before taking any action",
+        "Suspend all client transactions until the discrepancy is resolved"
+      ],
+      "answer": 1,
+      "explanation": "Where an external discrepancy cannot be corrected and the firm should hold more client money, it must pay its own money into the client bank account until the discrepancy is resolved."
+    },
+    {
+      "id": "C06-033",
+      "level": "advanced",
+      "section": "3. Client Assets Accepted Practice",
+      "question": "How often must firms perform internal client money reconciliations?",
+      "options": [
+        "Daily, by close of business",
+        "As often as necessary, and as soon as reasonably practicable after the date to which the reconciliation relates",
+        "At least monthly, with results sent to the SCA",
+        "At least quarterly, in line with client statements"
+      ],
+      "answer": 1,
+      "explanation": "Firms can choose how often to perform internal reconciliations, provided they do so as often as necessary and as soon as reasonably practicable after the date to which the reconciliation relates."
+    },
+    {
+      "id": "C06-034",
+      "level": "intermediate",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "The majority of the rules on communicating with clients do NOT apply when the client is:",
+      "options": [
+        "A retail client",
+        "A professional client",
+        "An eligible counterparty",
+        "A client of an appointed representative"
+      ],
+      "answer": 2,
+      "explanation": "Most of the rules on client communications and financial promotions do not apply when the client is an eligible counterparty."
+    },
+    {
+      "id": "C06-035",
+      "level": "advanced",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "Which statement about the ‘fair, clear and not misleading’ rule is correct?",
+      "options": [
+        "The rule applies identically to every communication, regardless of the means of communication",
+        "The rule applies only to financial promotions and not to other client communications",
+        "Professional clients are wholly exempt from the rule",
+        "A communication to a professional client may not need to include the same information as one to a retail client"
+      ],
+      "answer": 3,
+      "explanation": "The rule applies in an appropriate and proportionate way, taking into account the means of communication and the information to be conveyed, so communications to professional clients may differ from those to retail clients."
+    },
+    {
+      "id": "C06-036",
+      "level": "advanced",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "Which of the following are examples of communicating in a fair, clear and not misleading manner?\nI. A promotion for a product that places capital at risk makes this clear\nII. A promotion quoting a yield figure gives a balanced impression of both short- and long-term prospects\nIII. A promotion quoting a yield figure focuses on short-term prospects only, to avoid speculation",
+      "options": [
+        "I and III only",
+        "I and II only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": 1,
+      "explanation": "Both I and II are given as examples. A yield figure must give a balanced impression of both short- and long-term prospects, so statement III is wrong."
+    },
+    {
+      "id": "C06-037",
+      "level": "intermediate",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "A firm executes an order for a retail client. By when, at the latest, must it send a notice confirming the deal details?",
+      "options": [
+        "The next business day",
+        "Within three business days",
+        "Within five business days",
+        "By the end of the month"
+      ],
+      "answer": 0,
+      "explanation": "For retail clients, the confirmation must be sent as soon as possible and no later than the next business day."
+    },
+    {
+      "id": "C06-038",
+      "level": "advanced",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "A firm executes a retail client’s order through a third party, which sends the firm its confirmation. By when must the firm pass the details on to the client?",
+      "options": [
+        "Within five business days of receipt",
+        "With the client’s next periodic statement",
+        "Only if the client asks about the status of the order",
+        "No later than the business day following receipt of the confirmation"
+      ],
+      "answer": 3,
+      "explanation": "Where the confirmation comes from a third party, the firm must pass the details on no later than the business day following receipt."
+    },
+    {
+      "id": "C06-039",
+      "level": "advanced",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "When a firm carries out an order for a client, all of the following are requirements EXCEPT:",
+      "options": [
+        "Sending transaction details in every case, even where another person is already sending the same details to the client",
+        "Providing the essential information on the order promptly and in a durable medium",
+        "Providing information about the status of the client’s orders on request",
+        "For retail clients, sending a deal confirmation no later than the next business day"
+      ],
+      "answer": 0,
+      "explanation": "A firm need not provide transaction details if the same details are already being sent to the client by another person. The other options are requirements."
+    },
+    {
+      "id": "C06-040",
+      "level": "intermediate",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "For a retail client receiving investment management services, how often must periodic statements normally be provided, at minimum?",
+      "options": [
+        "Monthly",
+        "Three-monthly",
+        "Six-monthly",
+        "Annually"
+      ],
+      "answer": 2,
+      "explanation": "Periodic statements for retail clients must be at least six-monthly, subject to listed exceptions such as quarterly on request, annually in certain cases and monthly for leveraged portfolios."
+    },
+    {
+      "id": "C06-041",
+      "level": "advanced",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "A retail client has authorised their investment manager to leverage the portfolio. How often must the periodic statement be provided?",
+      "options": [
+        "Three-monthly",
+        "Monthly",
+        "Six-monthly",
+        "Every 12 months"
+      ],
+      "answer": 1,
+      "explanation": "Where the client has authorised leverage, the periodic statement must be provided monthly. Three-monthly is the frequency a retail client may request, and six-monthly is the normal minimum."
+    },
+    {
+      "id": "C06-042",
+      "level": "advanced",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "A retail client receives deal-by-deal confirmations, and certain higher-risk investments are excluded from the portfolio. How often may periodic statements be sent?",
+      "options": [
+        "Every six months",
+        "Every three months",
+        "Monthly",
+        "Every 12 months"
+      ],
+      "answer": 3,
+      "explanation": "Where the client receives deal-by-deal confirmations and certain higher-risk investments are excluded, the statement may be sent every 12 months."
+    },
+    {
+      "id": "C06-043",
+      "level": "advanced",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "Which of the following statements about periodic reporting to retail clients are correct?\nI. The client may request statements three-monthly\nII. Firms must advise retail clients of their right to request quarterly statements\nIII. Where the portfolio is leveraged, statements must be provided quarterly\nIV. Periodic statements are not required from the firm where they are provided by another party",
+      "options": [
+        "I, II and III only",
+        "II, III and IV only",
+        "I and III only",
+        "I, II and IV only"
+      ],
+      "answer": 3,
+      "explanation": "Statements I, II and IV are correct. Leveraged portfolios require monthly statements, not quarterly ones."
+    },
+    {
+      "id": "C06-044",
+      "level": "advanced",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "A firm manages a client account with uncovered open positions, and the losses pass the pre-agreed limit on a non-business day. By when must the firm report this to the client?",
+      "options": [
+        "By the end of the day on which the limit was breached",
+        "By the end of the next business day",
+        "Within three business days",
+        "In the next periodic statement"
+      ],
+      "answer": 1,
+      "explanation": "Losses over a pre-agreed limit must be reported by the end of the business day on which the limit is breached, or, if that is a non-business day, by the end of the next business day."
+    },
+    {
+      "id": "C06-045",
+      "level": "intermediate",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "What is the purpose of the financial promotion rules?",
+      "options": [
+        "To ensure all promotions are pre-approved by the SCA",
+        "To ensure promotions are identified as such and are fair, clear and not misleading",
+        "To prohibit the promotion of complex products to retail clients",
+        "To ensure promotions are sent only to eligible counterparties"
+      ],
+      "answer": 1,
+      "explanation": "The financial promotion rules exist to ensure that promotions are identified as such and are fair, clear and not misleading."
+    },
+    {
+      "id": "C06-046",
+      "level": "advanced",
+      "section": "4. Client Communications, Reporting, Financial Promotions and Advertising",
+      "question": "A firm uses a self-employed appointed representative to sell its products and communicate its financial promotions. Which statement best reflects the firm’s responsibility?",
+      "options": [
+        "The firm must make sure the appointed representative complies with the rules, particularly when communicating financial promotions",
+        "The firm has no responsibility, because the appointed representative is a separate legal person",
+        "The appointed representative must obtain its own authorisation before communicating any promotion",
+        "The regulator’s rules apply directly to the appointed representative, so the firm need not monitor it"
+      ],
+      "answer": 0,
+      "explanation": "Appointed representatives are generally exempt from their own authorisation, so the regulator’s rules do not apply to them directly. The firm must therefore make sure they comply, particularly with financial promotions."
+    },
+    {
+      "id": "C06-047",
+      "level": "intermediate",
+      "section": "5. Promoters and Introducers",
+      "question": "Which SCA decision is titled ‘The Organization of Promotion and Introduction’?",
+      "options": [
+        "Decision No. 05 of 2020",
+        "Resolution No. 1/Chairman of 2022",
+        "Decision No. 3 of 2017",
+        "Decision No. 3 of 2020"
+      ],
+      "answer": 2,
+      "explanation": "SCA Decision No. 3 of 2017, ‘The Organization of Promotion and Introduction’, regulates the promotion of financial products, including funds, and the obligations of introducers."
+    },
+    {
+      "id": "C06-048",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "A promoter notifies the SCA in advance that it will promote a financial product other than investment fund units. Within what period may the SCA stop the promotion where this is in the public interest?",
+      "options": [
+        "15 days from the date of the notice",
+        "Five business days from the date of the notice",
+        "30 business days from the date of the notice",
+        "Ten days from the date of the notice"
+      ],
+      "answer": 3,
+      "explanation": "The SCA may stop all promotion within ten days of the notice where it is in the public interest. The 15-day period applies to applications for promoting units in investment funds."
+    },
+    {
+      "id": "C06-049",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "A promoter wishes to promote units in an investment fund in the UAE. Which statement correctly describes the SCA process?",
+      "options": [
+        "The promoter submits a specific application form, and the SCA may approve or reject it within 15 days",
+        "The promoter simply notifies the SCA, which may stop the promotion within ten days",
+        "No notification is needed if the fund is already registered with the SCA",
+        "The promoter submits an application, and the SCA must decide within 30 business days"
+      ],
+      "answer": 0,
+      "explanation": "For fund units, notification is made on a specific application form, and the SCA may approve or reject it within 15 days of submission. The ten-day stop power applies to the general prior notification."
+    },
+    {
+      "id": "C06-050",
+      "level": "intermediate",
+      "section": "5. Promoters and Introducers",
+      "question": "In its notice or application to the SCA, a promoter must disclose its relationship with the promoted products or their issuer during what preceding period?",
+      "options": [
+        "Six months",
+        "24 months",
+        "Three years",
+        "12 months"
+      ],
+      "answer": 3,
+      "explanation": "The notice must disclose the relationship between the promoter and the promoted products or their issuer during the 12 months before the promotion."
+    },
+    {
+      "id": "C06-051",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "A promoter plans to promote foreign securities in the UAE. In addition to the standard documents, what must its notice or application to the SCA enclose?",
+      "options": [
+        "A legal opinion from a UAE law firm on the foreign issuer",
+        "Evidence that the securities are listed on a UAE market",
+        "A written approval from the peer regulator in the promoter’s jurisdiction",
+        "A guarantee from a UAE-licensed bank"
+      ],
+      "answer": 2,
+      "explanation": "Where foreign securities are to be promoted in the UAE, the notice must include a written approval from the peer regulator in the promoter’s jurisdiction."
+    },
+    {
+      "id": "C06-052",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "All of the following must be enclosed with a promoter’s notice or application to the SCA EXCEPT:",
+      "options": [
+        "The type and quantity of the financial products",
+        "A statement of the methods of promotion",
+        "An audited balance sheet of the subscription accounts",
+        "A copy of the prospectus and, for investment funds, the investment policy"
+      ],
+      "answer": 2,
+      "explanation": "An audited balance sheet of subscription accounts is a SPAC registration requirement. The other three options are among the documents a promoter must enclose."
+    },
+    {
+      "id": "C06-053",
+      "level": "intermediate",
+      "section": "5. Promoters and Introducers",
+      "question": "Promotional material must include a statement identifying the major shareholders of the issuer who own what proportion of the shares?",
+      "options": [
+        "5% or more",
+        "20% or more",
+        "10% or more",
+        "3% or more"
+      ],
+      "answer": 2,
+      "explanation": "The promotional material must identify the major shareholders of the issuer or foreign issuer who own 10% or more of the shares."
+    },
+    {
+      "id": "C06-054",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "Which of the following must be included in promotional material under Decision No. 3 of 2017?\nI. The name, address and contact details of the promoter\nII. A statement of whether the products are listed, and a list of the markets where they are listed\nIII. The Shariah Supervisory Board responsible for ensuring the products conform with Shariah\nIV. The promoter’s audited financial statements for the last three years",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "II, III and IV only",
+        "I, III and IV only"
+      ],
+      "answer": 1,
+      "explanation": "Items I to III appear in the list of required contents of promotional material. The promoter’s own audited financial statements are not on that list."
+    },
+    {
+      "id": "C06-055",
+      "level": "intermediate",
+      "section": "5. Promoters and Introducers",
+      "question": "Which Article of Decision No. 3 of 2017 sets out the promoter’s ongoing obligations?",
+      "options": [
+        "Article 9",
+        "Article 12",
+        "Article 14",
+        "Article 11"
+      ],
+      "answer": 3,
+      "explanation": "Article 11 sets out the promoter’s ongoing obligations. Article 12 covers promotion of foreign funds, and Article 14 covers introducer obligations."
+    },
+    {
+      "id": "C06-056",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "A promoter that is not licensed to give investment advice is asked by investors for its analysis of the product it is promoting. Under Article 11 of Decision No. 3 of 2017, the promoter must:",
+      "options": [
+        "Provide the analysis, provided it discloses its relationship with the issuer",
+        "Provide the analysis, provided it includes a past performance warning",
+        "Abstain from providing financial consultation or analysis on the product, as it is not licensed to do so",
+        "Refer the investors to the issuer, which must provide the analysis within ten days"
+      ],
+      "answer": 2,
+      "explanation": "Article 11 requires the promoter to abstain from providing financial consultation or analysis on the promoted product unless it is licensed to do so."
+    },
+    {
+      "id": "C06-057",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "Under Article 11, which warnings must a promoter give its clients?\nI. That exchange rates may influence the value of promoted foreign securities\nII. That past performance is not necessarily an indicator of future performance\nIII. That the SCA guarantees the value of promoted products registered with it",
+      "options": [
+        "I and III only",
+        "II and III only",
+        "I and II only",
+        "I, II and III"
+      ],
+      "answer": 2,
+      "explanation": "Article 11 requires promoters to warn about exchange rate effects on foreign securities and that past performance is not necessarily an indicator of future performance. There is no SCA guarantee."
+    },
+    {
+      "id": "C06-058",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "A promoter learns that the issuer whose products it is promoting has breached legislative provisions. Under Article 11, the promoter must:",
+      "options": [
+        "Continue promoting until the SCA orders the promotion to stop",
+        "Withdraw the promotional material immediately",
+        "Notify the SCA within ten days and continue promoting in the meantime",
+        "Add a risk warning to the material and continue promoting"
+      ],
+      "answer": 1,
+      "explanation": "Article 11 requires promoters to withdraw promotional material immediately on becoming aware that the issuer has breached legislative provisions or regulatory procedures, or of potential damage to investors."
+    },
+    {
+      "id": "C06-059",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "Which statement correctly contrasts the position of promoters and introducers on holding client money or products?",
+      "options": [
+        "Both may receive client funds, provided they disclose their commissions",
+        "A promoter may never receive client funds, while an introducer may do so with SCA approval",
+        "A promoter may own promoted products on clients’ behalf or receive their funds only after SCA approval; an introducer may not receive any client funds, assets or orders except its disclosed commissions",
+        "Both may receive client funds without restriction if licensed by a similar regulator"
+      ],
+      "answer": 2,
+      "explanation": "Under Article 11 a promoter must not own promoted products on clients’ behalf or receive their funds without SCA approval. Under Article 14 an introducer may not receive any funds, assets, orders or requests from the client except its disclosed commissions."
+    },
+    {
+      "id": "C06-060",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "When a promoter contracts with an issuer or foreign issuer, all of the following conditions must be observed EXCEPT:",
+      "options": [
+        "Showing the type and number of financial products to be promoted",
+        "Obtaining the SCA’s prior approval of the promotion fee agreed with the issuer",
+        "Ensuring the agreement does not violate UAE legislation and sets out each party’s rights, duties and responsibilities",
+        "Providing the SCA with a copy of the agreement, including any amendment or termination"
+      ],
+      "answer": 1,
+      "explanation": "Article 11 requires the type and number of products to be shown, a compliant agreement and a copy to the SCA. There is no requirement for SCA approval of the promotion fee."
+    },
+    {
+      "id": "C06-061",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "A promoter has agreed to promote the shares of a foreign issuer that are to be offered in an IPO. When may it begin promoting them?",
+      "options": [
+        "Immediately after notifying the SCA of the promotion",
+        "Ten days after notifying the SCA, if the SCA has not objected",
+        "Only after the SCA has issued its approval of the offering",
+        "As soon as the peer regulator in the issuer’s jurisdiction approves"
+      ],
+      "answer": 2,
+      "explanation": "Article 11 requires the promoter to abstain from promoting the shares of a foreign issuer to be offered in an IPO until the SCA has approved the offering."
+    },
+    {
+      "id": "C06-062",
+      "level": "intermediate",
+      "section": "5. Promoters and Introducers",
+      "question": "Which Article of Decision No. 3 of 2017 sets out additional obligations for promoters of foreign funds in the UAE?",
+      "options": [
+        "Article 12",
+        "Article 10",
+        "Article 11",
+        "Article 14"
+      ],
+      "answer": 0,
+      "explanation": "Article 12 adds obligations for promoting foreign funds. Article 10 covers promotion material, Article 11 ongoing obligations and Article 14 introducers."
+    },
+    {
+      "id": "C06-063",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "For a foreign fund subject to a public offering in the UAE, which conditions must the promoter ensure are met?\nI. The fund is supervised by a regulator similar to the SCA\nII. The fund is incorporated outside the UAE, or in a UAE free zone or financial free zone\nIII. The fund is licensed in its jurisdiction for public offering\nIV. The fund is listed on a UAE market",
+      "options": [
+        "I, II and III only",
+        "I and III only",
+        "II, III and IV only",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Article 12 requires I to III for a publicly offered foreign fund. Listing on a UAE market is not one of the conditions."
+    },
+    {
+      "id": "C06-064",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "A promoter has SCA approval to promote a foreign fund in a private offering. Which statement is correct?",
+      "options": [
+        "The fund may be advertised to retail investors in local newspapers",
+        "The fund may be promoted to any investor who subscribes at least AED 100,000",
+        "The promotion must be limited to qualified investors, through direct contact with previously specified persons",
+        "The promotion may be made to anyone, provided the offering document is supplied"
+      ],
+      "answer": 2,
+      "explanation": "Under Article 12, private offerings of foreign funds must be limited to qualified investors, and the means of promotion must be limited to direct contact with previously specified persons."
+    },
+    {
+      "id": "C06-065",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "What is the minimum subscription by a single investor in a foreign fund approved by the SCA for promotion in a private offering?",
+      "options": [
+        "Generally not less than AED 500,000, rising to not less than AED 1 million under the free zone/financial free zone exception",
+        "Generally not less than AED 1 million, falling to AED 500,000 under the free zone/financial free zone exception",
+        "Whatever minimum is stated in the offering document, with no floor",
+        "Not less than AED 100,000 in all cases"
+      ],
+      "answer": 0,
+      "explanation": "Article 12 sets the private offering minimum at the level in the offering document but not less than AED 500,000, with the free zone/financial free zone exception subject to a floor of AED 1 million."
+    },
+    {
+      "id": "C06-066",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "Which statement about the minimum subscription for a single investor in a foreign fund approved by the SCA for a PUBLIC offering is correct?",
+      "options": [
+        "It may not be less than AED 500,000",
+        "The minimum must be included in the offering document",
+        "It may not be less than AED 1 million",
+        "It may not be less than AED 100,000"
+      ],
+      "answer": 1,
+      "explanation": "For public offerings, Article 12 requires only that the minimum subscription be included in the offering document. The AED 500,000 and AED 1 million floors apply to private offerings."
+    },
+    {
+      "id": "C06-067",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "A promoter must keep a register of the foreign fund units distributed through it. The register must include all of the following EXCEPT:",
+      "options": [
+        "For individuals, their names, addresses, ID card or passport numbers and the number of units owned",
+        "For companies, their names, head office addresses, commercial registration numbers and the number of units owned",
+        "The dates on which the individuals or companies were added to the register",
+        "The source of funds used by each unit owner"
+      ],
+      "answer": 3,
+      "explanation": "Article 12 lists identity details and units held for individuals and companies, the dates they were added and any other data on unit owners. Source of funds is not listed."
+    },
+    {
+      "id": "C06-068",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "Under Article 12, who is responsible for distributing dividends to UAE holders of promoted foreign fund units and redeeming their units?",
+      "options": [
+        "The foreign fund’s home regulator",
+        "The SCA, acting through the relevant market",
+        "The promoter, unless the foreign fund founder assigns these functions to another entity in the UAE",
+        "The introducer that referred the investors"
+      ],
+      "answer": 2,
+      "explanation": "Article 12 requires the promoter to distribute dividends and redeem units, unless the foreign fund founder assigns these two functions to another entity in the UAE."
+    },
+    {
+      "id": "C06-069",
+      "level": "intermediate",
+      "section": "5. Promoters and Introducers",
+      "question": "How is an introducer broadly described?",
+      "options": [
+        "An individual who sells a single firm’s products without needing authorisation",
+        "A firm that promotes foreign fund units to qualified investors",
+        "A corporate entity approved by the SCA to provide potential clients for financial services firms",
+        "A licensed adviser that recommends complex products"
+      ],
+      "answer": 2,
+      "explanation": "An introducer is a corporate entity approved by the SCA to provide potential clients for financial services firms. A self-employed individual selling one firm’s products describes an appointed representative."
+    },
+    {
+      "id": "C06-070",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "Which of the following may be eligible for SCA approval to act as an introducer?\nI. A firm licensed by the SCA to engage in financial activities or services\nII. A firm licensed by a similar regulator to engage in financial activities or services\nIII. A licensed bank or insurance company from within or outside the UAE\nIV. An unlicensed company with an established client base",
+      "options": [
+        "I, II and III only",
+        "I and II only",
+        "I and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "An introducer must be licensed by the SCA or a similar regulator, or be a licensed bank or insurance company from inside or outside the UAE. An unlicensed company does not qualify."
+    },
+    {
+      "id": "C06-071",
+      "level": "intermediate",
+      "section": "5. Promoters and Introducers",
+      "question": "Within what period must the SCA decide on a complete application for approval to act as an introducer?",
+      "options": [
+        "No longer than 15 days",
+        "No longer than ten days",
+        "No longer than 30 business days",
+        "No longer than five business days"
+      ],
+      "answer": 0,
+      "explanation": "The SCA issues its decision on an introducer application no later than 15 days from the date the complete application is submitted."
+    },
+    {
+      "id": "C06-072",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "All of the following are obligations of an introducer under Article 14 of Decision No. 3 of 2017 EXCEPT:",
+      "options": [
+        "Ensuring the suitability of the promoted product for the risk level the investor can tolerate",
+        "Disclosing to the investor the introduction procedures and any commissions to be received",
+        "Disclosing to the parties the relationship that links the introducer to each of them",
+        "Obtaining the SCA’s approval to conduct introduction business outside the UAE"
+      ],
+      "answer": 0,
+      "explanation": "Ensuring that a product suits the investor’s risk tolerance is a promoter obligation under Article 11. The other options are among the six Article 14 introducer obligations."
+    },
+    {
+      "id": "C06-073",
+      "level": "advanced",
+      "section": "5. Promoters and Introducers",
+      "question": "A client introduced by an SCA-approved introducer offers to hand the introducer a cheque to invest with the receiving firm. Under Article 14, the introducer:",
+      "options": [
+        "May accept the cheque if it discloses its commission to the client",
+        "May accept the cheque with the SCA’s approval",
+        "May accept the cheque if the receiving firm is licensed by the SCA",
+        "May not receive any funds, assets, orders or requests from the client, except its disclosed commissions"
+      ],
+      "answer": 3,
+      "explanation": "An introducer may not receive any funds, assets, orders or requests from the client, directly or indirectly, except its disclosed commissions."
+    },
+    {
+      "id": "C06-074",
+      "level": "intermediate",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "A special purpose acquisition company (SPAC) is also referred to as a:",
+      "options": [
+        "Shell holding company",
+        "Closed-ended investment fund",
+        "Private equity vehicle",
+        "Blank check company"
+      ],
+      "answer": 3,
+      "explanation": "A SPAC is also called a ‘blank check company’. It is formed solely to raise money through an IPO in order to acquire another company."
+    },
+    {
+      "id": "C06-075",
+      "level": "intermediate",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "In return for investing enough cash to cover a SPAC’s initial operating expenses, sponsors typically receive founder shares of around what percentage of the SPAC?",
+      "options": [
+        "20%",
+        "10%",
+        "3%",
+        "25%"
+      ],
+      "answer": 0,
+      "explanation": "Sponsors receive founder shares, often around 20% of the SPAC, in return for their investment."
+    },
+    {
+      "id": "C06-076",
+      "level": "intermediate",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Under which instrument did the Authority publish its SPAC regulations in early 2022?",
+      "options": [
+        "Resolution No. 1/Chairman of 2022",
+        "Decision No. 05 of 2020",
+        "Decision No. 3 of 2017",
+        "Resolution No. 3/Chairman of 2022"
+      ],
+      "answer": 0,
+      "explanation": "The SPAC regulations were published in Resolution No. 1/Chairman of 2022."
+    },
+    {
+      "id": "C06-077",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Under Article 3 of the SPAC regulations, which of the following activities may a SPAC carry out?\nI. Offering, issuing and listing its shares and/or warrants\nII. Searching for a target entity to acquire or merge with\nIII. Other business related to achieving its objectives\nIV. Running an operating business to generate income pending an acquisition",
+      "options": [
+        "I and II only",
+        "I, II and III only",
+        "II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Article 3 prohibits a SPAC from any economic activity except I to III. Running an operating business is not permitted."
+    },
+    {
+      "id": "C06-078",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Which minimum issued capital requirements apply to a proposed SPAC seeking classification from the Authority?",
+      "options": [
+        "Not less than AED 100 million upon incorporation, and not less than AED 100,000 immediately after the public offering",
+        "Not less than AED 500,000 upon incorporation, and not less than AED 1 million immediately after the public offering",
+        "Not less than AED 1 million upon incorporation, and not less than AED 100 million immediately after the public offering",
+        "Not less than AED 100,000 upon incorporation, and not less than AED 100 million immediately after the public offering"
+      ],
+      "answer": 3,
+      "explanation": "The issued capital upon incorporation may not be less than AED 100,000, and the issued capital immediately after the public offering may not be less than AED 100 million."
+    },
+    {
+      "id": "C06-079",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Before applying to the Authority for SPAC classification, the founders tell a prospective investor the name of a company they hope to acquire. What is the consequence for the classification conditions?",
+      "options": [
+        "There is no breach, because the target is only a potential one",
+        "The condition is breached, as founders must not disclose any acquisition target or potential target to anyone other than the sponsors",
+        "There is no breach, provided the disclosure appears later in the prospectus",
+        "There is no breach, provided the investor is a professional investor"
+      ],
+      "answer": 1,
+      "explanation": "A classification condition is that the founders have not announced or disclosed any acquisition target or potential target entity to anyone other than the sponsors."
+    },
+    {
+      "id": "C06-080",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "All of the following are requirements that proposed SPAC sponsors must meet EXCEPT:",
+      "options": [
+        "Having held an SCA licence for financial activities for at least five years",
+        "Their assets, excluding the main residence, exceed their financial obligations, and none has been declared bankrupt or insolvent anywhere in the world",
+        "None has been convicted of a crime against honour, unless rehabilitated",
+        "Their professional record is free from administrative penalties issued by the Authority"
+      ],
+      "answer": 0,
+      "explanation": "The sponsor requirements cover solvency, experience, criminal record, judgments, administrative penalties and integrity investigations. There is no requirement for an SCA licence held for a set period."
+    },
+    {
+      "id": "C06-081",
+      "level": "intermediate",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Who determines whether proposed SPAC sponsors have sufficient experience to manage the SPAC?",
+      "options": [
+        "The listing consultant",
+        "The SPAC’s shareholders in general assembly",
+        "The relevant market",
+        "The Authority"
+      ],
+      "answer": 3,
+      "explanation": "One sponsor requirement is that they have sufficient experience to manage the SPAC, as determined by the Authority."
+    },
+    {
+      "id": "C06-082",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Companies classified as SPACs are exempt from all of the following Commercial Companies Law provisions EXCEPT:",
+      "options": [
+        "The requirement to deposit the prospectus with the Authority before the subscription",
+        "The need to appoint an underwriter",
+        "Priority rights to subscribe for new shares",
+        "Restrictions on trading the founders’ shares"
+      ],
+      "answer": 0,
+      "explanation": "SPACs are exempt from inviting the public to subscribe, appointing an underwriter, priority rights and restrictions on trading founders’ shares. Article 8 still requires the prospectus to be deposited with the Authority."
+    },
+    {
+      "id": "C06-083",
+      "level": "intermediate",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Within what period from the issue of its commercial licence must a SPAC submit its request to the Authority for approval of the public subscription?",
+      "options": [
+        "No later than ten business days",
+        "No later than five business days",
+        "No later than 30 business days",
+        "No later than 15 business days"
+      ],
+      "answer": 2,
+      "explanation": "Under Article 7, the request must be submitted no later than 30 business days from the date the company’s commercial licence is issued."
+    },
+    {
+      "id": "C06-084",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "While studying a SPAC’s public subscription request, the Authority asks the founders for further documents. Which time limits apply?",
+      "options": [
+        "Founders respond within ten business days; the Authority decides within five business days",
+        "Founders respond within five business days; the Authority decides within 15 days",
+        "Founders respond within five business days of notification; the Authority decides within ten business days of the request’s submission",
+        "Founders respond within three business days; the Authority decides within 30 business days"
+      ],
+      "answer": 2,
+      "explanation": "Under Article 7, founders must meet the Authority’s requests within five business days of notification, and the Authority sends its written decision within ten business days of the request being submitted."
+    },
+    {
+      "id": "C06-085",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "The Authority dismisses a SPAC’s public subscription request. Within what period must the SPAC’s board appoint one or more liquidators to liquidate the company voluntarily?",
+      "options": [
+        "Within ten business days of the dismissal decision",
+        "Within five business days of the dismissal decision",
+        "Within thirty business days of the dismissal decision",
+        "Within two years of listing"
+      ],
+      "answer": 2,
+      "explanation": "Article 7 requires the board to appoint liquidators within thirty business days where the request is not received, is dismissed or is deemed waived."
+    },
+    {
+      "id": "C06-086",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Which of the following must be included in the draft prospectus accompanying a SPAC’s public subscription request?\nI. The particular risks of investing, including the limited use of the proceeds and the investors’ limited ability to recover them\nII. Any sectors or industries the SPAC suggests as areas of focus for targets\nIII. The identity of the agreed acquisition target and the agreed price\nIV. The previous experience of the sponsors and managers in similar companies",
+      "options": [
+        "I, II and III only",
+        "II, III and IV only",
+        "I and IV only",
+        "I, II and IV only"
+      ],
+      "answer": 3,
+      "explanation": "Article 7 requires I, II and IV. At the IPO stage a SPAC has no stated acquisition target, so III is not a prospectus item."
+    },
+    {
+      "id": "C06-087",
+      "level": "intermediate",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Who must sign a SPAC’s public subscription request to the Authority and be responsible for the validity of its data?",
+      "options": [
+        "The listing consultant alone",
+        "The financial consultant and the underwriter",
+        "The sponsors’ external auditors",
+        "The founders and the board of directors"
+      ],
+      "answer": 3,
+      "explanation": "Article 7 requires the founders and the board of directors to sign the request and be responsible for the validity of its data."
+    },
+    {
+      "id": "C06-088",
+      "level": "intermediate",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Under Article 8 of the SPAC regulations, the sponsors’ total shares must fall within what range of the SPAC’s issued capital, including any additional shares to be issued via warrants?",
+      "options": [
+        "Not less than 3% and not more than 20%",
+        "Not less than 5% and not more than 20%",
+        "Not less than 3% and not more than 25%",
+        "Not less than 10% and not more than 20%"
+      ],
+      "answer": 0,
+      "explanation": "The sponsors’ total shares must be not less than 3% and not more than 20% of the issued capital and any additional shares to be issued via warrants."
+    },
+    {
+      "id": "C06-089",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Which statement correctly describes the timing of a SPAC’s prospectus and subscription announcement under Article 8?",
+      "options": [
+        "The prospectus is deposited with the Authority at least three business days before subscription starts, and the announcement is published within one business day of deposit in two daily local newspapers, one in Arabic",
+        "The prospectus is deposited at least five business days before subscription starts, and the announcement is published within three business days in one Arabic newspaper",
+        "The prospectus is deposited at least one business day before subscription starts, and the announcement is published within three business days in two daily local newspapers",
+        "The prospectus is deposited at least ten business days before subscription starts, and the announcement is published within one business day in one English and one Arabic newspaper"
+      ],
+      "answer": 0,
+      "explanation": "Article 8 requires deposit, with a free copy for the public, at least three business days before subscription, and publication within one business day of deposit in two daily local newspapers, one of them in Arabic."
+    },
+    {
+      "id": "C06-090",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "For how long must a SPAC’s public subscription remain open, and what extension may be sought if it is not fully covered?",
+      "options": [
+        "Not less than ten and not more than thirty business days; an extension of up to five business days",
+        "Not less than five and not more than thirty business days; an extension of up to ten business days with the Authority’s approval",
+        "Not less than five and not more than fifteen business days; an extension of up to thirty business days",
+        "Not less than three and not more than ten business days; no extension is permitted"
+      ],
+      "answer": 1,
+      "explanation": "Under Article 8, subscription stays open for between five and thirty business days, and the SPAC may ask the Authority to approve an extension of up to ten business days."
+    },
+    {
+      "id": "C06-091",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "A SPAC’s public subscription remains undersubscribed at the end of an approved extension period. What is the consequence?",
+      "options": [
+        "The entire public subscription is deemed null and the SPAC may not list its shares",
+        "The sponsors must take up the unsubscribed shares",
+        "The SPAC may list the shares actually subscribed",
+        "The SPAC may seek a further extension of up to thirty business days"
+      ],
+      "answer": 0,
+      "explanation": "If the additional period expires without all shares being covered, Article 8 treats the entire public subscription as null, and the SPAC may not list its shares."
+    },
+    {
+      "id": "C06-092",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "In a SPAC IPO, which of the following steps must be taken within THREE business days?",
+      "options": [
+        "Allocating shares and warrants to investors after subscription closes",
+        "Returning excess subscription money after allocation",
+        "Submitting the listing request to the market after the Authority issues the registration certificate",
+        "Requesting the registration certificate from the Authority after allocation"
+      ],
+      "answer": 2,
+      "explanation": "The listing request must be made within three business days of the registration certificate. Allocation, refunds of excess and the registration request each have five-business-day limits."
+    },
+    {
+      "id": "C06-093",
+      "level": "intermediate",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "What minimum proportion of the public subscription proceeds must a SPAC normally deposit in an escrow or other suitable segregated account?",
+      "options": [
+        "80%",
+        "90%",
+        "75%",
+        "100%"
+      ],
+      "answer": 1,
+      "explanation": "A SPAC must deposit not less than 90% of the public subscription proceeds, or any higher percentage set by the Authority, within two business days of receipt."
+    },
+    {
+      "id": "C06-094",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "The public subscription proceeds deposited in a SPAC’s escrow account may be used for all of the following purposes EXCEPT:",
+      "options": [
+        "Paying the SPAC’s initial operating expenses before an acquisition",
+        "Financing a business combination",
+        "Meeting investors’ recovery requests",
+        "Returning the proceeds to investors after a failure event"
+      ],
+      "answer": 0,
+      "explanation": "Under Article 12, deposited proceeds may only finance a business combination, meet recovery requests, return proceeds after a failure event, or pay related account fees. Initial operating expenses are covered by the sponsors’ own investment."
+    },
+    {
+      "id": "C06-095",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "A SPAC listed two years ago has not completed a business combination and wants more time. Which statement is correct?",
+      "options": [
+        "It may seek an extension, which cannot go beyond three years from listing and needs a majority shareholder vote and the Authority’s approval",
+        "It may extend indefinitely with a majority shareholder vote",
+        "It may seek an extension of up to two further years with the Authority’s approval only",
+        "No extension is possible; it must liquidate immediately"
+      ],
+      "answer": 0,
+      "explanation": "A business combination must normally be completed within the earlier of the prospectus period and two years from listing. Any extension cannot go beyond three years from listing and needs a majority shareholder vote and the Authority’s approval."
+    },
+    {
+      "id": "C06-096",
+      "level": "intermediate",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "What level of shareholder approval is required before a SPAC can implement a business combination?",
+      "options": [
+        "A simple majority of the shares represented at the general assembly meeting",
+        "Shareholders representing not less than 90% of all issued shares",
+        "Shareholders representing not less than 80% of the shares represented at the general assembly meeting",
+        "Shareholders representing not less than 75% of the shares represented at the general assembly meeting"
+      ],
+      "answer": 3,
+      "explanation": "In addition to the Authority’s approval, the SPAC needs approval from shareholders representing not less than 75% of the shares represented at the general assembly meeting."
+    },
+    {
+      "id": "C06-097",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "A SPAC proposes to merge with a target. Which valuation condition must be met before the merger can be completed?",
+      "options": [
+        "The SPAC’s board must determine the target’s value, which must be at least 90% of the deposited funds",
+        "An independent adviser approved by the Authority must determine the target’s fair market value, which at closing must be at least 80% of the deposited funds (less underwriters’ fees and tax on interest)",
+        "An independent adviser must determine the target’s value, which must be at least 75% of the total subscription proceeds",
+        "The Authority must value the target at no less than AED 100 million"
+      ],
+      "answer": 1,
+      "explanation": "The target’s fair market value must be set by an independent adviser approved by the Authority and, at closing, be at least 80% of the deposited funds minus underwriters’ fees and tax on accrued interest."
+    },
+    {
+      "id": "C06-098",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "A SPAC fails to complete a business combination. Which sequence of board actions is correct?",
+      "options": [
+        "Notify the Authority within five business days; return funds within thirty business days; appoint liquidators within ten business days",
+        "Notify the Authority and the market on the date of failure; return funds within thirty business days; appoint liquidators within ten business days",
+        "Notify the Authority and the market on the date of failure; return funds to investors within ten business days; appoint liquidators within thirty business days",
+        "Notify the shareholders 15 business days in advance; return funds within five business days; appoint liquidators within two years"
+      ],
+      "answer": 2,
+      "explanation": "On failure, the board must notify the Authority and the market on the failure date, return funds pro rata within ten business days and appoint liquidators within thirty business days."
+    },
+    {
+      "id": "C06-099",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "During the voluntary liquidation of a SPAC that has failed to complete a business combination, which restriction applies to the sponsors?",
+      "options": [
+        "They must be paid in priority to investors, to recover their initial operating expenses",
+        "They may take part in distributions only after the Authority approves",
+        "They must act as the liquidators",
+        "They must not take part in distributions relating to sponsor shares, including shares subject to warrants, issued before the listing date"
+      ],
+      "answer": 3,
+      "explanation": "Sponsors must not take part in any liquidation distributions relating to sponsor shares, including shares subject to warrants, issued before the listing date."
+    },
+    {
+      "id": "C06-100",
+      "level": "advanced",
+      "section": "6. Regulations for Special Purpose Acquisition Companies",
+      "question": "Which of the following statements about investor redemption rights under Article 16 of the SPAC regulations are correct?\nI. An investor who disagrees with a general assembly decision to extend the business combination period may request redemption\nII. In that case, the investor must notify the SPAC at least five business days before the intended redemption date\nIII. An investor wishing to redeem after a merger is approved must give at least 15 business days’ notice\nIV. The redemption amount is calculated pro rata from the deposited subscription proceeds, plus any interest or profits",
+      "options": [
+        "I, II and III only",
+        "II, III and IV only",
+        "I, II and IV only",
+        "I and IV only"
+      ],
+      "answer": 2,
+      "explanation": "Statements I, II and IV reflect Article 16. After a merger approval, the investor must notify the SPAC immediately on the decision being issued, not 15 business days in advance."
+    }
+  ]
+}

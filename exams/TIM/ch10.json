@@ -1,0 +1,1406 @@
+{
+  "chapter": 10,
+  "title": "Technology Services Procurement",
+  "questions": [
+    {
+      "id": "C10-001",
+      "level": "intermediate",
+      "section": "1. Introduction",
+      "question": "According to the workbook, the vendor selection process covered in this chapter applies to technology packages, projects and which other item?",
+      "options": [
+        "Regulatory returns",
+        "Services",
+        "Market data feeds only",
+        "Hardware leases only"
+      ],
+      "answer": 1,
+      "explanation": "The chapter introduction states that section 6 covers the vendor selection process for technology packages, projects and services."
+    },
+    {
+      "id": "C10-002",
+      "level": "intermediate",
+      "section": "2. Making the Buy or Build Decision",
+      "question": "Which of the following most accurately describes open-source software (OSS)?",
+      "options": [
+        "Software supplied in compiled form only, under a licence that restricts use to a given location",
+        "Bespoke software developed by a vendor for a single customer under a fixed-price development contract",
+        "Software distributed with its source code and a supporting licence that allows organisations to use the code in their own software",
+        "Software that a vendor maintains in return for an annual maintenance fee, with upgrades included"
+      ],
+      "answer": 2,
+      "explanation": "The workbook defines OSS as software distributed with its source code and a supporting licence that allows organisations to use the code in their own software."
+    },
+    {
+      "id": "C10-003",
+      "level": "intermediate",
+      "section": "2. Making the Buy or Build Decision",
+      "question": "Under the workbook's description of open-source software, what must happen to any enhancements a firm makes to the code?",
+      "options": [
+        "They must be re-distributed for others to use",
+        "They become the exclusive intellectual property of the enhancing firm",
+        "They must be sold back to the original software vendor",
+        "They must be approved by the regulator before going live"
+      ],
+      "answer": 0,
+      "explanation": "OSS licences allow firms to add or enhance features, but those enhancements must be re-distributed for others to use."
+    },
+    {
+      "id": "C10-004",
+      "level": "intermediate",
+      "section": "2. Making the Buy or Build Decision",
+      "question": "Which of the following is listed in the workbook as a possible reason to BUY rather than build a solution?",
+      "options": [
+        "The firm wants to keep the intellectual property to gain a competitive advantage",
+        "There is more relevant expertise inside the firm than outside it",
+        "No suitable package exists, or packages contain expensive functionality that is not required",
+        "The new system is not a core application, so internal resources are better spent on core business software"
+      ],
+      "answer": 3,
+      "explanation": "Business strategy is a reason to buy: if the system is not core, internal resources may be better spent on core software. The other options are reasons to build."
+    },
+    {
+      "id": "C10-005",
+      "level": "intermediate",
+      "section": "2. Making the Buy or Build Decision",
+      "question": "At what point in a change project should the buy or build decision be made?",
+      "options": [
+        "Very early, because it is fundamental to how the change is to be delivered",
+        "After user acceptance testing has been completed",
+        "Once the vendor contract has been negotiated and signed",
+        "During the post-implementation review"
+      ],
+      "answer": 0,
+      "explanation": "The workbook says the build or buy decision needs to be answered very early in a change project as it is fundamental to the approach for delivering change."
+    },
+    {
+      "id": "C10-006",
+      "level": "advanced",
+      "section": "2. Making the Buy or Build Decision",
+      "question": "A firm needs an application that it believes will give it a competitive edge over its rivals. It is concerned that a software vendor could sell the same application to its competitors. Based on the workbook, which approach is the firm most likely to take?",
+      "options": [
+        "Buy a packaged product from a vendor specialising in commodity functions",
+        "Build the application in-house to protect its intellectual property",
+        "Join an unofficial user 'club' that jointly funds the package's development",
+        "Use open-source software and re-distribute its enhancements to the community"
+      ],
+      "answer": 1,
+      "explanation": "Competitive advantage and intellectual property rights are a reason to build: the firm may not wish to share its IP with a vendor that could sell it to competitors."
+    },
+    {
+      "id": "C10-007",
+      "level": "advanced",
+      "section": "2. Making the Buy or Build Decision",
+      "question": "Which of the following are listed in the workbook as possible reasons to BUILD a solution in-house?\nI. The cost of internal development may be lower than buying a package or paying external developers\nII. There may be more expertise within the firm than outside it\nIII. Any suitable package has a large amount of expensive functionality that is not required\nIV. A packaged application could probably be implemented more quickly",
+      "options": [
+        "I, II and IV",
+        "I, II and III",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Costs, expertise and the lack of a suitable package are reasons to build. Quicker implementation (time) is a reason to buy."
+    },
+    {
+      "id": "C10-008",
+      "level": "advanced",
+      "section": "2. Making the Buy or Build Decision",
+      "question": "Which of the following is NOT a drawback of open-source software identified in the workbook?",
+      "options": [
+        "Firms or suppliers need to 'learn' the source code before they can enhance it",
+        "The large number of versions can cause integration difficulties with other technologies",
+        "There is no guarantee or warranty of fitness for use, so there is no recourse if issues arise",
+        "There is no dedicated community available to help with issues"
+      ],
+      "answer": 3,
+      "explanation": "A dedicated support community is a benefit of OSS, not a drawback. The other three are the drawbacks the workbook lists."
+    },
+    {
+      "id": "C10-009",
+      "level": "advanced",
+      "section": "2. Making the Buy or Build Decision",
+      "question": "Why do most securities firms buy, rather than build, applications for functions such as SWIFT connectivity and bank and depot reconciliations?",
+      "options": [
+        "Regulators prohibit firms from developing these applications in-house",
+        "Packages for these functions always have the lowest ongoing maintenance fees",
+        "They are commodity functions needed by all firms that give no competitive advantage, and specialist vendors have more skilled resources for them",
+        "These functions are core applications, so the firm must use a vendor's intellectual property"
+      ],
+      "answer": 2,
+      "explanation": "Under the 'generic solution' reason to buy, these are commodity functions that do not confer competitive advantage, and specialist vendors usually have more skilled resources and can deliver quickly."
+    },
+    {
+      "id": "C10-010",
+      "level": "advanced",
+      "section": "2. Making the Buy or Build Decision",
+      "question": "A major regulatory change requires every firm to change its systems in the same way at the same time. According to the workbook, why is buying a package particularly attractive in this situation?",
+      "options": [
+        "The vendor is legally obliged to deliver regulatory changes free of charge under the maintenance contract",
+        "Users of the package form an unofficial 'club' in which all clients contribute towards the development cost, so it is almost always cheaper",
+        "In-house teams are not permitted to implement regulatory changes",
+        "Packaged products never need to change when regulations change"
+      ],
+      "answer": 1,
+      "explanation": "The workbook says users hope to join an unofficial 'club' that jointly funds development; for regulatory change it will almost always be cheaper if all clients contribute to the development cost."
+    },
+    {
+      "id": "C10-011",
+      "level": "advanced",
+      "section": "2. Making the Buy or Build Decision",
+      "question": "A vendor offers to build a solution for a very low price, but its ongoing support and maintenance fees are high. What principle from the workbook does this example illustrate?",
+      "options": [
+        "Packaged solutions should always be chosen because their delivery cost is lower",
+        "The build or buy decision should be based only on the initial delivery cost",
+        "The overall cost must include both delivering the solution to production and the ongoing costs once it is part of business as usual",
+        "Ongoing support costs only matter when the solution is built in-house"
+      ],
+      "answer": 2,
+      "explanation": "The workbook says the overall cost, whether built or bought, should include delivery to production and the ongoing expenses once in business as usual operations."
+    },
+    {
+      "id": "C10-012",
+      "level": "intermediate",
+      "section": "3. Outsourcing",
+      "question": "How does the workbook define 'outsourcing'?",
+      "options": [
+        "The centralisation of dispersed activities into a single internal division that charges business units a fee",
+        "The delegation of non-core operations from internal production to an external entity specialising in the management of that operation",
+        "The movement of a business process to a company in a different country",
+        "The relocation of business processes to lower-cost locations close by"
+      ],
+      "answer": 1,
+      "explanation": "This is the workbook definition of outsourcing. The other options describe insourcing, offshoring and near-shoring."
+    },
+    {
+      "id": "C10-013",
+      "level": "intermediate",
+      "section": "3. Outsourcing",
+      "question": "According to the workbook, in which decade did the term 'outsourcing' enter the business lexicon?",
+      "options": [
+        "The 1960s",
+        "The 1970s",
+        "The 1980s",
+        "The 2000s"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that 'outsourcing' entered the business lexicon in the 1980s."
+    },
+    {
+      "id": "C10-014",
+      "level": "intermediate",
+      "section": "3. Outsourcing",
+      "question": "In technology outsourcing, what is 'production outsourcing' concerned with?",
+      "options": [
+        "The development of new business applications",
+        "The maintenance and support of software products that have already been developed",
+        "The supply of office premises and catering",
+        "The recruitment of permanent and temporary staff"
+      ],
+      "answer": 1,
+      "explanation": "Production outsourcing covers maintaining and supporting software already developed, while innovation outsourcing covers developing new applications."
+    },
+    {
+      "id": "C10-015",
+      "level": "intermediate",
+      "section": "3. Outsourcing",
+      "question": "In technology outsourcing, what is 'innovation outsourcing' concerned with?",
+      "options": [
+        "The development of new applications",
+        "The maintenance and support of existing business applications",
+        "The supply and maintenance of desktop PCs",
+        "The provision of a disaster recovery back-up site"
+      ],
+      "answer": 0,
+      "explanation": "Innovation outsourcing is the development of new applications. The other options are production outsourcing activities."
+    },
+    {
+      "id": "C10-016",
+      "level": "intermediate",
+      "section": "3. Outsourcing",
+      "question": "What did NASSCOM in India create to address fraud concerns about outsourcing?",
+      "options": [
+        "The SWIFT Partner Solutions Directory",
+        "The Offshore Vendor Compliance Register",
+        "The National Outsourcing Ombudsman",
+        "The National Skills Registry"
+      ],
+      "answer": 3,
+      "explanation": "NASSCOM created the National Skills Registry, a database of personal and work-related information that lets employers verify staff credentials and lets police track workers' backgrounds."
+    },
+    {
+      "id": "C10-017",
+      "level": "intermediate",
+      "section": "3. Outsourcing",
+      "question": "According to the workbook, what should a successfully outsourcing company be able to do as a result?",
+      "options": [
+        "Remove all operational risk from its business",
+        "Avoid the need for any service level agreements",
+        "Deliver new and improved products to customers more quickly and with a lower level of investment",
+        "Bring the outsourced function back in-house at no cost"
+      ],
+      "answer": 2,
+      "explanation": "The summary of advantages says successful outsourcing should let the company deliver new and improved products more quickly and with a lower level of investment."
+    },
+    {
+      "id": "C10-018",
+      "level": "intermediate",
+      "section": "3. Outsourcing",
+      "question": "Because outsourcing transfers or shares management control and/or decision-making with an outside supplier, what does the workbook say it requires?",
+      "options": [
+        "That the client gives up all oversight of the outsourced function",
+        "That the supplier becomes a wholly-owned subsidiary of the client",
+        "That the supplier is regulated by the same regulator as the client",
+        "A high degree of two-way information exchange, coordination and trust between the outsourcer and its client"
+      ],
+      "answer": 3,
+      "explanation": "The workbook states that outsourcing involves a high degree of two-way information exchange, coordination and trust between the outsourcer and its client."
+    },
+    {
+      "id": "C10-019",
+      "level": "intermediate",
+      "section": "3. Outsourcing",
+      "question": "According to the workbook, how should the transition from in-house operation to outsourcing be managed?",
+      "options": [
+        "Informally, by the outsourcer's sales team",
+        "Using an accepted project management methodology such as PRINCE or PMI",
+        "Without a plan, so the vendor has maximum flexibility",
+        "Through the vendor management software package alone"
+      ],
+      "answer": 1,
+      "explanation": "Poor project management is a cause of service failure; the transition is a complex project and should use an accepted methodology such as PRINCE or PMI."
+    },
+    {
+      "id": "C10-020",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "An investment manager outsources all of its settlement activity. According to the workbook, who usually takes on the risk of non-payment of debts by the investment manager's own customers?",
+      "options": [
+        "The investment manager, as the customer",
+        "The central securities depository",
+        "The risk is split equally under the service level agreement",
+        "The supplier of the outsourced settlement service"
+      ],
+      "answer": 3,
+      "explanation": "The workbook notes that when settlement activity is outsourced, the supplier, not the customer, usually takes on the risk of non-payment of debts by the customer's own customer."
+    },
+    {
+      "id": "C10-021",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "Using the workbook's ABC Investment Company example, which of the following would be classed as a NON-CORE operation of an investment manager?",
+      "options": [
+        "Selecting the right financial instruments and markets in which to invest",
+        "Executing the transactions that result from investment selections",
+        "Settling the transactions once investment decisions have been made",
+        "Meeting the specified investment goals of its customers"
+      ],
+      "answer": 2,
+      "explanation": "The core operation is selecting investments and executing the resulting transactions. Settlement, accounting, technology, HR and premises are described as non-core."
+    },
+    {
+      "id": "C10-022",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "A firm hands the maintenance and support of its existing order management application to a specialist supplier, but continues to develop new applications in-house. Which type of outsourcing is this?",
+      "options": [
+        "Innovation outsourcing",
+        "Best-shoring",
+        "Insourcing",
+        "Production outsourcing"
+      ],
+      "answer": 3,
+      "explanation": "Maintaining and supporting existing applications is production outsourcing. Developing new applications would be innovation outsourcing."
+    },
+    {
+      "id": "C10-023",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "Which of the following does the workbook give as activities that could be outsourced?\nI. Economic research for a particular market, such as the US\nII. Trade execution for certain types of instrument, such as FX\nIII. Payroll administration\nIV. Reception services",
+      "options": [
+        "I and II only",
+        "III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 3,
+      "explanation": "The workbook's table shows that almost any non-core activity may be outsourced, including investment research, trade execution, HR activities such as payroll, and premises activities such as reception."
+    },
+    {
+      "id": "C10-024",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "Before entering a large outsourcing agreement, the workbook says the investment company should take considerable care over which of the following?\nI. Selecting a supplier with the right level of competence\nII. Selecting a supplier with a good culture fit\nIII. Planning and managing the migration project\nIV. Agreeing that the customer will pay penalties to the vendor if service falls below the SLA",
+      "options": [
+        "I, II and III",
+        "I and III only",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Competence, culture fit and the migration project are all listed. The SLA penalties are paid by the vendor to the customer, not the other way round."
+    },
+    {
+      "id": "C10-025",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "Why does the workbook stress the importance of choosing an outsourcing supplier with a good culture fit?",
+      "options": [
+        "Culture fit removes the need for a service level agreement",
+        "Regulators require outsourcers to share the same corporate culture as their clients",
+        "A good culture fit guarantees the lowest price",
+        "Outsourcing contracts last several years, so the two organisations need to be compatible"
+      ],
+      "answer": 3,
+      "explanation": "The workbook explains that outsourcing contracts last several years, so it is important that the two organisations are compatible."
+    },
+    {
+      "id": "C10-026",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "Which of the following is NOT an item that the workbook says the outsourcing SLA should clearly state?",
+      "options": [
+        "A guarantee that the customer can bring the service back in-house at no cost",
+        "The scope of the activity to be outsourced",
+        "The escalation procedures to use when service falls below the required level",
+        "Financial penalties the vendor must pay if service falls below the SLA for an extended period"
+      ],
+      "answer": 0,
+      "explanation": "The SLA should state the scope, both parties' responsibilities, escalation procedures and vendor penalties. There is no mention of a free return in-house; the workbook notes reversing outsourcing can be difficult."
+    },
+    {
+      "id": "C10-027",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "A specialist technology outsourcer offers several benefits to an investment manager. Which of these does the workbook list under 'Specialisation: Enabling Cost Reduction' rather than 'Enabling a Higher Quality of Service'?",
+      "options": [
+        "It has greater bargaining power when negotiating with its own suppliers",
+        "It can offer staff a career path in their chosen specialisation, helping it recruit highly skilled people",
+        "It can use the experience gained with similar customers for the client's benefit",
+        "It may be better placed to replace outdated technologies and working methods"
+      ],
+      "answer": 0,
+      "explanation": "Greater bargaining power with its own suppliers is a cost reduction factor. The other three are listed as quality of service factors."
+    },
+    {
+      "id": "C10-028",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "An outsourcer develops a regulatory reporting system once and provides it to three investment managers, who share the capital cost of the development. Which outsourcing benefit does this illustrate?",
+      "options": [
+        "Higher quality of service through a larger pool of staff to cover absences",
+        "Business focus through improved customer relationships",
+        "Information security through the National Skills Registry",
+        "Cost reduction through joint developments for more than one customer in the same industry"
+      ],
+      "answer": 3,
+      "explanation": "The workbook lists 'joint developments' for more than one customer in the same industry, sharing the capital cost of a large development, as a way specialisation reduces costs."
+    },
+    {
+      "id": "C10-029",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "Once non-core operations are outsourced, the workbook says management is free to concentrate on its core business. Which of the following is NOT one of the areas listed?",
+      "options": [
+        "Improving customer relationships",
+        "Improving the quality of the core business activity",
+        "Supervising the day-to-day work of the outsourced function's staff",
+        "Extending the range of services offered to customers"
+      ],
+      "answer": 2,
+      "explanation": "The business focus benefit lists improving customer relationships, improving core quality and extending services (innovation). Supervising outsourced staff day to day is not listed."
+    },
+    {
+      "id": "C10-030",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "A firm outsourced its settlements function three years ago, and the staff who did the work have moved to the service provider. The firm is now unhappy with the service. Based on the workbook, what is likely to be the easier option?",
+      "options": [
+        "Bringing the work back in-house immediately, because the original staff must return under the contract",
+        "Changing to a different outsourcer, because hiring an entire replacement team to bring the work back in-house might be difficult",
+        "Ending the arrangement without replacement, because settlement is non-core",
+        "Asking the regulator to take over the function"
+      ],
+      "answer": 1,
+      "explanation": "The workbook notes that the outsourcing decision can be hard to reverse; it may be easier to change outsourcers than to bring the operation back in-house."
+    },
+    {
+      "id": "C10-031",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "Some major UK retail banks have promised customers that all their call centres will stay in the UK. Under which disadvantage of outsourcing does the workbook discuss this?",
+      "options": [
+        "Work, labour and the economy",
+        "Information security",
+        "Inadequately documented systems and working practices",
+        "Is the decision to outsource reversible?"
+      ],
+      "answer": 0,
+      "explanation": "Under 'Work, Labour and the Economy' the workbook notes that offshoring is controversial, can generate negative press, and that some banks have promised to keep call centres in the UK."
+    },
+    {
+      "id": "C10-032",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "Which of the following does the workbook give as reasons why an outsourced service might fail to meet customers' expectations?\nI. Poor selection of a vendor that lacks the necessary expertise\nII. An SLA that defines unrealistically high or low service levels\nIII. The SLA has not been properly explained to staff or customers\nIV. Using an accepted project management methodology such as PMI for the transition",
+      "options": [
+        "I, II and III",
+        "I and II only",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Poor vendor selection, an inadequate SLA and poor communication are all listed problems. Using an accepted methodology such as PMI is the remedy for poor project management, not a cause of failure."
+    },
+    {
+      "id": "C10-033",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "A customer's existing systems and working practices are so company-specific and antiquated that they are unsuitable for outsourcing in their current form. According to the workbook, what should happen?",
+      "options": [
+        "The outsourcing programme should allow for replacing some systems and workflows before the operation is outsourced",
+        "The operation should be outsourced as it is, and the outsourcer must adapt to the bespoke systems",
+        "The outsourcing should go ahead and documentation can be written afterwards",
+        "The firm should switch to near-shoring, which accepts bespoke systems"
+      ],
+      "answer": 0,
+      "explanation": "The workbook says the programme should allow for replacing some systems and workflows first, that both parties should recognise this beforehand, and that some outsourcers refuse bespoke systems."
+    },
+    {
+      "id": "C10-034",
+      "level": "advanced",
+      "section": "3. Outsourcing",
+      "question": "A firm is outsourcing a large software development to an offshore location in a remote time zone for the first time. Users can no longer meet developers informally to resolve queries. Which problem does the workbook say is particularly relevant here, and what is needed?",
+      "options": [
+        "Inadequately documented development requirements; very clear documentation of requirements and clear procedures for queries and change requests are needed",
+        "Information security; staff must be checked on the National Skills Registry",
+        "Poor vendor selection; the firm should send a request for information",
+        "Existing systems unsuitable for outsourcing; the systems must be replaced first"
+      ],
+      "answer": 0,
+      "explanation": "The workbook describes inadequately documented development requirements as a particular problem for first-time offshore development, needing precise requirements documentation and clear procedures for queries and change requests."
+    },
+    {
+      "id": "C10-035",
+      "level": "intermediate",
+      "section": "4. Insourcing",
+      "question": "How does the workbook define insourcing (internal outsourcing)?",
+      "options": [
+        "A company delegates non-core operations to an external specialist",
+        "A company moves a business process to another company in a different country",
+        "A company sets up an operation to carry out work that would otherwise have been contracted out",
+        "A company outsources work to countries that are friendly with its home country"
+      ],
+      "answer": 2,
+      "explanation": "Insourcing occurs when a company sets up its own operation to do work that would otherwise have been contracted out."
+    },
+    {
+      "id": "C10-036",
+      "level": "intermediate",
+      "section": "4. Insourcing",
+      "question": "According to the workbook, insourcing often involves which of the following?",
+      "options": [
+        "Splitting a central function into separate local teams in each office",
+        "Transferring staff to an external service provider",
+        "Using several external providers in different countries at the same time",
+        "Centralising activities that were previously spread across several business units and territories"
+      ],
+      "answer": 3,
+      "explanation": "The workbook says insourcing often involves centralising activities previously dispersed across a number of business units and geographical territories."
+    },
+    {
+      "id": "C10-037",
+      "level": "advanced",
+      "section": "4. Insourcing",
+      "question": "A securities firm has settlement teams in Amsterdam, London, Frankfurt, Madrid and Paris, each reporting to the local office manager. It sets up a single settlements division with its own manager, which charges each sales office a fee for its services. Which model has the firm adopted?",
+      "options": [
+        "Outsourcing",
+        "Insourcing",
+        "Near-shoring",
+        "Best-shoring"
+      ],
+      "answer": 1,
+      "explanation": "This is the workbook's insourcing example: the settlement operation is effectively outsourced, but the provider is part of the same company and recovers its costs through fees."
+    },
+    {
+      "id": "C10-038",
+      "level": "advanced",
+      "section": "4. Insourcing",
+      "question": "Which of the following does the workbook list as advantages of insourcing over outsourcing?\nI. Economies of scale and a centre of excellence from centralising the activity\nII. Retention of 'institutional memory'\nIII. Goals and vision shared with the customer business units\nIV. More opportunities for radical change to systems and working practices",
+      "options": [
+        "I, II and III",
+        "I and IV only",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Economies of scale and a centre of excellence, institutional memory and shared goals are advantages of insourcing. More opportunity for radical change is an advantage of outsourcing."
+    },
+    {
+      "id": "C10-039",
+      "level": "advanced",
+      "section": "4. Insourcing",
+      "question": "A firm has created an insourced operations centre. Senior management still sees it purely as a cost centre. According to the workbook, what is the likely consequence?",
+      "options": [
+        "The centre will automatically achieve the lowest possible costs",
+        "The centre may find it hard to get budget approval for radical developments",
+        "The centre will lose its institutional memory",
+        "The centre will be treated as an external vendor and sent an RFP"
+      ],
+      "answer": 1,
+      "explanation": "One disadvantage of insourcing is that senior management may keep seeing the operation as a cost centre, making it hard to get budget approval for radical developments."
+    },
+    {
+      "id": "C10-040",
+      "level": "advanced",
+      "section": "4. Insourcing",
+      "question": "A bank insources its operations into a single centre in central London. Which disadvantage of insourcing, as described in the workbook, is most relevant?",
+      "options": [
+        "Institutional memory will be lost when the work is centralised",
+        "Employees will lose loyalty because their career paths become worse",
+        "There are fewer cost-saving opportunities because of high employment costs in major financial centres, unless insourcing is combined with offshoring",
+        "The firm will have to share its intellectual property with competitors"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that unless insourcing is combined with offshoring, there are fewer cost-saving opportunities because of high employment costs in major financial centres."
+    },
+    {
+      "id": "C10-041",
+      "level": "intermediate",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "How does the workbook define offshoring?",
+      "options": [
+        "The delegation of non-core operations to an external specialist in the same country",
+        "The centralisation of dispersed activities within the same company",
+        "The movement of a business process done at a company in one country to the same or another company in a different country",
+        "The use of open-source software developed overseas"
+      ],
+      "answer": 2,
+      "explanation": "Offshoring is defined as moving a business process done at a company in one country to the same or another company in another country."
+    },
+    {
+      "id": "C10-042",
+      "level": "intermediate",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "According to the workbook, what is almost always the reason work is offshored?",
+      "options": [
+        "A lower cost of operations in the new location",
+        "Better proximity to the firm's customers",
+        "Fewer language and cultural barriers",
+        "A requirement of the firm's regulator"
+      ],
+      "answer": 0,
+      "explanation": "The workbook says that work is almost always moved because of a lower cost of operations in the new location."
+    },
+    {
+      "id": "C10-043",
+      "level": "intermediate",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "What does 'near-shoring' mean?",
+      "options": [
+        "Relocating business processes to locations several thousand miles and time zones away",
+        "Matching specific customer care needs to whichever locations are best suited to them",
+        "Outsourcing activities to countries that are friendly with the firm's home country",
+        "Relocating business processes to typically lower-cost foreign locations in close geographical proximity"
+      ],
+      "answer": 3,
+      "explanation": "Near-shoring is relocation to (typically) lower-cost foreign locations that are geographically close. The other options describe classic offshoring, best-shoring and friend-shoring."
+    },
+    {
+      "id": "C10-044",
+      "level": "intermediate",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "What is 'friend-shoring'?",
+      "options": [
+        "Outsourcing activities to countries that are friendly with the firm's home country",
+        "Outsourcing to a supplier recommended by a counterparty or competitor",
+        "Insourcing to a wholly-owned subsidiary run by former employees",
+        "Sharing a development's cost among a 'club' of users"
+      ],
+      "answer": 0,
+      "explanation": "The workbook describes friend-shoring as a newer model that involves outsourcing activities to countries that are friendly with the firm's home country."
+    },
+    {
+      "id": "C10-045",
+      "level": "intermediate",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "Which statement best describes the 'best-shoring' strategy?",
+      "options": [
+        "Matching specific customer care needs to the locations best suited to those functions, as some services must be close to the customer and others need not be",
+        "Always using the single lowest-cost offshore location for every service",
+        "Keeping all services in the domestic market to avoid negative press",
+        "Choosing the supplier with the best answers to the request for proposal"
+      ],
+      "answer": 0,
+      "explanation": "Best-shoring recognises that some services need to be close to the customer while others do not, and matches functions to the best-suited locations."
+    },
+    {
+      "id": "C10-046",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "Which of the following does the workbook list as reasons why costs are usually lower in an offshore location?\nI. Lower tax rates in the offshore location\nII. A strong currency in the offshore location compared with the onshore location\nIII. Economies of scale because offshore providers already have robust infrastructures\nIV. Government grants and other incentives to set up business",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, II, III and IV",
+        "I, III and IV"
+      ],
+      "answer": 3,
+      "explanation": "The workbook lists lower tax rates, economies of scale and possible government grants. It refers to a WEAK offshore currency compared with the onshore location, not a strong one."
+    },
+    {
+      "id": "C10-047",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "A large UK bank sets up a wholly-owned subsidiary in the Philippines to carry out business processes for the parent company. According to the workbook, the bank is:",
+      "options": [
+        "Outsourcing but not offshoring",
+        "Both insourcing and offshoring",
+        "Near-shoring and outsourcing",
+        "Friend-shoring but not insourcing"
+      ],
+      "answer": 1,
+      "explanation": "The workbook notes that banks forming wholly-owned subsidiaries in India and the Philippines to serve the parent are both insourcing and offshoring."
+    },
+    {
+      "id": "C10-048",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "A London-based firm moves some operations to Northern Ireland to reduce costs. How does the workbook classify this?",
+      "options": [
+        "Classic offshoring",
+        "Friend-shoring",
+        "It is not a form of relocation the workbook recognises, as the work stays in the UK",
+        "Near-shoring"
+      ],
+      "answer": 3,
+      "explanation": "The workbook gives moving London-based operations to a lower-cost part of the UK, such as Northern Ireland, as an example of near-shoring."
+    },
+    {
+      "id": "C10-049",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "According to the workbook, what advantage do the Czech Republic, Poland and Hungary have over classic outsourcing countries such as India for German-based operations?",
+      "options": [
+        "German is more widely spoken in these near-shore locations",
+        "They always have the lowest salary rates",
+        "They have the largest pools of skilled resources for innovation outsourcing",
+        "They are in a remote time zone, allowing round-the-clock processing"
+      ],
+      "answer": 0,
+      "explanation": "The workbook says these near-shore locations have a competitive advantage for German operations because German is more widely spoken there."
+    },
+    {
+      "id": "C10-050",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "Near-shoring is usually more expensive than classic offshoring. Which of the following does the workbook give as factors that may still make near-shoring the preferred choice?\nI. A shortage of resources in classic offshore centres who can communicate in the customer's native language\nII. The work involves frequent visits to or from the customer\nIII. The work has a strong customer focus or regulation-driven reporting element\nIV. The work involves a very large number of man-hours of new application development",
+      "options": [
+        "I and IV only",
+        "II, III and IV",
+        "I, II and III",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Factors I to III are the workbook's three reasons to choose near-shoring. Large man-hour development work favours classic offshoring because of its lower personnel and premises costs."
+    },
+    {
+      "id": "C10-051",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "Why do near-shore centres generally NOT attract a high proportion of 'innovation outsourcing' work?",
+      "options": [
+        "Near-shore centres are not allowed to develop software for financial services firms",
+        "Innovation outsourcing must be carried out in the same country as the customer",
+        "New application development needs very large numbers of man-hours, and classic offshore locations have a significant advantage in personnel and premises costs",
+        "Near-shore centres have larger time zone differences than classic offshore centres"
+      ],
+      "answer": 2,
+      "explanation": "The workbook explains that innovation outsourcing needs many man-hours, so classic offshore centres' lower personnel and premises costs give them a significant advantage."
+    },
+    {
+      "id": "C10-052",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "Which of the following is NOT listed in the workbook as a disadvantage of classic offshoring?",
+      "options": [
+        "It usually costs more than near-shoring",
+        "Major time zone differences",
+        "Travel costs",
+        "Lack of control"
+      ],
+      "answer": 0,
+      "explanation": "Classic offshoring is usually the LOWEST-cost option; it is near-shoring that is more expensive. Time zones, travel costs, language and cultural barriers, and lack of control are listed disadvantages."
+    },
+    {
+      "id": "C10-053",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "According to the workbook's summary table, which type of work is typically undertaken through near-shoring rather than classic offshoring?",
+      "options": [
+        "More complex transaction processing with a strong customer focus or regulation-driven reporting element",
+        "Large-scale software development and business process re-engineering",
+        "Simple transaction processing",
+        "Research and development and investment analysis"
+      ],
+      "answer": 0,
+      "explanation": "The table lists more complex, customer-focused or regulation-driven transaction processing and work involving frequent customer visits for near-shoring. The other options are typical classic offshoring work."
+    },
+    {
+      "id": "C10-054",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "Which of the following does the workbook give as a disadvantage of near-shoring?",
+      "options": [
+        "Major time zone differences from the customer",
+        "The near-shore centre may not have access to the very large numbers of skilled resources available in classic offshoring centres",
+        "Higher travel costs than classic offshoring",
+        "Greater language and cultural barriers"
+      ],
+      "answer": 1,
+      "explanation": "Near-shoring has lower time zone differences, lower travel costs and fewer language barriers. Its disadvantages are higher cost and possibly limited access to large pools of skilled resources."
+    },
+    {
+      "id": "C10-055",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "A firm wants its customer-facing services handled close to its customers in Europe, while large-scale development is carried out in India. According to the workbook, what is the main disadvantage of this best-shoring approach?",
+      "options": [
+        "It is always the highest-cost model available",
+        "It removes the flexibility of being able to use more than one location",
+        "It cannot include call centre functions",
+        "Fragmentation: the firm may deal with providers in many locations, so it suits only large offshoring programmes and needs a capable management structure"
+      ],
+      "answer": 3,
+      "explanation": "The workbook lists fragmentation as the disadvantage of best-shoring: it is suitable only if many functions are offshored, and both parties need a management structure to handle it."
+    },
+    {
+      "id": "C10-056",
+      "level": "advanced",
+      "section": "5. Offshoring, Near-Shoring and Best-Shoring",
+      "question": "According to the workbook, what is the KEY advantage of friend-shoring?",
+      "options": [
+        "It always removes time zone differences and travel costs",
+        "It is always the lowest-cost outsourcing model",
+        "The firm works with countries friendly with its home country, so it is less likely to be penalised economically, socially or politically",
+        "It avoids the need for vendor oversight"
+      ],
+      "answer": 2,
+      "explanation": "The workbook says friend-shoring may offer cost and flexibility benefits, but its key advantage is a lower risk of economic, social or political penalties. The usual offshoring issues still apply."
+    },
+    {
+      "id": "C10-057",
+      "level": "intermediate",
+      "section": "6. The Vendor Relationship",
+      "question": "For which of the following is a securities firm's technology department usually SOLELY responsible for selecting the supplier?",
+      "options": [
+        "Packaged order management and settlement systems",
+        "Outsourced bespoke software development services",
+        "Outsourced settlement/transaction processing services with a high technology content",
+        "PC and server hardware, networks and configuration management software"
+      ],
+      "answer": 3,
+      "explanation": "The technology department is usually solely responsible for hardware, networks and configuration management software. It works with user departments when selecting the other three."
+    },
+    {
+      "id": "C10-058",
+      "level": "intermediate",
+      "section": "6. The Vendor Relationship",
+      "question": "What is a request for proposal (RFP)?",
+      "options": [
+        "A statement of intent to purchase, followed by a list of questions sent to potential vendors for them to answer in writing",
+        "A contract that commits the vendor to develop software specified by the customer",
+        "A document that varies the scope of a previously agreed development",
+        "The part of a service contract in which a level of service is agreed"
+      ],
+      "answer": 0,
+      "explanation": "An RFP is a statement of intent to purchase followed by a list of questions sent to potential vendors to answer in writing."
+    },
+    {
+      "id": "C10-059",
+      "level": "intermediate",
+      "section": "6. The Vendor Relationship",
+      "question": "What is the abbreviated form of an RFP, sometimes used to shortlist vendors, called?",
+      "options": [
+        "A request for information (RFI)",
+        "A work order",
+        "A proof-of-concept (PoC)",
+        "A task order"
+      ],
+      "answer": 0,
+      "explanation": "When many potential vendors have been identified, an abbreviated RFP, called a request for information (RFI), can be sent to form a shortlist."
+    },
+    {
+      "id": "C10-060",
+      "level": "intermediate",
+      "section": "6. The Vendor Relationship",
+      "question": "How many suitable customer references should vendors be asked to provide, as a minimum?",
+      "options": [
+        "One",
+        "Two",
+        "Five",
+        "Three"
+      ],
+      "answer": 3,
+      "explanation": "The workbook says vendors should be asked for at least three suitable customer references that can be followed up."
+    },
+    {
+      "id": "C10-061",
+      "level": "intermediate",
+      "section": "6. The Vendor Relationship",
+      "question": "According to the workbook, who should be asked to evaluate a vendor's audited accounts?",
+      "options": [
+        "A qualified accountant",
+        "The vendor's own sales team",
+        "The project's business analyst",
+        "The firm's regulator"
+      ],
+      "answer": 0,
+      "explanation": "A qualified accountant should evaluate the vendor's audited accounts and raise any concerns, which should then be raised with the vendor directly and tactfully."
+    },
+    {
+      "id": "C10-062",
+      "level": "intermediate",
+      "section": "6. The Vendor Relationship",
+      "question": "What does a software licence grant?",
+      "options": [
+        "The vendor's obligation to provide support in return for a maintenance fee",
+        "The customer's right to use the software package for a given period in return for a licence fee",
+        "The vendor's commitment to develop customer-specified software for development fees",
+        "The vendor's agreement to carry out out-of-scope work for an agreed fee"
+      ],
+      "answer": 1,
+      "explanation": "A software licence grants the right to use the package for a given period in return for a licence fee. The other options describe a maintenance contract, a development contract and a work order."
+    },
+    {
+      "id": "C10-063",
+      "level": "intermediate",
+      "section": "6. The Vendor Relationship",
+      "question": "What obligation does a software maintenance contract place on the vendor?",
+      "options": [
+        "To grant the right to use the package in a given location",
+        "To develop new software to the customer's specification at a fixed price",
+        "To provide support for the package in return for a maintenance fee",
+        "To carry out an outsourced business process for a services fee"
+      ],
+      "answer": 2,
+      "explanation": "A software maintenance contract obliges the vendor to provide support for the package in return for payment of a maintenance fee."
+    },
+    {
+      "id": "C10-064",
+      "level": "intermediate",
+      "section": "6. The Vendor Relationship",
+      "question": "In the workbook, a service level agreement (SLA) is that part of a service contract in which a level of service is agreed. What does 'level of service' refer to?",
+      "options": [
+        "Only the number of transactions processed each day",
+        "Only the fee charged per transaction",
+        "Only the hours during which the help desk is open",
+        "Both the quality of the service and the time deadlines for performing it"
+      ],
+      "answer": 3,
+      "explanation": "The workbook says the level of service refers to both the quality of the service and the time deadlines for performing it; the SLA may also set penalties."
+    },
+    {
+      "id": "C10-065",
+      "level": "intermediate",
+      "section": "6. The Vendor Relationship",
+      "question": "What do vendor management software packages typically do?",
+      "options": [
+        "Automate contract administration and keep all related information in one central repository accessible via a web browser",
+        "Replace the need for service level agreements",
+        "Carry out proof-of-concept testing automatically",
+        "Select the preferred supplier without involving user departments"
+      ],
+      "answer": 0,
+      "explanation": "Vendor management packages usually automate contract administration and centralise information in one web-accessible repository, helping firms monitor spending, terminate contracts at the right time and track costs against benefits."
+    },
+    {
+      "id": "C10-066",
+      "level": "intermediate",
+      "section": "6. The Vendor Relationship",
+      "question": "According to the workbook, which two scenarios should a firm's exit plan for an outsourcing arrangement cover?",
+      "options": [
+        "A partial exit and a full exit",
+        "An onshore exit and an offshore exit",
+        "A controlled exit and an emergency exit",
+        "A voluntary exit and a regulatory exit only"
+      ],
+      "answer": 2,
+      "explanation": "The contract should cover a controlled exit (termination or non-renewal) and an emergency exit (for example, the outsourcer cannot continue to operate)."
+    },
+    {
+      "id": "C10-067",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "In the workbook's seven stages of vendor assessment, which stage comes immediately AFTER 'Determine evaluation criteria'?",
+      "options": [
+        "Specify requirements",
+        "Send requirements to potential vendors",
+        "Evaluate vendors (and packages when appropriate)",
+        "Identify potential vendors"
+      ],
+      "answer": 3,
+      "explanation": "The order is: form the project team, specify requirements, determine evaluation criteria, identify potential vendors, send requirements, evaluate vendors, negotiate and place orders."
+    },
+    {
+      "id": "C10-068",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Which of the following is NOT one of the workbook's seven stages of vendor assessment?",
+      "options": [
+        "Form the project team",
+        "Determine evaluation criteria",
+        "Conduct the post-implementation review",
+        "Negotiate and place orders"
+      ],
+      "answer": 2,
+      "explanation": "The post-implementation review is a post-implementation activity, not a stage of vendor assessment. The seven stages run from forming the project team to negotiating and placing orders."
+    },
+    {
+      "id": "C10-069",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "A firm is about to select a vendor for a bespoke software development. According to the workbook, what decision is assumed to have already been made?",
+      "options": [
+        "The firm has decided to buy a packaged product",
+        "The firm has decided to build, and also to outsource the build",
+        "The firm has decided to insource the development",
+        "The firm has decided to outsource an existing production service"
+      ],
+      "answer": 1,
+      "explanation": "The workbook assumes that, for a bespoke development, the firm has already decided to build and also to outsource the build."
+    },
+    {
+      "id": "C10-070",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "When specifying requirements, a user states: 'The system must process 50,000 trades by 6pm and be available 99.9% of the time.' Which category of user requirement is this?",
+      "options": [
+        "Functional requirements",
+        "Technical constraints",
+        "Volume/performance/availability requirements",
+        "Support requirements"
+      ],
+      "answer": 2,
+      "explanation": "Volume/performance/availability requirements answer 'How fast does it do it?'. Functional requirements answer 'What does it do?'."
+    },
+    {
+      "id": "C10-071",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "When writing cost questions in an RFP, the workbook says they should be phrased to get detailed information about which of the following?\nI. One-off capital expenditure for the right to use the package or service for a set period\nII. One-off capital expenditure for consultancy on essential enhancements and implementation\nIII. Annual maintenance and support\nIV. Whether the amounts quoted include VAT or other local taxes",
+      "options": [
+        "I and III only",
+        "II and IV only",
+        "I, II, III and IV",
+        "I, II and III only"
+      ],
+      "answer": 2,
+      "explanation": "All four are listed, along with whether the quote includes reimbursement of the vendor's travel and subsistence."
+    },
+    {
+      "id": "C10-072",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Which statement most accurately describes the 'Determine evaluation criteria' stage of vendor assessment?",
+      "options": [
+        "Every requirement is given equal weight so that no vendor has an advantage",
+        "Criteria are agreed with the vendors after their RFP responses have been received",
+        "The most important (must-do) requirements are set out, and the criteria are prioritised and weighted so that solutions can be ranked; vendors' financial viability and access to skilled resources are also assessed",
+        "Only the price quoted in the RFP response is used to rank vendors"
+      ],
+      "answer": 2,
+      "explanation": "The workbook says must-do requirements must be stated and criteria prioritised and weighted to rank solutions, and that vendors' financial viability and access to skilled project resources must be evaluated."
+    },
+    {
+      "id": "C10-073",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "A firm is looking for a vendor with consulting expertise in SWIFT connectivity. Which method of identifying potential vendors does the workbook specifically mention for this purpose?",
+      "options": [
+        "The National Skills Registry",
+        "The SWIFT Partner Solutions Directory, a specialised online directory",
+        "A request for information sent to all SWIFT members",
+        "A vendor management software package"
+      ],
+      "answer": 1,
+      "explanation": "The workbook gives the SWIFT Partner Solutions Directory as an example of a specialised online directory that lists several hundred vendors by geography and function."
+    },
+    {
+      "id": "C10-074",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "A firm is selecting a vendor for a bespoke development. According to the workbook, what is a suitable reference site?",
+      "options": [
+        "A company in the same geographical region for which the vendor has recently worked on a similar project",
+        "Any company using the same packaged product anywhere in the world",
+        "The vendor's own head office",
+        "A competitor that rejected the vendor during its own selection process"
+      ],
+      "answer": 0,
+      "explanation": "For bespoke developments, a suitable reference site is a company in the same region for which the vendor recently worked on a similar project. For packages, it is a user of the same product in the same industry and region."
+    },
+    {
+      "id": "C10-075",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Besides answering the RFP questions, which of the following does the workbook say vendors should be asked to supply?\nI. At least three suitable customer references\nII. A copy of their latest audited accounts\nIII. A draft contract for the service or product\nIV. The full source code of the product",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "Vendors should be asked for at least three references, their latest audited accounts and a draft contract. Source code is not mentioned."
+    },
+    {
+      "id": "C10-076",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "During package demonstrations, a firm gives each shortlisted vendor redacted data from its own systems to process. According to the workbook, what is the main benefit of this?",
+      "options": [
+        "Attendees see processing of familiar data, which helps show how each system handles the data and presents the results",
+        "It removes the need to take up references from other users",
+        "It replaces the need for a proof-of-concept and a contract review",
+        "It allows the vendor to price the licence on a time and materials basis"
+      ],
+      "answer": 0,
+      "explanation": "Using redacted data makes the demo familiar to attendees and helps identify how each system handles the data and presents the results."
+    },
+    {
+      "id": "C10-077",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "When selecting a vendor for an outsourced BESPOKE development, what should the vendor be asked to demonstrate?",
+      "options": [
+        "The finished bespoke system, before the contract is signed",
+        "Something else it has developed for another company in a similar business area",
+        "Its vendor management software package",
+        "Its transaction entry software only"
+      ],
+      "answer": 1,
+      "explanation": "As the bespoke system does not yet exist, the workbook says the vendor should demonstrate something it has developed for another company in a similar business area."
+    },
+    {
+      "id": "C10-078",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Which of the following are disadvantages of a proof-of-concept (PoC) identified in the workbook?\nI. It requires a large amount of time from the firm, the prospective vendor and possibly other vendors\nII. It may extend the vendor selection timeline and require extra resources\nIII. Vendors may charge a fee if the amount of work is considerable\nIV. Any gaps found cannot be addressed before the contract is signed",
+      "options": [
+        "I and II only",
+        "I, II and III",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "I to III are disadvantages. Statement IV is wrong: an advantage of a PoC is that gaps can be addressed before signing, or the vendor can be dropped."
+    },
+    {
+      "id": "C10-079",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "A firm is considering a start-up vendor that cannot provide three customer references because the firm would be its first user. According to the workbook, what is the appropriate response?",
+      "options": [
+        "The vendor must be rejected automatically",
+        "The principals of the start-up should supply personal references from previous employers or business associates",
+        "References are unnecessary because a product demonstration is enough",
+        "The firm should rely only on the vendor's audited accounts"
+      ],
+      "answer": 1,
+      "explanation": "The workbook says to be wary of vendors without three relevant references, unless buying from a start-up; in that case the principals should supply personal references."
+    },
+    {
+      "id": "C10-080",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Which approach to taking up references does the workbook recommend?",
+      "options": [
+        "Take up references by email to keep a written record",
+        "Visit the reference site and talk to a variety of people, not just those nominated by the technology provider",
+        "Speak only to the contacts nominated by the vendor, as they know the product best",
+        "Skip references for packaged products because demonstrations show everything"
+      ],
+      "answer": 1,
+      "explanation": "The workbook advises visiting the reference site rather than relying on phone or email, and speaking to a variety of people, not just the vendor's nominees."
+    },
+    {
+      "id": "C10-081",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "During contract negotiation, a vendor agrees to reduce the price quoted in its RFP response. According to the workbook, what is it most likely to ask for in return?",
+      "options": [
+        "Exclusive ownership of the customer's intellectual property",
+        "Cooperation in publicity, such as a press release naming the customer or a trade press case study",
+        "Waiver of all service level penalties",
+        "An agreement that the customer will not take up references"
+      ],
+      "answer": 1,
+      "explanation": "The workbook says that for price concessions vendors typically ask for help with publicity, such as a press release mentioning the customer and a case study in the trade press."
+    },
+    {
+      "id": "C10-082",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "An outsourced development is contracted on a fixed-price basis, for example $250,000 for the complete development. How does the workbook say changes to the agreed scope are handled?",
+      "options": [
+        "The contract automatically switches to a time and materials basis",
+        "Variations are not permitted under a fixed-price contract",
+        "The scope is agreed at the start, and variations are dealt with by work orders or task orders",
+        "The vendor absorbs all variations within the fixed price"
+      ],
+      "answer": 2,
+      "explanation": "For fixed-price development the scope must be agreed at the start and the contract caters for variations, which are dealt with by work orders or task orders."
+    },
+    {
+      "id": "C10-083",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Under an outsourced business process arrangement, a firm needs the vendor to carry out work outside the scope of the original service contract. Which document would typically be used?",
+      "options": [
+        "A software licence",
+        "A software maintenance contract",
+        "A request for proposal",
+        "A work order"
+      ],
+      "answer": 3,
+      "explanation": "For an outsourced business process, a work order asks the vendor to do work outside the original service contract's scope for an agreed fee; task orders and change requests are alternatives."
+    },
+    {
+      "id": "C10-084",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Which of the following is NOT a typical restriction found in a software licence, according to the workbook?",
+      "options": [
+        "The product may only be used in a given location",
+        "Support may be limited to telephone support, with site visits charged separately",
+        "The licence may expire after a given number of years",
+        "The number of transactions processed per day, week or month may be restricted"
+      ],
+      "answer": 1,
+      "explanation": "Limits on telephone support and site visits belong to a software maintenance contract. The other three are typical software licence restrictions."
+    },
+    {
+      "id": "C10-085",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "A firm's support contract for its settlement package covers problem-solving during normal business hours in the country from which support is provided, and does not include new releases. Which document sets out these limitations?",
+      "options": [
+        "The software licence",
+        "The software maintenance contract",
+        "The development contract",
+        "The service level agreement for an outsourced business process"
+      ],
+      "answer": 1,
+      "explanation": "The software maintenance contract may limit support to business hours and to problem-solving, as opposed to including new releases and upgrades."
+    },
+    {
+      "id": "C10-086",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "A contract sets a minimum charge for the first 1,000 transactions per month, with extra transactions charged on a sliding scale. In which document is this type of term typically found?",
+      "options": [
+        "A software maintenance contract",
+        "A development contract",
+        "A task order",
+        "A service contract for an outsourced business process"
+      ],
+      "answer": 3,
+      "explanation": "The workbook says a service contract usually refers to trading volumes, with a minimum charge for the first, say, 1,000 transactions and extra transactions on a sliding scale."
+    },
+    {
+      "id": "C10-087",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Which of the following is NOT listed in the workbook as a post-implementation activity after a new core system goes live?",
+      "options": [
+        "Hand-holding customer staff through the initial 'live' period",
+        "Delivery of new releases of the vendor's system",
+        "Vendor staff working full-time at the customer's premises to build the system",
+        "Implementing an ongoing oversight function"
+      ],
+      "answer": 2,
+      "explanation": "Full-time vendor presence on site typically happens between purchase and go-live. Post-implementation activities usually need fewer resources and may not need a full-time vendor presence."
+    },
+    {
+      "id": "C10-088",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Implementing an ongoing oversight function is listed as a post-implementation activity. What does the workbook say about the FCA's expectations here?",
+      "options": [
+        "The FCA requires the vendor, not the firm, to take responsibility for oversight",
+        "The FCA expects oversight only during the vendor selection process",
+        "The FCA expects firms to have solid oversight governance in place to manage any outsourced arrangements",
+        "The FCA requires firms to bring outsourced services back in-house after five years"
+      ],
+      "answer": 2,
+      "explanation": "The workbook notes that the FCA now expects firms to have solid oversight governance in place to manage any outsourced arrangements."
+    },
+    {
+      "id": "C10-089",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Following MiFID II, many client firms and their software vendors disagreed. According to the workbook, what typically caused the dispute?",
+      "options": [
+        "Clients expected the vendor to fund the major changes under the maintenance agreement, while vendors said changes of that size were never anticipated when charges were agreed",
+        "Vendors refused to make any changes because MiFID II applied only to client firms",
+        "Clients wanted to bring all systems back in-house immediately",
+        "Vendors demanded that clients move to near-shore locations"
+      ],
+      "answer": 0,
+      "explanation": "The workbook gives MiFID II as an example of regulatory change causing disputes over whether the maintenance agreement should fund major changes."
+    },
+    {
+      "id": "C10-090",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Which of the following is NOT one of the practical steps the workbook suggests customers take to manage vendors proactively?",
+      "options": [
+        "Maintain strong communication links through progress meetings, user groups and vendor presentations",
+        "Implement regular system or service 'health checks'",
+        "Keep up to date with new enhancements to make sure they are on the right version",
+        "Rely on the vendor to confirm that service levels are being met, without regular reviews"
+      ],
+      "answer": 3,
+      "explanation": "The workbook says SLAs should be reviewed regularly with the supplier to make sure they are appropriate and being met, so relying on the vendor alone goes against its advice."
+    },
+    {
+      "id": "C10-091",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "An outsource provider suddenly goes bankrupt and cannot continue to operate. Which type of exit does this trigger, and why is it more challenging?",
+      "options": [
+        "A controlled exit, because the exit clauses are followed at the renewal point",
+        "A controlled exit, because the legal schedule sets out the costs and roles",
+        "An emergency exit, which is less challenging because the regulator takes over the service",
+        "An emergency exit, because it is likely to happen at short notice and must be dealt with immediately"
+      ],
+      "answer": 3,
+      "explanation": "An emergency exit occurs when the outsourcer cannot continue (for example, bankruptcy or loss of permissions); it is more challenging because it happens at short notice."
+    },
+    {
+      "id": "C10-092",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "What would a legal schedule for a controlled exit, included in the outsourcing contract, typically document?",
+      "options": [
+        "The procedure for implementing manual processes after the outsourcer's bankruptcy",
+        "The vendor's latest audited accounts",
+        "The exit process, approach, costs, roles and responsibilities if one or both parties want to leave",
+        "The weighting of the evaluation criteria used in vendor selection"
+      ],
+      "answer": 2,
+      "explanation": "The workbook says the schedule documents the exit process, approach, costs, roles and responsibilities, and feeds into the project to move the arrangement to a new provider."
+    },
+    {
+      "id": "C10-093",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Which regulatory communication does the workbook cite as stating clearly that firms needed to address exit planning for outsourcing immediately?",
+      "options": [
+        "The MiFID II implementation guidance",
+        "NASSCOM's National Skills Registry guidance",
+        "The SWIFT Partner Solutions Directory terms",
+        "The FCA's 'Dear CEO' letter on outsourcing in December 2012"
+      ],
+      "answer": 3,
+      "explanation": "The workbook refers to the FCA's December 2012 'Dear CEO' letter on outsourcing, which said firms needed to address contingency planning for exits immediately."
+    },
+    {
+      "id": "C10-094",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "When preparing for an emergency exit, which of the following does the workbook give as possible plans to mitigate against the emergency?\nI. Implementing manual processes\nII. Moving to a new provider\nIII. Suspending business\nIV. Relying on the failed outsourcer's insurance to continue the service",
+      "options": [
+        "I and II only",
+        "II and IV only",
+        "I, II and III",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The workbook gives implementing manual processes, moving to a new provider or suspending business as example plans. Relying on the failed provider's insurance is not mentioned."
+    },
+    {
+      "id": "C10-095",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "According to the workbook, an ongoing risk assessment of third-party suppliers should monitor which two variables?",
+      "options": [
+        "The supplier's share price and its credit rating",
+        "The impact on the firm if the supplier fails or underperforms, and the likelihood of that happening",
+        "The supplier's location and its time zone difference",
+        "The licence fee and the maintenance fee"
+      ],
+      "answer": 1,
+      "explanation": "Firms should monitor the impact if the supplier fails or does not perform as contracted, and the likelihood of the supplier failing or not meeting its obligations."
+    },
+    {
+      "id": "C10-096",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Which of the following would the workbook class as part of assessing the IMPACT of a supplier failure, rather than its LIKELIHOOD?",
+      "options": [
+        "Reviewing performance against pre-agreed KPIs and service level agreements",
+        "Reviewing the supplier's finances, such as debtors, creditors, cash and profitability",
+        "Assessing the supplier's business continuity plans, including evidence of test results",
+        "Reviewing the functions the supplier supports and what would happen to the firm if they failed"
+      ],
+      "answer": 3,
+      "explanation": "Impact assessment reviews the functions the supplier supports, for example a data centre versus catering. The other options are listed as likelihood factors."
+    },
+    {
+      "id": "C10-097",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "A firm's risk assessment rates a supplier as 'high' impact and 'high' likelihood. According to the workbook, what should the firm do?",
+      "options": [
+        "Terminate the contract immediately without an exit plan",
+        "Monitor the supplier constantly and put fallback plans in place and test them",
+        "Reduce monitoring, as the supplier is regulated",
+        "Move the supplier to an annual review cycle"
+      ],
+      "answer": 1,
+      "explanation": "Suppliers with high impact and high likelihood should be constantly monitored, with fallback plans in place and tested in case of material issues."
+    },
+    {
+      "id": "C10-098",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "Regulators increasingly expect oversight of intragroup arrangements. Why does the workbook say this can be challenging?",
+      "options": [
+        "Intragroup providers are always located offshore",
+        "Intragroup providers are never subject to service level agreements",
+        "An intragroup provider often cannot be 'sacked' like an external provider, and it may be the parent of the firm",
+        "Regulators prohibit firms from auditing intragroup providers"
+      ],
+      "answer": 2,
+      "explanation": "The workbook notes that an intragroup provider cannot often be 'sacked' in the same way as an external one, and it may be the firm's parent."
+    },
+    {
+      "id": "C10-099",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "There is increasing regulatory pressure for firms to oversee their providers' sub-contractors. What does the workbook call these sub-contractors?",
+      "options": [
+        "Fourth parties",
+        "Intragroup providers",
+        "Reference sites",
+        "Near-shore partners"
+      ],
+      "answer": 0,
+      "explanation": "The workbook refers to providers' sub-contractors as fourth parties and notes that firms now commonly implement oversight and risk management arrangements for them."
+    },
+    {
+      "id": "C10-100",
+      "level": "advanced",
+      "section": "6. The Vendor Relationship",
+      "question": "A firm uses a central in-house data centre run by another company in its group. In the workbook's description of a firm's web of third-party providers, how is this classified?",
+      "options": [
+        "Market infrastructure",
+        "An intragroup arrangement",
+        "An external organisation",
+        "A fourth party"
+      ],
+      "answer": 1,
+      "explanation": "The workbook groups third-party providers into external organisations (such as software providers), market infrastructure (such as trading platforms) and intragroup arrangements (such as a central in-house data centre or finance function)."
+    }
+  ]
+}

@@ -1,0 +1,1405 @@
+{
+ "chapter": 3,
+ "questions": [
+  {
+   "id": "C03-001",
+   "level": "intermediate",
+   "section": "1. Introduction",
+   "question": "How does the Bank for International Settlements (BIS) define operational risk?",
+   "options": [
+    "The risk of loss resulting from inadequate or failed internal processes, people and systems, excluding external events",
+    "The risk of loss resulting from inadequate or failed internal processes, people and systems or from external events",
+    "The risk of loss resulting from failed internal controls, adverse market price movements or from external events",
+    "The risk of loss resulting from counterparty default, failed internal processes and systems or from external events"
+   ],
+   "answer": 1,
+   "explanation": "The BIS definition covers inadequate or failed internal processes, people and systems or external events. External events are expressly included, while market movements and counterparty default are not part of it."
+  },
+  {
+   "id": "C03-002",
+   "level": "advanced",
+   "section": "1. Introduction",
+   "question": "The workbook's 'chain of events' of operational risk links three elements. In which order do they occur?",
+   "options": [
+    "Root cause, then event, then effects",
+    "Event, then root cause, then effects",
+    "Root cause, then effects, then event",
+    "Effects, then event, then root cause"
+   ],
+   "answer": 0,
+   "explanation": "Root causes of risk are realised through the crystallisation of risk events, which ultimately result in effects such as financial loss to the firm."
+  },
+  {
+   "id": "C03-003",
+   "level": "advanced",
+   "section": "1. Introduction",
+   "question": "A head of operations argues that operational risk is purely a back-office matter and that the front office need not be involved. Which response best reflects the workbook?",
+   "options": [
+    "Operational risk can affect departments and activities across the firm, so a firm-wide approach is needed",
+    "Operational risk is mainly a front-office matter, so the front office should manage it without the back office",
+    "Operational risk arises only from systems, so the IT function should be solely responsible for managing it",
+    "Operational risk becomes relevant to a department only once a loss event has actually occurred within it"
+   ],
+   "answer": 0,
+   "explanation": "The departments and activities that could be affected by operational risk are spread across the firm as a whole, so a firm-wide approach is required and all staff, from the board down, should be aware of the risks affecting their roles."
+  },
+  {
+   "id": "C03-004",
+   "level": "advanced",
+   "section": "1. Introduction",
+   "question": "In practical terms, how does the workbook describe operational risk?",
+   "options": [
+    "The risk of loss faced from movements in the market value of a firm's trading positions",
+    "The risk of loss faced when a counterparty fails to meet its contractual obligations to the firm",
+    "The risk of loss faced in the course of conducting daily activities, procedures and systems",
+    "The risk of loss faced from long-term strategic decisions taken by the board of directors"
+   ],
+   "answer": 2,
+   "explanation": "In practical terms, operational risk is the risk of loss a business faces in the course of conducting its daily activities, procedures and systems. The other options describe different risk types."
+  },
+  {
+   "id": "C03-005",
+   "level": "intermediate",
+   "section": "2. Corporate Culture",
+   "question": "How does the workbook loosely define culture?",
+   "options": [
+    "'The rules we have written down'",
+    "'What the regulator expects of us'",
+    "'The standards our clients set'",
+    "'The way we do things around here'"
+   ],
+   "answer": 3,
+   "explanation": "Culture is loosely defined as 'the way we do things around here': the collective norms and values of a firm's employees, strongly influenced by its leadership."
+  },
+  {
+   "id": "C03-006",
+   "level": "advanced",
+   "section": "2. Corporate Culture",
+   "question": "Which of the following is NOT listed among the main issues that impact a firm's risk culture?",
+   "options": [
+    "The extent of change the organisation is going through",
+    "The effectiveness of the control environment",
+    "The firm's market share relative to its peers",
+    "Reward practices and levels of resourcing"
+   ],
+   "answer": 2,
+   "explanation": "The listed issues are quality and integrity of staff, extent of change, effectiveness of the control environment, levels of resourcing, reward practices and tone from the top. Market share is not among them."
+  },
+  {
+   "id": "C03-007",
+   "level": "advanced",
+   "section": "2. Corporate Culture",
+   "question": "Senior managers at a firm are known for having a strong appetite for taking risks. According to the workbook, what is the most likely effect on the firm's culture?",
+   "options": [
+    "Staff are likely to compensate by becoming more risk-averse than their managers",
+    "Culture will be unaffected because it reflects only the collective norms of staff",
+    "It is likely to attract risk-taking individuals, producing a risk-taking culture",
+    "Culture will be set by the risk function, which overrides senior management's lead"
+   ],
+   "answer": 2,
+   "explanation": "People take their lead from their superiors, so senior managers with a risk-taking appetite will most likely attract individuals who like to take risks, making the culture one of risk-taking."
+  },
+  {
+   "id": "C03-008",
+   "level": "intermediate",
+   "section": "2. Corporate Culture",
+   "question": "The workbook states that culture is to a firm what which attribute is to an individual?",
+   "options": [
+    "Reputation",
+    "Personality",
+    "Intelligence",
+    "Conscience"
+   ],
+   "answer": 1,
+   "explanation": "Culture is to a firm what personality is to an individual: it is the organisation's identity. 'Conscience' is used elsewhere for collective awareness of risk."
+  },
+  {
+   "id": "C03-009",
+   "level": "advanced",
+   "section": "2. Corporate Culture",
+   "question": "Which of the following are responsibilities of the board of directors regarding operational risk management?\nI. Approving and reviewing the operational risk framework\nII. Implementing the operational risk framework\nIII. Ensuring the framework is audited by independent, trained and competent staff\nIV. Ensuring consistency across the organisation",
+   "options": [
+    "I and III only",
+    "I, II and III only",
+    "II and IV only",
+    "I, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "The board approves and reviews the framework and ensures it is independently audited. Implementing the framework and ensuring consistency across the organisation are senior management responsibilities."
+  },
+  {
+   "id": "C03-010",
+   "level": "advanced",
+   "section": "2. Corporate Culture",
+   "question": "Which of the following is a responsibility of senior management rather than of the board of directors?",
+   "options": [
+    "Being aware of the major operational risks the firm faces",
+    "Developing effective policies, processes and procedures",
+    "Approving and reviewing the operational risk framework",
+    "Separating internal audit from operational risk management"
+   ],
+   "answer": 1,
+   "explanation": "Senior management implements the framework, develops policies, processes and procedures, ensures consistency and ensures staff understand their responsibilities. Awareness of major risks, approving the framework and segregating internal audit from operational risk management fall to the board."
+  },
+  {
+   "id": "C03-011",
+   "level": "advanced",
+   "section": "2. Corporate Culture",
+   "question": "Which of the following are given as examples of 'hygiene factors' whose negative effect should be limited to keep staff motivated?\nI. Poor pay\nII. Working conditions\nIII. Management style\nIV. The challenge of the job",
+   "options": [
+    "I and II only",
+    "II, III and IV only",
+    "I, II and III only",
+    "I, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "Hygiene factors are given as poor pay, working conditions or management style. The interest, challenge and rewards of a job are described as motivating factors, not hygiene factors."
+  },
+  {
+   "id": "C03-012",
+   "level": "advanced",
+   "section": "2. Corporate Culture",
+   "question": "A fund manager whose pay is entirely linked to fund performance enters into transactions not permitted by the fund prospectus while the fund is underperforming. Which risk culture issue does this best illustrate?",
+   "options": [
+    "A lack of technical expertise in anticipating risks",
+    "Poor reward practices incentivising inappropriate risk-taking",
+    "Weak management of change following a merger",
+    "An absence of collective awareness of risk language"
+   ],
+   "answer": 1,
+   "explanation": "The workbook uses this example to show how remuneration and poor reward practices can incentivise staff to take inappropriate risks in an attempt to earn more."
+  },
+  {
+   "id": "C03-013",
+   "level": "intermediate",
+   "section": "2. Corporate Culture",
+   "question": "A risk-aware organisation in which staff are comfortable with the language and ideas of risk management, and practices are embedded throughout the business, reflects which attribute of a robust risk culture?",
+   "options": [
+    "Continuous improvement",
+    "Personal responsibility",
+    "Collective awareness",
+    "Expertise"
+   ],
+   "answer": 2,
+   "explanation": "Collective awareness is a collective 'conscience' about risk, with risk management embedded throughout the business and supported by training and appropriate reward and recognition."
+  },
+  {
+   "id": "C03-014",
+   "level": "advanced",
+   "section": "2. Corporate Culture",
+   "question": "Staff at a firm avoid reporting small losses because colleagues who did so in the past were publicly criticised. Which attribute of a robust risk culture is most clearly missing?",
+   "options": [
+    "Expertise",
+    "Managing change",
+    "Continuous improvement",
+    "An appropriate environment"
+   ],
+   "answer": 3,
+   "explanation": "An appropriate environment means the absence of a blame culture, so that people do not feel intimidated or persecuted if they make mistakes or report problems and losses."
+  },
+  {
+   "id": "C03-015",
+   "level": "advanced",
+   "section": "2. Corporate Culture",
+   "question": "Following a merger, a firm introduces new processes, procedures and technology, creating uncertainty among staff. The workbook describes the relevant cultural attribute as one of the most difficult aspects of maintaining a controlled environment. Which attribute is it?",
+   "options": [
+    "Continuous improvement",
+    "Managing change",
+    "Collective awareness",
+    "Personal responsibility"
+   ],
+   "answer": 1,
+   "explanation": "Managing change is described as one of the most difficult aspects of maintaining a controlled environment; new processes and technology, for example after a merger, create uncertainty that can harm culture and controls."
+  },
+  {
+   "id": "C03-016",
+   "level": "advanced",
+   "section": "2. Corporate Culture",
+   "question": "A firm's risk officers help to maintain a robust risk and control culture in each of the following ways EXCEPT:",
+   "options": [
+    "providing assurance to senior managers that risks are within appetite",
+    "providing risk training and promoting awareness of risk",
+    "owning the business's day-to-day risks in place of line managers",
+    "continuously monitoring and reporting key risk events"
+   ],
+   "answer": 2,
+   "explanation": "Risk officers engage with the business, provide training, monitor and report key risk events, act as an independent challenge and give assurance that risks are within appetite. They do not take over ownership of business risks."
+  },
+  {
+   "id": "C03-017",
+   "level": "intermediate",
+   "section": "3. Operational Risk Policy",
+   "question": "Which document clarifies the boundary between operational risk and other risk areas such as market and credit risk?",
+   "options": [
+    "The operational risk policy",
+    "The risk register",
+    "The control standards framework",
+    "The key risk indicator report"
+   ],
+   "answer": 0,
+   "explanation": "The operational risk policy sets out the firm's strategy, methodology and objectives for operational risk management, including risk appetite, and clarifies the boundary with other risk areas such as market and credit risk."
+  },
+  {
+   "id": "C03-018",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "An operational risk policy should address all of the following areas EXCEPT:",
+   "options": [
+    "cross-divisional involvement and agreement",
+    "consistency of the firm-wide approach",
+    "the setting of the firm's risk appetite",
+    "the design of the firm's insurance cover"
+   ],
+   "answer": 3,
+   "explanation": "The policy should address sponsorship, key officers, cross-divisional involvement, roles and responsibilities, the risk management framework, firm-wide consistency, coordination and escalation, segregation of duties and risk appetite. Insurance design is not one of the listed areas."
+  },
+  {
+   "id": "C03-019",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "Why does the workbook say an operational risk policy must be agreed and sponsored at board level?",
+   "options": [
+    "Regulators require the board to draft the policy personally",
+    "It is firm-wide and often requires significant cultural change",
+    "Only the board is able to identify operational risks",
+    "The board performs the second line of defence role"
+   ],
+   "answer": 1,
+   "explanation": "Because the policy is firm-wide and often requires significant cultural change, it needs board sponsorship and the full and continued support of senior management if it is to succeed."
+  },
+  {
+   "id": "C03-020",
+   "level": "intermediate",
+   "section": "3. Operational Risk Policy",
+   "question": "In most large organisations, the independent operational risk management function reports to:",
+   "options": [
+    "the head of internal audit",
+    "an overall group risk officer",
+    "the chief operating officer",
+    "the head of compliance"
+   ],
+   "answer": 1,
+   "explanation": "Most large organisations have developed an independent operational risk management function that reports to an overall group risk officer."
+  },
+  {
+   "id": "C03-021",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "Line managers within the independent operational risk management function report to several parties. How do they report to regulators?",
+   "options": [
+    "Directly, bypassing management",
+    "Via the internal audit function",
+    "Via senior management",
+    "Via the audit committee"
+   ],
+   "answer": 2,
+   "explanation": "These key officers report to the board, senior business managers, the audit committee and the group risk management function, and to regulators via senior management."
+  },
+  {
+   "id": "C03-022",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "Which statement correctly allocates responsibility for the risk management framework?",
+   "options": [
+    "The board agrees and defines it; senior management implements, monitors and reports on it",
+    "Senior management agrees and defines it; the board implements, monitors and reports on it",
+    "The risk function agrees and defines it; internal audit implements and reports on it",
+    "The audit committee agrees and defines it; the risk function implements and monitors it"
+   ],
+   "answer": 0,
+   "explanation": "The board of directors is responsible for agreeing and defining the risk management framework; senior management then implements, monitors and reports on the policy and the firm's adherence to it."
+  },
+  {
+   "id": "C03-023",
+   "level": "intermediate",
+   "section": "3. Operational Risk Policy",
+   "question": "Under the three lines of defence model, the first line of defence is:",
+   "options": [
+    "the risk management and compliance functions",
+    "internal audit and other independent assurance providers",
+    "the board of directors and its oversight committees",
+    "business operations, with risk and control within the business"
+   ],
+   "answer": 3,
+   "explanation": "The first line sits within the business itself, with controls integrated into the firm's day-to-day systems and processes. Risk and compliance form the second line and internal audit the third."
+  },
+  {
+   "id": "C03-024",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "The risk policy requires segregation of duties between trading and support functions in order to control which of the following risks?\nI. Errors\nII. Internal fraud\nIII. Collusion\nIV. Market price risk",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "II, III and IV only",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Segregation of duties between front office, operations, accounting and risk monitoring is required to control risks such as errors, internal fraud or collusion. Market risk is a separate risk type."
+  },
+  {
+   "id": "C03-025",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "A common operational risk policy and terminology applied globally across all functions allows which of the following?\nI. A meaningful overall capital adequacy assessment across the organisation\nII. Objectivity when risks need to be prioritised\nIII. Regional differences to be disregarded when developing the approach\nIV. A sense of fairness when rewarding or penalising risk performance",
+   "options": [
+    "I and II only",
+    "I, II and IV only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 1,
+   "explanation": "A common policy and terminology allows a meaningful capital adequacy assessment, objective prioritisation and fairness in rewarding or penalising risk performance. Regional differences are listed as a factor to consider, not to disregard."
+  },
+  {
+   "id": "C03-026",
+   "level": "intermediate",
+   "section": "3. Operational Risk Policy",
+   "question": "Risk appetite is also referred to as:",
+   "options": [
+    "risk capacity",
+    "impact tolerance",
+    "risk tolerance",
+    "residual risk"
+   ],
+   "answer": 2,
+   "explanation": "Risk appetite, also called risk tolerance, is the level of risk the organisation is comfortable to accept in the course of its business activities. Risk capacity is a related but different concept."
+  },
+  {
+   "id": "C03-027",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "Which pairing of a line of defence with its role in the internal risk control governance model is correct?",
+   "options": [
+    "First line: independent verification",
+    "Third line: oversight challenge",
+    "Second line: model of management control",
+    "Second line: oversight challenge"
+   ],
+   "answer": 3,
+   "explanation": "The three roles are the model of management control (first line), the oversight challenge (second line) and independent verification (third line)."
+  },
+  {
+   "id": "C03-028",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "Which of the following statements about the third line of defence are correct?\nI. It is provided by the audit committee and the internal audit function that reports to it\nII. Internal audit may take some assurance from second-line work and amend its checking of the first line\nIII. Internal audit's programme covers the first line of defence only\nIV. Audit feedback is reported only to the board audit committee",
+   "options": [
+    "I, II and IV only",
+    "I and II only",
+    "I and III only",
+    "II and IV only"
+   ],
+   "answer": 1,
+   "explanation": "Internal audit's risk-based audits cover both the first and second lines, and it may take assurance from second-line work. Feedback is reported to all three lines, not just the board audit committee."
+  },
+  {
+   "id": "C03-029",
+   "level": "intermediate",
+   "section": "3. Operational Risk Policy",
+   "question": "How is risk capacity defined?",
+   "options": [
+    "The amount of risk an organisation can afford to take in its business activities",
+    "The level of risk an organisation is comfortable to accept in its business activities",
+    "The amount of risk remaining once controls have been implemented in a process",
+    "The maximum tolerable level of disruption to an important business service"
+   ],
+   "answer": 0,
+   "explanation": "Risk capacity is the amount of risk an organisation can afford to take, essentially its ability to absorb a loss of a certain size over a period. The level it is comfortable to accept is its risk appetite."
+  },
+  {
+   "id": "C03-030",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "A firm states that it will not accept operational losses above £1 million in a financial year, but its capital would allow it to absorb £5 million of losses without threatening its ongoing viability. What does the £5 million figure represent?",
+   "options": [
+    "Its risk appetite",
+    "Its risk capacity",
+    "Its risk tolerance",
+    "Its impact tolerance"
+   ],
+   "answer": 1,
+   "explanation": "The £1 million is the risk appetite (also called risk tolerance); the £5 million it could absorb without affecting viability is its risk capacity."
+  },
+  {
+   "id": "C03-031",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "Which of the following expresses risk appetite as a relative limit?",
+   "options": [
+    "No more than £1 million per risk event",
+    "No more than £1 million of losses a year",
+    "No more than 1% of clients in default",
+    "No more than £5 million of total losses"
+   ],
+   "answer": 2,
+   "explanation": "Relative limits are expressed as proportions, such as 3% of revenue or 1% of clients in default. Fixed monetary amounts such as £1 million per risk event are absolute limits."
+  },
+  {
+   "id": "C03-032",
+   "level": "intermediate",
+   "section": "3. Operational Risk Policy",
+   "question": "A coherent, consistent and comprehensive firm-wide approach to operational risk is described as providing what?",
+   "options": [
+    "A 'health check' on business performance",
+    "A 'risk log' of all identified risks",
+    "A 'road map' towards a firm-wide methodology",
+    "A 'collective conscience' about risk"
+   ],
+   "answer": 2,
+   "explanation": "The firm-wide approach provides a 'road map' from a fragmented, non-strategic attitude to a comprehensive firm-wide methodology with a common risk language. 'Health check' describes KRIs and 'risk log' a risk register."
+  },
+  {
+   "id": "C03-033",
+   "level": "advanced",
+   "section": "3. Operational Risk Policy",
+   "question": "A risk appetite statement would usually include each of the following EXCEPT:",
+   "options": [
+    "escalation procedures for risks exceeding the appetite",
+    "the inherent risk score of every risk on the register",
+    "the frequency of review or date of the next review",
+    "definitions of risk and the risk ratings used"
+   ],
+   "answer": 1,
+   "explanation": "A risk appetite statement includes date of issue, approvals and revisions, definitions of risk and ratings, the appetite value or limit, escalation procedures, review frequency and distribution. Individual risk scores belong in the risk register."
+  },
+  {
+   "id": "C03-034",
+   "level": "intermediate",
+   "section": "4. The Operational Risk Management Process",
+   "question": "Inherent (gross) risk is best described as the level of risk:",
+   "options": [
+    "remaining once controls have been implemented",
+    "before any controls have been put into place",
+    "that the firm is comfortable to accept",
+    "that the firm can afford to absorb"
+   ],
+   "answer": 1,
+   "explanation": "Inherent risk is the risk associated with an activity before the risk response, ie, before any controls. The risk remaining after controls is residual (net) risk."
+  },
+  {
+   "id": "C03-035",
+   "level": "advanced",
+   "section": "4. The Operational Risk Management Process",
+   "question": "A process is scored at 20 before controls and at 6 once controls are applied. What does the difference between the two scores indicate?",
+   "options": [
+    "The effectiveness of the controls in place",
+    "The firm's risk capacity for that process",
+    "The level of risk within the firm's appetite",
+    "The expected loss on the loss distribution curve"
+   ],
+   "answer": 0,
+   "explanation": "The difference between inherent and residual risk levels can be viewed as a measure of the effectiveness of the controls that have been put in place."
+  },
+  {
+   "id": "C03-036",
+   "level": "advanced",
+   "section": "4. The Operational Risk Management Process",
+   "question": "Which of the following is NOT one of the three key aims of operational risk management?",
+   "options": [
+    "Reduction of potential impact to acceptable levels within risk appetite",
+    "A consistent, structured approach embedded across the firm",
+    "Effective identification, measurement, assessment and management of risk",
+    "Complete removal of operational risk from every business line"
+   ],
+   "answer": 3,
+   "explanation": "The three aims are effective identification, measurement, assessment and management; reduction of impact to within appetite; and a consistent, structured firm-wide approach. Risk cannot be removed completely without ceasing the activity."
+  },
+  {
+   "id": "C03-037",
+   "level": "intermediate",
+   "section": "4. The Operational Risk Management Process",
+   "question": "A risk register is sometimes also referred to as a:",
+   "options": [
+    "risk appetite or tolerance statement",
+    "key risk indicator dashboard",
+    "risk log or risk management matrix",
+    "control standards framework"
+   ],
+   "answer": 2,
+   "explanation": "A risk register, sometimes called a 'risk log' or 'risk management matrix', is a central record of all risks identified by the organisation."
+  },
+  {
+   "id": "C03-038",
+   "level": "advanced",
+   "section": "4. The Operational Risk Management Process",
+   "question": "Benefits of good operational risk management cited in the workbook include each of the following EXCEPT:",
+   "options": [
+    "reduction of operational errors and associated loss",
+    "prevention or early detection of unlawful activities",
+    "decreased cost of audit and compliance",
+    "the elimination of all reputational risk"
+   ],
+   "answer": 3,
+   "explanation": "The listed benefits are reduced errors and loss, prevention or early detection of unlawful activities, reduced exposure to future risks and decreased audit and compliance costs. Eliminating all reputational risk is not claimed."
+  },
+  {
+   "id": "C03-039",
+   "level": "advanced",
+   "section": "4. The Operational Risk Management Process",
+   "question": "Which of the following is NOT one of the stages of the operational risk management process?",
+   "options": [
+    "Planning and change",
+    "Reporting and escalation",
+    "Identification and classification",
+    "Benchmarking against peer firms"
+   ],
+   "answer": 3,
+   "explanation": "The stages are policy, setting appetite, identification/classification, measurement and assessment, risk response, monitoring, reporting and escalation, and planning and change. Benchmarking is a measurement method, not a stage."
+  },
+  {
+   "id": "C03-040",
+   "level": "intermediate",
+   "section": "4. The Operational Risk Management Process",
+   "question": "Within the financial services sector, what is the main focus of operational risk management?",
+   "options": [
+    "Exploiting the upside that risk-taking offers",
+    "Reducing the amount of capital to be held",
+    "Managing the downside, or potential loss",
+    "Transferring all risks to third parties"
+   ],
+   "answer": 2,
+   "explanation": "While good risk management also exploits the upside of risk, the main focus in financial services is managing the downside, or potential loss, due to operational risk."
+  },
+  {
+   "id": "C03-041",
+   "level": "advanced",
+   "section": "4. The Operational Risk Management Process",
+   "question": "The operational risk management function embeds, oversees and supports risk processes across a firm. Who agrees the level of risk the firm wishes to be exposed to and its risk appetite?",
+   "options": [
+    "The operational risk management function",
+    "The internal audit function",
+    "The individual risk owners",
+    "The board of directors and senior management"
+   ],
+   "answer": 3,
+   "explanation": "The level of risk the firm wishes to be exposed to and its risk appetite are agreed by the board of directors and senior management; the operational risk function then monitors risks against that appetite."
+  },
+  {
+   "id": "C03-042",
+   "level": "advanced",
+   "section": "4. The Operational Risk Management Process",
+   "question": "A group risk manager wants to report a consolidated risk profile at group level and also drill down to process-level risks in individual teams. Which tool does the workbook highlight for this?",
+   "options": [
+    "A loss distribution curve",
+    "A risk ranking chart",
+    "A risk register",
+    "A focus workshop"
+   ],
+   "answer": 2,
+   "explanation": "A key benefit of a risk register is that it allows risk data to be aggregated across group entities for consolidated reporting, or drilled down to process-level risks."
+  },
+  {
+   "id": "C03-043",
+   "level": "intermediate",
+   "section": "5. Risk Identification and Classification",
+   "question": "What is the purpose of identifying operational risks?",
+   "options": [
+    "To transfer them to insurance providers",
+    "To calculate the firm's capital charge",
+    "To understand, record and categorise them",
+    "To remove them from all processes"
+   ],
+   "answer": 2,
+   "explanation": "The purpose of identification is to understand, record and categorise risks, creating a basis for the firm's risk profile and an understanding of its exposure."
+  },
+  {
+   "id": "C03-044",
+   "level": "advanced",
+   "section": "5. Risk Identification and Classification",
+   "question": "An employee uses confidential information to trade on their own personal account. Under the Basel II event types, this is classified as:",
+   "options": [
+    "External fraud",
+    "Clients, products and business practices",
+    "Internal fraud",
+    "Execution, delivery and process management"
+   ],
+   "answer": 2,
+   "explanation": "Insider trading on an employee's own account (not on the firm's account) is an example of internal fraud."
+  },
+  {
+   "id": "C03-045",
+   "level": "intermediate",
+   "section": "5. Risk Identification and Classification",
+   "question": "Basel II provided a breakdown of how many specific risk event types that give rise to operational risk exposure?",
+   "options": [
+    "Seven",
+    "Five",
+    "Nine",
+    "Four"
+   ],
+   "answer": 0,
+   "explanation": "Basel II broke operational risk down into seven event types, from internal fraud to execution, delivery and process management."
+  },
+  {
+   "id": "C03-046",
+   "level": "advanced",
+   "section": "5. Risk Identification and Classification",
+   "question": "A firm's dealers carry out insider trading on the firm's own account. Under the Basel II loss type classification, this falls within:",
+   "options": [
+    "Clients, products and business practices",
+    "Internal fraud",
+    "External fraud",
+    "Execution, delivery and process management"
+   ],
+   "answer": 0,
+   "explanation": "Insider trading on a firm's account is listed under improper business or market practices within clients, products and business practices; insider trading not on the firm's account falls under internal fraud."
+  },
+  {
+   "id": "C03-047",
+   "level": "advanced",
+   "section": "5. Risk Identification and Classification",
+   "question": "Criminals hack into a firm's systems and steal funds from it. Which Basel II event type applies?",
+   "options": [
+    "External fraud",
+    "Internal fraud",
+    "Business disruption and systems failures",
+    "Damage to physical assets"
+   ],
+   "answer": 0,
+   "explanation": "Theft via computer hacking and cyber attacks is an example of external fraud. Business disruption and systems failures covers outages such as hardware, software and telecommunications failures."
+  },
+  {
+   "id": "C03-048",
+   "level": "intermediate",
+   "section": "5. Risk Identification and Classification",
+   "question": "A common way of categorising operational risks by root cause uses which four categories?",
+   "options": [
+    "Process, people, systems and events",
+    "Process, people, systems and products",
+    "People, systems, markets and events",
+    "Process, clients, systems and events"
+   ],
+   "answer": 0,
+   "explanation": "A common method is to categorise risks by the root causes of operational risk: process, people, systems and events, broken down further into subcategories."
+  },
+  {
+   "id": "C03-049",
+   "level": "advanced",
+   "section": "5. Risk Identification and Classification",
+   "question": "Staff in an operations team give unapproved access to client accounts as a result of a process failure. Which Basel II event type does the workbook associate with this example?",
+   "options": [
+    "Internal fraud",
+    "Execution, delivery and process management",
+    "Clients, products and business practices",
+    "Business disruption and systems failures"
+   ],
+   "answer": 1,
+   "explanation": "Unapproved access to client accounts and outsourcing vendor failures are given as examples of execution, delivery and process management."
+  },
+  {
+   "id": "C03-050",
+   "level": "advanced",
+   "section": "5. Risk Identification and Classification",
+   "question": "In the workbook's example root-cause categorisation table, under which category does 'identity theft' appear?",
+   "options": [
+    "Events",
+    "Systems",
+    "People",
+    "Process"
+   ],
+   "answer": 1,
+   "explanation": "In the example table, identity theft and cybercrime are listed under systems, alongside availability, design, security and testing."
+  },
+  {
+   "id": "C03-051",
+   "level": "intermediate",
+   "section": "5. Risk Identification and Classification",
+   "question": "The workbook says it does not matter which risk categories a firm chooses, provided they are all of the following EXCEPT:",
+   "options": [
+    "logical and understood",
+    "relevant and appropriate",
+    "aligned with peer firms",
+    "consistent across the organisation"
+   ],
+   "answer": 2,
+   "explanation": "Categories must be logical and understood, relevant and appropriate, and consistent across the organisation. Different organisations categorise risk in different ways, so matching peers is not required."
+  },
+  {
+   "id": "C03-052",
+   "level": "advanced",
+   "section": "5. Risk Identification and Classification",
+   "question": "Which of the following is NOT one of the common methods of risk identification listed in the workbook?",
+   "options": [
+    "Focus workshops",
+    "Reviews and audits",
+    "Management information and KRIs",
+    "Scenario analysis"
+   ],
+   "answer": 3,
+   "explanation": "The identification methods are RCSA, reviews/audits, focus workshops, risk event analysis and historical loss data, and MI and KRIs. Scenario analysis is listed as a measurement and assessment method."
+  },
+  {
+   "id": "C03-053",
+   "level": "advanced",
+   "section": "5. Risk Identification and Classification",
+   "question": "Focus workshops are said to be most effective when organised by process rather than by function. Which of the following does this enable?\nI. Engaging all relevant risk owners at the same time\nII. Analysing the end-to-end chain of events\nIII. Investigating cross-functional dependencies\nIV. Raising risk awareness",
+   "options": [
+    "I, II and III only",
+    "I and III only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 3,
+   "explanation": "By involving all the functional activities in a process, focus workshops can engage all relevant risk owners at once, analyse the end-to-end chain of events, investigate cross-functional dependencies and raise risk awareness."
+  },
+  {
+   "id": "C03-054",
+   "level": "advanced",
+   "section": "5. Risk Identification and Classification",
+   "question": "Payment request volumes have risen steadily over three months without additional staff being added. How does the workbook treat this management information?",
+   "options": [
+    "As a lead indicator of a likely rise in payment-related errors",
+    "As a lagging indicator showing that errors have already occurred",
+    "As a risk event to be logged for risk event analysis",
+    "As a control effectiveness measure for the payments team"
+   ],
+   "answer": 0,
+   "explanation": "MI can give early warning of trends before risk events occur; rising payment volumes act as a lead indicator that payment errors may increase unless more resource is added."
+  },
+  {
+   "id": "C03-055",
+   "level": "advanced",
+   "section": "5. Risk Identification and Classification",
+   "question": "A senior manager regards an activity as low risk, while a less senior manager sees the same activity as higher risk. Which practical problem of risk identification does this illustrate?",
+   "options": [
+    "Lack of engagement",
+    "Subjectivity",
+    "Resource constraints",
+    "Operating model"
+   ],
+   "answer": 1,
+   "explanation": "Subjectivity refers to staff opinions and perceptions of risk differing, for example between a senior and a less senior manager."
+  },
+  {
+   "id": "C03-056",
+   "level": "advanced",
+   "section": "5. Risk Identification and Classification",
+   "question": "Which of the following statements about reviews and risk audits as a method of risk identification are correct?\nI. They involve a risk expert reviewing an aspect of the organisation from a risk perspective\nII. They are most effective when organised by function rather than by process\nIII. They typically consider clarity of risk ownership and adequacy of existing controls\nIV. They are carried out by managers assessing their own areas without expert input",
+   "options": [
+    "I and III only",
+    "I, II and III only",
+    "III and IV only",
+    "I, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Reviews and risk audits are carried out by a risk expert working with management and consider ownership, controls, potential impact and monitoring. Organising by process is said of focus workshops, and self-assessment by managers describes RCSA."
+  },
+  {
+   "id": "C03-057",
+   "level": "intermediate",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "Which statement best distinguishes risk assessment from risk measurement?",
+   "options": [
+    "Assessment is generally more objective; measurement is generally more subjective",
+    "Assessment applies only to inherent risk; measurement applies only to residual risk",
+    "Assessment is generally more subjective; measurement is generally more objective",
+    "Assessment applies only to operational risk; measurement applies to all risk types"
+   ],
+   "answer": 2,
+   "explanation": "Risk assessment is generally more subjective and risk measurement, using quantitative techniques, more objective; both address how big the problem is."
+  },
+  {
+   "id": "C03-058",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "A firm's systems record that its front-office trading system is 98.5% reliable, and a manager then judges whether this is acceptable for normal business performance. Which statement is correct?",
+   "options": [
+    "Recording 98.5% is assessment; judging acceptability is measurement",
+    "Recording 98.5% is measurement; judging acceptability is assessment",
+    "Both steps are forms of risk measurement only",
+    "Both steps are forms of risk assessment only"
+   ],
+   "answer": 1,
+   "explanation": "In the workbook's example, the measurement system records the 98.5% reliability, while risk assessment makes the judgement as to whether it is acceptable."
+  },
+  {
+   "id": "C03-059",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "What does the workbook identify as the most difficult aspect of measuring operational risk in financial terms?",
+   "options": [
+    "Obtaining board approval for the measurement methodology",
+    "Converting likelihood ratings into percentage ranges",
+    "Separating operational risk from market and credit risk",
+    "Acquiring accurate, comprehensive data to support the models"
+   ],
+   "answer": 3,
+   "explanation": "The acquisition of accurate, comprehensive data is the most difficult aspect of measurement, because of operational risk's complex nature and because much data is hard to derive automatically from systems."
+  },
+  {
+   "id": "C03-060",
+   "level": "intermediate",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "The ranking decision in the rating and ranking method depends on which two criteria?",
+   "options": [
+    "Inherent risk and residual risk of the activity",
+    "Risk appetite and risk capacity of the firm",
+    "Likelihood of the risk being realised and magnitude of impact",
+    "Frequency of near misses and value of indirect costs"
+   ],
+   "answer": 2,
+   "explanation": "Whether subjective or objective, the ranking decision depends on the likelihood of the risk being realised and the magnitude of its impact."
+  },
+  {
+   "id": "C03-061",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "Using the workbook's example likelihood scale, a risk with an estimated 12% probability of being realised would receive which rating?",
+   "options": [
+    "4 (High)",
+    "3 (Medium)",
+    "5 (Very High)",
+    "2 (Low)"
+   ],
+   "answer": 0,
+   "explanation": "On the example scale, High covers 10% to 20% and is rated 4; Medium is 5% to 10% (3) and Very High is above 20% (5)."
+  },
+  {
+   "id": "C03-062",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "Using the workbook's example scales, a risk has a 15% likelihood of being realised and a potential impact of £60m. What is its risk score?",
+   "options": [
+    "12",
+    "20",
+    "16",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "A 15% likelihood falls in the 10% to 20% band (rating 4) and £60m falls in the £50m to £100m band (rating 4). Risk score = likelihood × impact = 4 × 4 = 16."
+  },
+  {
+   "id": "C03-063",
+   "level": "intermediate",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "Risk and control self-assessment is also known as:",
+   "options": [
+    "the 'top-down' method or 'board certification'",
+    "the 'bottom-up' method or 'self-certification'",
+    "the 'benchmarking' method or 'peer review'",
+    "the 'scenario' method or 'stress testing'"
+   ],
+   "answer": 1,
+   "explanation": "RCSA is also known as the 'bottom-up' method or 'self-certification', and generally uses the ranking approach. Top-down assessment is carried out by senior management."
+  },
+  {
+   "id": "C03-064",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "When a firm performs ranking for both inherent and residual risk, an analysis based on 'existing controls failing' corresponds to which measure?",
+   "options": [
+    "Residual risk",
+    "Inherent risk",
+    "Risk capacity",
+    "Risk appetite"
+   ],
+   "answer": 1,
+   "explanation": "The procedure gives an analysis based on existing controls working (residual risk) and existing controls failing (inherent risk)."
+  },
+  {
+   "id": "C03-065",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "Subjective risk assessments should be validated. Which of the following are given as means of validation?\nI. Real loss data\nII. An independent party such as internal audit or a central risk function\nIII. A second self-assessment by the same business unit\nIV. Peer review",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "I, II and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "Subjective assessments should be validated by real loss data and by an independent party such as internal audit, a central risk function or peer review. A repeat self-assessment by the same unit is not independent."
+  },
+  {
+   "id": "C03-066",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "A firm completes RCSAs separately at team level. A significant risk appears on none of them because each team assumed another was better placed to record it. Which factor does the workbook say makes this problem worse?",
+   "options": [
+    "A lack of clarity around risk ownership",
+    "Too much reliance on external loss data",
+    "Over-use of scenario analysis by teams",
+    "Excessive independent validation of RCSAs"
+   ],
+   "answer": 0,
+   "explanation": "Team-level RCSAs can leave gaps where teams assume others will record a risk; this is exacerbated by a lack of clarity around risk ownership or little visibility across all RCSAs."
+  },
+  {
+   "id": "C03-067",
+   "level": "intermediate",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "A firm compares its loss data and measures of operational risk with those of competitors and other firms in its industry. Which method is this?",
+   "options": [
+    "Scenario analysis",
+    "Top-down risk assessment",
+    "Risk event analysis",
+    "Benchmarking"
+   ],
+   "answer": 3,
+   "explanation": "Benchmarking involves comparing loss data and measures of operational risk with competitors and other firms, showing how effectively the firm manages risk compared with its peer group."
+  },
+  {
+   "id": "C03-068",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "A firm wants to understand how a loss of access to its offices, combined with a surge in payment volumes, would affect its payment controls. Which method is best suited to this?",
+   "options": [
+    "Benchmarking",
+    "Internal risk event data analysis",
+    "Rating and ranking",
+    "Scenario analysis"
+   ],
+   "answer": 3,
+   "explanation": "A key advantage of scenario analysis is that it considers more than one variable in combination and shows how existing controls would perform, revealing risks not apparent when each risk is viewed in isolation."
+  },
+  {
+   "id": "C03-069",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "A firm ranks highly against its peers in an industry benchmarking exercise. Which limitation of benchmarking is most relevant?",
+   "options": [
+    "Benchmarking cannot be used where the firm has limited internal data of its own",
+    "Benchmarking depends entirely on the expertise of the firm's own staff",
+    "Benchmarking ignores loss data and relies only on qualitative ratings",
+    "Ranking highly shows only that it outperforms peers, not that it manages risk well"
+   ],
+   "answer": 3,
+   "explanation": "Benchmarking may create a false sense of security for market leaders: ranking highly does not imply effective risk management, merely outperforming competitors."
+  },
+  {
+   "id": "C03-070",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "A firm runs both a top-down risk assessment and a bottom-up RCSA and finds that the lists of key risks differ substantially. Which explanation is consistent with the workbook?",
+   "options": [
+    "One of the two assessments must have been performed incorrectly and should be rerun",
+    "Senior managers may see threats staff cannot, while staff know their own processes better",
+    "Top-down assessments focus only on detailed process-level risks, not external changes",
+    "Bottom-up RCSAs are designed mainly to identify existential threats to the business"
+   ],
+   "answer": 1,
+   "explanation": "Top-down assessment tends to identify existential threats and external changes, partly because senior managers may have information not available to all staff, while employees have greater specialist knowledge of their own processes; the lists commonly differ."
+  },
+  {
+   "id": "C03-071",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "Which statement about losses on a loss distribution curve is correct?",
+   "options": [
+    "Unexpected losses are low-frequency, high-impact and best managed by contingency planning",
+    "Expected losses are low-frequency, high-impact and best managed by contingency planning",
+    "Unexpected losses occur with reasonable frequency and are managed by process controls",
+    "Expected losses fall outside risk appetite and are best managed by risk avoidance"
+   ],
+   "answer": 0,
+   "explanation": "Expected losses occur with reasonable frequency, reflect known weaknesses or sit within appetite and are managed by process controls. Unexpected losses are low-frequency, high-impact events best managed using contingency planning."
+  },
+  {
+   "id": "C03-072",
+   "level": "advanced",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "Which of the following are limitations of internal risk event (loss) data analysis?\nI. It does not predict unexpected losses very well owing to the lack of data\nII. Some firms do not make allowance for near misses\nIII. Indirect or 'soft' costs are not always included\nIV. It cannot show the size of losses attributable to particular risks",
+   "options": [
+    "I and II only",
+    "II, III and IV only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Limitations include poor prediction of unexpected losses, no allowance for near misses and the omission of indirect costs. Showing the monetary size of losses attributable to particular risks is its advantage."
+  },
+  {
+   "id": "C03-073",
+   "level": "intermediate",
+   "section": "6. Risk and Control Measurement and Assessment",
+   "question": "Which of the following is named in the workbook as a UK source of external loss data?",
+   "options": [
+    "The Basel Committee on Banking Supervision (BCBS)",
+    "The Bank for International Settlements (BIS)",
+    "The Financial Conduct Authority (FCA)",
+    "The Operational Riskdata eXchange Association (ORX)"
+   ],
+   "answer": 3,
+   "explanation": "The main UK sources named are the British Bankers' Association (BBA), ORX, the Operational Risk Consortium (ORIC) and Fitch."
+  },
+  {
+   "id": "C03-074",
+   "level": "intermediate",
+   "section": "7. Risk Monitoring and Reporting",
+   "question": "A key risk indicator that warns that something may go wrong is known as a:",
+   "options": [
+    "leading indicator",
+    "lagging indicator",
+    "key control indicator",
+    "key performance indicator"
+   ],
+   "answer": 0,
+   "explanation": "Leading (forward-looking) indicators warn that something may go wrong; lagging (backward-looking) indicators highlight that something has already gone wrong."
+  },
+  {
+   "id": "C03-075",
+   "level": "advanced",
+   "section": "7. Risk Monitoring and Reporting",
+   "question": "Which of the following is a process-related risk indicator?",
+   "options": [
+    "Percentage of temporary staff to permanent staff",
+    "Number of times a trader exceeds agreed credit limits",
+    "Response and resolution times to audit queries",
+    "Percentage of staff with an agreed training plan"
+   ],
+   "answer": 1,
+   "explanation": "Process-related indicators relate directly to performance, such as credit limit breaches or settlement failures. The other options are non-process-related indicators, mainly relating to people."
+  },
+  {
+   "id": "C03-076",
+   "level": "intermediate",
+   "section": "7. Risk Monitoring and Reporting",
+   "question": "Many firms monitor KRIs on a 'RAG' basis. What does RAG stand for?",
+   "options": [
+    "Risk/appetite/governance",
+    "Rated/assessed/graded",
+    "Residual/acceptable/gross",
+    "Red/amber/green"
+   ],
+   "answer": 3,
+   "explanation": "Firms often monitor KRIs on a red/amber/green (RAG) basis and ensure staff understand the escalation and actions required when indicators move into amber or red."
+  },
+  {
+   "id": "C03-077",
+   "level": "advanced",
+   "section": "7. Risk Monitoring and Reporting",
+   "question": "In the workbook's nostro (cash) breaks case study, the total number of unresolved breaks equals 6% of total volumes. How would this risk be banded?",
+   "options": [
+    "Low (green)",
+    "Medium (amber)",
+    "High (red)",
+    "Low (green), as it is below 7%"
+   ],
+   "answer": 1,
+   "explanation": "The case study treats risk as medium where the total number of unresolved breaks is between 5% and 7% of total volumes, so 6% is amber."
+  },
+  {
+   "id": "C03-078",
+   "level": "advanced",
+   "section": "7. Risk Monitoring and Reporting",
+   "question": "Under the workbook's nostro (cash) breaks case study, the value of unresolved breaks is £1.5 billion. Which risk band applies?",
+   "options": [
+    "Low (green), as it is below £2bn",
+    "Medium (amber), between £800m and £2bn",
+    "High (red), as it is above £800m",
+    "High (red), as it is above £200m"
+   ],
+   "answer": 1,
+   "explanation": "Risk is considered medium if the value of unresolved breaks is between £800 million and £2 billion, so £1.5 billion is amber."
+  },
+  {
+   "id": "C03-079",
+   "level": "intermediate",
+   "section": "7. Risk Monitoring and Reporting",
+   "question": "Which type of indicator is used to monitor the effectiveness of controls in meeting their objectives?",
+   "options": [
+    "Key performance indicators (KPIs)",
+    "Key risk indicators (KRIs)",
+    "Lagging risk indicators",
+    "Key control indicators (KCIs)"
+   ],
+   "answer": 3,
+   "explanation": "KCIs monitor the effectiveness of controls in meeting their objectives; KPIs measure activity and success in meeting performance targets."
+  },
+  {
+   "id": "C03-080",
+   "level": "advanced",
+   "section": "7. Risk Monitoring and Reporting",
+   "question": "Which of the following is a disadvantage of using key risk indicators?",
+   "options": [
+    "They can be misleading if used in isolation",
+    "They cannot be used to monitor trends over time",
+    "They do not allow limits of acceptability to be set",
+    "They cannot act as early warning signals"
+   ],
+   "answer": 0,
+   "explanation": "KRIs can be misleading if used in isolation, and qualitative measures are hard to report automatically. Monitoring trends, setting limits and giving early warning are their advantages."
+  },
+  {
+   "id": "C03-081",
+   "level": "advanced",
+   "section": "7. Risk Monitoring and Reporting",
+   "question": "The functions of operational risk reporting include each of the following EXCEPT:",
+   "options": [
+    "providing transparency of risk status and issues",
+    "escalating issues and recommendations",
+    "facilitating early, decisive action on the risk",
+    "assigning blame for losses to individuals"
+   ],
+   "answer": 3,
+   "explanation": "Risk reporting provides transparency, aids communication, reduces uncertainty, escalates issues and recommendations and facilitates early, decisive action. Assigning blame is not a listed function and would conflict with a no-blame culture."
+  },
+  {
+   "id": "C03-082",
+   "level": "advanced",
+   "section": "7. Risk Monitoring and Reporting",
+   "question": "Which of the following are external stakeholders to whom a firm reports risk, as listed in the workbook?\nI. Clients\nII. Regulators\nIII. The board audit committee\nIV. Analysts",
+   "options": [
+    "I and II only",
+    "I, II and IV only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 1,
+   "explanation": "External reporting is to clients, regulators, auditors and analysts. The board audit committee is an internal stakeholder."
+  },
+  {
+   "id": "C03-083",
+   "level": "intermediate",
+   "section": "8. Risk Response",
+   "question": "Which of the following is NOT one of the five risk response (mitigation) methods?",
+   "options": [
+    "Transfer the risk",
+    "Accept the risk",
+    "Avoid the risk",
+    "Escalate the risk"
+   ],
+   "answer": 3,
+   "explanation": "The five methods are reducing likelihood, reducing impact, transferring, accepting and avoiding the risk. Escalation is part of reporting, not a response method."
+  },
+  {
+   "id": "C03-084",
+   "level": "advanced",
+   "section": "8. Risk Response",
+   "question": "A system rejects any client date of birth entered as a future date. Which type of control is this?",
+   "options": [
+    "Preventative",
+    "Detective",
+    "Directive",
+    "Corrective"
+   ],
+   "answer": 0,
+   "explanation": "Validating data fields to stop users inputting a future date of birth is given as an example of a preventative control, which stops errors occurring in the first place."
+  },
+  {
+   "id": "C03-085",
+   "level": "advanced",
+   "section": "8. Risk Response",
+   "question": "After an internal processing failure causes a client loss, a firm authorises a payment to put the client back in the position they would have been in. This is an example of a:",
+   "options": [
+    "detective control",
+    "directive control",
+    "preventative control",
+    "corrective control"
+   ],
+   "answer": 3,
+   "explanation": "Corrective controls remediate errors or losses where other controls have failed, such as compensating a client for a loss caused by an internal process failure."
+  },
+  {
+   "id": "C03-086",
+   "level": "intermediate",
+   "section": "8. Risk Response",
+   "question": "Which of the following is NOT one of the four types of control described in the workbook?",
+   "options": [
+    "Directive",
+    "Corrective",
+    "Compensating",
+    "Detective"
+   ],
+   "answer": 2,
+   "explanation": "The four types of control are directive, preventative, detective and corrective."
+  },
+  {
+   "id": "C03-087",
+   "level": "advanced",
+   "section": "8. Risk Response",
+   "question": "A firm's legal team checks the drafting of a contract before it is signed and corrects errors in its terms. How does the workbook classify this control?",
+   "options": [
+    "An internal detective control",
+    "An external detective control",
+    "A corrective control",
+    "A directive control"
+   ],
+   "answer": 0,
+   "explanation": "Internal detective controls detect errors after they occur but before a loss is realised in the outside world; checking a contract's legal drafting before signing is the workbook's example."
+  },
+  {
+   "id": "C03-088",
+   "level": "advanced",
+   "section": "8. Risk Response",
+   "question": "Which statement about post-settlement statement-to-ledger reconciliations is correct?",
+   "options": [
+    "They are external detective controls that mainly reduce the impact of loss",
+    "They are internal detective controls that stop a loss from being realised",
+    "They are preventative controls that tackle the root causes of the risk",
+    "They are directive controls that direct staff to follow set procedures"
+   ],
+   "answer": 0,
+   "explanation": "External detective controls such as statement-to-ledger reconciliations detect errors once losses are realised, so they are concerned with reducing the impact rather than the likelihood of loss."
+  },
+  {
+   "id": "C03-089",
+   "level": "advanced",
+   "section": "8. Risk Response",
+   "question": "A firm redesigns a process so that trades are captured once at execution, checked, and then flow automatically to downstream systems. What does the workbook say about the resulting risk?",
+   "options": [
+    "Manual error risk is replaced by system risk, generally considered lower",
+    "All operational risk in the process is removed without replacement",
+    "Manual error risk remains but is transferred to downstream users",
+    "System risk is introduced, which is generally considered higher"
+   ],
+   "answer": 0,
+   "explanation": "With straight-through processing, the risk of manual errors would disappear but be replaced by system risks, which are generally considered to be lower."
+  },
+  {
+   "id": "C03-090",
+   "level": "intermediate",
+   "section": "8. Risk Response",
+   "question": "Financial reserves are described in the workbook as essentially a form of:",
+   "options": [
+    "risk avoidance",
+    "risk-sharing",
+    "self-insurance",
+    "outsourcing"
+   ],
+   "answer": 2,
+   "explanation": "Financial reserves are essentially self-insurance that increases a firm's ability to withstand a risk event; they should be held in liquid form so they can be accessed quickly."
+  },
+  {
+   "id": "C03-091",
+   "level": "advanced",
+   "section": "8. Risk Response",
+   "question": "A firm enters a joint venture with another firm so that any potential operational losses from a new activity are shared. Which approach is this?",
+   "options": [
+    "Risk transfer by outsourcing",
+    "Risk avoidance by withdrawal",
+    "Risk-sharing to reduce impact",
+    "Risk acceptance within appetite"
+   ],
+   "answer": 2,
+   "explanation": "Collaborating with other firms or pursuing joint ventures to share potential losses is risk-sharing, a way of reducing impact that the workbook distinguishes from risk transfer."
+  },
+  {
+   "id": "C03-092",
+   "level": "advanced",
+   "section": "8. Risk Response",
+   "question": "What is a key distinction between operational resilience and business continuity, as described under reducing the impact of risk?",
+   "options": [
+    "Resilience deals only with events after they occur, within a set timeline",
+    "Resilience also covers changes in customer demand or the wider market",
+    "Business continuity also covers changes in customer demand or markets",
+    "Business continuity is concerned with transferring risk to third parties"
+   ],
+   "answer": 1,
+   "explanation": "Operational resilience includes changes in customer demand or the wider market in addition to business continuity scenarios. Responding after events within a set timeline describes disaster recovery."
+  },
+  {
+   "id": "C03-093",
+   "level": "advanced",
+   "section": "8. Risk Response",
+   "question": "A firm outsources its reconciliation process to a specialist provider. Which statement best reflects the workbook?",
+   "options": [
+    "The operational risk of the process is fully removed from the firm",
+    "A risk still exists, transformed into managing the outsourced quality",
+    "The risk is avoided, because the firm has ceased the activity itself",
+    "The risk is shared equally between the firm and the provider"
+   ],
+   "answer": 1,
+   "explanation": "Outsourcing transfers risk, but the firm only transforms it, say from direct process risk to managing the quality of the outsourced process; a risk still exists."
+  },
+  {
+   "id": "C03-094",
+   "level": "advanced",
+   "section": "8. Risk Response",
+   "question": "A firm insures against theft up to £1 million. Which statement is correct according to the workbook?",
+   "options": [
+    "The insurance removes the impact of a theft event completely",
+    "The insurer is unable to impose security conditions on the firm",
+    "Insurance is a form of risk avoidance rather than risk transfer",
+    "Reputational damage and loss of income could still follow a theft"
+   ],
+   "answer": 3,
+   "explanation": "Insurance can reduce the impact of a risk event but will not remove it completely; reputational damage and potential loss of income could still occur, and insurers may cap liability and impose conditions such as minimum security."
+  },
+  {
+   "id": "C03-095",
+   "level": "intermediate",
+   "section": "9. Practical Constraints of Implementing an Operational Risk Management Framework",
+   "question": "Which of the following is NOT one of the practical constraints of implementing an operational risk management framework listed in the workbook?",
+   "options": [
+    "Benchmarking constraints",
+    "Cultural constraints",
+    "Indicator constraints",
+    "Resource and cost constraints"
+   ],
+   "answer": 0,
+   "explanation": "The listed constraints are data collection and management, cultural, resource and cost, and indicator constraints."
+  },
+  {
+   "id": "C03-096",
+   "level": "advanced",
+   "section": "9. Practical Constraints of Implementing an Operational Risk Management Framework",
+   "question": "Business heads at a firm see operational risk management as a cost and a nuisance rather than an asset. How have many firms responded to this constraint?",
+   "options": [
+    "By implementing the full framework across all areas simultaneously",
+    "By outsourcing operational risk management to a third party",
+    "By relying on existing management information as risk indicators",
+    "By rolling out the framework little by little, one area at a time"
+   ],
+   "answer": 3,
+   "explanation": "To address cultural constraints, many firms have rolled out frameworks little by little, gaining the confidence and support of one business area before moving on to another."
+  },
+  {
+   "id": "C03-097",
+   "level": "advanced",
+   "section": "9. Practical Constraints of Implementing an Operational Risk Management Framework",
+   "question": "Why does the workbook say that existing management information often makes poor risk indicators?",
+   "options": [
+    "It is often designed to monitor performance rather than risk",
+    "It is usually too expensive to produce on a regular basis",
+    "It is generally prepared by the second line of defence",
+    "It is only available on a real-time basis, not periodically"
+   ],
+   "answer": 0,
+   "explanation": "Under indicator constraints, there is a natural tendency to use indicators already available, such as existing MI, but these are often designed to monitor performance rather than risk."
+  },
+  {
+   "id": "C03-098",
+   "level": "intermediate",
+   "section": "10. Operational Resilience",
+   "question": "In the UK, the critical services on which operational resilience focuses are known as:",
+   "options": [
+    "Critical National Functions",
+    "Key Operational Services",
+    "Important Business Services",
+    "Essential Client Functions"
+   ],
+   "answer": 2,
+   "explanation": "Critical operations are defined by reference to the services a firm provides to clients; in the UK these are known as Important Business Services (IBS)."
+  },
+  {
+   "id": "C03-099",
+   "level": "advanced",
+   "section": "10. Operational Resilience",
+   "question": "Having mapped its important business services, a firm must assess the maximum tolerable level of disruption to each of them. What is this called?",
+   "options": [
+    "Risk appetite",
+    "Risk capacity",
+    "Impact tolerance",
+    "Risk tolerance"
+   ],
+   "answer": 2,
+   "explanation": "Impact tolerances describe the maximum tolerable level of disruption to an important business service. Risk tolerance is another name for risk appetite."
+  },
+  {
+   "id": "C03-100",
+   "level": "advanced",
+   "section": "10. Operational Resilience",
+   "question": "Which statement best distinguishes operational resilience from operational risk?",
+   "options": [
+    "Resilience manages risk to delivering key services; operational risk manages risks to the firm",
+    "Operational risk manages risk to delivering key services; resilience manages risks to the firm",
+    "Resilience is the risk of loss from failed processes, people and systems or external events",
+    "Resilience replaces operational risk management once key business services are mapped"
+   ],
+   "answer": 0,
+   "explanation": "Operational resilience can be thought of as managing the risk relating to delivery of important business services, whereas operational risk concerns itself with risks to the firm; resilience is an outcome of good operational risk management."
+  }
+ ]
+}

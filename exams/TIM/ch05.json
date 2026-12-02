@@ -1,0 +1,1406 @@
+{
+  "chapter": 5,
+  "title": "The Role of Technology in the Pre-Settlement Phase",
+  "questions": [
+    {
+      "id": "C05-001",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Reference data is also known as which of the following?",
+      "options": [
+        "Market data",
+        "Static data",
+        "Transaction data",
+        "Dynamic data"
+      ],
+      "answer": 1,
+      "explanation": "The workbook states that reference data is also known as static data, and that its accuracy is a significant factor in achieving automation."
+    },
+    {
+      "id": "C05-002",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "According to the workbook, the reference data challenge for securities firms includes which of the following?\nI. Gather the required data from disparate sources\nII. Store it securely\nIII. Publish it to regulators on a daily basis\nIV. Utilise it appropriately",
+      "options": [
+        "I, II and III",
+        "I, II and IV",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "The four-part challenge is to gather data from disparate sources, store it securely, update it when necessary and utilise it appropriately; publishing it to regulators is not part of it."
+    },
+    {
+      "id": "C05-003",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "In the workbook's reference data overview, which instruments have 'interest rates' and 'interest calculation methods' as parameters?",
+      "options": [
+        "Equities and futures",
+        "Bonds and currencies",
+        "Futures and options",
+        "Equities and bonds"
+      ],
+      "answer": 1,
+      "explanation": "Price calculation methods apply to all instruments, but interest rates and interest calculation methods are parameters for bonds and currencies."
+    },
+    {
+      "id": "C05-004",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "In the workbook's reference data overview for ABC Investment Bank plc, the term 'trading parties' includes which of the following?",
+      "options": [
+        "Central counterparties, central securities depositories and custodians",
+        "Trading books, dealing desks and authorised dealers",
+        "Exchanges, counterparties and clients",
+        "Security issuers, regulators and data vendors"
+      ],
+      "answer": 2,
+      "explanation": "Instruments are bought from or sold to trading parties, a term that includes exchanges, counterparties and clients; CCPs, CSDs and custodians are grouped as settlement agents."
+    },
+    {
+      "id": "C05-005",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm agrees a trade in a security denominated in a particular currency. The proposed value date is a public holiday for that currency. Which of the following is the most likely consequence?",
+      "options": [
+        "The trade will settle on that day but without DvP",
+        "Settlement agents will be unable to settle the trade on that day",
+        "The trade will settle normally because only the exchange is closed",
+        "The trade will automatically settle in the firm's base currency instead"
+      ],
+      "answer": 1,
+      "explanation": "Each currency has a public holiday calendar; settlement agents cannot settle trades on a day that is a public holiday for the currency of the trade."
+    },
+    {
+      "id": "C05-006",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "What is the function of standing settlement instructions (SSIs) held as reference data?",
+      "options": [
+        "They set the credit limits applied to each trading party",
+        "They control which settlement agent settles trades in particular instruments for the two parties concerned",
+        "They define the commission scale charged to each client",
+        "They determine the default settlement period for each market"
+      ],
+      "answer": 1,
+      "explanation": "SSIs control the selection of which settlement agent settles trades in particular instruments for the two parties; they may differ for each customer."
+    },
+    {
+      "id": "C05-007",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Accurate reference data is particularly needed for which of the following purposes?\nI. To calculate trade amounts including principal, interest, commissions, fees and taxes\nII. To enrich trades with intended value dates, settlement agents and account codes\nIII. To determine the execution price obtained on an order\nIV. To decide the investment objectives of a client",
+      "options": [
+        "I, II and III",
+        "I and II only",
+        "II and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Section 1.2 identifies two needs: calculating trade amounts accurately and enriching trades with value dates, settlement agents and account codes."
+    },
+    {
+      "id": "C05-008",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "What is the main danger when the same reference data is duplicated across many business applications?",
+      "options": [
+        "The firm will breach MiFIR transaction reporting deadlines",
+        "Errors or inconsistencies may arise between the systems",
+        "The data becomes publicly available to competitors",
+        "Settlement will move from DvP to free of payment"
+      ],
+      "answer": 1,
+      "explanation": "Where reference data is duplicated, data about, say, a particular instrument in one system may differ from that in another."
+    },
+    {
+      "id": "C05-009",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Which of the following best describes a reference data repository (RDR)?",
+      "options": [
+        "A matching engine that compares reference data supplied by both parties to a trade",
+        "A separate system that takes in data from reliable external sources and internal manual updates and feeds it to all other systems",
+        "A regulatory database of legal entity identifiers maintained by GLEIF",
+        "A trade capture system that records all executed orders in real time"
+      ],
+      "answer": 1,
+      "explanation": "Firms build RDRs that take data from sources such as Bloomberg or Refinitiv plus internal manual updates, then feed this to all other systems in the configuration."
+    },
+    {
+      "id": "C05-010",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following is NOT an advantage of a reference data repository according to the workbook?",
+      "options": [
+        "Other systems in the configuration do not need to be enhanced to use it",
+        "It ensures consistency of reference data across all business applications",
+        "Some elements may be fed from consistent and reliable external sources",
+        "Data is maintained by a dedicated data management team with expertise"
+      ],
+      "answer": 0,
+      "explanation": "A listed disadvantage is that all other systems must be enhanced to integrate with the RDR, which may be costly, complex or impractical."
+    },
+    {
+      "id": "C05-011",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm builds a reference data repository but finds that one of its business applications cannot be integrated with it. What is the most likely reason given in the workbook, and its consequence?",
+      "options": [
+        "It is a packaged application whose source code the firm cannot amend, so it must be updated manually",
+        "It uses ISIN codes rather than SEDOL codes, so it must be decommissioned",
+        "It is a real-time system, so it must take data from Bloomberg directly",
+        "It is hosted by a CSD, so reference data must be sent by SWIFT"
+      ],
+      "answer": 0,
+      "explanation": "Integration may be impractical usually because the firm cannot amend the source code of a packaged application, meaning these systems need manual updating."
+    },
+    {
+      "id": "C05-012",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A large firm takes in several market data feeds and uses technology to compare the prices. According to the workbook, what is the main benefit of this?",
+      "options": [
+        "It removes the need for a dedicated data management team",
+        "It allows the firm to stop holding standing settlement instructions",
+        "It helps determine the 'best' price and identify errors in a feed that could otherwise cause valuation errors",
+        "It guarantees that all trades will match in the matching engine"
+      ],
+      "answer": 2,
+      "explanation": "Comparing multiple feeds helps determine the best price and identify feed errors; relying on one feed with a pricing mistake can cause valuation errors."
+    },
+    {
+      "id": "C05-013",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following are disadvantages of a reference data repository?\nI. It may be costly to build or buy\nII. It may be complex and costly to maintain on an ongoing basis\nIII. The dedicated data team may be costly and hard to justify to senior management\nIV. It reduces the consistency of data across business applications",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, II and III",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Cost to build, ongoing maintenance and the cost of the dedicated team are listed disadvantages; improved consistency is an advantage."
+    },
+    {
+      "id": "C05-014",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Which statement about reference data for financial instruments is correct according to the workbook?",
+      "options": [
+        "It is confidential and may only be obtained from the issuer",
+        "It is publicly available and can be purchased from many sources",
+        "It is only available from the LEI Regulatory Oversight Committee",
+        "It must be created internally by each firm's dealers"
+      ],
+      "answer": 1,
+      "explanation": "Section 1.4 states that instrument reference data is publicly available and can be purchased from many sources."
+    },
+    {
+      "id": "C05-015",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "For most securities markets, what is the default settlement date determined by market rules?",
+      "options": [
+        "T+2",
+        "T+1",
+        "T+3",
+        "T+5"
+      ],
+      "answer": 0,
+      "explanation": "Market rules set the default settlement date; for most securities markets this is T+2, two working days after trade date, unless the parties agree otherwise."
+    },
+    {
+      "id": "C05-016",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm sets up a 'markets table' in its reference data. Which of the following should it provide?\nI. The default settlement period\nII. The usual settlement currency\nIII. The fees and charges that apply\nIV. The credit limit for each issuer traded in that market",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "The markets table provides the default settlement period, the usual settlement currency and the fees and charges that apply; issuer credit limits are held elsewhere."
+    },
+    {
+      "id": "C05-017",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Each instrument added to the instrument master file needs to be given which of the following?",
+      "options": [
+        "A Legal Entity Identifier",
+        "A BIC code",
+        "A market code",
+        "An IBAN code"
+      ],
+      "answer": 2,
+      "explanation": "Each instrument added to the instrument master file needs a market code, linking it to the markets table."
+    },
+    {
+      "id": "C05-018",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "What is the unique instrument identifier for a currency?",
+      "options": [
+        "The two-character ISO country code",
+        "The 12-character ISIN code",
+        "The three-alphabetic-character ISO currency code",
+        "The SEDOL code"
+      ],
+      "answer": 2,
+      "explanation": "For currencies the unique identifier is the three-letter ISO currency code, eg, USD, GBP and EUR."
+    },
+    {
+      "id": "C05-019",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A security is traded on exchanges in four different countries. According to the workbook, how many ISIN and SEDOL codes would it have?",
+      "options": [
+        "Four ISIN codes and one SEDOL code",
+        "Four ISIN codes and four SEDOL codes",
+        "One ISIN code and four SEDOL codes",
+        "One ISIN code and one SEDOL code"
+      ],
+      "answer": 2,
+      "explanation": "There is only one ISIN even if listed on more than one exchange, whereas a security traded on exchanges in four countries would have four SEDOL codes."
+    },
+    {
+      "id": "C05-020",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm settles trades in US and Canadian securities. Which coding scheme is used by exchanges and clearing houses in those countries and applies to North American markets only?",
+      "options": [
+        "SEDOL",
+        "CUSIP",
+        "RIC",
+        "ISIN"
+      ],
+      "answer": 1,
+      "explanation": "CUSIP is the coding system used by exchanges and clearing houses in the US and Canada and covers North American markets only."
+    },
+    {
+      "id": "C05-021",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Which instrument code do most custodians and clearing houses use to identify securities on messages?",
+      "options": [
+        "Ticker",
+        "RIC code",
+        "ISIN code",
+        "EPIC code"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that most custodians and clearing houses identify securities by the ISIN code on messages."
+    },
+    {
+      "id": "C05-022",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following is the UK equivalent of the ticker, the short security description used by US and Canadian stock exchange trading systems?",
+      "options": [
+        "SEDOL code",
+        "EPIC code",
+        "CUSIP code",
+        "BBAN"
+      ],
+      "answer": 1,
+      "explanation": "The ticker is a short description used in US and Canadian exchange trading systems and Bloomberg; the UK equivalent is the EPIC code."
+    },
+    {
+      "id": "C05-023",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following statements about instrument coding schemes is NOT correct according to the workbook?",
+      "options": [
+        "Bloomberg allocates tickers to futures and options",
+        "SEDOL codes are only allocated to securities listed on the LSE",
+        "Refinitiv allocates RIC codes to listed futures and options",
+        "Not all of the world's derivatives exchanges issue ISIN codes to the contracts they list"
+      ],
+      "answer": 1,
+      "explanation": "SEDOL codes are allocated for all commonly traded securities, whether listed on the LSE or not, so the first statement is incorrect."
+    },
+    {
+      "id": "C05-024",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm trades the same instrument across many markets and each instrument may carry several codes. What does the workbook say its systems must support?",
+      "options": [
+        "A flexible one (instrument) to many (codes) relationship, with the firm choosing its own unique internal identifier",
+        "Using the ISIN code as the only identifier in all systems",
+        "Allocating a new SEDOL code for each counterparty",
+        "Replacing all instrument codes with the issuer's LEI"
+      ],
+      "answer": 0,
+      "explanation": "Because one instrument may have several codes, flexible facilities must support a one-to-many relationship; the ISIN may not be the most appropriate internal unique identifier."
+    },
+    {
+      "id": "C05-025",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Which generic formula does the workbook give for calculating a trade's principal amount?",
+      "options": [
+        "Quantity traded x price x price multiplier / price divisor",
+        "Quantity traded x price + accrued interest - commission",
+        "Quantity traded x price / number of interest payments per annum",
+        "Price x face value / days in the interest period"
+      ],
+      "answer": 0,
+      "explanation": "The workbook's generic formula is principal amount = quantity traded x price x price multiplier / price divisor."
+    },
+    {
+      "id": "C05-026",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "How is a bond price normally expressed?",
+      "options": [
+        "In penny units per bond",
+        "As a percentage of face value",
+        "As a multiple of the coupon rate",
+        "As an amount per 1,000,000 of underlying"
+      ],
+      "answer": 1,
+      "explanation": "A bond price is a percentage of face value, so 'buy 1,000 @ 98' means buy 1,000 at 98% of 1,000."
+    },
+    {
+      "id": "C05-027",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Some shares are traded in penny units. Using the workbook's principal formula, what is the principal amount in pounds of a purchase of 5,000 such shares at a price of 98?",
+      "options": [
+        "490,000",
+        "4,900",
+        "49,000",
+        "490"
+      ],
+      "answer": 1,
+      "explanation": "For penny-priced shares the price divisor is 100: 5,000 x 98 x 1 / 100 = 4,900."
+    },
+    {
+      "id": "C05-028",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Using the workbook's principal formula, what is the principal amount of a purchase of 500,000 face value of a bond at a price of 101?",
+      "options": [
+        "505,000",
+        "50,500,000",
+        "5,050,000",
+        "50,500"
+      ],
+      "answer": 0,
+      "explanation": "Bond prices are a percentage of face value, so the divisor is 100: 500,000 x 101 x 1 / 100 = 505,000."
+    },
+    {
+      "id": "C05-029",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm buys 20 US Treasury bill futures at 97. Each contract is based on $1,000,000 of a 90-day Treasury bill, so the workbook uses a price multiplier of 1,000,000 and a price divisor of 400. What is the market exposure?",
+      "options": [
+        "$19,400,000",
+        "$485,000",
+        "$1,940,000,000",
+        "$4,850,000"
+      ],
+      "answer": 3,
+      "explanation": "20 x 97 x 1,000,000 / 400 = 4,850,000; the divisor of 400 is 4 periods in the year x 100 for the percentage price."
+    },
+    {
+      "id": "C05-030",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "To trade bonds a firm must store interest details. Which of the following does the workbook list?\nI. The date from which interest becomes payable\nII. The date of the next interest payment\nIII. The credit rating of the bond issuer\nIV. The interest calculation method",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, II and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "The list is: date interest becomes payable, next payment date, date interest ceases (usually maturity), rate of interest and calculation method; credit rating is not listed."
+    },
+    {
+      "id": "C05-031",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Under the 30/360 interest calculation method, which of the following applies?",
+      "options": [
+        "There are deemed to be 360 days in a year and all months are deemed to be 30 days long",
+        "There are 360 days in a year but the conventional calendar is used for days in a month",
+        "The actual calendar is used and the divisor is always 365",
+        "The conventional calendar is used for all calculations"
+      ],
+      "answer": 0,
+      "explanation": "30/360 deems a 360-day year with every month 30 days long; Actual/360 uses the conventional calendar for days in a month."
+    },
+    {
+      "id": "C05-032",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which interest calculation method follows the actual calendar and, although expressed as 'over 365', uses 366 as the divisor in a year with 366 days?",
+      "options": [
+        "Actual/360",
+        "30/360",
+        "Actual/Actual",
+        "Actual/365"
+      ],
+      "answer": 3,
+      "explanation": "The workbook notes that Actual/365 follows the actual calendar and uses 366 as the divisor when the year has 366 days."
+    },
+    {
+      "id": "C05-033",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A trade is for $1,000,000 face value of a bond paying a 5% coupon on 1 January and 1 July, with a value date of 15 February. Using Actual/Actual (45 days accrued, 181 days in the period, 2 payments a year), what is the accrued interest?",
+      "options": [
+        "$6,111.11",
+        "$6,250.00",
+        "$6,164.38",
+        "$6,215.47"
+      ],
+      "answer": 3,
+      "explanation": "Accrued interest = t/s x c/n = 45/181 x 5%/2 x 1,000,000 = $6,215.47; the other figures are the 30/360, Actual/360 and Actual/365 results."
+    },
+    {
+      "id": "C05-034",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm buys $2,000,000 face value of a bond paying a 4% annual coupon rate. Accrued interest is calculated on an Actual/360 basis and there are 45 days from the last coupon date to the value date. What is the accrued interest?",
+      "options": [
+        "$10,000.00",
+        "$9,863.01",
+        "$9,777.78",
+        "$9,944.75"
+      ],
+      "answer": 0,
+      "explanation": "Actual/360 uses actual days over a 360-day year: 2,000,000 x 4% x 45/360 = $10,000.00; $9,863.01 would be the Actual/365 result."
+    },
+    {
+      "id": "C05-035",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "In the workbook's accrued interest example (last coupon 1 January, value date 15 February), why is the day count 44 under 30/360 but 45 under the other methods?",
+      "options": [
+        "Because 30/360 excludes the value date from the count",
+        "Because 30/360 is only used for currencies",
+        "Because under 30/360 all months, including January, are deemed to be 30 days long",
+        "Because 30/360 uses 366 days in a leap year"
+      ],
+      "answer": 2,
+      "explanation": "30/360 deems every month to be 30 days, so January counts as 30 days, giving 44 rather than the 45 actual calendar days."
+    },
+    {
+      "id": "C05-036",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "In the actual/actual accrued interest formula (t/s x c/n), what does 't' represent?",
+      "options": [
+        "The actual number of calendar days from, and including, the last interest payment date to, and including, the value date",
+        "The actual number of calendar days in the current interest period",
+        "The number of interest payments per annum",
+        "The number of days from trade date to maturity"
+      ],
+      "answer": 0,
+      "explanation": "t is the days from and including the last interest payment date to and including the value date; s is the days in the current period and n the number of payments a year."
+    },
+    {
+      "id": "C05-037",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which statement most accurately describes accrued interest on a bond trade?",
+      "options": [
+        "The seller pays the buyer interest from the value date to the next coupon date",
+        "The buyer pays the seller interest from the last coupon date to the intended value date, because the buyer will receive the whole next coupon",
+        "The issuer pays the buyer interest from trade date to value date",
+        "The buyer pays the issuer interest from the last coupon date to maturity"
+      ],
+      "answer": 1,
+      "explanation": "The buyer receives the full coupon on the next coupon date, so it pays the seller the accrued interest for the part of the period it did not own the bonds."
+    },
+    {
+      "id": "C05-038",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Which interest calculation method is used by virtually all bonds issued since the advent of the euro (EMU)?",
+      "options": [
+        "30/360",
+        "Actual/Actual",
+        "Actual/360",
+        "Actual/365"
+      ],
+      "answer": 1,
+      "explanation": "Most bonds issued before 1 January 1999 used 30/360 or Actual/360; virtually all bonds issued since EMU use Actual/Actual."
+    },
+    {
+      "id": "C05-039",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm places a wholesale money market deposit in Japanese yen. According to the workbook, which interest calculation method is most likely to apply?",
+      "options": [
+        "Actual/365",
+        "Actual/360",
+        "30/360",
+        "Actual/Actual"
+      ],
+      "answer": 0,
+      "explanation": "Nearly all currencies use Actual/360 in the wholesale markets; the exceptions are GBP and JPY, which use Actual/365."
+    },
+    {
+      "id": "C05-040",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Why might a firm store the security issuer as part of its instrument reference data?",
+      "options": [
+        "Because the issuer chooses the settlement agent for every trade",
+        "Because the issuer's BIC code is required on all trade confirmations",
+        "Some issuers issue many securities, so the firm may wish to apply a credit limit to the issuer as a whole",
+        "Because the issuer determines the default settlement period"
+      ],
+      "answer": 2,
+      "explanation": "As some issuers issue many securities, the firm may want a credit limit applying to the issuer as a whole."
+    },
+    {
+      "id": "C05-041",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following is NOT listed in the workbook as 'other information' to be stored for a financial instrument?",
+      "options": [
+        "The commission scale that applies",
+        "The default trading book",
+        "The minimum size of a trade",
+        "The number of shares or units in issue"
+      ],
+      "answer": 0,
+      "explanation": "Other instrument information includes name, issue and maturity dates, default trading book, minimum trade size, units in issue and issuer; the commission scale is held for each trading party."
+    },
+    {
+      "id": "C05-042",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Which organisation handles the registration of BIC codes, which is why they are often called SWIFT addresses?",
+      "options": [
+        "ISO",
+        "GLEIF",
+        "ESMA",
+        "SWIFT"
+      ],
+      "answer": 3,
+      "explanation": "BIC codes are an ISO-approved format, but SWIFT handles their registration, so they are often called SWIFT addresses or codes."
+    },
+    {
+      "id": "C05-043",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following correctly describes the structure of a BIC code?",
+      "options": [
+        "Two characters country code, two check digits and up to 30 characters of account number",
+        "Four characters LOU code, two reserved characters, twelve characters entity code and two check digits",
+        "Three characters currency code, four characters bank code and four characters branch code",
+        "Four characters bank code, two characters ISO country code, two characters location code and an optional three-character branch code"
+      ],
+      "answer": 3,
+      "explanation": "A BIC is eight or eleven characters: bank code (4), country (2), location (2) and optional branch (3, 'XXX' for primary office)."
+    },
+    {
+      "id": "C05-044",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "In the BIC code DEUTDEFF500, what do the characters 'FF' and '500' respectively represent?",
+      "options": [
+        "The country code (Germany) and the check digits",
+        "The bank code (Deutsche Bank) and the account number",
+        "The location code (Frankfurt) and the branch code directing the payment to a specific office",
+        "The branch code (Frankfurt) and the location code"
+      ],
+      "answer": 2,
+      "explanation": "DEUT is the bank, DE the country and FF the location (Frankfurt); the extended code 500 directs payment to a specific office, Bad Homburg."
+    },
+    {
+      "id": "C05-045",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "When does a firm need to hold the UK National Insurance Number of a client?",
+      "options": [
+        "If it offers tax-sheltered investments, such as pensions and ISAs, to UK private investors",
+        "If the client is a professional trade party sending SWIFT messages",
+        "If the client is a non-natural person subject to MiFID II",
+        "If the client settles trades through an ICSD"
+      ],
+      "answer": 0,
+      "explanation": "The workbook says the UK National Insurance Number is necessary where the firm offers tax-sheltered investments such as pensions and ISAs to UK private investors."
+    },
+    {
+      "id": "C05-046",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Why does the workbook say it remains necessary to use the BIC code in conjunction with the BBAN or IBAN?",
+      "options": [
+        "Because the IBAN cannot identify the country of the account",
+        "Because the IBAN has not yet been widely adopted outside Europe, so it is not yet a standard in messaging",
+        "Because the BIC code contains the account number",
+        "Because the IBAN only applies to natural persons"
+      ],
+      "answer": 1,
+      "explanation": "The IBAN is not yet a messaging standard because it has not been widely adopted outside Europe, so BIC codes are still used alongside BBAN or IBAN."
+    },
+    {
+      "id": "C05-047",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following statements about the IBAN is correct according to the workbook?",
+      "options": [
+        "The IBAN must be stored electronically in groups of four characters separated by spaces",
+        "Each country's national banking community decides the BBAN length, but it must be fixed for any given country",
+        "The IBAN consists of a currency code, a bank code and up to 20 characters of account number",
+        "The US participates fully in the IBAN system"
+      ],
+      "answer": 1,
+      "explanation": "The IBAN is a country code, two check digits and a BBAN of up to 30 characters whose length is fixed per country; it is stored without spaces and the US remains outside the system."
+    },
+    {
+      "id": "C05-048",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Which trading party identifier applies only to non-natural persons?",
+      "options": [
+        "BIC code",
+        "Legal Entity Identifier (LEI)",
+        "UK National Insurance Number",
+        "IBAN code"
+      ],
+      "answer": 1,
+      "explanation": "The LEI is the newest trading party code and applies only to non-natural persons."
+    },
+    {
+      "id": "C05-049",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following statements about the Legal Entity Identifier (LEI) is correct according to the workbook?",
+      "options": [
+        "It is an 11-character code whose registration is handled by SWIFT",
+        "It is a 12-character code issued by exchanges for each listed security",
+        "It is a code adopted by the EU in 2003 to standardise bank account numbers",
+        "It is a unique 20-character alphanumeric code based on ISO 17442, created by the G20 following the economic crisis"
+      ],
+      "answer": 3,
+      "explanation": "The LEI is a 20-character code under ISO 17442 created by the G20 after the crisis and backed by ESMA; the other options describe BIC, ISIN and IBAN."
+    },
+    {
+      "id": "C05-050",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "The LEI for Apple (UK) Limited is 549300QKDHYRRQH2MB86. Which of the following correctly interprets it?\nI. '5493' identifies the Local Operating Unit that issued the LEI\nII. '00' occupies the reserved characters 5 and 6\nIII. 'QKDHYRRQH2MB' is the unique string assigned to the organisation by the LOU\nIV. '86' identifies the country of the legal entity",
+      "options": [
+        "I and III only",
+        "II, III and IV",
+        "I, II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "Characters 1 to 4 identify the LOU, 5 and 6 are reserved, 7 to 18 are the unique string and the final two characters are checksum digits, not a country code."
+    },
+    {
+      "id": "C05-051",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following most accurately distinguishes GLEIF from the LEI ROC?",
+      "options": [
+        "GLEIF is a coalition of regulators that mandates LEI use; the LEI ROC issues LEIs to firms on a cost-recovery basis",
+        "GLEIF accredits LEI issuers and maintains a database of all issued LEIs; the LEI ROC is a coalition of regulators and central banks encouraging wider use of the LEI",
+        "GLEIF registers BIC codes; the LEI ROC registers IBAN codes",
+        "GLEIF is an LOU sponsored by the FCA; the LEI ROC is the LOU operated by DTCC"
+      ],
+      "answer": 1,
+      "explanation": "The LEI ROC encourages expansion of LEI use, while GLEIF accredits LEI issuers and maintains the comprehensive database of issued codes."
+    },
+    {
+      "id": "C05-052",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following statements about Local Operating Units (LOUs) is correct according to the workbook?",
+      "options": [
+        "They must be sponsored by local regulators and assign and maintain LEIs on a cost-recovery basis; the LSE and DTCC are examples in the UK",
+        "They are branches of SWIFT that allocate BIC codes to new banks",
+        "They are appointed by each firm to maintain its clients' LEIs free of charge",
+        "They are national banking communities that set the length of the BBAN"
+      ],
+      "answer": 0,
+      "explanation": "LOUs are formed to aid global allocation of LEIs, sponsored by local regulators, operating on a cost-recovery basis; the LSE and DTCC are authorised UK examples."
+    },
+    {
+      "id": "C05-053",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A UK investment firm subject to MiFID II transaction reporting receives an order from a charitable trust client that is eligible for an LEI but has not obtained one. What is the consequence?",
+      "options": [
+        "The firm may execute and report the client's National Insurance Number instead",
+        "The firm may execute and must obtain the LEI within 30 days",
+        "The firm will not be able to execute transactions on the client's behalf",
+        "The firm may execute because charities are exempt from LEI requirements"
+      ],
+      "answer": 2,
+      "explanation": "Under MiFID II, firms must report an eligible client's LEI or they will not be able to execute transactions on its behalf; charities and trusts must apply for one."
+    },
+    {
+      "id": "C05-054",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following statements regarding responsibility for LEIs is correct according to the workbook?",
+      "options": [
+        "An investment firm must keep its own LEIs up to date but has no legal obligation to maintain its clients' LEIs",
+        "An investment firm is legally obliged to maintain all its clients' LEIs",
+        "GLEIF is responsible for keeping each investment firm's LEI up to date",
+        "Clients are responsible for obtaining LEIs for the firm's subsidiaries"
+      ],
+      "answer": 0,
+      "explanation": "The firm is responsible for ensuring its own LEIs are up to date; some offer to maintain clients' LEIs as a service, but there is no legal obligation."
+    },
+    {
+      "id": "C05-055",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following is NOT described in the workbook as an impact of the creation of the LEI?",
+      "options": [
+        "LEIs have replaced BIC codes on messages between trading parties and settlement agents",
+        "All firms need to obtain an LEI for each of their own legal entities and subsidiaries",
+        "Application systems need enhancing to record LEIs for the firm and eligible counterparties, including clients",
+        "Messaging and reporting software need enhancing to include LEIs in their content"
+      ],
+      "answer": 0,
+      "explanation": "The workbook lists obtaining LEIs, enhancing application systems and enhancing messaging/reporting software; the BIC code is still used on messages."
+    },
+    {
+      "id": "C05-056",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Apart from SSI information, which of the following must a firm record about each counterparty and client?",
+      "options": [
+        "The party's appetite for risk only if it is a counterparty",
+        "The commission scale that applies to that party",
+        "The party's EPIC code",
+        "The party's price calculation method"
+      ],
+      "answer": 1,
+      "explanation": "For each party the firm records name and address, confirmation addresses, country, credit limit, commission scale, party type and contact details."
+    },
+    {
+      "id": "C05-057",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following would a firm hold for a private investor but NOT for a professional investor?",
+      "options": [
+        "The date they commenced dealing with the firm",
+        "The date a client agreement was sent to them",
+        "Which fund manager or financial adviser acts for them",
+        "Their appetite for risk and how it was assessed"
+      ],
+      "answer": 3,
+      "explanation": "Private investors need the professional investor items plus the relationship type, risk appetite and how assessed, and connected account details."
+    },
+    {
+      "id": "C05-058",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm holds separate accounts for Mr John Smith, Mrs Jane Smith and a joint account for both, to make use of individual tax shelters, but manages the family's money as a whole. Which type of reference data captures this?",
+      "options": [
+        "Standing settlement instructions",
+        "Trading book hierarchy",
+        "Counterparty agreements",
+        "Connected account details"
+      ],
+      "answer": 3,
+      "explanation": "For private investors the firm holds connected account details, such as the Smiths' individual and joint accounts managed as a whole; this is Know Your Customer data."
+    },
+    {
+      "id": "C05-059",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "What does the workbook describe as the main driver of the automation process from the point of trade agreement to final settlement?",
+      "options": [
+        "Matching engines",
+        "Reference data repositories",
+        "Approved publication arrangements",
+        "Standing settlement instructions (SSIs)"
+      ],
+      "answer": 3,
+      "explanation": "SSIs are described as the main driver of automation from trade agreement to final settlement."
+    },
+    {
+      "id": "C05-060",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following statements about standing settlement instructions (SSIs) is correct according to the workbook?",
+      "options": [
+        "SSIs are used by retail clients only and are created during allocation",
+        "SSIs are chosen by the fund manager rather than the underlying investors",
+        "SSIs are only held by the sell-side firm, never by the fund manager",
+        "SSIs are used by institutional clients only and are not usually added to or changed by the confirmation, affirmation and allocation processes"
+      ],
+      "answer": 3,
+      "explanation": "SSIs are used by institutional clients only; they are not usually changed by confirmation/affirmation/allocation, and both sell-side firms and fund managers hold them."
+    },
+    {
+      "id": "C05-061",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A fund manager acts for a number of pension fund investors. Who chooses the settlement agent for each investor's trades?",
+      "options": [
+        "The fund manager",
+        "The sell-side broker",
+        "The CSD",
+        "The investors"
+      ],
+      "answer": 3,
+      "explanation": "Where a fund manager acts for a number of investors, it is the investors, not the fund manager, that choose their settlement agent."
+    },
+    {
+      "id": "C05-062",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "Euroclear Bank in Belgium is given in the workbook as an example of which type of settlement agent?",
+      "options": [
+        "A central securities depository (CSD)",
+        "An international central securities depository (ICSD)",
+        "A central counterparty (CCP)",
+        "A custodian bank"
+      ],
+      "answer": 1,
+      "explanation": "The workbook cites Euroclear UK & Ireland as a CSD and Euroclear Bank in Belgium as an ICSD."
+    },
+    {
+      "id": "C05-063",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "In an SSI record, what is the difference between the 'stock depot' and the 'cash nostro'?",
+      "options": [
+        "The stock depot holds the firm's cash; the cash nostro holds its securities",
+        "The stock depot is the trading party's own account; the cash nostro is the counterparty's account",
+        "The stock depot accepts or makes delivery of the asset for the trading party; the cash nostro accepts or makes payments for it",
+        "The stock depot is used for equities only; the cash nostro is used for bonds only"
+      ],
+      "answer": 2,
+      "explanation": "The stock depot is the settlement agent that accepts or makes delivery of the asset; the cash nostro is the settlement agent that accepts or makes payments."
+    },
+    {
+      "id": "C05-064",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "What is a firm's 'base currency' as described in the workbook's internal reference data?",
+      "options": [
+        "The currency in which most of its clients settle trades",
+        "The currency of the country with the most public holidays",
+        "The currency in which the firm produces its profit and loss account and values its holdings",
+        "The currency used to calculate the IBAN check digits"
+      ],
+      "answer": 2,
+      "explanation": "A firm investing in securities in many currencies values them in the currency in which it produces its P&L account, usually GBP for a UK firm and USD for a US firm."
+    },
+    {
+      "id": "C05-065",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm sets up a country table in its reference data. Which of the following are purposes of this table according to the workbook?\nI. To calculate its total risk exposure to any one country\nII. To apply limits by country\nIII. To comply with rules preventing certain investments being offered to residents of a particular country\nIV. To determine the default trade currency of each instrument",
+      "options": [
+        "I and II only",
+        "I, II and III",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "The country table allows the firm to calculate country exposure, apply country limits and comply with country-specific rules; trade currency is set in the markets table."
+    },
+    {
+      "id": "C05-066",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm begins trading in a Middle Eastern market where the working week includes Saturday or Sunday but not Friday. What additional reference data table may it need?",
+      "options": [
+        "A working days table in addition to its bank holidays table",
+        "A markets table in place of its bank holidays table",
+        "A trading book hierarchy table",
+        "A durable medium table"
+      ],
+      "answer": 0,
+      "explanation": "Some countries, mainly in the Middle East, work on Saturdays or Sundays but not Fridays, so firms may need a working days table as well as a bank holidays table."
+    },
+    {
+      "id": "C05-067",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "A firm notices an unusually high level of failed trades and unmatched settlement instructions, together with frequent queries about its reported trading P&L and interest income. According to the workbook, what is the most likely underlying cause?",
+      "options": [
+        "A failure of its MiFIR transaction reporting to the ARM",
+        "Insufficient COBS periodic statements to retail clients",
+        "Inaccurate reference data used in trade calculations and in determining settlement agents",
+        "Excessive use of a reference data repository"
+      ],
+      "answer": 2,
+      "explanation": "These are the two key risk indicators listed in section 1.9, both pointing to problems in maintaining and using reference data correctly."
+    },
+    {
+      "id": "C05-068",
+      "level": "intermediate",
+      "section": "1. Reference Information",
+      "question": "If two firms wish to trade bonds with each other, which template can their counterparty agreement refer to?",
+      "options": [
+        "The ISDA Master Agreement",
+        "COBS 16 Annex 2R",
+        "ICMA's GMRA 2011",
+        "RTS 22 of MiFIR"
+      ],
+      "answer": 2,
+      "explanation": "For bonds the counterparty agreement can refer to the International Capital Market Association's GMRA 2011; the ISDA Master Agreement is for swaps and other OTC derivatives."
+    },
+    {
+      "id": "C05-069",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Two firms wish to trade OTC derivatives under the ISDA Master Agreement. How do they tailor the agreement to their own relationship?",
+      "options": [
+        "By amending the wording of the pre-printed Master Agreement itself",
+        "By sending SWIFT confirmations that override the Master Agreement",
+        "By registering their amendments with the LEI ROC",
+        "By selecting options in a manually produced schedule, which may also modify sections of the pre-printed Master Agreement"
+      ],
+      "answer": 3,
+      "explanation": "The ISDA Master Agreement is a pre-printed form not itself amended except for the parties' names; the parties select options in a schedule and may modify sections there."
+    },
+    {
+      "id": "C05-070",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Which of the following statements about clients and counterparties is correct according to the workbook?",
+      "options": [
+        "Regulation gives counterparties a higher level of protection because they trade larger amounts",
+        "Central banks and governments are always classed as clients",
+        "Counterparty agreements must comply with COBS 16.3 periodic statement rules",
+        "Regulation gives clients a higher level of protection than counterparties, as counterparties are treated as fellow professionals"
+      ],
+      "answer": 3,
+      "explanation": "Counterparties (other sell-side firms and, in bond markets, central banks and governments) are fellow professionals, so clients receive greater regulatory protection."
+    },
+    {
+      "id": "C05-071",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "According to the workbook, which of the following form part of the essence of a client agreement?\nI. It accurately describes the services the firm will supply\nII. It accurately describes how the firm will be remunerated\nIII. It describes the client's investment objectives and any investment constraints\nIV. It guarantees the client a minimum investment return",
+      "options": [
+        "I, II and III",
+        "I and II only",
+        "II, III and IV",
+        "I, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Client agreements describe services, remuneration, the information supplied as evidence, the client's consent and objectives/constraints; there is no guaranteed return."
+    },
+    {
+      "id": "C05-072",
+      "level": "advanced",
+      "section": "1. Reference Information",
+      "question": "Under the UK regulator's definition of 'durable medium', which of the following would NOT normally qualify?",
+      "options": [
+        "Paper",
+        "A DVD",
+        "The hard drive of the recipient's computer on which email is stored",
+        "An internet website that does not meet the criteria in the definition"
+      ],
+      "answer": 3,
+      "explanation": "Durable media include paper, CD-ROMs, DVDs and the recipient's hard drive storing email, but not internet websites unless they fulfil the definition's criteria."
+    },
+    {
+      "id": "C05-073",
+      "level": "intermediate",
+      "section": "2. The Trade Agreement Process",
+      "question": "When a sell-side firm trades equities with a buy-side firm, what are the three stages of trade agreement?",
+      "options": [
+        "Execution, clearing and settlement",
+        "Matching, netting and settlement",
+        "Confirmation, affirmation and allocation",
+        "Confirmation, reconciliation and reporting"
+      ],
+      "answer": 2,
+      "explanation": "With professional investors in equities, sell-side firms use the three-stage process of confirmation, affirmation and allocation."
+    },
+    {
+      "id": "C05-074",
+      "level": "advanced",
+      "section": "2. The Trade Agreement Process",
+      "question": "A sell-side firm executes a trade for a retail investor. What is the normal trade agreement process?",
+      "options": [
+        "The firm sends a trade confirmation, which the retail client does not normally respond to unless there is a problem",
+        "The firm and the client mutually exchange confirmations",
+        "The client must affirm the trade through a central matching engine",
+        "The client sends allocations to the firm before settlement"
+      ],
+      "answer": 0,
+      "explanation": "For retail investors the firm sends a trade confirmation, which is not normally responded to unless there is a problem."
+    },
+    {
+      "id": "C05-075",
+      "level": "advanced",
+      "section": "2. The Trade Agreement Process",
+      "question": "Under MiFID II Article 59, a firm that has executed an order for a client (other than for portfolio management) must provide a confirmation by when and in what form?",
+      "options": [
+        "On a durable medium, no later than the first business day following execution",
+        "By SWIFT message, within one minute of execution",
+        "On the firm's website, within five business days",
+        "In the next six-monthly periodic statement"
+      ],
+      "answer": 0,
+      "explanation": "Article 59 requires confirmation on a durable medium no later than the first business day following order execution."
+    },
+    {
+      "id": "C05-076",
+      "level": "intermediate",
+      "section": "2. The Trade Agreement Process",
+      "question": "For which types of trade is the 'mutual exchange of confirmations' method used extensively?",
+      "options": [
+        "Institutional equity block trades requiring allocation",
+        "Retail equity trades executed on the LSE",
+        "Foreign exchange, money market trades and OTC derivatives such as swaps",
+        "Exchange-traded futures cleared through a CCP"
+      ],
+      "answer": 2,
+      "explanation": "Mutual exchange of confirmations is used extensively for FX, money market trades and OTC derivatives such as swaps."
+    },
+    {
+      "id": "C05-077",
+      "level": "advanced",
+      "section": "2. The Trade Agreement Process",
+      "question": "Under mutual exchange of confirmations, Firm A and Firm B each read the other's confirmation and find that the trade details agree. What happens next?",
+      "options": [
+        "Both firms must send affirmations to a central matching engine",
+        "Firm B must send allocations to Firm A",
+        "Both firms must report the matched confirmation to an APA",
+        "There is no need for any further communication between the parties"
+      ],
+      "answer": 3,
+      "explanation": "If the details agree there is no need for further communication; if they disagree, one party takes the matter up with the other."
+    },
+    {
+      "id": "C05-078",
+      "level": "advanced",
+      "section": "2. The Trade Agreement Process",
+      "question": "Which statement most accurately describes how the mutual exchange of confirmations changed from about 1990 onwards?",
+      "options": [
+        "Confirmations moved from SWIFT to post, telex and fax",
+        "Confirmations were replaced entirely by exchange-provided matching engines",
+        "Confirmations were no longer needed because SSIs were stored centrally",
+        "Confirmations were sent as SWIFT messages and software compared them, with unmatched items forwarded to an exceptions queue"
+      ],
+      "answer": 3,
+      "explanation": "Until the late 1980s confirmations went by post, telex or fax and were checked manually; from about 1990 SWIFT messages and matching software were used, with exceptions queued."
+    },
+    {
+      "id": "C05-079",
+      "level": "intermediate",
+      "section": "2. The Trade Agreement Process",
+      "question": "Who has traditionally provided matching engines to automate confirmation matching between member firms?",
+      "options": [
+        "Custodian banks",
+        "Approved reporting mechanisms",
+        "Investment exchanges and clearing houses",
+        "Index providers"
+      ],
+      "answer": 2,
+      "explanation": "Matching engines have been provided by investment exchanges and clearing houses for many years to automate confirmation matching between members."
+    },
+    {
+      "id": "C05-080",
+      "level": "advanced",
+      "section": "2. The Trade Agreement Process",
+      "question": "Which of the following were limitations of traditional matching engines provided by exchanges and clearing houses?\nI. They did not connect exchange member firms with non-member firms\nII. They did not support the confirmation/affirmation/allocation model\nIII. They did not store SSIs\nIV. They did not compare trade reports in real time",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, II and III",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Traditional engines compared trade reports in real time, but did not connect members with non-members, support confirmation/affirmation/allocation or store SSIs."
+    },
+    {
+      "id": "C05-081",
+      "level": "advanced",
+      "section": "2. The Trade Agreement Process",
+      "question": "Which of the following statements about TRAX is correct according to the workbook?",
+      "options": [
+        "It was launched by Omgeo in 2002 to support block trades and allocations",
+        "It is an FCA-approved APA for equity trade reports",
+        "It applies to bonds and repo transactions and compares the settlement instructions supplied by each party",
+        "It is used for mutual exchange of FX confirmations by fax"
+      ],
+      "answer": 2,
+      "explanation": "TRAX, marketed by Xtrakter (a MarketAxess subsidiary), applies to bonds and repos and compares each party's settlement instructions; Omgeo launched CTM."
+    },
+    {
+      "id": "C05-082",
+      "level": "advanced",
+      "section": "2. The Trade Agreement Process",
+      "question": "A fund manager wants a central matching engine that involves the buy-side community, supports block trades and allocations, and enables SSIs to be shared automatically with brokers and custodians worldwide. Which system described in the workbook fits?",
+      "options": [
+        "Omgeo's Central Trade Manager (CTM)",
+        "TRAX",
+        "UnaVista",
+        "A reference data repository"
+      ],
+      "answer": 0,
+      "explanation": "Omgeo launched CTM in 2002 as a central matching engine involving the buy-side, supporting block trades and allocations and sharing accurate SSIs."
+    },
+    {
+      "id": "C05-083",
+      "level": "intermediate",
+      "section": "2. The Trade Agreement Process",
+      "question": "When a sell-side firm deals with a market counterparty, which two trade agreement practices are possible?",
+      "options": [
+        "Confirmation, affirmation and allocation",
+        "A one-way trade confirmation that is not responded to",
+        "Mutual exchange of confirmations, or the use of a matching engine",
+        "Transaction reporting to an ARM, or trade reporting to an APA"
+      ],
+      "answer": 2,
+      "explanation": "With market counterparties there are two possible practices: mutual exchange of confirmations or the use of a matching engine."
+    },
+    {
+      "id": "C05-084",
+      "level": "advanced",
+      "section": "2. The Trade Agreement Process",
+      "question": "Which of the following is a technology requirement for a BUY-side firm, rather than a sell-side firm, in the trade agreement process according to the workbook?",
+      "options": [
+        "The technology to send confirmations for all asset classes in which it trades",
+        "The technology to communicate with the matching engine of an exchange of which it is a member",
+        "The technology to support institutional equity sales via central matching engines when customers require it",
+        "The technology to send affirmations and allocations to the sell-side"
+      ],
+      "answer": 3,
+      "explanation": "Buy-side firms need to match confirmations, send affirmations and allocations and track confirmations; sending confirmations and exchange connectivity are sell-side requirements."
+    },
+    {
+      "id": "C05-085",
+      "level": "intermediate",
+      "section": "3. Reporting to Regulators",
+      "question": "What is the primary aim of MiFIR post-trade 'trade reports'?",
+      "options": [
+        "To allow the regulator to detect market abuse privately",
+        "To confirm trade details between buyer and seller",
+        "To provide clients with periodic statements of account",
+        "To provide market price transparency through near real-time public broadcasts of trade data"
+      ],
+      "answer": 3,
+      "explanation": "Trade reports are near real-time broadcasts of trade data primarily aimed at providing market price transparency; transaction reports go privately to the regulator."
+    },
+    {
+      "id": "C05-086",
+      "level": "advanced",
+      "section": "3. Reporting to Regulators",
+      "question": "An investment firm executes an off-exchange trade in a corporate bond (a non-equity instrument). Under MiFIR post-trade transparency rules, how and when must it be made public?",
+      "options": [
+        "Reported to an ARM no later than the close of the following working day",
+        "Made public by the trading venue within one minute of execution",
+        "Reported to an APA as near to real time as possible, but within 5 minutes of execution",
+        "Reported to the FCA within the first business day following execution"
+      ],
+      "answer": 2,
+      "explanation": "Off-exchange trades are reported to an APA; under RTS 2, non-equity trades must be reported as close to real time as possible but within 5 minutes (equities within one minute under RTS 1)."
+    },
+    {
+      "id": "C05-087",
+      "level": "advanced",
+      "section": "3. Reporting to Regulators",
+      "question": "Which of the following statements about MiFIR post-trade transparency reports is correct?",
+      "options": [
+        "Reports are single sided, with reporting responsibility determined by a hierarchy of each side's role in the market for the instrument",
+        "Both counterparties must report every off-exchange trade to the APA",
+        "On-exchange transactions must be reported by both members to an APA",
+        "Reports must always be made within one minute regardless of asset class"
+      ],
+      "answer": 0,
+      "explanation": "Only one counterparty reports, determined by a hierarchy of roles; on-exchange trades are published by the venues and timescales vary by asset class."
+    },
+    {
+      "id": "C05-088",
+      "level": "advanced",
+      "section": "3. Reporting to Regulators",
+      "question": "Which of the following most accurately distinguishes trade reports from transaction reports under MiFIR?",
+      "options": [
+        "Trade reports go privately to the regulator; transaction reports are published by APAs",
+        "Trade reports are made under RTS 22; transaction reports are made under RTS 1 and RTS 2",
+        "Trade reports apply only to retail clients; transaction reports apply only to wholesale clients",
+        "Trade reports are for public dissemination to provide price transparency; transaction reports are private reports to the regulator used to identify market abuse"
+      ],
+      "answer": 3,
+      "explanation": "Trade reports (RTS 1 and 2) are public; transaction reports (RTS 22) are private data for the regulator, which uses them mainly to identify market abuse and for surveillance."
+    },
+    {
+      "id": "C05-089",
+      "level": "advanced",
+      "section": "3. Reporting to Regulators",
+      "question": "A UK investment firm executes a transaction for a retail client on a trading venue on Monday. Under RTS 22 of MiFIR, what is its transaction reporting obligation?",
+      "options": [
+        "Report complete and accurate details to the competent authority as quickly as possible and no later than the close of Tuesday",
+        "No report is needed because the trade was executed on a trading venue",
+        "No report is needed because the client is a retail client",
+        "Report to an APA within one minute of execution"
+      ],
+      "answer": 0,
+      "explanation": "The RTS 22 obligation applies whether or not the trade is on a trading venue and whether the client is retail or wholesale, with reports due by the close of the following working day."
+    },
+    {
+      "id": "C05-090",
+      "level": "advanced",
+      "section": "3. Reporting to Regulators",
+      "question": "Which of the following are included in MiFIR transaction reports according to the workbook?\nI. The quantity, dates and times of execution and transaction prices\nII. A designation to identify the client\nIII. A designation to identify the persons and computer algorithms responsible for the investment decision and execution\nIV. The counterparty's standing settlement instructions",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, II and III",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Transaction reports include instrument names and numbers, quantity, execution dates/times, prices, client designation and the persons and algorithms responsible; SSIs are not included."
+    },
+    {
+      "id": "C05-091",
+      "level": "intermediate",
+      "section": "3. Reporting to Regulators",
+      "question": "By which routes may MiFIR transaction reports be submitted?",
+      "options": [
+        "Only via an approved publication arrangement (APA)",
+        "Only via the trading venue on which the trade was executed",
+        "Only via a central matching engine such as CTM",
+        "Directly to the firm's national competent authority (NCA) or via an approved reporting mechanism (ARM)"
+      ],
+      "answer": 3,
+      "explanation": "Transaction reports may be made directly to the NCA or via an ARM such as UnaVista."
+    },
+    {
+      "id": "C05-092",
+      "level": "advanced",
+      "section": "3. Reporting to Regulators",
+      "question": "Which of the following is on the FCA's list of approved publication arrangements (APAs) but NOT on its list of approved reporting mechanisms (ARMs) as given in the workbook?",
+      "options": [
+        "Cboe Europe ltd",
+        "Bloomberg Data Reporting Services ltd",
+        "London Stock Exchange plc",
+        "Xtrakter ltd"
+      ],
+      "answer": 0,
+      "explanation": "Bloomberg and the LSE appear on both lists and Xtrakter is an ARM; Cboe Europe, Tradeweb and MarketAxess Post-Trade appear only as APAs."
+    },
+    {
+      "id": "C05-093",
+      "level": "advanced",
+      "section": "3. Reporting to Regulators",
+      "question": "A firm's transaction report is rejected by the ARM. Which of the four technology implication areas of regulatory reporting is designed to deal with this?",
+      "options": [
+        "Ensuring trade capture systems record all required data such as ISINs and decision-makers",
+        "Operational processes ensuring all transactions are sent and received, with rejections trapped immediately and managed to closure",
+        "Robust business rules to guarantee that the correct transactions are reported",
+        "Technology integration so reports are sent automatically within prescribed timelines"
+      ],
+      "answer": 1,
+      "explanation": "The fourth area is operational processes that ensure all transactions are sent and received by the APA/ARM and that rejections are trapped and managed to closure."
+    },
+    {
+      "id": "C05-094",
+      "level": "intermediate",
+      "section": "4. Reporting to Customers",
+      "question": "What primarily governs precisely what information is supplied to customers, at what frequency and by which media?",
+      "options": [
+        "The client agreement or counterparty agreement",
+        "The firm's reference data repository",
+        "The ISDA Master Agreement only",
+        "The matching engine rules of the exchange"
+      ],
+      "answer": 0,
+      "explanation": "Section 4.1 states that reporting content, frequency and media are governed by the client or counterparty agreement, which reflects regulatory and tax requirements."
+    },
+    {
+      "id": "C05-095",
+      "level": "advanced",
+      "section": "4. Reporting to Customers",
+      "question": "Under COBS 16 Annex 2R, which of the following must be included in the periodic statement for a retail client?\nI. The cash balance at the beginning and end of the reporting period\nII. The total fees and charges, itemising at least total management fees and total execution costs\nIII. A comparison of performance with any agreed benchmark\nIV. A performance attribution analysis by asset allocation, sector choice and security selection",
+      "options": [
+        "I and II only",
+        "I, II and III",
+        "I, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Cash balances, itemised fees and charges and the benchmark comparison are mandatory contents; performance attribution is a commercial demand, not a regulatory minimum."
+    },
+    {
+      "id": "C05-096",
+      "level": "advanced",
+      "section": "4. Reporting to Customers",
+      "question": "A retail client asks how often it will receive periodic statements under COBS 16.3.2. Which response is correct?",
+      "options": [
+        "At least once a year, with quarterly statements available for a fee",
+        "Monthly, unless the client opts out in writing",
+        "Only when a transaction has taken place in the period",
+        "At least once every six months, and the client is entitled to insist on statements every three months"
+      ],
+      "answer": 3,
+      "explanation": "Statements must be sent at least every six months; clients may insist on three-monthly statements and must be told of this right."
+    },
+    {
+      "id": "C05-097",
+      "level": "advanced",
+      "section": "4. Reporting to Customers",
+      "question": "A retail client's account has had no transactions for the whole of the last six-month period. Under COBS 16.3.2, what must the firm do?",
+      "options": [
+        "It must still send the six-monthly statement",
+        "It need not send any statement until a transaction occurs",
+        "It must send a statement every three months instead",
+        "It need not send the six-monthly statement, but it must still send an annual statement"
+      ],
+      "answer": 3,
+      "explanation": "There is no need to send a six-monthly or three-monthly statement if there are no transactions to report, but an annual statement must still be sent."
+    },
+    {
+      "id": "C05-098",
+      "level": "advanced",
+      "section": "4. Reporting to Customers",
+      "question": "COBS 16.3.3 requires trade confirmations to retail clients to be issued by the close of the business day after the trade date. What technology implication does the workbook identify?",
+      "options": [
+        "A requirement to report each trade to an APA within one minute",
+        "A requirement to store all confirmations on the firm's website only",
+        "A daily requirement to pull data from systems and interface to a reporting solution, in real time or by batch, with regulatory implications if it fails",
+        "A requirement to obtain an LEI for each retail client"
+      ],
+      "answer": 2,
+      "explanation": "The next-business-day deadline can create a daily need to extract data and interface to a reporting solution, with regulatory implications if the process fails."
+    },
+    {
+      "id": "C05-099",
+      "level": "intermediate",
+      "section": "4. Reporting to Customers",
+      "question": "Which customer report shows all dividends, coupons, bank account interest and other income for the period?",
+      "options": [
+        "Income statement",
+        "Capital cash statement",
+        "Corporate actions statement",
+        "Capital gains tax report"
+      ],
+      "answer": 0,
+      "explanation": "The income statement shows dividends, coupons, bank interest and other income; the capital cash statement shows cash balance and movements."
+    },
+    {
+      "id": "C05-100",
+      "level": "advanced",
+      "section": "4. Reporting to Customers",
+      "question": "A professional investor demands that its UK equity fund's performance is compared with the FTSE 100 index and that the report explains why the portfolio achieved its return. What does this require of the technology department?",
+      "options": [
+        "A connection to an ARM to submit transaction reports",
+        "A central matching engine supporting block trades and allocations",
+        "A working days table for each index provider",
+        "Interfaces to source data from index providers, comparison software and software to calculate performance attribution formulae"
+      ],
+      "answer": 3,
+      "explanation": "Benchmark comparison needs index provider interfaces and comparison software; performance attribution, which breaks down returns by asset allocation, sector choice and security selection, needs calculation software."
+    }
+  ]
+}

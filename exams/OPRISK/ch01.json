@@ -1,0 +1,1405 @@
+{
+ "chapter": 1,
+ "questions": [
+  {
+   "id": "C01-001",
+   "level": "intermediate",
+   "section": "1. Introduction",
+   "question": "In which chapters of the workbook are operational risk and the more important aspects of its management described in detail?",
+   "options": [
+    "Chapters 3, 4 and 5",
+    "Chapters 1, 2 and 3",
+    "Chapters 4, 5 and 6",
+    "Chapters 2, 3 and 4"
+   ],
+   "answer": 0,
+   "explanation": "The introduction states that operational risk and important aspects of its management are covered in detail in chapters 3, 4 and 5."
+  },
+  {
+   "id": "C01-002",
+   "level": "intermediate",
+   "section": "1. Introduction",
+   "question": "Which of the following lists the four common categories of risk described in the workbook?",
+   "options": [
+    "Credit, market, liquidity and operational",
+    "Credit, legal, liquidity and operational",
+    "Market, liquidity, strategic and operational",
+    "Credit, market, reputational and operational"
+   ],
+   "answer": 0,
+   "explanation": "The four common categories are credit, market, liquidity and operational risk; reputational, strategic and legal risk are among the wider risks considered under ERM."
+  },
+  {
+   "id": "C01-003",
+   "level": "intermediate",
+   "section": "1. Introduction",
+   "question": "Of the four common risk categories, which one does the workbook focus on particularly, giving only a brief contextual overview of the other three?",
+   "options": [
+    "Credit risk",
+    "Operational risk",
+    "Market risk",
+    "Liquidity risk"
+   ],
+   "answer": 1,
+   "explanation": "The workbook provides a brief overview of credit, market and liquidity risk and focuses particularly on operational risk."
+  },
+  {
+   "id": "C01-004",
+   "level": "advanced",
+   "section": "1. Introduction",
+   "question": "Which of the following does the opening chapter set out to cover?\nI. Why risk is a concern in all industries and walks of life\nII. Where operational risk fits into the overall picture\nIII. High-profile events highlighting the need to manage operational risk\nIV. The calculation of regulatory capital for operational risk",
+   "options": [
+    "I, III and IV only",
+    "I and II only",
+    "II, III and IV only",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "The chapter introduces the basics of risk, where operational risk fits and high-profile events; capital calculation is not part of this chapter."
+  },
+  {
+   "id": "C01-005",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "In the airline example, how many major consequences of an aircraft crash in service are identified?",
+   "options": [
+    "Four",
+    "Five",
+    "Six",
+    "Three"
+   ],
+   "answer": 1,
+   "explanation": "The workbook lists five major consequences, from loss of lives through to damage to reputation."
+  },
+  {
+   "id": "C01-006",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which of the following is NOT one of the major consequences of an in-service aircraft crash listed in the airline example?",
+   "options": [
+    "Financial loss from destruction of the aircraft",
+    "Loss of passenger confidence and lower revenues",
+    "Financial loss arising from subsequent litigation",
+    "An increase in the airline's regulatory capital"
+   ],
+   "answer": 3,
+   "explanation": "The five consequences are loss of lives, loss from destruction of the aircraft, litigation losses, loss of passenger confidence and reputational damage; regulatory capital is not mentioned."
+  },
+  {
+   "id": "C01-007",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Drawing the parallel with the airline industry, in what form do the consequences of operational risk generally occur in financial services?",
+   "options": [
+    "Regulatory capital shortfalls and insolvency",
+    "Loss of life or physical injury",
+    "Increased market price volatility",
+    "Financial loss or reputational damage"
+   ],
+   "answer": 3,
+   "explanation": "In financial services the consequences generally take the form of financial loss or reputational damage, which firms counter with risk control procedures."
+  },
+  {
+   "id": "C01-008",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Investor X describes risk as the chance of permanent capital loss; Investor Y describes it as volatility in market price. Which statement is correct?",
+   "options": [
+    "X's view is the BCBS definition of market risk",
+    "Only X is right, as risk has a single agreed definition in finance",
+    "Both views exist, and Y's view equates to temporary capital loss",
+    "Y's view equates to permanent loss after inflation"
+   ],
+   "answer": 2,
+   "explanation": "There is no single definition of risk: some see it as permanent capital loss, others as price volatility, ie, temporary capital loss."
+  },
+  {
+   "id": "C01-009",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "Why has the financial services industry increasingly focused on the measurement and management of operational risk?",
+   "options": [
+    "High-profile losses due to operational failures",
+    "Regulators abandoned risk-based supervision of banks and insurers",
+    "Market risk tools became too costly to run",
+    "Credit risk could no longer be modelled"
+   ],
+   "answer": 0,
+   "explanation": "Following a number of high-profile losses due to operational failures, the industry increasingly focused on operational risk."
+  },
+  {
+   "id": "C01-010",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "The Concise Oxford English Dictionary definition of risk quoted in the workbook is:",
+   "options": [
+    "The chance or possibility of damages, loss, injury or other adverse consequences",
+    "The variability of outcomes, both favourable and adverse, around the expected result",
+    "The certainty of damages, loss or injury arising from a known future event",
+    "The probability that inadequate processes, people or systems will cause loss"
+   ],
+   "answer": 0,
+   "explanation": "The quoted definition refers to the chance or possibility of damages, loss, injury or other adverse consequences; the last option echoes the BCBS operational risk definition."
+  },
+  {
+   "id": "C01-011",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "When applying the dictionary definition to risk management, 'chance' refers to:",
+   "options": [
+    "The upside potential of a risky activity",
+    "The likelihood or probability of a future event",
+    "The financial impact of a loss already suffered",
+    "The severity of an event once it occurs"
+   ],
+   "answer": 1,
+   "explanation": "Chance is the likelihood or probability of an event happening in the future; the event has not yet happened."
+  },
+  {
+   "id": "C01-012",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Why is it significant for risk management that a risk event 'has not yet happened'?",
+   "options": [
+    "Action taken today may reduce the chance of it occurring",
+    "Its adverse consequences become upside instead",
+    "No action is needed until the event occurs",
+    "Its eventual impact can then be measured with complete certainty"
+   ],
+   "answer": 0,
+   "explanation": "Because the event is only one of several possible future outcomes, people can act today to reduce the chance of it occurring."
+  },
+  {
+   "id": "C01-013",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "Which category does the workbook describe as the fundamental risk in finance?",
+   "options": [
+    "Liquidity risk",
+    "Market risk",
+    "Operational risk",
+    "Credit risk"
+   ],
+   "answer": 3,
+   "explanation": "Credit risk is described as the fundamental risk in finance because banks' traditional business is lending money in return for interest."
+  },
+  {
+   "id": "C01-014",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A bank is considering loans to two borrowers, one of whom has a much higher risk profile. Based on the workbook's description of credit risk, which statement is correct?",
+   "options": [
+    "The bank must decline the higher-risk borrower outright",
+    "The bank can charge the higher-risk borrower a higher rate",
+    "The higher-risk loan carries only liquidity risk",
+    "Both borrowers must pay the same rate so as to avoid market risk"
+   ],
+   "answer": 1,
+   "explanation": "Lenders accept credit risk in exchange for revenue, and the higher the borrower's risk profile, the higher the interest rate banks can charge."
+  },
+  {
+   "id": "C01-015",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A broker agrees a trade, but the counterparty fails to deliver the agreed asset on time. Which risk category does this primarily illustrate?",
+   "options": [
+    "Funding liquidity risk",
+    "Credit risk",
+    "Asset liquidity risk",
+    "Market risk"
+   ],
+   "answer": 1,
+   "explanation": "Credit risk also exists between trade counterparties: the risk that a counterparty does not pay or deliver the asset agreed on time."
+  },
+  {
+   "id": "C01-016",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A trader knows today's market value of a commodity portfolio but is uncertain what it will be worth a week from today. Which risk does the trader face?",
+   "options": [
+    "Market risk",
+    "Funding liquidity risk",
+    "Credit risk",
+    "Operational risk"
+   ],
+   "answer": 0,
+   "explanation": "Market risk is manifested by exposure to the uncertain market value of a portfolio, exactly the workbook's trader example."
+  },
+  {
+   "id": "C01-017",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "In simple terms, at what point is an investor exposed to market risk?",
+   "options": [
+    "Only once the purchase of the product has been settled",
+    "As soon as a financial product is purchased",
+    "When the product is eventually sold",
+    "Only when prices exceed the risk appetite"
+   ],
+   "answer": 1,
+   "explanation": "An investor is exposed to market risk as soon as a financial product is purchased; it is intrinsic in all markets and products."
+  },
+  {
+   "id": "C01-018",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A bank cannot meet its short-term financial obligations, including settling transactions, because it has insufficient cash. Which term best describes this risk?",
+   "options": [
+    "Funding liquidity risk",
+    "Asset liquidity risk",
+    "Market risk",
+    "Credit risk"
+   ],
+   "answer": 0,
+   "explanation": "Firm or funding liquidity risk is the risk of not meeting short-term obligations due to insufficient cash; asset liquidity risk concerns selling assets."
+  },
+  {
+   "id": "C01-019",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A fund must sell a holding urgently but can only do so well below its current market value because the market lacks liquidity. Which risk has crystallised?",
+   "options": [
+    "Asset liquidity risk",
+    "Firm liquidity risk",
+    "Credit risk",
+    "Funding liquidity risk"
+   ],
+   "answer": 0,
+   "explanation": "Asset liquidity risk is the risk of loss from being unable to sell an asset at or near its current market value due to lack of market liquidity."
+  },
+  {
+   "id": "C01-020",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which of the following terms are used for the risk that a firm cannot meet its short-term obligations due to insufficient cash?\nI. Firm liquidity risk\nII. Funding liquidity risk\nIII. Asset liquidity risk\nIV. Market risk",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "II and III only",
+    "I and III only"
+   ],
+   "answer": 0,
+   "explanation": "This is sometimes called firm liquidity risk or funding liquidity risk, to differentiate it from asset liquidity risk."
+  },
+  {
+   "id": "C01-021",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "Which body formally defines operational risk as 'the risk of loss resulting from inadequate or failed internal processes, people and systems or from external events'?",
+   "options": [
+    "The Basel Committee on Banking Supervision",
+    "The Financial Conduct Authority",
+    "The Prudential Regulation Authority (PRA)",
+    "The Securities Exchange Commission"
+   ],
+   "answer": 0,
+   "explanation": "The quoted definition of operational risk is the formal definition of the Basel Committee on Banking Supervision (BCBS)."
+  },
+  {
+   "id": "C01-022",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which of the following are sources of loss within the formal BCBS definition of operational risk?\nI. Inadequate or failed internal processes\nII. People\nIII. Strategic decisions\nIV. External events",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "I, II and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "The BCBS definition covers internal processes, people and systems, and external events; strategic decisions relate to strategic risk."
+  },
+  {
+   "id": "C01-023",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which statement correctly contrasts operational risk with credit, market and liquidity risk?",
+   "options": [
+    "Operational risks are specific to the firm in question",
+    "Operational risk is uncorrelated with other risks",
+    "Credit risk is specific to each firm, unlike market risk",
+    "Operational risk is driven mainly by the wider economic environment"
+   ],
+   "answer": 0,
+   "explanation": "Credit, market and liquidity risk may be a function of the broader economic environment, whereas operational risks are firm-specific; there is a strong correlation between them."
+  },
+  {
+   "id": "C01-024",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "When something goes wrong at a firm and it suffers a credit or market loss, what does the workbook say about operational risk?",
+   "options": [
+    "The operational loss is always the larger part",
+    "There is often an operational risk impact as well",
+    "Only external events give an operational impact",
+    "Operational risk is then excluded from the loss"
+   ],
+   "answer": 1,
+   "explanation": "There is a strong correlation between operational risk and the other categories, so there is often an operational impact in addition to credit, market or liquidity impacts."
+  },
+  {
+   "id": "C01-025",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "For financial services regulators, the increased awareness of managing risk has come to mean:",
+   "options": [
+    "Setting capital rules for each bank",
+    "Banning new product development",
+    "Adopting risk-based supervision",
+    "Replacing firms' risk managers"
+   ],
+   "answer": 2,
+   "explanation": "For regulators, managing risk has come to mean adopting risk-based supervision; for banks, capital risk has become a key issue."
+  },
+  {
+   "id": "C01-026",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "Traditionally, what was the primary risk for banks?",
+   "options": [
+    "Liquidity risk from funding",
+    "Operational risk from systems",
+    "Credit risk from lending",
+    "Market risk from trading"
+   ],
+   "answer": 2,
+   "explanation": "Credit risk from lending was traditionally the primary risk; market risk gained attention as banks entered new markets and products."
+  },
+  {
+   "id": "C01-027",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Financial institutions developed sophisticated tools to manage market risk in recent decades. What drove this, and to which other risk were the methods later adapted?",
+   "options": [
+    "Regulatory fines for losses; liquidity risk modelling",
+    "The huge rewards of its upside; credit risk modelling",
+    "The huge rewards of its upside; operational risk modelling",
+    "Regulatory fines for losses; credit risk modelling"
+   ],
+   "answer": 1,
+   "explanation": "The tools were driven by the huge rewards involved in market risk's upside and were modified to allow the modelling of credit risk."
+  },
+  {
+   "id": "C01-028",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "Operational risk management is concerned principally with:",
+   "options": [
+    "Identifying, assessing, measuring and managing inherent weaknesses in a firm's operational workings",
+    "Ensuring sufficient cash is held to meet all short-term financial obligations",
+    "Forecasting and hedging movements in the market value of the trading portfolios held by the firm's dealers",
+    "Assessing borrowers' risk profiles and setting interest rates to reflect them"
+   ],
+   "answer": 0,
+   "explanation": "Operational risk management is principally about identifying, assessing, measuring and managing inherent weaknesses in operational workings; the others describe market, credit and liquidity risk."
+  },
+  {
+   "id": "C01-029",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which of the following are listed as activities common across financial institutions that are prone to operational risk events?\nI. Trading and dealing\nII. Investor relations\nIII. Payments and treasury\nIV. Data entry and data maintenance",
+   "options": [
+    "I and III only",
+    "I, II and IV only",
+    "II, III and IV only",
+    "I, III and IV only"
+   ],
+   "answer": 3,
+   "explanation": "Trading and dealing, payments and treasury, and data entry and data maintenance are on the list; investor relations is not."
+  },
+  {
+   "id": "C01-030",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A MiFID investment firm incorrectly reports transactions to the FCA because information is not passed accurately between its systems. Under which source of deficiency does the workbook's table place this example?",
+   "options": [
+    "Information systems",
+    "Human error",
+    "Internal controls environment",
+    "Systems failure"
+   ],
+   "answer": 0,
+   "explanation": "The table uses this MiFID transaction reporting example under information systems: incorrect or missing information held within, or passed between, key systems."
+  },
+  {
+   "id": "C01-031",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A firm sees internal fraud rise because staff who initiate payments can also approve and execute them. Which source of deficiency does this illustrate?",
+   "options": [
+    "Internal controls",
+    "Information systems",
+    "Human error",
+    "Lack of (or poor) governance"
+   ],
+   "answer": 0,
+   "explanation": "This is the table's internal controls example: inappropriately designed controls, including a lack of segregation of duties."
+  },
+  {
+   "id": "C01-032",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A member of staff keys a manual payment of £1,000,000 instead of £100,000. Under which source of deficiency does the workbook place this?",
+   "options": [
+    "Information systems",
+    "Human error",
+    "Systems failure",
+    "Internal controls"
+   ],
+   "answer": 1,
+   "explanation": "The keying error is the table's human error example, which could cause missed deadlines, fines, compensation claims and rework."
+  },
+  {
+   "id": "C01-033",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Internal software linking directly to external banking systems fails, preventing settlement of market transactions. Which source of deficiency is this?",
+   "options": [
+    "External events",
+    "Information systems",
+    "Human error",
+    "Systems failure"
+   ],
+   "answer": 3,
+   "explanation": "The table cites the failure of internal software linked to external banking systems as its systems failure example."
+  },
+  {
+   "id": "C01-034",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A known control weakness is not acted on, leading to recurring control failures and regulatory breaches. Which source of deficiency does this illustrate?",
+   "options": [
+    "External events",
+    "Human error",
+    "Internal controls",
+    "Lack of (or poor) governance"
+   ],
+   "answer": 3,
+   "explanation": "The table uses this as its governance example: appropriate and timely governance intervention would have identified the firm was outside its risk appetite."
+  },
+  {
+   "id": "C01-035",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A cyber attack compromises an online trading firm's systems, so clients cannot close out positions and suffer losses. Under which source does the workbook place this?",
+   "options": [
+    "Internal controls",
+    "Systems failure",
+    "External events",
+    "Information systems"
+   ],
+   "answer": 2,
+   "explanation": "The cyber attack example appears under external events in the workbook's table."
+  },
+  {
+   "id": "C01-036",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "In the workbook's governance example, what would appropriate and timely governance intervention have achieved?",
+   "options": [
+    "Removed the need for independent challenge",
+    "Eliminated the risk of any regulatory scrutiny",
+    "Identified the firm was outside its risk appetite",
+    "Moved responsibility for the controls to the external auditor"
+   ],
+   "answer": 2,
+   "explanation": "Timely intervention would have identified the firm was acting outside its risk appetite and charged those responsible to fix the root cause or escalate."
+  },
+  {
+   "id": "C01-037",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "According to the workbook's table, lack of (or poor) governance could lead to which of the following?\nI. Poor decision making\nII. Inadequate policies or procedures\nIII. A lack of independent challenge\nIV. Clients unable to access a secure online platform",
+   "options": [
+    "II, III and IV only",
+    "I, II and III only",
+    "I, III and IV only",
+    "I and II only"
+   ],
+   "answer": 1,
+   "explanation": "Poor governance could lead to poor decision making, inadequate policies or procedures and a lack of independent challenge; platform access is the external events example."
+  },
+  {
+   "id": "C01-038",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Under the 'structured process' aspect of risk management, which of the following activities are involved?\nI. Identifying risks\nII. Assessing risks\nIII. Monitoring and reporting risks\nIV. Eliminating all risks",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "I, II and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "A structured process involves identifying, assessing, controlling, monitoring, reporting and mitigating risks where possible; risk cannot be eliminated entirely."
+  },
+  {
+   "id": "C01-039",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "According to the 'reducing the likelihood' aspect, the likelihood of a risk being realised can be eliminated completely only if:",
+   "options": [
+    "Controls are designed with full segregation of duties between staff",
+    "The activity to which the risk relates is not undertaken",
+    "The risk is recorded and assessed in a risk register",
+    "The firm's governing body accepts the residual risk"
+   ],
+   "answer": 1,
+   "explanation": "Likelihood can be reduced but not eliminated, unless the related activity is not undertaken at all."
+  },
+  {
+   "id": "C01-040",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "A firm has foreknowledge that a loss-making event may occur but takes no action to prevent it or mitigate its consequences. Which aspect of risk management is it failing to meet?",
+   "options": [
+    "A structured process",
+    "Reducing the likelihood",
+    "Implementation",
+    "Acceptable levels"
+   ],
+   "answer": 2,
+   "explanation": "Implementation requires a proactive or preventative approach; there is little benefit in foreknowledge of a loss event if no action is taken."
+  },
+  {
+   "id": "C01-041",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Identifying acceptable levels of risk involves balancing which of the following?",
+   "options": [
+    "Credit risk against market risk exposures",
+    "The likelihood of risk against its elimination",
+    "The downside of risk with the benefits of the upside",
+    "Regulatory capital requirements against shareholder dividends"
+   ],
+   "answer": 2,
+   "explanation": "Identifying acceptable levels involves understanding and balancing the downside of risk with the potential benefits of the upside."
+  },
+  {
+   "id": "C01-042",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "In April 2014, the FCA fined Invesco for exposing investors to higher levels of risk than they had been led to expect. How much was the fine?",
+   "options": [
+    "£5 million",
+    "£34 million",
+    "£1.89 million",
+    "£18.6 million"
+   ],
+   "answer": 3,
+   "explanation": "Invesco was fined £18.6 million; around £5 million was the approximate customer loss."
+  },
+  {
+   "id": "C01-043",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "During which period did Invesco expose investors to higher levels of risk than they had been led to expect?",
+   "options": [
+    "January 2011 to December 2016",
+    "2005 to 2009",
+    "May 2008 to November 2012",
+    "2014 to 2016"
+   ],
+   "answer": 2,
+   "explanation": "The higher exposure occurred between May 2008 and November 2012; 2005-2009 is the Barclays LIBOR period and 2014-2016 the Raphael's Bank period."
+  },
+  {
+   "id": "C01-044",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which of the following failings were identified at Invesco?\nI. It did not comply with investment limits\nII. It failed to monitor whether trades were fairly allocated between funds\nIII. It lacked processes to assess outsourced business continuity risks\nIV. Staff used off-channel messaging to avoid regulatory scrutiny",
+   "options": [
+    "II and IV only",
+    "I, III and IV only",
+    "I, II and III only",
+    "I and II only"
+   ],
+   "answer": 3,
+   "explanation": "Invesco breached investment limits and failed to monitor fair trade allocation; III relates to Raphael's Bank and IV to the WhatsApp fines."
+  },
+  {
+   "id": "C01-045",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "The FCA found that Invesco had not always recorded trades on time. What risk did this create?",
+   "options": [
+    "Some funds may have lost in allocations",
+    "Trades went unreported to the regulator",
+    "Clients could not access their accounts",
+    "Funds could have been wrongly priced"
+   ],
+   "answer": 3,
+   "explanation": "Late trade recording meant funds could have been wrongly priced; disadvantage to some funds arose from the separate allocation-monitoring failure."
+  },
+  {
+   "id": "C01-046",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "How did Invesco's use of derivatives breach the rules that applied to its funds?",
+   "options": [
+    "It introduced leverage, which the firm was not allowed to do",
+    "It used derivatives without any form of client consent",
+    "It reported its derivative trades late to the regulator under EMIR",
+    "It used derivatives to manipulate a benchmark rate"
+   ],
+   "answer": 0,
+   "explanation": "By using derivatives Invesco introduced leverage into its funds although it was not allowed to use derivatives in this way."
+  },
+  {
+   "id": "C01-047",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "Payment Protection Insurance (PPI) was designed to:",
+   "options": [
+    "Protect lenders against a fall in interest rates",
+    "Meet loan and card repayments if the borrower could not",
+    "Compensate borrowers for mis-sold investment funds",
+    "Insure borrowers' deposits and savings against the failure of their bank"
+   ],
+   "answer": 1,
+   "explanation": "PPI was designed to meet repayments on loans and credit cards should the borrower die, become ill or disabled, lose their job or otherwise be unable to repay."
+  },
+  {
+   "id": "C01-048",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "Surveys in 2008 showed approximately what proportion of UK PPI policyholders did not know they had been sold a PPI policy?",
+   "options": [
+    "25%",
+    "60%",
+    "40%",
+    "50%"
+   ],
+   "answer": 2,
+   "explanation": "Surveys in 2008 showed approximately 40% of UK PPI policyholders did not know they had been sold a policy."
+  },
+  {
+   "id": "C01-049",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Why were borrowers in financial hardship unlikely to question the PPI policy sold alongside their credit?",
+   "options": [
+    "They assumed refusing it would reduce their chance of credit",
+    "The regulator had approved PPI as a mandatory product",
+    "The policy cost was shown clearly within the quoted loan interest rate",
+    "They were told the policy was free of any cost"
+   ],
+   "answer": 0,
+   "explanation": "Borrowers in hardship needed the loan and assumed that declining the protection would diminish their chance of gaining credit."
+  },
+  {
+   "id": "C01-050",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "What did the workbook note about the commission earned on PPI sales?",
+   "options": [
+    "It was paid by the borrower directly to the lender",
+    "It was capped by the regulator at the level of interest on the loan",
+    "It often exceeded the interest earned on the credit itself",
+    "It was refunded whenever the borrower made a claim"
+   ],
+   "answer": 2,
+   "explanation": "The commission on a PPI policy was often greater than the interest the lender earned by granting the credit facility."
+  },
+  {
+   "id": "C01-051",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "The London Interbank Offered Rate (LIBOR) is described as:",
+   "options": [
+    "A fixed rate set monthly by the Bank of England for interbank loans",
+    "A weekly benchmark of yields on UK government bonds held by banks",
+    "An average rate calculated daily from submissions by major London banks",
+    "The rate charged by the FCA on fines paid late by member banks"
+   ],
+   "answer": 2,
+   "explanation": "LIBOR is an average interest rate calculated daily through submissions by major banks in London."
+  },
+  {
+   "id": "C01-052",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Why did some banks falsely over- or understate their LIBOR submissions?\nI. To profit on certain trades\nII. To appear more creditworthy than they were\nIII. To reduce their regulatory capital charge\nIV. To meet internal sales targets",
+   "options": [
+    "II and IV only",
+    "I and II only",
+    "I, II and III only",
+    "I and III only"
+   ],
+   "answer": 1,
+   "explanation": "Banks falsified rates to profit on certain trades or to give a false impression of creditworthiness."
+  },
+  {
+   "id": "C01-053",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "If the banks submitting LIBOR rates feel more confident about the financial system, what would be expected to happen to their submissions?",
+   "options": [
+    "They would submit a higher interest rate",
+    "They would submit a lower interest rate",
+    "They would stop submitting any rates",
+    "Their submissions would be unchanged"
+   ],
+   "answer": 1,
+   "explanation": "Greater confidence in the financial system leads to lower submitted rates, and vice versa, which is why LIBOR is a gauge of system health."
+  },
+  {
+   "id": "C01-054",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which statement correctly describes the fine disclosed by Barclays in 2012 in connection with LIBOR?",
+   "options": [
+    "£290 million by the FCA, for rigging LIBOR in 2008-2012",
+    "£290 million by the PRA, for rigging LIBOR in 2005-2012",
+    "£185 million by the FSA, for rigging LIBOR in 2005-2009",
+    "£290 million by the FSA, for rigging LIBOR in 2005-2009"
+   ],
+   "answer": 3,
+   "explanation": "Barclays was fined £290 million by the then regulator, the FSA, for rigging LIBOR between 2005 and 2009."
+  },
+  {
+   "id": "C01-055",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Why could LIBOR manipulation affect the prices of products banks had sold to clients?",
+   "options": [
+    "LIBOR was used to value every listed equity in London",
+    "LIBOR was the benchmark for many swaps and structured products",
+    "LIBOR set the commission rate on payment protection policies",
+    "LIBOR determined the size of regulatory fines on banks"
+   ],
+   "answer": 1,
+   "explanation": "LIBOR was the benchmark rate for many derivatives, such as swaps and structured products, so banks could influence prices of products sold to clients."
+  },
+  {
+   "id": "C01-056",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which statement about the January 2016 cyber attack on HSBC is correct?",
+   "options": [
+    "Systems were breached and customers' payment credentials were stolen",
+    "Hackers withdrew funds through SWIFT before being detected",
+    "Systems were not breached, but online banking became unavailable",
+    "Customer accounts were migrated to a new digital platform"
+   ],
+   "answer": 2,
+   "explanation": "HSBC defended the DDoS attack and its systems were not breached, but customers could not access online accounts or make payments."
+  },
+  {
+   "id": "C01-057",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which best describes the losses HSBC suffered from the 2016 DDoS attack?",
+   "options": [
+    "Compensation for clients unable to close out positions",
+    "A direct loss of funds stolen through fraudulent payments",
+    "A regulatory fine for failing to report the attack",
+    "No direct loss; reputational damage and resilience costs"
+   ],
+   "answer": 3,
+   "explanation": "There was no direct loss; indirect losses included reputational damage and the cost of enhancing system resilience."
+  },
+  {
+   "id": "C01-058",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "The timing of the HSBC DDoS attack coincided with which of the following?",
+   "options": [
+    "The bank's migration of customers on to a proprietary digital platform",
+    "Christmas eve, when prepaid card transactions were at their busiest",
+    "A weekend when the bank's internal printers had been switched off",
+    "The first post-Christmas pay date and the January self-assessment deadline"
+   ],
+   "answer": 3,
+   "explanation": "The attack was timed for a busy period: the first pay date after Christmas and the self-assessment tax deadline at the end of January."
+  },
+  {
+   "id": "C01-059",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "In the 2016 cyber attack on the central bank of Bangladesh, how much did the criminals manage to withdraw?",
+   "options": [
+    "Over $320 million",
+    "Over $80 million",
+    "Over $950 million",
+    "Over $185 million"
+   ],
+   "answer": 1,
+   "explanation": "The attackers attempted to steal over $950 million but managed to withdraw over $80 million."
+  },
+  {
+   "id": "C01-060",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "In the Bank of Bangladesh attack, which internal control did the criminals switch off?",
+   "options": [
+    "Segregation of duties between payment initiators and approvers",
+    "The SWIFT messaging link to the Federal Bank of New York",
+    "Fraud notifications sent to the bank's account holders",
+    "Printers used to print transfer instructions for manual review"
+   ],
+   "answer": 3,
+   "explanation": "The criminals turned off the internal printers used to print all money transfer instructions, which were then manually reviewed."
+  },
+  {
+   "id": "C01-061",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "In the Bank of Bangladesh case, suspicion about the transactions was first raised by:",
+   "options": [
+    "SWIFT, after detecting payments to fictitious entities",
+    "The Federal Bank of New York, partly due to a spelling mistake",
+    "Banks in Sri Lanka, after receiving unusually large sums from Bangladesh",
+    "The bank's own staff once the printers were restored"
+   ],
+   "answer": 1,
+   "explanation": "The Federal Bank of New York raised suspicion, partly due to a spelling mistake in the recipient's name; the bank only learned the extent once printers were restored."
+  },
+  {
+   "id": "C01-062",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "In the Bank of Bangladesh attack, to entities in which countries were the fraudulent SWIFT payments directed?",
+   "options": [
+    "Bangladesh and the Philippines",
+    "Sri Lanka and the Philippines",
+    "The Philippines and the US",
+    "Sri Lanka and Bangladesh"
+   ],
+   "answer": 1,
+   "explanation": "Transactions were initiated via SWIFT to a number of fictitious entities in Sri Lanka and the Philippines."
+  },
+  {
+   "id": "C01-063",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "How much was Wells Fargo fined in September 2016 over the fraudulent opening of client accounts?",
+   "options": [
+    "$320 million",
+    "$80 million",
+    "$200 million",
+    "$185 million"
+   ],
+   "answer": 3,
+   "explanation": "Wells Fargo was fined $185 million; $320 million was the 2019 class action settlement."
+  },
+  {
+   "id": "C01-064",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "At Wells Fargo, what was the process known as 'pinning'?",
+   "options": [
+    "Pinning clients' contact details to their staff member's profile",
+    "Requiring a manager's PIN before any new account was opened",
+    "Locking client accounts until unexpected fees had been paid",
+    "Resetting a client's security PIN to 0000 to control the account"
+   ],
+   "answer": 3,
+   "explanation": "Pinning involved resetting the client's security PIN to 0000, allowing staff to access and control the account."
+  },
+  {
+   "id": "C01-065",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which of the following statements about the Wells Fargo case are correct?\nI. Over 5,000 employees were fired over 2011-16 for opening accounts without consent\nII. A class action was settled for $320 million in February 2019\nIII. The fraud was first uncovered by an internal whistleblower\nIV. Employees replaced clients' contact details with their own",
+   "options": [
+    "I and II only",
+    "I, III and IV only",
+    "I, II and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "The fraud was discovered when clients noticed unexpected fees, not via a whistleblower; the other statements are correct."
+  },
+  {
+   "id": "C01-066",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "Merrill Lynch was fined £34 million in October 2017 for:",
+   "options": [
+    "Rigging LIBOR submissions over four years",
+    "Repeated EMIR transaction reporting failures",
+    "Mis-selling payment protection insurance",
+    "Poor oversight of outsourced card services"
+   ],
+   "answer": 1,
+   "explanation": "The fine related to repeated EMIR transaction reporting failures after two prior final notices from the FCA."
+  },
+  {
+   "id": "C01-067",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Why did the regulator increase the fine on Merrill Lynch by 60%?",
+   "options": [
+    "Customers lost money because trades were wrongly priced",
+    "Contractors deliberately falsified the trade reports",
+    "The issues were concealed rather than identified internally",
+    "Lack of controls over three years and repeated offending"
+   ],
+   "answer": 3,
+   "explanation": "The lack of appropriate controls over the three-year period, coupled with the repeated nature of the offence, increased the fine by 60%; the issues were in fact identified internally."
+  },
+  {
+   "id": "C01-068",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "What caused over 68 million Merrill Lynch ETD trades not to be reported to the regulator?",
+   "options": [
+    "A cyber attack that disabled the link used for transaction reporting",
+    "Staff keying the market leg instead of the client leg",
+    "A static data table with incorrect information on reportability",
+    "Delays in migrating clients on to a new digital platform"
+   ],
+   "answer": 2,
+   "explanation": "A static data table containing incorrect information was used to identify whether trades were reportable."
+  },
+  {
+   "id": "C01-069",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "For which of the following was Merrill Lynch criticised in relation to its EMIR reporting?\nI. Delaying implementation until three months before the regulatory deadline\nII. Relying on a large number of external contractors\nIII. Failing to identify the issues internally\nIV. Inadequate systems testing",
+   "options": [
+    "I and II only",
+    "I, III and IV only",
+    "II, III and IV only",
+    "I, II and IV only"
+   ],
+   "answer": 3,
+   "explanation": "Merrill Lynch was criticised for late implementation, reliance on contractors and inadequate testing; the issues were identified internally."
+  },
+  {
+   "id": "C01-070",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "TSB's 2018 IT migration followed its separation from which group?",
+   "options": [
+    "HSBC Group",
+    "Barclays Group",
+    "Lloyds Banking Group",
+    "Wells Fargo Group"
+   ],
+   "answer": 2,
+   "explanation": "TSB migrated customers to its own platform as part of its separation from the Lloyds Banking Group in September 2018."
+  },
+  {
+   "id": "C01-071",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "During TSB's 2018 migration, approximately how many customers lost access to online and mobile banking?",
+   "options": [
+    "3,000",
+    "10,000",
+    "5 million",
+    "1.9 million"
+   ],
+   "answer": 3,
+   "explanation": "Of five million customers migrated, 1.9 million lost access; over 10,000 fraud incidents were reported during the outage."
+  },
+  {
+   "id": "C01-072",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Why did the FCA start an investigation into TSB following its migration problems?",
+   "options": [
+    "It had failed to oversee an outsourced provider of its card services",
+    "It had refused to compensate clients for the fraud",
+    "Concerns it had downplayed the issues and responded slowly",
+    "It had reported transactions inaccurately under EMIR"
+   ],
+   "answer": 2,
+   "explanation": "The FCA was concerned TSB had been downplaying the issues and had not responded quickly enough; TSB committed that clients would not be out of pocket."
+  },
+  {
+   "id": "C01-073",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "What did the investigation into GAM's Absolute Return Bond Fund manager conclude?",
+   "options": [
+    "No breaches of policy, and the whistleblower's claims were rejected",
+    "Material client detriment from leverage introduced by using derivatives",
+    "No material client detriment, but dealing and inducement policy breaches",
+    "Material client losses from trades not being recorded on time"
+   ],
+   "answer": 2,
+   "explanation": "The investigation found no material client detriment but breaches of dealing and inducement policies."
+  },
+  {
+   "id": "C01-074",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "What were the consequences for GAM following the 2018 whistleblower case?",
+   "options": [
+    "A joint FCA and PRA fine for outsourcing failures",
+    "A $2 billion SEC fine for off-channel communications",
+    "Fund outflows, liquidation and a management restructure",
+    "Wind-down of the whole firm after it failed to attract a buyer"
+   ],
+   "answer": 2,
+   "explanation": "Large outflows led to liquidation and a restructure that reduced the autonomy of investment staff; the wind-down after failing to find a buyer was Raphael's Bank."
+  },
+  {
+   "id": "C01-075",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "In May 2018 the FCA and PRA jointly fined Raphael's Bank £1.89 million for:",
+   "options": [
+    "Mis-selling prepaid cards to vulnerable retail clients",
+    "Failing to defend against a denial-of-service attack",
+    "Flaws in its management and oversight of outsourcing risk",
+    "Breaching its dealing and inducement policies"
+   ],
+   "answer": 2,
+   "explanation": "Raphael's Bank was fined for flaws in its overall management and oversight of outsourcing risk from board level down."
+  },
+  {
+   "id": "C01-076",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "How did Raphael's Bank's outsourcing risks crystallise?",
+   "options": [
+    "Over 3,000 customers could not use prepaid cards for 8 hours",
+    "1.9 million customers lost access to online banking",
+    "Its outsourced provider over-charged card clients for five years",
+    "Hackers sent payments to fictitious entities via SWIFT"
+   ],
+   "answer": 0,
+   "explanation": "An incident at its third-party supplier left over 3,000 customers unable to use prepaid cards for eight hours on Christmas eve 2015."
+  },
+  {
+   "id": "C01-077",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which statement about Raphael's Bank is correct?",
+   "options": [
+    "It was fined by the PRA in 2015 and wound down in 2019",
+    "It was fined by the FCA in 2014 and sold in 2018",
+    "It was fined by the PRA in 2016 and sold in 2019",
+    "It was fined by the SEC in 2015 and wound down in 2019"
+   ],
+   "answer": 0,
+   "explanation": "Raphael's was previously fined by the PRA in 2015 for outsourcing oversight failures and was wound down in 2019 after failing to attract a buyer."
+  },
+  {
+   "id": "C01-078",
+   "level": "intermediate",
+   "section": "2. What is Risk?",
+   "question": "In September 2022, the SEC fined multiple banks a total of $2 billion for:",
+   "options": [
+    "Opening accounts without consent",
+    "Rigging interest rate benchmarks",
+    "Pervasive off-channel communications",
+    "Repeated transaction reporting failures"
+   ],
+   "answer": 2,
+   "explanation": "The SEC fines related to 'pervasive off-channel communications' such as WhatsApp, which breached record-keeping requirements."
+  },
+  {
+   "id": "C01-079",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Why do messaging apps such as WhatsApp breach record-keeping requirements when used for business communications?",
+   "options": [
+    "They store messages on the firm's own systems for too long",
+    "They became compulsory for remote working during lockdowns",
+    "They are routinely targeted by distributed denial-of-service attacks",
+    "They are decentralised and messages can be permanently deleted"
+   ],
+   "answer": 3,
+   "explanation": "Their decentralised nature and the ability to permanently delete messages mean they cannot easily be accessed or monitored by firms."
+  },
+  {
+   "id": "C01-080",
+   "level": "advanced",
+   "section": "2. What is Risk?",
+   "question": "Which incident in the workbook most directly illustrates the failure to manage outsourcing risk?",
+   "options": [
+    "GAM",
+    "HSBC",
+    "Raphael's Bank",
+    "TSB"
+   ],
+   "answer": 2,
+   "explanation": "Raphael's Bank was fined for flaws in oversight of outsourcing risk; TSB's failure arose from its own platform migration."
+  },
+  {
+   "id": "C01-081",
+   "level": "intermediate",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "Enterprise risk management is also commonly referred to as:",
+   "options": [
+    "Operational or residual risk management",
+    "Integrated or firm-wide risk management",
+    "Strategic or tactical risk management",
+    "Systemic or sector-wide risk management"
+   ],
+   "answer": 1,
+   "explanation": "ERM is also called integrated risk management or firm-wide risk management because it is a structured, consistent and continuous process across the organisation."
+  },
+  {
+   "id": "C01-082",
+   "level": "intermediate",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "One of ERM's main aims is to:",
+   "options": [
+    "Maximise the upside of market risk by trading more complex products",
+    "Protect shareholder value by integrating the management of all disparate risks",
+    "Transfer all of the firm's operational risks to third parties through outsourcing",
+    "Replace individual risk specialists with a single central risk model"
+   ],
+   "answer": 1,
+   "explanation": "One of ERM's main aims is to protect shareholder value by integrating the management of all the disparate risks of a portfolio of businesses."
+  },
+  {
+   "id": "C01-083",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "Which of the following are among the four practical objectives of ERM?\nI. Holistic risk identification and assessment\nII. Improved decision making based on total risk exposure\nIII. Stronger risk governance\nIV. Elimination of all operational losses",
+   "options": [
+    "I, II and III only",
+    "I, III and IV only",
+    "I and II only",
+    "II, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "The four objectives are holistic identification and assessment, improved decision making, stronger risk governance and an enhanced internal controls environment."
+  },
+  {
+   "id": "C01-084",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "Which ERM objective ensures the firm has a common understanding of risk and risk language and robust mitigations for known risks?",
+   "options": [
+    "Improved decision making",
+    "Stronger risk governance",
+    "Holistic risk identification",
+    "Enhanced internal controls environment"
+   ],
+   "answer": 3,
+   "explanation": "The enhanced internal controls environment objective covers a common understanding of risk and risk language and robust mitigations."
+  },
+  {
+   "id": "C01-085",
+   "level": "intermediate",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "The ERM objective of stronger risk governance ensures:",
+   "options": [
+    "Clear accountability to manage risk proactively across the firm",
+    "Risk considerations are built into setting the business strategy",
+    "Risk assessment is aligned with the overall process",
+    "Robust mitigations are in place for all known risks"
+   ],
+   "answer": 0,
+   "explanation": "Stronger risk governance ensures clear accountability to manage the consequences of risk proactively across the firm in an integrated manner."
+  },
+  {
+   "id": "C01-086",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "A firm's board starts to build an understanding of total risk exposure into the setting of its business strategy. Which ERM objective is it pursuing?",
+   "options": [
+    "Enhanced internal controls environment",
+    "Improved decision making",
+    "Holistic risk identification and assessment",
+    "Stronger risk governance"
+   ],
+   "answer": 1,
+   "explanation": "Improved decision making is based on understanding total risk exposure, ensuring risk is built into setting the business strategy."
+  },
+  {
+   "id": "C01-087",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "What distinguishes ERM from other risk-management processes?",
+   "options": [
+    "It concentrates solely on operational risk",
+    "It integrates the management of all risks in one framework",
+    "Its objectives differ from other risk processes",
+    "It manages each risk type in its own separate silo and system"
+   ],
+   "answer": 1,
+   "explanation": "ERM's objectives are common to any risk process; the difference is that it integrates all risks with a common framework, approach and systems."
+  },
+  {
+   "id": "C01-088",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "ERM uses a common framework and approach for the management of all of the following risks EXCEPT:",
+   "options": [
+    "ESG risk",
+    "Business risk",
+    "Systemic risk",
+    "Strategic risk"
+   ],
+   "answer": 2,
+   "explanation": "ERM's list covers market, credit, liquidity, operational, reputational, legal and compliance, strategic, ESG and business risk; systemic risk is not on it."
+  },
+  {
+   "id": "C01-089",
+   "level": "intermediate",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "Reputational risk is the risk that:",
+   "options": [
+    "Market fluctuations reduce profitability",
+    "External perception of the organisation is damaged",
+    "The firm fails to comply with regulations",
+    "The firm's strategy is poorly designed"
+   ],
+   "answer": 1,
+   "explanation": "Reputational risk is the risk that the external perception of an organisation is damaged, leading to loss of trust, business and share price."
+  },
+  {
+   "id": "C01-090",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "A firm loses a regulatory permission and faces legal proceedings after failing to comply with applicable regulations. Which ERM risk category does this illustrate?",
+   "options": [
+    "Business risk",
+    "Strategic risk",
+    "Legal and compliance risk",
+    "Reputational risk"
+   ],
+   "answer": 2,
+   "explanation": "Legal and compliance risks relate to legal claims, regulatory sanctions such as loss of permissions, and proceedings from failing to comply with laws or regulations."
+  },
+  {
+   "id": "C01-091",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "A firm fails to reach its goals because its strategy could not adapt to regulatory and economic changes. Which risk is this?",
+   "options": [
+    "Business risk",
+    "Market risk",
+    "Legal and compliance risk",
+    "Strategic risk"
+   ],
+   "answer": 3,
+   "explanation": "Strategic risk is that the firm does not reach its goals due to strategic decisions, including a strategy unable to adapt to a changing environment."
+  },
+  {
+   "id": "C01-092",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "How does ESG risk relate to reputational risk?",
+   "options": [
+    "It is closely related but extends to financial or operational impacts",
+    "It is unrelated, as it concerns only environmental factors",
+    "It replaces reputational risk within the ERM framework",
+    "It is a narrower subset of reputational risk, limited to reputational harm"
+   ],
+   "answer": 0,
+   "explanation": "ESG risk is closely related to reputational risk but extends beyond reputational harm to financial or operational impacts of poor (or poorly perceived) ESG practices."
+  },
+  {
+   "id": "C01-093",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "Increased competition and economic changes steadily erode a firm's profitability, threatening in extremis to cause it to fail. Which ERM risk category best describes this?",
+   "options": [
+    "Market risk",
+    "Business risk",
+    "Strategic risk",
+    "Reputational risk"
+   ],
+   "answer": 1,
+   "explanation": "Business risk is the risk that internal or external factors such as competition or economic changes negatively impact profitability and could cause the firm to fail."
+  },
+  {
+   "id": "C01-094",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "At present, much of the effort involved in ERM is concentrated on:",
+   "options": [
+    "Building separate models for each type of risk",
+    "Reducing the size of the risk management function",
+    "Calculating capital for market and credit risk",
+    "Understanding how different risk types interrelate"
+   ],
+   "answer": 3,
+   "explanation": "Much ERM effort is in understanding interrelationships between risk types and improving how risk specialists work together on the overall picture."
+  },
+  {
+   "id": "C01-095",
+   "level": "intermediate",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "How does the workbook characterise ERM for financial institutions?",
+   "options": [
+    "As a replacement for risk-based supervision",
+    "As a mandatory regulatory capital model",
+    "As the next major strategic step forward",
+    "As an approach limited to operational risk"
+   ],
+   "answer": 2,
+   "explanation": "ERM is described as the next major strategic step forward for financial institutions to help them manage risk."
+  },
+  {
+   "id": "C01-096",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "Which of the following are listed as areas and challenges to consider when implementing an effective ERM policy?\nI. Whether the firm has a common process and understanding of risk management\nII. Whether risk teams understand how each risk area impacts others\nIII. Whether the risk function's budget has been minimised\nIV. Whether business plans include measures to mitigate risks and/or maximise opportunities",
+   "options": [
+    "I, II and IV only",
+    "II, III and IV only",
+    "I and II only",
+    "I, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "The challenges include a common process, cross-risk understanding and plans that mitigate risks or maximise opportunities; the function should be adequately resourced, not minimised."
+  },
+  {
+   "id": "C01-097",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "Why does the workbook say risk teams need sufficient understanding of how each risk area impacts others?",
+   "options": [
+    "To reduce the number of risks in the risk register",
+    "To allow each team to operate fully independently",
+    "To remove the need for reporting to senior levels",
+    "To provide adequate challenge to business decisions"
+   ],
+   "answer": 3,
+   "explanation": "Understanding cross-risk impacts allows risk teams to provide adequate challenge to business decisions."
+  },
+  {
+   "id": "C01-098",
+   "level": "intermediate",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "A risk register is best described as:",
+   "options": [
+    "A regulator's public list of firms subject to enforcement action",
+    "A record of the capital set aside for each category of risk",
+    "A log of all losses and near misses that have already crystallised within the firm",
+    "A central record of all individual known risks identified by the firm"
+   ],
+   "answer": 3,
+   "explanation": "The risk register acts as a central record or database for all the individual known risks the firm has identified."
+  },
+  {
+   "id": "C01-099",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "Which of the following would typically be detailed in a firm's risk register for each risk?\nI. The source and nature of the risk\nII. The regulator's capital charge for the risk\nIII. The existing countermeasures available\nIV. The profit expected from the risk's upside",
+   "options": [
+    "I and III only",
+    "I and II only",
+    "I, III and IV only",
+    "II and III only"
+   ],
+   "answer": 0,
+   "explanation": "For each risk the register details source and nature, treatment options and existing countermeasures, usually with impact and likelihood assessments."
+  },
+  {
+   "id": "C01-100",
+   "level": "advanced",
+   "section": "3. Enterprise Risk Management (ERM)",
+   "question": "Which statement about a risk register is correct?",
+   "options": [
+    "It may be kept as a written register or a spreadsheet",
+    "It must be held in a specialist risk database approved by the regulator",
+    "It excludes the likelihood of the risk occurring",
+    "It records only risks that have already occurred"
+   ],
+   "answer": 0,
+   "explanation": "The risk register may appear in different media, eg, a written register or a spreadsheet, and usually assesses both impact and likelihood."
+  }
+ ]
+}

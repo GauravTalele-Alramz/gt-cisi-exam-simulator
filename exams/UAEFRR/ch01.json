@@ -1,0 +1,1405 @@
+{
+ "chapter": 1,
+ "questions": [
+  {
+   "id": "C01-001",
+   "level": "intermediate",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Where was the SCA incorporated as a public authority under Federal Law No. 4 of 2000?",
+   "options": [
+    "Dubai, as the State’s main financial centre",
+    "Sharjah",
+    "Abu Dhabi, the State’s capital",
+    "In each emirate that hosts a licensed market"
+   ],
+   "answer": 2,
+   "explanation": "Federal Law No. 4 of 2000 incorporated the SCA as a public authority in Abu Dhabi, the State’s capital, although it may establish branches or offices to supervise the licensed markets."
+  },
+  {
+   "id": "C01-002",
+   "level": "intermediate",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "To which body does the SCA report?",
+   "options": [
+    "The UAE Central Bank",
+    "The Ministry of Economy",
+    "The boards of directors of the licensed markets",
+    "The Cabinet of Ministers"
+   ],
+   "answer": 3,
+   "explanation": "The SCA has a separate legal personality with financial and administrative independence, and it reports to the Cabinet of Ministers."
+  },
+  {
+   "id": "C01-003",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "The SCA may do all of the following EXCEPT:",
+   "options": [
+    "Establish branches or offices to supervise the licensed markets",
+    "Form specialist technical committees and specify their remuneration",
+    "Join relevant Arab and international organisations and federations",
+    "Own or issue securities"
+   ],
+   "answer": 3,
+   "explanation": "The SCA may not enter into commercial activities, have private interests in any undertaking, or own or issue securities; the other actions are permitted, the committees and international links being powers under Article 4."
+  },
+  {
+   "id": "C01-004",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Which of the following are objectives of the SCA under Federal Law No. 4 of 2000?\nI. Ensuring that prices are determined by means of supply and demand\nII. Developing investment awareness by conducting research and reporting the findings\nIII. Ensuring financial and economic stability\nIV. Guaranteeing a minimum return on savings invested in securities",
+   "options": [
+    "I and III only",
+    "II and IV only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Statements I to III are listed objectives; the SCA protects investors by establishing the bases for sound and just dealings, not by guaranteeing returns."
+  },
+  {
+   "id": "C01-005",
+   "level": "intermediate",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Under Article 4 of Federal Law No. 4 of 2000, the regulations the SCA proposes on the licensing and monitoring of markets are issued by:",
+   "options": [
+    "Resolution of the Cabinet of Ministers",
+    "Resolution of the SCA board of directors",
+    "Federal decree on the proposal of the SCA chairman",
+    "Resolution of the boards of the licensed markets"
+   ],
+   "answer": 0,
+   "explanation": "Under Article 4, the SCA proposes regulations on its own functioning, on market licensing and monitoring, and on listing matters, and all of these are issued by resolution of the Cabinet of Ministers."
+  },
+  {
+   "id": "C01-006",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Under Article 4 of Federal Law No. 4 of 2000, which area is covered by regulations that the SCA creates in consultation and coordination with the licensed markets, rather than proposing them for issue by the Cabinet of Ministers?",
+   "options": [
+    "The functioning of the SCA",
+    "Arbitration in disputes arising from trading in securities and commodities",
+    "The licensing and monitoring of the markets",
+    "Acceptance, listing and suspension of the listing of securities"
+   ],
+   "answer": 1,
+   "explanation": "Rules on market functioning, brokers, trading and settlement, membership, disclosure and arbitration are created with the markets; the other three areas are proposed by the SCA and issued by Cabinet resolution (Article 4)."
+  },
+  {
+   "id": "C01-007",
+   "level": "intermediate",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Apart from the chief executive, for what period are SCA board members appointed?",
+   "options": [
+    "Four years, renewable once",
+    "Three years, renewable once",
+    "Four years, renewable without limit",
+    "Five years, non-renewable"
+   ],
+   "answer": 0,
+   "explanation": "With the exception of the chief executive, SCA board members are appointed for four years, and the appointment can be renewed once."
+  },
+  {
+   "id": "C01-008",
+   "level": "intermediate",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "During an SCA board member’s term of office, their spouse buys shares in a listed company. What must the board member do?",
+   "options": [
+    "Declare the change in writing within one week of becoming aware of it",
+    "Declare the change in writing within one month of becoming aware of it",
+    "Declare the change verbally at the next board meeting",
+    "Declare it only at the end of their term of office"
+   ],
+   "answer": 0,
+   "explanation": "Board members must declare securities held by themselves, their spouse and minor children, and any change must be declared in writing within one week of their becoming aware of it."
+  },
+  {
+   "id": "C01-009",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Which of the following events result in the immediate termination of an SCA board member’s membership?\nI. Conviction of an offence of dishonour or breach of trust\nII. Failure to attend two consecutive meetings with an acceptable excuse\nIII. Bankruptcy\nIV. Failure to attend three consecutive meetings without an acceptable excuse",
+   "options": [
+    "I and III only",
+    "I, III and IV only",
+    "II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 1,
+   "explanation": "Membership is forfeited on conviction for dishonour or breach of trust, bankruptcy, or missing three consecutive meetings without an acceptable excuse; absences with an acceptable excuse do not trigger termination."
+  },
+  {
+   "id": "C01-010",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "A majority of SCA board members attend a board meeting, but neither the chairman nor their deputy is present. What is the status of the meeting?",
+   "options": [
+    "It is not valid, because the chairman or their deputy must be in attendance",
+    "It is valid, because a majority of members are present",
+    "It is valid only if the chief executive presides",
+    "It is valid provided the resolutions are later ratified by the Cabinet of Ministers"
+   ],
+   "answer": 0,
+   "explanation": "A board meeting is valid only if it is attended by a majority of the members and the chairman or their deputy is present."
+  },
+  {
+   "id": "C01-011",
+   "level": "intermediate",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "How frequently must the SCA board report on the markets’ activities to the Cabinet of Ministers?",
+   "options": [
+    "Every two months",
+    "Every six months",
+    "Every quarter",
+    "Annually"
+   ],
+   "answer": 1,
+   "explanation": "The board reports on the markets’ activities to the Cabinet of Ministers on a six-monthly basis; ‘every two months’ is the minimum frequency of board meetings."
+  },
+  {
+   "id": "C01-012",
+   "level": "intermediate",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Under Federal Law No. 4 of 2000, within what period after the financial year end must markets and brokers submit audited annual financial statements?",
+   "options": [
+    "15 days",
+    "90 days",
+    "Six months",
+    "One month"
+   ],
+   "answer": 3,
+   "explanation": "The SCA board must ensure that markets and brokers submit balance sheets, profit and loss accounts and audited annual financial statements within one month of the financial year end; 90 days is the deadline for the SCA’s own final accounts."
+  },
+  {
+   "id": "C01-013",
+   "level": "intermediate",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "What rank does the full-time chief executive of the SCA hold?",
+   "options": [
+    "Assistant under secretary",
+    "Undersecretary",
+    "Minister",
+    "Director general"
+   ],
+   "answer": 1,
+   "explanation": "The SCA’s administrative functions are headed by a full-time chief executive with the rank of undersecretary; the deputy holds the rank of assistant under secretary."
+  },
+  {
+   "id": "C01-014",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Each of the following is a source of income for the SCA EXCEPT:",
+   "options": [
+    "Annual funds allotted by the federal government",
+    "Listing fees and annual fees levied on companies and brokers in the markets",
+    "Fines levied on brokers and on companies whose securities are listed",
+    "Returns on securities issued by the SCA"
+   ],
+   "answer": 3,
+   "explanation": "The SCA is funded by federal government allocations and by fees and fines under the regulations; it is not permitted to own or issue securities."
+  },
+  {
+   "id": "C01-015",
+   "level": "intermediate",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Which legal forms may a securities and commodities market take under Federal Law No. 4 of 2000?",
+   "options": [
+    "A private joint-stock company or a limited liability company",
+    "A branch of a foreign exchange or a free-zone company",
+    "A local public establishment or a public joint-stock company licensed by the SCA",
+    "A federal public authority or a partnership of licensed brokers"
+   ],
+   "answer": 2,
+   "explanation": "Each market must be either a local public establishment or a public joint-stock company licensed by the SCA, and the markets must be electronically linked at State level."
+  },
+  {
+   "id": "C01-016",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "A market established as a local public establishment is choosing board members. Which candidate is eligible?",
+   "options": [
+    "A serving director of a listed public joint-stock company",
+    "A government official who is not a director of any public joint-stock company and has no role with a financial broker",
+    "A director of a financial brokerage firm",
+    "A partner in a financial brokerage company"
+   ],
+   "answer": 1,
+   "explanation": "None of the market’s board members may sit on the board of a public joint-stock company or a financial broker, and licence applications require each member to confirm they are not a partner in, or representative of, a brokerage."
+  },
+  {
+   "id": "C01-017",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Which of the following individuals must declare in writing the securities owned by themselves, their spouses and minor children?\nI. The market’s general manager\nII. Every broker trading on the market\nIII. The market’s board members\nIV. The market’s deputy general manager",
+   "options": [
+    "I, III and IV only",
+    "III only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "The declaration duty applies to the market’s chairman, board members, general manager and deputy; brokers trading on the market are not named in this requirement."
+  },
+  {
+   "id": "C01-018",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Shares in a listed company change hands outside the market, but the transaction is not recorded in line with the law and the rules issued by the market’s board. What is the legal status of the transaction?",
+   "options": [
+    "It is valid, but the company is liable to a fine",
+    "It is null and void",
+    "It becomes valid once the SCA is notified within one week",
+    "It is voidable only at the option of the buyer"
+   ],
+   "answer": 1,
+   "explanation": "Transactions in securities listed on the market must be reported and recorded under the market’s rules; those not recorded in line with these provisions are null and void."
+  },
+  {
+   "id": "C01-019",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "When a market fails to pay amounts due to the SCA, in which order are the SCA board’s sanctions ranked?",
+   "options": [
+    "Notice to rectify, warning, suspension, penalty",
+    "Warning, notice to rectify, penalty, suspension",
+    "Warning, penalty, notice to rectify, suspension",
+    "Penalty, warning, suspension, notice to rectify"
+   ],
+   "answer": 1,
+   "explanation": "The sanctions run from a warning, to a notice to rectify within 30 days, to a penalty for delay, and finally to temporary suspension until the fees are paid."
+  },
+  {
+   "id": "C01-020",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "The SCA levies a penalty for delay of payment on a market that paid its fees two months and ten days late. For how many months is the penalty calculated?",
+   "options": [
+    "Two months",
+    "Two and one-third months",
+    "Three months",
+    "Two and a half months"
+   ],
+   "answer": 2,
+   "explanation": "When the penalty for delay is determined, a part-month is treated as a full month, so two months and ten days count as three months."
+  },
+  {
+   "id": "C01-021",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "The SCA serves a notice to rectify on a market for an unpaid amount. Within what period must the cause of the violation be rectified?",
+   "options": [
+    "15 days from the date of the notice",
+    "One week from the date of the notice",
+    "30 days from the date of the notice",
+    "90 days from the date of the notice"
+   ],
+   "answer": 2,
+   "explanation": "The second-ranked sanction is a notice requiring the market to rectify the cause of the violation within 30 days of the date of the notice."
+  },
+  {
+   "id": "C01-022",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "The general manager of a listed company buys shares in the company through a broker and discloses the quantity and price to the market, but the company’s board of directors has not approved the deal. What is the status of the transaction?",
+   "options": [
+    "Null and void, because both board approval and disclosure are required",
+    "Valid, because it was disclosed to the market",
+    "Valid, because it was executed through a broker",
+    "Valid, provided the SCA is notified within one week"
+   ],
+   "answer": 0,
+   "explanation": "Employees of a listed company, including the chairman, board members and general manager, may deal in its shares only with board approval and disclosure to the market; a transaction lacking either is null and void."
+  },
+  {
+   "id": "C01-023",
+   "level": "intermediate",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "When must a listed company make price-sensitive information available to the market?",
+   "options": [
+    "Within one week",
+    "Within one month",
+    "Immediately",
+    "At the next general assembly"
+   ],
+   "answer": 2,
+   "explanation": "Listed companies must make price-sensitive information available to the market immediately, and the market’s board may publish it in the local press and other media."
+  },
+  {
+   "id": "C01-024",
+   "level": "advanced",
+   "section": "1. Federal Law of No. 4 of 2000",
+   "question": "Which of the following transactions are null and void?\nI. A chairman’s purchase of company shares approved by the board and disclosed to the market\nII. Transactions associated with spreading rumours\nIII. Transactions using insider information for personal gain\nIV. An undisclosed share purchase by a board member of the listed company",
+   "options": [
+    "II and III only",
+    "II, III and IV only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 1,
+   "explanation": "Rumour-related transactions, insider dealing for personal gain and employee dealings that are not approved or not disclosed are null and void; an approved and disclosed purchase is permitted."
+  },
+  {
+   "id": "C01-025",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "Which instrument contains the regulations on market licensing and supervision?",
+   "options": [
+    "Cabinet of Ministers Resolution 2000–13 dated 3 July 2000",
+    "Cabinet of Ministers Resolution 2000–11 dated 3 July 2000",
+    "SCA regulation 2001–3 dated 29 April 2001",
+    "SCA Board Resolution No. 03 of 2020"
+   ],
+   "answer": 1,
+   "explanation": "Market licensing and supervision falls under Cabinet Resolution 2000–11; Resolution 2000–13 covers the functioning of the SCA and regulation 2001–3 the functioning of the market."
+  },
+  {
+   "id": "C01-026",
+   "level": "intermediate",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "Which of the following is the SCA’s published mission?",
+   "options": [
+    "‘To guarantee the returns of investors, promote listed companies, and attract foreign capital through incentives.’",
+    "‘To regulate banks, insurers and capital markets through a single unified rulebook.’",
+    "‘To safeguard the rights of investors, promote sound practices, and create an environment attractive to capital, using innovative systems.’",
+    "‘To maximise trading volumes on UAE markets by simplifying listing requirements.’"
+   ],
+   "answer": 2,
+   "explanation": "On its website the SCA states its mission as safeguarding investors’ rights, promoting sound practices and creating an environment attractive to capital using innovative systems."
+  },
+  {
+   "id": "C01-027",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "Each of the following is one of the SCA’s five strategic goals EXCEPT:",
+   "options": [
+    "To ensure financial and economic stability",
+    "To safeguard the rights of financial market investors",
+    "To promote transparency and corporate governance practices",
+    "To foster a culture of innovation in an institutional workplace"
+   ],
+   "answer": 0,
+   "explanation": "Ensuring financial and economic stability is one of the SCA’s objectives under Federal Law No. 4 of 2000, but it is not among the five strategic goals the SCA publishes."
+  },
+  {
+   "id": "C01-028",
+   "level": "intermediate",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "Under the regulations on the functioning of the SCA, the organisational structure of the SCA is composed of:",
+   "options": [
+    "A board of directors and a General Assembly",
+    "A supervisory council and an executive committee",
+    "A board of directors and an administrative system",
+    "A board of directors and the boards of the licensed markets"
+   ],
+   "answer": 2,
+   "explanation": "The SCA’s organisational structure consists of a board of directors and an administrative system, and the SCA may seek assistance from suitable third parties."
+  },
+  {
+   "id": "C01-029",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "Which of the following are duties of the SCA board under the regulations on the functioning of the SCA?\nI. Approving the SCA’s annual budget\nII. Appointing the SCA’s auditors and determining their fees\nIII. Preparing the SCA’s final accounts\nIV. Setting scales for the salaries and allowances of SCA employees",
+   "options": [
+    "I and II only",
+    "I, III and IV only",
+    "I, II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "explanation": "The board approves the budget, appoints auditors and sets pay scales; the final accounts are prepared by the chief executive within 90 days of the year end and presented to the board."
+  },
+  {
+   "id": "C01-030",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "Before travelling abroad, the SCA chairman tells the chief executive at a meeting that they may ‘handle all of my competences’. Is this an effective delegation?",
+   "options": [
+    "Yes, because the chairman may delegate any competence to the chief executive",
+    "No, because the chairman may delegate only to the deputy chairman",
+    "Yes, provided the board ratifies it at its next meeting",
+    "No, because a delegation must be specific and in writing"
+   ],
+   "answer": 3,
+   "explanation": "The chairman may delegate competences to the deputy, a board member or the chief executive, but only if the delegation is specific and in writing."
+  },
+  {
+   "id": "C01-031",
+   "level": "intermediate",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "At a minimum, how often must the SCA board convene?",
+   "options": [
+    "Once every month",
+    "Once every quarter",
+    "Once every two months",
+    "Once every six months"
+   ],
+   "answer": 2,
+   "explanation": "The board convenes at least once every two months, or more often when required, on the chairman’s invitation; six-monthly is the frequency of its reports to the Cabinet of Ministers."
+  },
+  {
+   "id": "C01-032",
+   "level": "intermediate",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "In addition to meeting on the chairman’s invitation, the SCA board must meet at the request of at least how many members?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": 2,
+   "explanation": "The regulations require the board to meet upon request by at least four members."
+  },
+  {
+   "id": "C01-033",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "An SCA board member cannot attend a meeting and sends a signed letter setting out their vote on an agenda item. How is the letter treated?",
+   "options": [
+    "It counts as a vote if it is received before the meeting starts",
+    "It cannot be counted, because voting by proxy or by letter is not permitted",
+    "It counts towards the quorum but not towards the vote",
+    "It counts only if the chairman approves it"
+   ],
+   "answer": 1,
+   "explanation": "Resolutions are passed by a majority of those present, and voting by proxy or by letter is expressly not permitted."
+  },
+  {
+   "id": "C01-034",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "An urgent decision is needed and it is impossible to hold a meeting of the SCA board. Which statement is correct?",
+   "options": [
+    "The chief executive may take the decision, which is then final",
+    "The chairman may take the decision but must present it to the board at the earliest opportunity, and the board may affirm, amend or revoke it",
+    "The decision must wait until at least four members request a meeting",
+    "The chairman may take the decision, which becomes final unless the Cabinet of Ministers objects"
+   ],
+   "answer": 1,
+   "explanation": "In exceptional cases requiring quick decisions, the chairman may decide, but the decision goes to the board at the earliest opportunity for a final resolution."
+  },
+  {
+   "id": "C01-035",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "Who is responsible for appointing, terminating and promoting SCA employees of the second grade and below?",
+   "options": [
+    "The chairman of the board",
+    "The chief executive",
+    "The board of directors",
+    "The deputy chairman"
+   ],
+   "answer": 1,
+   "explanation": "The chief executive handles personnel matters for the second grade and below; the chairman issues resolutions concerning experts, consultants and office holders of the special and first grades."
+  },
+  {
+   "id": "C01-036",
+   "level": "intermediate",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "Who defines the SCA’s organisational structure and internal regulations, including the competencies of its departments?",
+   "options": [
+    "The chairman of the board",
+    "The chief executive",
+    "The Cabinet of Ministers",
+    "The Strategy & Future Department"
+   ],
+   "answer": 0,
+   "explanation": "The chairman of the board defines the SCA’s organisational structure and internal regulations, including the competencies of the departments and their sections."
+  },
+  {
+   "id": "C01-037",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "Which pairing of deadlines relating to the SCA’s finances is correct?",
+   "options": [
+    "Draft budget submitted at least two months before the fiscal year begins; final accounts prepared within 90 days of the year end",
+    "Draft budget submitted at least one month before the fiscal year begins; final accounts prepared within one month of the year end",
+    "Draft budget submitted at least 15 days before the fiscal year begins; final accounts prepared within six months of the year end",
+    "Draft budget submitted at least one month before the fiscal year begins; final accounts prepared within 90 days of the year end"
+   ],
+   "answer": 3,
+   "explanation": "The chief executive submits the draft budget at least one month before the new fiscal year and prepares the final accounts within 90 days after the year end, supported by the auditor’s report."
+  },
+  {
+   "id": "C01-038",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "Which of the following is NOT a condition for granting a licence to a market?",
+   "options": [
+    "Being in the form of a public institution or a public company",
+    "Paid-up capital of at least AED 30 million",
+    "Occupying an appropriate building fitted with the technical equipment to operate electronically",
+    "Being electronically linked with the State’s other markets in a common trading system"
+   ],
+   "answer": 1,
+   "explanation": "The three market licensing conditions concern legal form, premises and equipment, and electronic linkage; AED 30 million is the paid-up capital for a Category 1 (dealing in securities) firm licence."
+  },
+  {
+   "id": "C01-039",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "The SCA receives a market licence application that turns out to be incomplete. Which time limits apply?",
+   "options": [
+    "The SCA examines it within 30 days of submission, and the applicant has up to 15 days from notification to complete it",
+    "The SCA examines it within 15 days of submission, and the applicant has up to 30 days from notification to complete it",
+    "The SCA examines it within one week of submission, and the applicant has up to one month from notification to complete it",
+    "The SCA examines it within 15 days of submission, and the applicant has up to 15 days from notification to complete it"
+   ],
+   "answer": 3,
+   "explanation": "The SCA examines an application within a period not exceeding 15 days and, if it is incomplete, the applicant must complete it within a period not exceeding 15 days from notification."
+  },
+  {
+   "id": "C01-040",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "A complete market licence application has been placed before the SCA board. What are the maximum periods for the board’s decision and for notifying the applicant of it?",
+   "options": [
+    "15 days to decide; one week to notify",
+    "30 days to decide; 15 days to notify",
+    "90 days to decide; one month to notify",
+    "30 days to decide; one week to notify"
+   ],
+   "answer": 3,
+   "explanation": "The board must decide within 30 days of the complete application being placed before it, and the concerned parties are notified within one week of the decision."
+  },
+  {
+   "id": "C01-041",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "The SCA rejects a market licence application. Which statement is correct?",
+   "options": [
+    "No reasons are required, and the applicant may not re-apply for 12 months",
+    "The applicant’s only recourse is an appeal to the Cabinet of Ministers",
+    "The SCA must state its reasons, and the applicant may re-submit once those reasons no longer exist",
+    "Reasons are given only if the applicant requests them within one week"
+   ],
+   "answer": 2,
+   "explanation": "A decision rejecting a licence application must state reasons, and the applicant has the right to re-submit when those reasons no longer exist."
+  },
+  {
+   "id": "C01-042",
+   "level": "advanced",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "During an inspection and investigation of a broker, the SCA and its inspection team may do all of the following EXCEPT:",
+   "options": [
+    "Have sight of the broker’s records and documents",
+    "Require any document or information deemed necessary for the task",
+    "Enter the broker’s offices outside working hours without notice",
+    "Order the party under investigation not to dispose of securities in its possession"
+   ],
+   "answer": 2,
+   "explanation": "The inspection team may enter market and broker offices during working hours, see records and demand documents, and the SCA may freeze securities and funds during an investigation."
+  },
+  {
+   "id": "C01-043",
+   "level": "intermediate",
+   "section": "2. Securities & Commodities Authority (SCA)",
+   "question": "The SCA may adjudicate upon appeals against decisions of a market’s board that impose which penalties?",
+   "options": [
+    "Suspension of trading and delisting",
+    "Removal from the register of licensed brokers",
+    "Warning and monetary fine",
+    "Cancellation of executed transactions"
+   ],
+   "answer": 2,
+   "explanation": "Under the market licensing regulations the SCA may adjudicate on appeals against market board decisions imposing penalties by way of warning and monetary fine."
+  },
+  {
+   "id": "C01-044",
+   "level": "intermediate",
+   "section": "3. SCA Resolutions",
+   "question": "Each licensed market must have which senior executive officers?",
+   "options": [
+    "A chief executive with the rank of undersecretary and a deputy",
+    "A director general and a deputy director general",
+    "A chairman and a chief compliance officer",
+    "A general manager appointed by the SCA"
+   ],
+   "answer": 1,
+   "explanation": "Each market must have a director general and a deputy, assisted by a sufficient number of officers and administrative staff."
+  },
+  {
+   "id": "C01-045",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "Unless proved to the contrary, entries registered in a market’s records are deemed to be:",
+   "options": [
+    "Evidence of trading only once they have been confirmed by the SCA",
+    "Evidence of ownership only if they were entered electronically",
+    "Legal evidence of the trading in, and ownership of, the securities on the date of the records",
+    "Provisional evidence only, pending completion of settlement"
+   ],
+   "answer": 2,
+   "explanation": "Entries in the market’s records, whether made manually or electronically, and documents issued by the market are deemed legal evidence of trading and ownership unless proved otherwise."
+  },
+  {
+   "id": "C01-046",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "Two parties to a market transaction in securities fall into dispute and choose arbitration. Which rules govern the arbitration?",
+   "options": [
+    "Arbitration rules set by the market’s General Assembly",
+    "The rules of the courts of the financial free zone",
+    "The arbitration regulations issued by the SCA",
+    "The arbitration provisions of the Commercial Companies Law"
+   ],
+   "answer": 2,
+   "explanation": "Arbitration is optional, but if the parties choose it, the arbitration regulations issued by the SCA apply."
+  },
+  {
+   "id": "C01-047",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "A market’s board of directors has the competence to do all of the following EXCEPT:",
+   "options": [
+    "Levy penalties on brokers in accordance with the law",
+    "Approve the market’s annual balance sheet of income and expenditure",
+    "Handle applications for the entering of brokers and the listing of securities",
+    "Remove a broker from the register of licensed brokers"
+   ],
+   "answer": 3,
+   "explanation": "The market’s board may penalise brokers and recommend their removal to the SCA, but the power to remove brokers from the register of licensed brokers lies with the SCA."
+  },
+  {
+   "id": "C01-048",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "Membership of a market is obligatory for each of the following EXCEPT:",
+   "options": [
+    "Brokers licensed in accordance with the law",
+    "Individual investors who trade through licensed brokers",
+    "Joint-stock companies whose securities are listed in the market",
+    "Any other entity whose securities are listed in the market"
+   ],
+   "answer": 1,
+   "explanation": "Membership is obligatory for licensed brokers, listed joint-stock companies and any other entity with listed securities; investors are not required to be members."
+  },
+  {
+   "id": "C01-049",
+   "level": "intermediate",
+   "section": "3. SCA Resolutions",
+   "question": "After a member is entered on a market’s membership register, within what period must the SCA be notified?",
+   "options": [
+    "Two working days",
+    "One week",
+    "15 days",
+    "One month"
+   ],
+   "answer": 1,
+   "explanation": "Each market keeps a membership register, and the SCA must be notified within one week of a member being entered on it."
+  },
+  {
+   "id": "C01-050",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "Which statement about a market’s General Assembly is correct?",
+   "options": [
+    "Members’ votes are weighted by trading volume, and an SCA representative chairs its meetings",
+    "It consists of the market’s board members only and reports directly to the Cabinet of Ministers",
+    "An SCA representative attends with a casting vote on all resolutions",
+    "It consists of members who have paid the registration and renewal fees, each with one vote, and an SCA representative attends as an observer"
+   ],
+   "answer": 3,
+   "explanation": "Fee-paying members form the General Assembly with one vote each, an SCA observer attends, and its views reach the SCA through the market’s board."
+  },
+  {
+   "id": "C01-051",
+   "level": "intermediate",
+   "section": "3. SCA Resolutions",
+   "question": "Who lays down the code of professional conduct applied to brokers on a market?",
+   "options": [
+    "The SCA board, without reference to the market",
+    "The market’s General Assembly",
+    "The market’s director general, with the approval of the General Assembly",
+    "The market’s board of directors, with the approval of the SCA"
+   ],
+   "answer": 3,
+   "explanation": "The market’s board of directors lays down the brokers’ code of professional conduct and monitoring provisions with the SCA’s approval, and brokers are subject to periodic inspection."
+  },
+  {
+   "id": "C01-052",
+   "level": "intermediate",
+   "section": "3. SCA Resolutions",
+   "question": "What is the minimum length of the trading session that a market must hold on each trading day?",
+   "options": [
+    "Two hours",
+    "One hour",
+    "Three hours",
+    "Four hours"
+   ],
+   "answer": 0,
+   "explanation": "Trading must take place on at least five working days a week, excluding official holidays, for at least two hours a day."
+  },
+  {
+   "id": "C01-053",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "To cut costs, a market wants to trade on only four working days a week. Which statement is correct?",
+   "options": [
+    "It cannot do so, because trading must take place on at least five working days a week, excluding official holidays",
+    "It may do so after obtaining the SCA’s consent",
+    "It may do so by resolution of its own board alone",
+    "It may do so with the approval of its General Assembly"
+   ],
+   "answer": 0,
+   "explanation": "Markets may vary their days and hours with the SCA’s consent, but only within the minimum of five working days a week and two hours a day."
+  },
+  {
+   "id": "C01-054",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "A broker’s bank guarantee is AED 10 million, and it wishes to execute a single securities transaction worth AED 8.5 million. Which statement is correct?",
+   "options": [
+    "It can be executed in the normal way because it is below the amount of the guarantee",
+    "It is a special order, which must be approved in advance by the SCA",
+    "It is a special order, which must be approved in advance by the market",
+    "It will be stopped automatically because it exceeds 75% of the guarantee"
+   ],
+   "answer": 2,
+   "explanation": "A special order is any transaction exceeding 80% of the broker’s bank guarantee, which must be approved in advance by the market; AED 8.5 million is 85% of the guarantee."
+  },
+  {
+   "id": "C01-055",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "Which of the following must a market’s electronic trading system ensure?\nI. Automatic stopping of purchase orders that exceed the limits of the broker’s bank guarantee\nII. Enabling listed companies and their registrars to view the register of their own shares\nIII. Enabling any investor to view the full shareholder register of any listed company",
+   "options": [
+    "I only",
+    "II and III only",
+    "I, II and III",
+    "I and II only"
+   ],
+   "answer": 3,
+   "explanation": "The system must stop purchase orders exceeding the bank guarantee limits (or reaching a special order limit) and let listed entities and their registrars view their own share registers; there is no general investor access to registers."
+  },
+  {
+   "id": "C01-056",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "An asset manager asks a market whether it may trade through an ‘omnibus’ account covering several of its investors. Which statement is correct?",
+   "options": [
+    "It is prohibited, because each investor may have only one number",
+    "The market’s board may permit this without reference to the SCA",
+    "It is permitted only for a joint account in the names of two investors",
+    "The market may permit this with the approval of the SCA"
+   ],
+   "answer": 3,
+   "explanation": "Each investor normally receives a single number, but with the SCA’s approval the market may assign more than one number and allow trading through an omnibus account."
+  },
+  {
+   "id": "C01-057",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "A trade is executed on a market on a Monday, and there are no holidays that week. What is the latest day on which settlement may be completed?",
+   "options": [
+    "Tuesday",
+    "Thursday",
+    "Wednesday",
+    "The following Monday"
+   ],
+   "answer": 2,
+   "explanation": "Settlement is on a delivery-against-payment basis, and the interval set by the market’s board cannot exceed two working days after the trade date."
+  },
+  {
+   "id": "C01-058",
+   "level": "advanced",
+   "section": "3. SCA Resolutions",
+   "question": "Only the selling broker submits a written request to the market’s director general to cancel an executed transaction. What is the outcome?",
+   "options": [
+    "The cancellation cannot proceed, because a written request is required from both brokers",
+    "The director general may cancel it if there are serious reasons",
+    "The SCA must decide whether to cancel it",
+    "The trade is cancelled automatically if it has not yet settled"
+   ],
+   "answer": 0,
+   "explanation": "The director general may cancel an executed transaction only on a written request from both brokers, and only if there are serious reasons and the transaction can feasibly be reversed."
+  },
+  {
+   "id": "C01-059",
+   "level": "intermediate",
+   "section": "4. Corporate Governance",
+   "question": "Which instrument adopted the Corporate Governance Guide for Public Joint-Stock Companies in early 2020?",
+   "options": [
+    "SCA Decision No 13 of 2021",
+    "SCA Board Resolution No. 03 of 2020",
+    "Cabinet of Ministers Resolution 2000–13",
+    "SCA regulation 2001–3"
+   ],
+   "answer": 1,
+   "explanation": "In early 2020 the SCA chairman issued Board Resolution No. 03 of 2020, which adopted the Corporate Governance Guide for Public Joint-Stock Companies."
+  },
+  {
+   "id": "C01-060",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "The main pillars of corporate governance according to the Corporate Governance Guide include all of the following EXCEPT:",
+   "options": [
+    "Accountability",
+    "Fairness",
+    "Responsibility",
+    "Independence"
+   ],
+   "answer": 3,
+   "explanation": "The Guide’s pillars are accountability, fairness, disclosure, transparency and responsibility; independence is not listed as a pillar."
+  },
+  {
+   "id": "C01-061",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "Which principle of the Corporate Governance Guide requires the company to recognise the rights of other stakeholders and encourage cooperation in establishing sustainable and solvent companies?",
+   "options": [
+    "Equity",
+    "Accountability",
+    "Transparency and disclosure",
+    "Responsibility"
+   ],
+   "answer": 3,
+   "explanation": "Responsibility concerns other stakeholders and sustainability; Equity concerns fair treatment of all shareholders, including minorities."
+  },
+  {
+   "id": "C01-062",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "Which of the following are stated objectives of the Corporate Governance Guide?\nI. Providing effective and balanced processes for dealing with conflicts of interest\nII. Ensuring an investor relations policy that supports regular, effective and fair communication with shareholders\nIII. Guaranteeing a minimum level of annual dividends to minority shareholders\nIV. Supporting the efficiency of the audit of the company",
+   "options": [
+    "I and II only",
+    "I, II and IV only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 1,
+   "explanation": "Conflict procedures, investor relations and audit efficiency are all listed objectives; the Guide protects minority shareholders through fair treatment, not guaranteed dividends."
+  },
+  {
+   "id": "C01-063",
+   "level": "intermediate",
+   "section": "4. Corporate Governance",
+   "question": "Under Article (4) of the Corporate Governance Guide, who takes primary responsibility for implementing the Guide?",
+   "options": [
+    "The company’s board of directors",
+    "The SCA",
+    "The general assembly of shareholders",
+    "The company’s compliance officer"
+   ],
+   "answer": 0,
+   "explanation": "Article (4) makes the board responsible for implementing the governance principles, monitoring adherence and making any necessary amendments."
+  },
+  {
+   "id": "C01-064",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "A company’s board minutes are 11 years old but relate to an investigation that is still continuing. Which statement is correct?",
+   "options": [
+    "They may be destroyed, since the ten-year minimum period has passed",
+    "They must be transferred to the SCA for safekeeping",
+    "They must be kept until the end of the continuing investigation",
+    "They may be destroyed once a copy has been sent to the market"
+   ],
+   "answer": 2,
+   "explanation": "Governance records must be kept at the headquarters for at least ten years, but where a lawsuit, claim or investigation relates to them they must be kept until it ends."
+  },
+  {
+   "id": "C01-065",
+   "level": "intermediate",
+   "section": "4. Corporate Governance",
+   "question": "Under the Corporate Governance Guide, a board member may accept objects of symbolic or real value up to what amount?",
+   "options": [
+    "AED 500",
+    "AED 250",
+    "AED 1,000",
+    "AED 5,000"
+   ],
+   "answer": 0,
+   "explanation": "The gifts rule (Article 30) does not prevent accepting objects worth AED 500 or less, or simple entertainment, that are unrelated to any special transaction or activity of the company."
+  },
+  {
+   "id": "C01-066",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "Which of the following may a board member accept under the Corporate Governance Guide’s rules on gifts?",
+   "options": [
+    "A pen worth AED 500 from a supplier bidding for a pending contract, offered to influence the decision",
+    "A watch worth AED 2,000 from a company negotiating a contract with the board",
+    "A dinner worth AED 1,500 linked to a pending acquisition by the company",
+    "A commemorative item worth AED 450 that is unrelated to any special transaction or activity of the company"
+   ],
+   "answer": 3,
+   "explanation": "Only items of AED 500 or less that are not related to a special transaction are allowed; a gift intended to influence the member should not be accepted, even if it is within the AED 500 limit (Article 30)."
+  },
+  {
+   "id": "C01-067",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "A board member has an interest in a transaction submitted to the board for a resolution but fails to inform the board. What remedy is available?",
+   "options": [
+    "Only the SCA may act, by fining the company",
+    "The company or any of its shareholders may apply to the competent court to invalidate the contract or order the member to return any profit or benefit",
+    "Only shareholders holding 5% or more of the shares may apply to the court",
+    "The contract is automatically null and void without any court action"
+   ],
+   "answer": 1,
+   "explanation": "Under the conflict rules (Articles 32–33), the company or any shareholder may go to the competent court; the 5% threshold applies to shareholder rights over related party transactions."
+  },
+  {
+   "id": "C01-068",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "In a conflict of interest case at a board meeting, which of the following statements are correct?\nI. The board secretary records the conflict in the board minutes\nII. The remaining members may ask the conflicted member to leave the room during the discussion\nIII. The conflicted member may vote once the conflict has been recorded\nIV. The conflicted member must not use personal influence on the issue inside or outside the meeting",
+   "options": [
+    "I, II and IV only",
+    "I and II only",
+    "I, III and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "The conflict is minuted, the other members decide whether the member participates in the discussion, and the member must not use personal influence or vote on the decision."
+  },
+  {
+   "id": "C01-069",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "When must a company notify the SCA and the market of an updated list of insiders?",
+   "options": [
+    "At the beginning of each fiscal year, together with any amendments made during the year",
+    "Within one week of each insider transaction only",
+    "At the end of each calendar quarter",
+    "Within 90 days after the end of each fiscal year"
+   ],
+   "answer": 0,
+   "explanation": "The company’s designated department or committee must notify the SCA and the market of the updated insiders list at the start of each fiscal year and of any amendments during it."
+  },
+  {
+   "id": "C01-070",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "The department designated to maintain a company’s Insiders Register has each of the following duties EXCEPT:",
+   "options": [
+    "Preparing a complete register that includes temporary insiders",
+    "Managing, following up and supervising the transactions of insiders",
+    "Submitting a copy of the register to the SCA every month",
+    "Complying with any other requirements specified by the SCA"
+   ],
+   "answer": 2,
+   "explanation": "A copy of the Insiders Register is submitted to the SCA on request, not monthly; the other tasks are listed duties."
+  },
+  {
+   "id": "C01-071",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "Under the Corporate Governance Guide, a company is a related party where board members, senior executives or employees of the company hold at least what percentage of its capital?",
+   "options": [
+    "5%",
+    "30%",
+    "10%",
+    "25%"
+   ],
+   "answer": 1,
+   "explanation": "A related party includes companies in which any of these persons holds 30% or more of the capital; 5% is the threshold for related party transaction approvals and shareholder access rights."
+  },
+  {
+   "id": "C01-072",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "A company proposes a transaction with a related party worth 7% of its issued capital. What is required?",
+   "options": [
+    "Consent of the board of directors only",
+    "Consent of the board and evaluation by an assessor accredited by the SCA",
+    "Approval of the general assembly only",
+    "Approval of the general assembly and evaluation by an assessor accredited by the SCA"
+   ],
+   "answer": 3,
+   "explanation": "Board consent suffices up to 5% of capital; at or above 5% general assembly approval is needed, and above 5% of issued capital an SCA-accredited assessor must evaluate the transaction."
+  },
+  {
+   "id": "C01-073",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "A board member’s firm supplies goods to the company in the normal course of business, with no preferential conditions. Which statement is correct?",
+   "options": [
+    "It is not treated as a related party transaction, but the board member should disclose it to the board",
+    "It is a related party transaction requiring general assembly approval",
+    "It must be evaluated by an assessor accredited by the SCA",
+    "It need not be disclosed to anyone"
+   ],
+   "answer": 0,
+   "explanation": "Transactions in the company’s normal business that grant no preferential conditions are not related party transactions, but they should still be disclosed to the board, which decides whether the member may join the discussion."
+  },
+  {
+   "id": "C01-074",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "A shareholder wishes to review the company’s records relating to transactions with related parties. What minimum shareholding gives this right?",
+   "options": [
+    "1%",
+    "10%",
+    "30%",
+    "5%"
+   ],
+   "answer": 3,
+   "explanation": "A shareholder owning 5% or more of the shares may review the records, and may also go to court over transactions with related parties; 30% is the related-party ownership threshold."
+  },
+  {
+   "id": "C01-075",
+   "level": "advanced",
+   "section": "4. Corporate Governance",
+   "question": "Before a related party enters into a transaction with the company, it discloses the details in a written letter to the board. To whom must the board then disclose this?",
+   "options": [
+    "The SCA and the market, immediately",
+    "The general assembly at its next meeting only",
+    "The SCA, within one month",
+    "The company’s external auditors only"
+   ],
+   "answer": 0,
+   "explanation": "The board must immediately disclose the related party’s written disclosure to the SCA and the market; the details also appear in the annual financial statements."
+  },
+  {
+   "id": "C01-076",
+   "level": "intermediate",
+   "section": "5. Codes of Conduct",
+   "question": "The CISI’s Principles impose an obligation on members to act in a way that goes:",
+   "options": [
+    "No further than legal and regulatory compliance",
+    "Beyond client instructions only",
+    "In line with firm policy rather than regulation",
+    "Beyond mere compliance"
+   ],
+   "answer": 3,
+   "explanation": "The Code of Conduct expects members to act beyond mere compliance, meeting legal and regulatory duties in both letter and spirit."
+  },
+  {
+   "id": "C01-077",
+   "level": "advanced",
+   "section": "5. Codes of Conduct",
+   "question": "Before making a decision, an adviser asks: ‘Have I made sure that my action will not result in any party being unknowingly disadvantaged or unduly advantaged?’ Which test is the adviser applying?",
+   "options": [
+    "Impartial & Open",
+    "Clear & Honest",
+    "Informed & Fair",
+    "Straightforward & Transparent"
+   ],
+   "answer": 3,
+   "explanation": "Straightforward & Transparent asks about parties being unknowingly disadvantaged or unduly advantaged; Impartial & Open asks whether everyone affected is aware of the consequences."
+  },
+  {
+   "id": "C01-078",
+   "level": "intermediate",
+   "section": "5. Codes of Conduct",
+   "question": "Which CISI Principle includes a commitment to Continuous Professional Development (CPD)?",
+   "options": [
+    "Personal Accountability",
+    "Aware of Capabilities",
+    "Professional Development",
+    "Client Focus"
+   ],
+   "answer": 2,
+   "explanation": "Principle 5, Professional Development, requires members to strive for professional excellence, commit to CPD and support the development of others."
+  },
+  {
+   "id": "C01-079",
+   "level": "advanced",
+   "section": "5. Codes of Conduct",
+   "question": "A wealth manager is asked to advise on a complex structure outside their competence and has no access to specialist advice or assistance. Which CISI Principle applies most directly, and what should they do?",
+   "options": [
+    "Aware of Capabilities: decline to act",
+    "Client Focus: proceed in the client’s best interests",
+    "Professional Development: proceed and complete CPD afterwards",
+    "Respect for Market Partners: refer the matter to a counterparty"
+   ],
+   "answer": 0,
+   "explanation": "Principle 6, Aware of Capabilities, requires a member to decline to act on matters outside their competence unless they have access to advice or assistance."
+  },
+  {
+   "id": "C01-080",
+   "level": "advanced",
+   "section": "5. Codes of Conduct",
+   "question": "Which stakeholders are identified for the CISI Principle ‘Speak Up & Listen Up’?",
+   "options": [
+    "Society and Colleagues",
+    "Clients and Regulators",
+    "Clients, Market Participants and Regulators",
+    "Profession, Clients and Colleagues"
+   ],
+   "answer": 0,
+   "explanation": "Principle 8, Speak Up & Listen Up, names Society and Colleagues; Clients, Market Participants and Regulators are the stakeholders for Conflict of Interest."
+  },
+  {
+   "id": "C01-081",
+   "level": "advanced",
+   "section": "5. Codes of Conduct",
+   "question": "Which CISI Principle identifies Clients, Market Participants and Regulators as its stakeholders?",
+   "options": [
+    "Conflict of Interest",
+    "Respect for Market Partners",
+    "Aware of Capabilities",
+    "Professional Development"
+   ],
+   "answer": 0,
+   "explanation": "Principle 3, Conflict of Interest, includes being open and cooperative with regulators; Respect for Market Partners names only Clients and Market Participants."
+  },
+  {
+   "id": "C01-082",
+   "level": "advanced",
+   "section": "5. Codes of Conduct",
+   "question": "Each of the following is one of the values the SCA lists on its website EXCEPT:",
+   "options": [
+    "Fairness and Integrity",
+    "Partnerships and Cooperation",
+    "Accountability",
+    "Creativity"
+   ],
+   "answer": 2,
+   "explanation": "The SCA’s values are Fairness and Integrity, Partnerships and Cooperation, Transparency and Creativity; accountability is a pillar of the Corporate Governance Guide, not an SCA value."
+  },
+  {
+   "id": "C01-083",
+   "level": "intermediate",
+   "section": "6. Licence Categories and Requirements",
+   "question": "Which SCA instrument defined the categories of financial activities that require a licence?",
+   "options": [
+    "Board Resolution No. 03 of 2020",
+    "Cabinet of Ministers Resolution 2000–11",
+    "SCA regulation 2001–3",
+    "Decision No 13 of 2021"
+   ],
+   "answer": 3,
+   "explanation": "SCA Decision No 13 of 2021 defined five licence categories of financial activities and the requirements for each."
+  },
+  {
+   "id": "C01-084",
+   "level": "intermediate",
+   "section": "6. Licence Categories and Requirements",
+   "question": "What is the minimum paid-up capital for a firm licensed for dealing in securities (Category 1)?",
+   "options": [
+    "AED 30 million",
+    "AED 5 million",
+    "AED 20 million",
+    "AED 50 million"
+   ],
+   "answer": 0,
+   "explanation": "Category 1 firms, whether incorporated in the State or branches of foreign companies, need paid-up capital of not less than AED 30 million."
+  },
+  {
+   "id": "C01-085",
+   "level": "advanced",
+   "section": "6. Licence Categories and Requirements",
+   "question": "Which pairing of licence category and minimum paid-up capital is correct?",
+   "options": [
+    "Custody, clearing and recording: AED 30 million",
+    "Dealing in investment: AED 30 million",
+    "Credit rating agencies: AED 5 million",
+    "Ranking and advice: AED 5 million"
+   ],
+   "answer": 2,
+   "explanation": "Credit rating agencies need AED 5 million; dealing in investment and custody, clearing and recording each need AED 50 million, and ranking and advice has no capital requirement."
+  },
+  {
+   "id": "C01-086",
+   "level": "advanced",
+   "section": "6. Licence Categories and Requirements",
+   "question": "A firm wishes to manage securities portfolios under the dealing in investment category. Which legal form is required?",
+   "options": [
+    "A joint-stock company established within the State",
+    "Any legal person incorporated in the State, or a branch of a foreign company",
+    "A bank licensed by the UAE Central Bank",
+    "A body licensed in a financial free zone"
+   ],
+   "answer": 0,
+   "explanation": "Dealing in investment firms may generally be incorporated in the State or be foreign branches, but managing investment funds’ investments or securities portfolios requires a joint-stock company established in the State."
+  },
+  {
+   "id": "C01-087",
+   "level": "advanced",
+   "section": "6. Licence Categories and Requirements",
+   "question": "Which main function is expected for a dealing in investment licence but NOT for a dealing in securities licence?",
+   "options": [
+    "Risk Management Officer",
+    "Compliance Officer",
+    "Category Manager or Official",
+    "Investment Operations Manager"
+   ],
+   "answer": 3,
+   "explanation": "Both categories require a Category Manager or Official, a Compliance Officer and a Risk Management Officer; Category 2 adds an Investment Operations Manager."
+  },
+  {
+   "id": "C01-088",
+   "level": "intermediate",
+   "section": "6. Licence Categories and Requirements",
+   "question": "The activity of acting as a depository bank or depository bank agent for depository receipts is limited to:",
+   "options": [
+    "Any capital market institution",
+    "Banks or foreign bank branches licensed by the UAE Central Bank",
+    "Joint-stock companies operating in the field of securities",
+    "Trading and clearing members of a market"
+   ],
+   "answer": 1,
+   "explanation": "Under Category 3 these activities are restricted to banks or foreign bank branches licensed by the UAE Central Bank, whereas any capital market institution may act as registrar of private joint-stock companies."
+  },
+  {
+   "id": "C01-089",
+   "level": "advanced",
+   "section": "6. Licence Categories and Requirements",
+   "question": "A capital market institution holds a custody, clearing and recording licence and acts only as registrar of private joint-stock companies. Which main function is it NOT required to have?",
+   "options": [
+    "Compliance Officer",
+    "Risk Management Officer",
+    "Operations Manager",
+    "Category Manager or Official"
+   ],
+   "answer": 2,
+   "explanation": "The Category 3 Operations Manager function is not required for firms that only act as registrar of private joint-stock companies."
+  },
+  {
+   "id": "C01-090",
+   "level": "advanced",
+   "section": "6. Licence Categories and Requirements",
+   "question": "The main functions the SCA expects within a credit rating agency include all of the following EXCEPT:",
+   "options": [
+    "Credit Rating Analyst",
+    "Credit Rating Analysis Official",
+    "Compliance Officer",
+    "Risk Management Officer"
+   ],
+   "answer": 3,
+   "explanation": "Category 4 lists a Category Manager or Official, a Compliance Officer, a Credit Rating Analyst and a Credit Rating Analysis Official; a Risk Management Officer is not listed for this category."
+  },
+  {
+   "id": "C01-091",
+   "level": "advanced",
+   "section": "6. Licence Categories and Requirements",
+   "question": "A credit rating agency licensed in a UAE financial free zone applies for an SCA licence. Its agreement with the free-zone regulator must restrict jurisdiction over disputes arising from the SCA licence to:",
+   "options": [
+    "The courts of the financial free zone",
+    "Arbitration under the SCA’s arbitration regulations",
+    "The courts where the agency’s headquarters is located",
+    "The courts of the State, excluding the courts of the financial free zone"
+   ],
+   "answer": 3,
+   "explanation": "The free-zone body must show agreement that disputes based on the SCA licence go to the courts of the State, excluding the financial free zone courts, and its client agreements must reflect this."
+  },
+  {
+   "id": "C01-092",
+   "level": "advanced",
+   "section": "6. Licence Categories and Requirements",
+   "question": "Which of the following may carry on ranking and advice activities?\nI. A body licensed by the SCA for another licence category\nII. A branch of a foreign company licensed by a regulatory authority similar to the SCA\nIII. A bank licensed by the Central Bank of the UAE\nIV. A firm with no licence that holds paid-up capital of AED 5 million",
+   "options": [
+    "I and III only",
+    "II, III and IV only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "explanation": "Ranking and advice may be performed by bodies licensed for another category, suitably regulated foreign branches, or banks licensed by the Central Bank; there is no capital requirement, but a licence is still needed."
+  },
+  {
+   "id": "C01-093",
+   "level": "advanced",
+   "section": "6. Licence Categories and Requirements",
+   "question": "Under the ranking and advice category, which approved job is associated with the ‘Listing Consultant’ activity?",
+   "options": [
+    "Financial Analyst",
+    "Promotion Manager",
+    "Portfolio Manager",
+    "Trading manager"
+   ],
+   "answer": 0,
+   "explanation": "Financial Consulting, Financial Consultant (Issue Manager) and Listing Consultant all carry the Financial Analyst approved job; Promotion carries Promotion Manager."
+  },
+  {
+   "id": "C01-094",
+   "level": "advanced",
+   "section": "6. Licence Categories and Requirements",
+   "question": "Each of the following is a financial activity within the custody, clearing and recording category EXCEPT:",
+   "options": [
+    "Trading and clearing broker",
+    "Safe custody",
+    "General clearing",
+    "Covered warrants issuer"
+   ],
+   "answer": 0,
+   "explanation": "Trading and clearing broker is a Category 1 (dealing in securities) activity; Category 3 covers safe custody, general clearing, covered warrants issuer, depository bank and agent, and registrar activities."
+  },
+  {
+   "id": "C01-095",
+   "level": "intermediate",
+   "section": "7. Accounting System Controls",
+   "question": "What is the electronic accounting system that firms licensed for dealing in securities must provide called?",
+   "options": [
+    "Order Management System",
+    "Unified Centralised Back Office System",
+    "Integrated Client Money Ledger",
+    "Central Securities Depository System"
+   ],
+   "answer": 1,
+   "explanation": "Category 1 firms must provide an electronic accounting system for the firm’s and clients’ accounts, called the Unified Centralised Back Office System (Annex 2)."
+  },
+  {
+   "id": "C01-096",
+   "level": "advanced",
+   "section": "7. Accounting System Controls",
+   "question": "Which back-up arrangement meets the minimum requirements for the back office system?",
+   "options": [
+    "Weekly incremental and monthly full back-ups, kept for at least five years",
+    "Daily incremental and monthly full back-ups, kept on storage media away from the server for at least ten years",
+    "Daily full back-ups kept on the back office server itself for at least ten years",
+    "Daily incremental and annual full back-ups, kept for at least ten years"
+   ],
+   "answer": 1,
+   "explanation": "The system must keep daily incremental and monthly full back-ups on storage media away from the server, retained for at least ten years."
+  },
+  {
+   "id": "C01-097",
+   "level": "advanced",
+   "section": "7. Accounting System Controls",
+   "question": "The back office system must meet each of the following technical conditions EXCEPT:",
+   "options": [
+    "Separating the tasks of entering and posting",
+    "Allowing entries to be amended after end-of-day posting by users with sufficient powers",
+    "Setting the server time to the local time of the country",
+    "Generating a non-adjustable automatic serial number for each entry"
+   ],
+   "answer": 1,
+   "explanation": "The system must post entries at the end of the day and prevent their amendment after posting; the other items are listed technical conditions."
+  },
+  {
+   "id": "C01-098",
+   "level": "advanced",
+   "section": "7. Accounting System Controls",
+   "question": "A licensed firm’s accounting system suffers a sudden malfunction. What must the firm do?",
+   "options": [
+    "Notify the SCA within one week and provide an internal audit report",
+    "Notify the SCA immediately, indicating the expected duration, and provide a technical report from the system manufacturer stating the reasons",
+    "Notify the market only, once the system has been restored",
+    "Notify the SCA only if the malfunction lasts more than one month"
+   ],
+   "answer": 1,
+   "explanation": "Annex 2 requires immediate notification to the Authority of any sudden malfunction, with its expected duration and a manufacturer’s technical report on the reasons."
+  },
+  {
+   "id": "C01-099",
+   "level": "intermediate",
+   "section": "7. Accounting System Controls",
+   "question": "To control clients’ cash and paper balances through real-time settlement, the accounting system must be linked to:",
+   "options": [
+    "The SCA’s inspection system",
+    "The market’s membership register",
+    "The client’s order management system (OMS)",
+    "The company’s Insiders Register"
+   ],
+   "answer": 2,
+   "explanation": "Executed transaction data must be uploaded to the accounting system in real time by linking it to the client’s order management system (OMS)."
+  },
+  {
+   "id": "C01-100",
+   "level": "advanced",
+   "section": "7. Accounting System Controls",
+   "question": "Which of the following reports must the back office system be able to print daily?\nI. A statement of the clients’ zero balances\nII. A cheque movement statement (collected, cancelled and bounced)\nIII. The multi-level trial balance\nIV. A register of employees’ personal securities dealings",
+   "options": [
+    "I, II and III only",
+    "I and III only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "Daily reports must include, among others, clients’ zero balances, cheque movements and the multi-level trial balance; an employee dealing register is not a listed report."
+  }
+ ]
+}

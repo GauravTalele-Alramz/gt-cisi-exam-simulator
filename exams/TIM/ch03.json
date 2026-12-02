@@ -1,0 +1,1406 @@
+{
+  "chapter": 3,
+  "title": "Technology and the Functional Flow of Financial Instruments",
+  "questions": [
+    {
+      "id": "C03-001",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "What is the US equivalent of a multilateral trading facility (MTF)?",
+      "options": [
+        "An organised trading facility (OTF)",
+        "An alternative trading system (ATS)",
+        "A systematic internaliser (SI)",
+        "A designated investment exchange (DIE)"
+      ],
+      "answer": 1,
+      "explanation": "The workbook states that the US equivalent of an MTF is an alternative trading system (ATS)."
+    },
+    {
+      "id": "C03-002",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which type of instrument is NOT permitted to be traded through an organised trading facility (OTF)?",
+      "options": [
+        "Equities",
+        "Bonds",
+        "Emissions allowances",
+        "Derivatives"
+      ],
+      "answer": 0,
+      "explanation": "An OTF allows trading in bonds, structured finance products, emissions allowances and derivatives, but equities are not permitted."
+    },
+    {
+      "id": "C03-003",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which type of investment exchange is based outside the UK but admits UK banks and securities firms as members, and is recognised by the FCA?",
+      "options": [
+        "Recognised Overseas Investment Exchange (ROIE)",
+        "Recognised Investment Exchange (RIE)",
+        "Designated Investment Exchange (DIE)",
+        "Systematic internaliser (SI)"
+      ],
+      "answer": 0,
+      "explanation": "An ROIE is based outside the UK, admits UK banks and securities firms as members and is recognised by the FCA. An RIE is UK-based."
+    },
+    {
+      "id": "C03-004",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following is a feature of an order-driven exchange system?",
+      "options": [
+        "Market makers are obliged to quote a two-way price at all times",
+        "The identities of buyer and seller are known to each other",
+        "There are no designated or official market makers",
+        "It is most suitable for illiquid products"
+      ],
+      "answer": 2,
+      "explanation": "An order-driven system has no designated market makers; bids and offers are matched by the exchange's matching system and the parties remain anonymous."
+    },
+    {
+      "id": "C03-005",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "For which type of product is a quote-driven system most suitable?",
+      "options": [
+        "Highly liquid products with large daily volumes",
+        "Exchange-traded funds only",
+        "Products traded exclusively through OTFs",
+        "Illiquid products with low volumes of trading on most days"
+      ],
+      "answer": 3,
+      "explanation": "Quote-driven systems suit illiquid products; order-driven systems suit highly liquid products."
+    },
+    {
+      "id": "C03-006",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "How many electronic auctions a day does SETSqx support?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": 2,
+      "explanation": "SETSqx supports four electronic auctions a day (08:00, 11:00, 15:00 and 16:35) alongside quote-driven market making."
+    },
+    {
+      "id": "C03-007",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which London Stock Exchange system is described as its flagship electronic order book, trading FTSE 100, FTSE 250 and FTSE Small Cap Index constituents?",
+      "options": [
+        "SETSqx",
+        "SEAQ",
+        "SETS",
+        "Order Book for Retail Bonds"
+      ],
+      "answer": 2,
+      "explanation": "SETS is the LSE's flagship electronic order book and hybrid trading service for the FTSE indices, ETFs and ETPs."
+    },
+    {
+      "id": "C03-008",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "What is the purpose of the LSE's Participant Services?",
+      "options": [
+        "To allow listed companies to release price-sensitive announcements",
+        "To supply member firms with information about their market share or quality of execution",
+        "To provide a unique identification code for each security",
+        "To give advance warning of ex-dividend dates"
+      ],
+      "answer": 1,
+      "explanation": "Participant services supply member firms with information such as their market share or quality of execution. Announcements are made via the RNS."
+    },
+    {
+      "id": "C03-009",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "What does the SEDOL Masterfile provide?",
+      "options": [
+        "A common, unique identification code that all market participants can use to identify an individual security",
+        "A calendar of upcoming corporate events for LSE securities",
+        "A service for listed companies to release price-sensitive information",
+        "Message formats for data sent to and from the exchange"
+      ],
+      "answer": 0,
+      "explanation": "The SEDOL Masterfile is a database giving a unique SEDOL code for securities on all the world's major markets, not just the LSE."
+    },
+    {
+      "id": "C03-010",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "What do an exchange's data exchange specifications (DESs) cover?",
+      "options": [
+        "The rules for data encryption",
+        "The message formats for data sent to or received from the exchange, and the sequence of messages",
+        "The normal working days and hours of the service",
+        "The testing facilities available to member firms"
+      ],
+      "answer": 1,
+      "explanation": "DESs cover message formats and the sequence of messages. Encryption rules are in data security standards, and working hours are in service level standards."
+    },
+    {
+      "id": "C03-011",
+      "level": "intermediate",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "What is the main selling point of a funds platform?",
+      "options": [
+        "It guarantees the lowest dealing charges for all asset types",
+        "It acts as central counterparty to all fund trades",
+        "It provides a one-stop shop, removing the need for multiple relationships with different providers",
+        "It removes the need for tax-efficient wrappers"
+      ],
+      "answer": 2,
+      "explanation": "The workbook says the main selling point of platforms is that they are a one-stop shop for holding funds or shares, so investors do not need multiple relationships with stockbrokers and asset managers."
+    },
+    {
+      "id": "C03-012",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following statements about investment exchanges is NOT correct?",
+      "options": [
+        "They may be a corporation or a mutual organisation",
+        "They may take a position in a security as principal",
+        "They are also known as regulated markets or bourses",
+        "They provide facilities to trade bonds, derivatives and physical commodities"
+      ],
+      "answer": 1,
+      "explanation": "Investment exchanges are not allowed to trade as principal (ie, take a position in a security). The other statements match the workbook definition."
+    },
+    {
+      "id": "C03-013",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "An investment firm executes client orders on its own account outside a regulated market, MTF or OTF, without using a multilateral matching system. Under MiFID II this firm is a:",
+      "options": [
+        "Multilateral trading facility",
+        "Organised trading facility",
+        "Systematic internaliser",
+        "Designated investment exchange"
+      ],
+      "answer": 2,
+      "explanation": "MiFID II defines systematic internalisers as investment firms executing client orders on own account outside an RM, MTF or OTF without a multilateral matching system."
+    },
+    {
+      "id": "C03-014",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following are obligations or features of a systematic internaliser (SI)?\nI. It must publish firm bid/offer quotes for liquid instruments\nII. Its quotes for liquid instruments must reflect the current market\nIII. For illiquid instruments, it must disclose quotes on request\nIV. It matches client orders using a multilateral matching system",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "An SI must publish firm quotes reflecting the current market for liquid instruments and disclose quotes on request for illiquid ones. It does not use a multilateral matching system."
+    },
+    {
+      "id": "C03-015",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following were expected outcomes of introducing organised trading facilities (OTFs)?\nI. Increased market transparency\nII. A reduction in opaque market models/products\nIII. Bringing transactions previously categorised as off-venue into a trading environment\nIV. Allowing equities to be traded outside regulated markets and MTFs",
+      "options": [
+        "I and II only",
+        "I, II and III",
+        "I, III and IV",
+        "II and IV"
+      ],
+      "answer": 1,
+      "explanation": "OTFs brought off-venue business into a trading environment, increasing transparency and price discovery and reducing opaque models. Equities may not be traded on an OTF."
+    },
+    {
+      "id": "C03-016",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Before adding an overseas exchange to its list of designated investment exchanges, what will the FCA do?",
+      "options": [
+        "Require the exchange to admit UK banks and securities firms as members",
+        "Require the exchange to be recognised by ESMA under EMIR",
+        "Consider whether the exchange provides an appropriate degree of protection for consumers and undertake a public consultation",
+        "Require the exchange to carry on a regulated activity in the UK"
+      ],
+      "answer": 2,
+      "explanation": "The FCA checks whether the exchange gives consumers appropriate protection and holds a public consultation. A DIE by definition does not carry on a regulated activity in the UK."
+    },
+    {
+      "id": "C03-017",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "NASDAQ in the US and the Australian Securities Exchange are given in the workbook as examples of which FCA classification?",
+      "options": [
+        "Recognised Overseas Investment Exchange",
+        "Recognised Investment Exchange",
+        "Designated Investment Exchange",
+        "Multilateral trading facility"
+      ],
+      "answer": 0,
+      "explanation": "Both are among the eight exchanges classed as ROIEs: based outside the UK, admitting UK firms as members and recognised by the FCA."
+    },
+    {
+      "id": "C03-018",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following is NOT one of the UK Recognised Investment Exchanges listed in the workbook?",
+      "options": [
+        "Aquis Stock Derivatives Exchange ltd",
+        "IPSX UK ltd",
+        "Euronext London ltd",
+        "NASDAQ"
+      ],
+      "answer": 3,
+      "explanation": "NASDAQ is an example of an ROIE. Aquis, IPSX UK and Euronext London are listed as RIEs."
+    },
+    {
+      "id": "C03-019",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "A company owning a single institutional-grade real estate asset wants to float via an IPO on a regulated exchange dedicated to such companies. Which RIE fits this description?",
+      "options": [
+        "Aquis Stock Derivatives Exchange ltd",
+        "IPSX UK ltd",
+        "CBOE Europe ltd",
+        "Euronext London ltd"
+      ],
+      "answer": 1,
+      "explanation": "IPSX UK is the world's first regulated stock exchange dedicated to IPOs and secondary trading of companies owning single institutional-grade real estate assets."
+    },
+    {
+      "id": "C03-020",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "A small, growing company wants to come to the public markets for the first time to raise equity finance on a UK RIE aimed at small- and medium-sized companies. Which exchange best fits?",
+      "options": [
+        "IPSX UK ltd",
+        "Aquis Stock Derivatives Exchange ltd",
+        "London Metal Exchange ltd",
+        "ICE Futures Europe"
+      ],
+      "answer": 1,
+      "explanation": "Aquis is described as an equity market for small- and medium-sized companies raising money to finance and grow their businesses."
+    },
+    {
+      "id": "C03-021",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which pairing of a Recognised Investment Exchange and its business is correct?",
+      "options": [
+        "London Metal Exchange: equities for small- and medium-sized companies",
+        "CBOE Europe: shares of companies owning institutional-grade real estate",
+        "ICE Futures Europe: futures and options on interest rate, index, commodity and energy products",
+        "Euronext London: futures and options on non-ferrous and precious metals"
+      ],
+      "answer": 2,
+      "explanation": "ICE Futures Europe trades futures and options on interest rates, indices, commodities and energy. The LME trades metals contracts, CBOE Europe trades over 6,000 securities across 18 European markets, and Euronext London supports trading on the Euronext markets."
+    },
+    {
+      "id": "C03-022",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following are economic functions of an investment exchange?\nI. Providing a means for companies to raise new capital in equities and bonds\nII. Providing facilities for investors to trade equities, bonds and other securities\nIII. Creating standardised derivative instruments and facilities to trade them\nIV. Taking positions as principal to provide liquidity",
+      "options": [
+        "I, II and III",
+        "I and II only",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "The workbook lists three economic functions: raising capital, providing trading facilities, and creating and trading standardised derivatives. Exchanges may not trade as principal."
+    },
+    {
+      "id": "C03-023",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following most accurately describes a hybrid exchange order-handling system?",
+      "options": [
+        "All orders are routed to market makers, who must quote two-way prices",
+        "Orders are matched anonymously and there are no market makers",
+        "Trades are executed only in scheduled auctions",
+        "Most orders are filled through the order queue, while market makers guarantee execution if there is not enough liquidity in the queue"
+      ],
+      "answer": 3,
+      "explanation": "Hybrid systems combine an order queue with market makers who exist side by side to guarantee execution when queue liquidity is insufficient."
+    },
+    {
+      "id": "C03-024",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which statement correctly distinguishes order-driven and quote-driven markets?",
+      "options": [
+        "In an order-driven market the buyer and seller know each other's identity; in a quote-driven market they do not",
+        "Both are anonymous because trades are always novated to a CCP",
+        "Order-driven markets rely on market makers, while quote-driven markets use a matching engine",
+        "In a quote-driven market the buyer and seller know each other's identity; in an order-driven market they do not"
+      ],
+      "answer": 3,
+      "explanation": "In an order-driven system the buyer's identity is not known to the seller and vice versa. In a quote-driven system the counterparty approaches the market maker directly, so identities are known."
+    },
+    {
+      "id": "C03-025",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which three of the London Stock Exchange's trading systems are hybrid platforms?",
+      "options": [
+        "SETS, SEAQ and the Order Book for Retail Bonds",
+        "SETS, SETSqx and the Order Book for Retail Bonds",
+        "SETSqx, SEAQ and SETS",
+        "SEAQ, SETSqx and the Order Book for Retail Bonds"
+      ],
+      "answer": 1,
+      "explanation": "SETS, SETSqx and the Order Book for Retail Bonds are hybrid. SEAQ is the quote-driven platform."
+    },
+    {
+      "id": "C03-026",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "A member firm wants to trade a UK domestic equity that is not traded on SETS. Which LSE platform will it most likely use?",
+      "options": [
+        "SEAQ",
+        "Order Book for Retail Bonds",
+        "SETSqx",
+        "Millennium Exchange"
+      ],
+      "answer": 2,
+      "explanation": "SETSqx is used to trade all UK domestic equities not traded on SETS. SEAQ covers the fixed-interest market and AIM securities not on SETS or SETSqx."
+    },
+    {
+      "id": "C03-027",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following statements about the LSE's Order Book for Retail Bonds is NOT correct?",
+      "options": [
+        "It was launched in February 2010",
+        "It trades UK gilts and a selection of sterling corporate bonds",
+        "Continuous trading is supported by market makers until market close",
+        "The trading day ends with a closing auction"
+      ],
+      "answer": 3,
+      "explanation": "The Order Book for Retail Bonds has an opening auction followed by continuous trading supported by market makers. There is no closing auction."
+    },
+    {
+      "id": "C03-028",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following most accurately describes the platform on which the LSE's trading systems are based?",
+      "options": [
+        "SETS, built in-house by the LSE and launched in February 2010",
+        "Millennium Exchange, built by Millennium IT, a Sri Lankan company the LSE bought in 2009, which went live in 2011",
+        "Millennium Exchange, bought from Refinitiv in 2021",
+        "SEAQ, built by Millennium IT and launched in 2009"
+      ],
+      "answer": 1,
+      "explanation": "The LSE's trading systems run on Millennium Exchange, built by Millennium IT (bought for GBP 18 million in 2009) and live since 2011."
+    },
+    {
+      "id": "C03-029",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "The LSE's Corporate Events Diary allows users to do which of the following?\nI. Keep up to date with corporate events\nII. Anticipate the pricing impact of key events on securities\nIII. Prepare trade capture and operational teams for impending announcements\nIV. Make announcements of price-sensitive information",
+      "options": [
+        "I, II and III",
+        "I and IV only",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "The Corporate Events Diary is a calendar for tracking events and ex-dividend status (I to III). Price-sensitive announcements are made via the Regulatory News Service."
+    },
+    {
+      "id": "C03-030",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "A listed company needs to announce the resignation of a director and a change in its major shareholders as soon as possible. Which LSE system is designed for this?",
+      "options": [
+        "Corporate Events Diary",
+        "Regulatory News Service (RNS)",
+        "SEDOL Masterfile",
+        "Participant services"
+      ],
+      "answer": 1,
+      "explanation": "Listed companies have a legal duty to announce price-sensitive information, such as director changes and major shareholder changes, and the RNS lets them do so."
+    },
+    {
+      "id": "C03-031",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "The workbook says that a member firm 'may' need connectivity to LSE systems such as the RNS and regulatory trade reporting. Why does it use the word 'may'?",
+      "options": [
+        "Only firms trading on SEAQ need these services",
+        "These services are optional under MiFID II for all firms",
+        "Some of these services are also provided by other organisations that compete with the LSE",
+        "The services are available only to firms that clear their own trades"
+      ],
+      "answer": 2,
+      "explanation": "'May' is used because some of these services are also offered by competing organisations, so a firm need not get them from the LSE."
+    },
+    {
+      "id": "C03-032",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Why are broker-dealers in Europe legally obliged to report all their trades electronically to their regulators?",
+      "options": [
+        "So that the CCP can calculate initial margin",
+        "So that the trades can be settled by EUI",
+        "So that regulators can monitor the markets to track insider dealing and other forms of market abuse",
+        "So that listed companies can update their share registers"
+      ],
+      "answer": 2,
+      "explanation": "Regulatory trade reports let regulators monitor markets for insider dealing and other market abuse. The LSE is one of the organisations that provide facilities for this."
+    },
+    {
+      "id": "C03-033",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "A firm developing its own trade capture system checks the exchange's service level standards. According to these standards, regulatory trade reporting messages must be sent no later than:",
+      "options": [
+        "One minute after the trade was executed",
+        "Three minutes after the trade was executed",
+        "Five minutes after the trade was executed",
+        "The close of the following working day"
+      ],
+      "answer": 1,
+      "explanation": "The service level standards example says regulatory trade reporting messages must be sent within three minutes. One minute and five minutes are MiFIR RTS1/RTS2 deadlines, and T+1 applies to transaction reports."
+    },
+    {
+      "id": "C03-034",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "A member firm is building its own real-time interface to an exchange. Which of the following publications or facilities will its developers need from the exchange?\nI. Data exchange specifications\nII. Data dictionaries\nIII. Data security standards\nIV. Testing facilities",
+      "options": [
+        "I and II only",
+        "I, II, III and IV",
+        "I, II and III",
+        "II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "For in-house development, exchanges provide DESs, data dictionaries, data security standards, service level standards and testing facilities."
+    },
+    {
+      "id": "C03-035",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "A developer needs a centralised repository of information about data such as its meaning, relationships to other data, origin, usage and format. Which exchange-provided resource is this?",
+      "options": [
+        "Data dictionary",
+        "Data exchange specification",
+        "Data security standard",
+        "Service level standard"
+      ],
+      "answer": 0,
+      "explanation": "The workbook defines a data dictionary as a centralised repository of information about data: meaning, relationships, origin, usage and format."
+    },
+    {
+      "id": "C03-036",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following statements about package systems for exchange connectivity is NOT correct?",
+      "options": [
+        "Many firms buy packages because of the cost of initial development and day-to-day maintenance",
+        "Modular packages can have extra modules, such as additional market interfaces, added later",
+        "Firms with complex clients may need to support several packages",
+        "Front-to-back packages are most attractive to firms with highly complex clients and instrument requirements"
+      ],
+      "answer": 3,
+      "explanation": "Front-to-back packages appeal to smaller firms with less complex clients and instruments. More complex firms may need several packages."
+    },
+    {
+      "id": "C03-037",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "A funds platform needs to place orders for mutual funds and move cash with the marketplace. Which connectivity does the workbook give as examples?",
+      "options": [
+        "SWIFT for fund dealing, and CREST for cash",
+        "SETS for fund dealing, and RNS for cash",
+        "Euroclear's EMX or Calastone messages for fund dealing, and SWIFT messaging for cash",
+        "ClearLink for fund dealing, and MarkitWire for cash"
+      ],
+      "answer": 2,
+      "explanation": "Platforms manage back-end connectivity using, for example, Euroclear's EMX or Calastone for mutual fund dealing and SWIFT messaging for cash."
+    },
+    {
+      "id": "C03-038",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following statements about funds platform charges is NOT correct?",
+      "options": [
+        "All platforms charge for trading exchange-traded assets such as equities or ETFs",
+        "Some platforms charge a flat annual fee",
+        "Some platforms charge a percentage of assets under management",
+        "All platforms charge for trading mutual funds"
+      ],
+      "answer": 3,
+      "explanation": "Some platforms do not charge for trading mutual funds, although their fee may be included in an administration charge. All platforms charge for trading exchange-traded assets."
+    },
+    {
+      "id": "C03-039",
+      "level": "advanced",
+      "section": "2. The Roles and Functions of Trading Venues",
+      "question": "Which of the following statements about funds platforms are correct?\nI. They can support assets such as cash, equities, gilts, structured products and property funds\nII. They usually allow investments to be held in ISAs\nIII. Many offer the facility to manage SIPPs\nIV. ISAs and SIPPs held with other providers cannot be transferred onto a platform",
+      "options": [
+        "I and II only",
+        "II, III and IV",
+        "I, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "Platforms support a wide range of assets and tax wrappers such as ISAs and SIPPs, and ISAs and SIPPs can be transferred onto the platform from other providers."
+    },
+    {
+      "id": "C03-040",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "Which two services may central counterparty services (clearing houses) provide to their customers?",
+      "options": [
+        "Trade reporting and transaction reporting services",
+        "Price discovery and analytics services",
+        "Settlement and custody services, and central counterparty services",
+        "Listing and regulatory news services"
+      ],
+      "answer": 2,
+      "explanation": "Clearing houses provide one or both of settlement and custody services and central counterparty (CCP) services."
+    },
+    {
+      "id": "C03-041",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "Following the Financial Services Act 2012, which body recognises UK clearing houses?",
+      "options": [
+        "The Financial Conduct Authority",
+        "The European Securities and Markets Authority",
+        "The London Stock Exchange",
+        "The Bank of England"
+      ],
+      "answer": 3,
+      "explanation": "Since the Financial Services Act 2012, UK clearing houses are recognised by the Bank of England."
+    },
+    {
+      "id": "C03-042",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "Which system does Euroclear UK & Ireland (EUI) use to settle transactions in UK- and Irish-registered equities?",
+      "options": [
+        "SETS",
+        "SPAN",
+        "CREST",
+        "ClearLink"
+      ],
+      "answer": 2,
+      "explanation": "EUI's principal function is to settle UK and Irish equities, and it uses its CREST system to do so."
+    },
+    {
+      "id": "C03-043",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "What is the term for the substitution of one party to a contract by another party?",
+      "options": [
+        "Netting",
+        "Give-up",
+        "Novation",
+        "Dematerialisation"
+      ],
+      "answer": 2,
+      "explanation": "The substitution of one party to a contract by another is novation. As a result, the clearing house becomes the CCP."
+    },
+    {
+      "id": "C03-044",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "What do most CCPs use the SPAN methodology to calculate?",
+      "options": [
+        "Variation margin",
+        "Multilateral settlement netting",
+        "Initial margin",
+        "Regulatory trade reports"
+      ],
+      "answer": 2,
+      "explanation": "SPAN (Standardised Portfolio Analysis of Risk) is used by most CCPs to calculate initial margin."
+    },
+    {
+      "id": "C03-045",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "How must variation margin calls be settled?",
+      "options": [
+        "Always in cash",
+        "In cash or government bonds",
+        "In any collateral the CCP accepts",
+        "Free of payment through EUI"
+      ],
+      "answer": 0,
+      "explanation": "Variation margin calls must always be settled in cash. Initial margin may be covered by cash or other collateral such as government bonds."
+    },
+    {
+      "id": "C03-046",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "What is SwapClear?",
+      "options": [
+        "LCH's service for the centralised clearing of OTC swaps",
+        "LCH's CCP service for repo trades",
+        "Euroclear's settlement system for UK equities",
+        "A middleware provider owned by CME Group"
+      ],
+      "answer": 0,
+      "explanation": "SwapClear is LCH's service for centrally clearing swaps, which trade OTC. It now clears swaps in 27 currencies."
+    },
+    {
+      "id": "C03-047",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "What is the name of LCH's central counterparty service for repo trades?",
+      "options": [
+        "RepoClear",
+        "SwapClear",
+        "ClearLink",
+        "EuroCCP"
+      ],
+      "answer": 0,
+      "explanation": "LCH operates a CCP service for repo trades called RepoClear."
+    },
+    {
+      "id": "C03-048",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "A firm that has elected to have its trades cleared by another firm uses a:",
+      "options": [
+        "General clearing member (GCM)",
+        "Recognised clearing house (RCH)",
+        "Systematic internaliser (SI)",
+        "Approved reporting mechanism (ARM)"
+      ],
+      "answer": 0,
+      "explanation": "A firm that is not a clearing member may have its trades cleared by a general clearing member, which manages its clients' margin requirements."
+    },
+    {
+      "id": "C03-049",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "A firm that does not clear its own trades is known as a non-clearing member or a:",
+      "options": [
+        "General clearing member",
+        "Dealer member",
+        "Custodian member",
+        "Market maker"
+      ],
+      "answer": 1,
+      "explanation": "A non-clearing member (NCM) is also called a dealer member."
+    },
+    {
+      "id": "C03-050",
+      "level": "intermediate",
+      "section": "3. Clearing Houses",
+      "question": "What is a trade repository?",
+      "options": [
+        "A central securities depository that settles equity trades",
+        "An entity that centrally collects and maintains the records of OTC derivatives",
+        "A clearing house that novates exchange-traded derivatives",
+        "A vendor that distributes real-time market prices"
+      ],
+      "answer": 1,
+      "explanation": "A trade repository (swap data repository) centrally collects and maintains records of OTC derivatives and, in Europe, open ETD trades."
+    },
+    {
+      "id": "C03-051",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which of the following clearing houses recognised by the Bank of England is NOT a recognised central counterparty?",
+      "options": [
+        "LCH ltd",
+        "ICE Clear Europe ltd",
+        "Euroclear UK & Ireland ltd",
+        "LME Clear ltd"
+      ],
+      "answer": 2,
+      "explanation": "EUI is a recognised clearing house but is not a recognised central counterparty; it provides settlement and custody services."
+    },
+    {
+      "id": "C03-052",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which of the following clearing houses is recognised by ESMA under EMIR rather than by the Bank of England?",
+      "options": [
+        "LME Clear ltd",
+        "CME Clearing Europe ltd",
+        "ICE Clear Europe ltd",
+        "Eurex Clearing AG"
+      ],
+      "answer": 3,
+      "explanation": "Eurex Clearing AG is among the clearing houses that chose ESMA recognition under EMIR. The others are on the Bank of England's list."
+    },
+    {
+      "id": "C03-053",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which of the following statements about settlement and custody services is NOT correct?",
+      "options": [
+        "In the UK they are provided by Euroclear UK & Ireland",
+        "Institutions providing them are often called central securities depositories",
+        "EUI's role is quite different from that of a CCP",
+        "They are provided for both securities and derivatives trades"
+      ],
+      "answer": 3,
+      "explanation": "Settlement and custody services are provided for the securities market only; there is no direct equivalent for derivatives."
+    },
+    {
+      "id": "C03-054",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Membership of Euroclear UK & Ireland is open to which of the following?\nI. Stock exchange member firms\nII. Institutional investors\nIII. Custodians\nIV. Registrars",
+      "options": [
+        "I, II, III and IV",
+        "I and II only",
+        "I, II and III",
+        "I and III only"
+      ],
+      "answer": 0,
+      "explanation": "EUI membership is open to stock exchange member firms, institutional investors, custodians and registrars."
+    },
+    {
+      "id": "C03-055",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which of the following services does EUI provide to its members?\nI. Custody of stock\nII. Payment of dividends\nIII. Processing of corporate action entitlements\nIV. Acting as central counterparty to SETS trades",
+      "options": [
+        "I and II only",
+        "I, II and III",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "EUI's other services include custody, dividend payments, corporate action processing and stock lending facilities. It is not a CCP; SETS trades are novated by a separate CCP."
+    },
+    {
+      "id": "C03-056",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "A firm is building its own equity settlement system rather than buying a package. Which EUI publication describes the message formats it will need?",
+      "options": [
+        "The Data Exchange Manual (DEX)",
+        "The data exchange specification (DES) of the LSE",
+        "The SPAN methodology",
+        "The ClearLink specification"
+      ],
+      "answer": 0,
+      "explanation": "EUI publishes a Data Exchange Manual (DEX) describing all the message formats needed to communicate with it."
+    },
+    {
+      "id": "C03-057",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which of the following are advantages to an exchange and its member firms of having a CCP?\nI. Post-trade anonymity\nII. Netting of positions\nIII. Reduction in credit risk\nIV. Removal of the need for members to post collateral",
+      "options": [
+        "I and III only",
+        "II, III and IV",
+        "I, II and III",
+        "I, II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "A CCP gives post-trade anonymity, netting and reduced credit risk. The CCP itself requires members to place collateral to meet margin requirements."
+    },
+    {
+      "id": "C03-058",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which statement most accurately describes how risk is monitored once a CCP has novated a contract?",
+      "options": [
+        "Each party monitors the other party's credit status throughout the life of the contract",
+        "The FCA monitors the CCP's ability to meet its obligations, and the CCP monitors its members by requiring collateral to meet margin requirements",
+        "The exchange monitors members' credit status, and the CCP monitors the exchange",
+        "EUI monitors members' margin positions on behalf of the CCP"
+      ],
+      "answer": 1,
+      "explanation": "After novation, parties no longer worry about each other's credit. The workbook says the FCA monitors the CCP, while the CCP monitors members via collateral for margin."
+    },
+    {
+      "id": "C03-059",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Party A buys a futures contract to take delivery of 1,000 shares at GBP 10 per share. The share price falls to GBP 8, and Party A pays the GBP 2,000 margin requested. If the price then rises to GBP 9, what will the CCP do?",
+      "options": [
+        "Demand a further GBP 1,000 from Party A",
+        "Refund the full GBP 2,000 to Party A",
+        "Take no action until delivery on the settlement date",
+        "Refund GBP 1,000 to Party A"
+      ],
+      "answer": 3,
+      "explanation": "At GBP 9 the potential loss is GBP 1,000 (1,000 x GBP 1), so GBP 1,000 of the GBP 2,000 margin is refunded, as in the workbook example."
+    },
+    {
+      "id": "C03-060",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "A member firm holds a futures contract to buy 2,000 shares at GBP 5.00 per share. The share price falls to GBP 4.50. Using the workbook's simplified approach, what margin payment will the CCP require?",
+      "options": [
+        "GBP 500",
+        "GBP 9,000",
+        "GBP 1,000",
+        "GBP 10,000"
+      ],
+      "answer": 2,
+      "explanation": "Potential loss = 2,000 x (5.00 - 4.50) = GBP 1,000, which the member must pay to the CCP as margin."
+    },
+    {
+      "id": "C03-061",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which of the following most accurately describes SPAN?",
+      "options": [
+        "A set of algorithms that sets initial margin from a total-portfolio assessment of the one-day risk for a trader's account",
+        "A system that calculates variation margin trade by trade at the end of each contract",
+        "A netting service that reduces each member's trades to one settlement per security",
+        "A messaging hub for confirming FX trades back to counterparties"
+      ],
+      "answer": 0,
+      "explanation": "SPAN (Standardised Portfolio Analysis of Risk) sets initial margin from a global (total portfolio) assessment of one-day risk."
+    },
+    {
+      "id": "C03-062",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which statement correctly distinguishes initial margin from variation margin?",
+      "options": [
+        "Variation margin may be covered by government bonds, whereas initial margin must always be paid in cash",
+        "Both must always be settled in cash",
+        "Initial margin may be covered by cash or collateral such as government bonds, whereas variation margin must always be paid in cash",
+        "Both may be covered by any collateral the CCP accepts"
+      ],
+      "answer": 2,
+      "explanation": "Variation margin calls must always be settled in cash. For initial margin the CCP accepts cash or a wide range of government bonds and other collateral."
+    },
+    {
+      "id": "C03-063",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "On one day, Party A makes 100 trades, each buying 100 ABC plc shares from a different counterparty, all novated to the same CCP. With multilateral settlement netting, how many settlements of ABC shares will Party A have?",
+      "options": [
+        "100",
+        "One",
+        "Two: one for shares and one for cash",
+        "One per counterparty that is a clearing member"
+      ],
+      "answer": 1,
+      "explanation": "MSN nets all of Party A's ABC obligations into a single settlement, instead of the 100 settlements that would occur without netting."
+    },
+    {
+      "id": "C03-064",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Member A's SETS trades in ABC shares for the same value date are: buy 5,000 at GBP 5.00; buy 7,500 at GBP 5.10; buy 4,000 at GBP 5.05; sell 6,000 at GBP 5.05; sell 2,000 at GBP 5.00. After multilateral settlement netting, what is Member A's single settlement?",
+      "options": [
+        "Receive 16,500 shares and pay GBP 83,450",
+        "Receive 8,500 shares and pay GBP 43,150",
+        "Receive 8,500 shares and pay GBP 42,925",
+        "Deliver 8,000 shares and receive GBP 40,300"
+      ],
+      "answer": 1,
+      "explanation": "Net shares = 16,500 bought - 8,000 sold = 8,500. Net cash = 83,450 paid - 40,300 received = GBP 43,150 payable, settled as a single item."
+    },
+    {
+      "id": "C03-065",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "In the SETS example, Member A must settle 8,500 ABC shares at an average price of about GBP 5.08. Between trade date and settlement, when will the CCP call Member A to deposit collateral?",
+      "options": [
+        "If the market price of ABC shares rises above about GBP 5.08",
+        "Only if Member A fails to settle on the value date",
+        "If the market price of ABC shares falls below about GBP 5.08",
+        "Only once EUI has generated the settlement instructions"
+      ],
+      "answer": 2,
+      "explanation": "The CCP monitors Member A's margin position; if the price falls below the average price of about GBP 5.08, Member A faces a potential loss and must deposit collateral."
+    },
+    {
+      "id": "C03-066",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "For equities traded on SETS, which of the following correctly describes what happens after the orders are matched?",
+      "options": [
+        "SETS reports the trades to the member, its chosen CCP and EUI, and EUI then generates settlement instructions for the member and the CCP in the early evening of the value date",
+        "The member must send its own settlement instructions to EUI, and each trade settles individually",
+        "The CCP sends settlement instructions to the client, and EUI settles each trade with the client",
+        "EUI generates settlement instructions on trade date before SETS closes"
+      ],
+      "answer": 0,
+      "explanation": "With SETS, trades are reported to the member, the CCP and EUI, and EUI automatically generates instructions after SETS closes on the value date. Sending your own instructions and settling individually describes SEAQ."
+    },
+    {
+      "id": "C03-067",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Under the LSE's 'competitive clearing' initiative, which of the following is NOT one of the CCPs an LSE member firm may choose?",
+      "options": [
+        "LCH",
+        "SIX x-clear",
+        "EuroCCP",
+        "Eurex Clearing AG"
+      ],
+      "answer": 3,
+      "explanation": "LSE firms can choose between LCH, SIX x-clear and EuroCCP (now owned by CBOE)."
+    },
+    {
+      "id": "C03-068",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which of the following statements about equities traded on SEAQ is NOT correct?",
+      "options": [
+        "The exchange member must send its own settlement instructions to EUI",
+        "EUI settles the trades individually on the agreed value date",
+        "Settlement depends on both parties' instructions agreeing and on the cash and securities being available",
+        "The trades are novated to a CCP and netted before settlement"
+      ],
+      "answer": 3,
+      "explanation": "SEAQ is quote-driven and has no central counterparty, so there is no novation or netting. Each trade settles individually at EUI."
+    },
+    {
+      "id": "C03-069",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "The use of CCP services for OTC derivatives has increased mainly as a result of which legal changes?",
+      "options": [
+        "MiFID II and SFTR",
+        "The Financial Services Act 2012 and MiFIR",
+        "The SFTR and the EMIR refit",
+        "The Dodd-Frank Act in the US and EMIR in Europe"
+      ],
+      "answer": 3,
+      "explanation": "LCH's OTC clearing services have existed for years, but their use grew because of the Dodd-Frank Act in the US and EMIR in Europe."
+    },
+    {
+      "id": "C03-070",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "A trading venue wants to connect to SwapClear. Which of the following routes does the workbook describe?",
+      "options": [
+        "Only through EUI's CREST system",
+        "Through a middleware provider such as MarkitWire or Traiana, or through LCH's direct connectivity platform ClearLink",
+        "Only through an authorised publication arrangement",
+        "Through the SEDOL Masterfile and RNS"
+      ],
+      "answer": 1,
+      "explanation": "Venues connect to SwapClear via middleware providers (MarkitWire, Traiana) or LCH's proprietary ClearLink, and may use multiple ClearLink connections."
+    },
+    {
+      "id": "C03-071",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "After an OTC swap has been given up to the client's chosen SwapClear clearing member, who handles later events such as partial novations?",
+      "options": [
+        "The SwapClear clearing member, without involvement from the executing broker",
+        "The executing broker, without involvement from the clearing member",
+        "The trading venue on which the swap was executed",
+        "The trade repository to which the swap was reported"
+      ],
+      "answer": 0,
+      "explanation": "All later trade events, such as novations and partial novations, are handled by the SwapClear clearing member without the executing broker."
+    },
+    {
+      "id": "C03-072",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which of the following are benefits to participants of LCH's RepoClear service?\nI. Credit risk reduction\nII. Balance sheet netting\nIII. Multilateral settlement netting\nIV. Post-trade anonymity",
+      "options": [
+        "I and II only",
+        "I, III and IV",
+        "II and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 3,
+      "explanation": "The workbook lists all four as RepoClear benefits."
+    },
+    {
+      "id": "C03-073",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which statement correctly describes the connectivity needs of clearing house members?",
+      "options": [
+        "A non-clearing member needs connectivity to both the exchange and the clearing house",
+        "A general clearing member needs connectivity to the clearing house only",
+        "Neither needs connectivity to the clearing house because the exchange reports trades to it",
+        "A non-clearing member needs connectivity to the exchange's systems only, whereas a general clearing member needs connectivity to both the exchange's and the clearing house's systems"
+      ],
+      "answer": 3,
+      "explanation": "An NCM needs connectivity only to the exchange; a GCM needs it to both entities' systems."
+    },
+    {
+      "id": "C03-074",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "A firm is a clearing member of ICE Futures Europe but a non-clearing member of an overseas exchange. Which of the following is the most likely reason given in the workbook?",
+      "options": [
+        "Its volumes on the overseas exchange are lower, or the exchange is in a different time zone and clearing is better handled by a local agent",
+        "Overseas exchanges do not allow foreign firms to become clearing members",
+        "Non-clearing members are not required to meet margin calls",
+        "Clearing members cannot also be non-clearing members elsewhere"
+      ],
+      "answer": 0,
+      "explanation": "A firm may outsource clearing on a second exchange because its volumes are lower there, or because the exchange is overseas in another time zone."
+    },
+    {
+      "id": "C03-075",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which of the following statements about trade repositories are correct?\nI. Their purpose is to give regulators visibility of firms' and counterparties' risk exposures\nII. In Europe they are supervised by ESMA under EMIR\nIII. In the US, swap data repositories are regulated by the CFTC under Dodd-Frank\nIV. In Europe, reporting OTC and ETD trades to them became compulsory in February 2014",
+      "options": [
+        "I and II only",
+        "I, II, III and IV",
+        "II, III and IV",
+        "I, II and IV"
+      ],
+      "answer": 1,
+      "explanation": "All four statements match the workbook description of trade repositories."
+    },
+    {
+      "id": "C03-076",
+      "level": "advanced",
+      "section": "3. Clearing Houses",
+      "question": "Which of the following is NOT one of the trade repositories recognised by ESMA as listed in the workbook?",
+      "options": [
+        "DTCC Derivatives Repository ltd (DDRL)",
+        "Regis-TR S.A.",
+        "UnaVista Limited",
+        "Euroclear UK & Ireland ltd"
+      ],
+      "answer": 3,
+      "explanation": "ESMA-recognised TRs listed include DDRL, KDPW, Regis-TR and UnaVista (part of LSEG). EUI is a central securities depository."
+    },
+    {
+      "id": "C03-077",
+      "level": "intermediate",
+      "section": "4. Real-Time Information Sources",
+      "question": "Which two suppliers does the workbook describe as the market leaders in real-time market data?",
+      "options": [
+        "Refinitiv and Euroclear",
+        "Refinitiv and Bloomberg",
+        "Bloomberg and LCH",
+        "SWIFT and Calastone"
+      ],
+      "answer": 1,
+      "explanation": "The workbook describes Refinitiv and Bloomberg as the two market-leading suppliers of real-time market data."
+    },
+    {
+      "id": "C03-078",
+      "level": "intermediate",
+      "section": "4. Real-Time Information Sources",
+      "question": "Refinitiv is today a subsidiary of which group?",
+      "options": [
+        "Blackstone Group",
+        "London Stock Exchange Group (LSEG)",
+        "Bloomberg",
+        "Thomson Financial"
+      ],
+      "answer": 1,
+      "explanation": "Refinitiv, previously Thomson Reuters, was acquired by LSEG in January 2021."
+    },
+    {
+      "id": "C03-079",
+      "level": "intermediate",
+      "section": "4. Real-Time Information Sources",
+      "question": "What is Refinitiv's Trade Notification Service (TNS)?",
+      "options": [
+        "A service for publishing official daily market fixings",
+        "A pre-trade analytics tool for pricing complex derivatives",
+        "An approved reporting mechanism for MiFIR transaction reports",
+        "A real-time messaging hub for confirming FX trade information back to counterparties"
+      ],
+      "answer": 3,
+      "explanation": "TNS is Refinitiv's real-time messaging hub for confirming FX trade information back to counterparties."
+    },
+    {
+      "id": "C03-080",
+      "level": "intermediate",
+      "section": "4. Real-Time Information Sources",
+      "question": "Under MiFIR post-trade transparency, to whom must investment firms report price-forming off-exchange executions?",
+      "options": [
+        "An authorised publication arrangement (APA)",
+        "An approved reporting mechanism (ARM)",
+        "A trade repository (TR)",
+        "A central securities depository (CSD)"
+      ],
+      "answer": 0,
+      "explanation": "Off-exchange trade reports go in real time to an APA for price transparency. ARMs handle transaction reports, and TRs handle EMIR and SFTR reports."
+    },
+    {
+      "id": "C03-081",
+      "level": "intermediate",
+      "section": "4. Real-Time Information Sources",
+      "question": "By when must MiFIR transaction reports be made?",
+      "options": [
+        "Within one minute of execution",
+        "Within five minutes of execution",
+        "Within three minutes of execution",
+        "As soon as possible and no later than the close of the following working day (T+1)"
+      ],
+      "answer": 3,
+      "explanation": "Transaction reports must be made as soon as possible and no later than the close of T+1."
+    },
+    {
+      "id": "C03-082",
+      "level": "intermediate",
+      "section": "4. Real-Time Information Sources",
+      "question": "What does EMIR mandate with regard to reporting?",
+      "options": [
+        "The reporting of all equity trades to an APA",
+        "The reporting of all derivatives to trade repositories",
+        "The reporting of securities financing transactions to the FCA",
+        "The reporting of all trades to the exchange's RNS"
+      ],
+      "answer": 1,
+      "explanation": "EMIR mandates the reporting of all derivatives to trade repositories, which centrally collect and maintain the records."
+    },
+    {
+      "id": "C03-083",
+      "level": "intermediate",
+      "section": "4. Real-Time Information Sources",
+      "question": "What is the significance of the SFTR being an EU Regulation rather than a Directive?",
+      "options": [
+        "It applies only to firms outside the EU",
+        "It must be transposed into national law before it applies",
+        "It applies only to UCITS and AIF managers",
+        "It has direct effect in each EU member state without the need for further national legislation"
+      ],
+      "answer": 3,
+      "explanation": "As a Regulation, the SFTR has direct effect in each member state without further implementing national legislation."
+    },
+    {
+      "id": "C03-084",
+      "level": "intermediate",
+      "section": "4. Real-Time Information Sources",
+      "question": "To which authority must a UK investment firm send its MiFIR transaction reports?",
+      "options": [
+        "Its national competent authority, the FCA, either directly or via an approved reporting mechanism",
+        "ESMA, via a trade repository",
+        "The London Stock Exchange, via the RNS",
+        "An authorised publication arrangement, for public dissemination"
+      ],
+      "answer": 0,
+      "explanation": "MiFIR transaction reports go to the firm's national competent authority (the FCA in the UK), usually via an ARM."
+    },
+    {
+      "id": "C03-085",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "A securities firm uses an information vendor's screens, which consolidate market information, to find the best price for a stock across several exchanges and trading venues. Which group of vendor functionality is this?",
+      "options": [
+        "Pre-trade: analytics",
+        "Trade execution and post-trade services",
+        "Transaction reporting/publication",
+        "Pre-trade: liquidity and price discovery"
+      ],
+      "answer": 3,
+      "explanation": "Acting as consolidators so firms can find the best price across venues is pre-trade liquidity and price discovery."
+    },
+    {
+      "id": "C03-086",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "A trader uses an information vendor's tools to run 'what if' scenario analysis and to price a complex derivative strategy. Which group of vendor functionality is this?",
+      "options": [
+        "Pre-trade: liquidity and price discovery",
+        "Trade execution and post-trade services",
+        "Pre-trade: analytics",
+        "Post-trade information dissemination via an APA"
+      ],
+      "answer": 2,
+      "explanation": "Both vendors supply analytical tools for 'what if' scenario analysis and pricing complex derivatives, which is pre-trade analytics."
+    },
+    {
+      "id": "C03-087",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "A dealer uses an instant-messenger type service to deal, and the vendor links traders, brokers, dealers and execution venues through an order-routing hub. Which group of vendor functionality is this?",
+      "options": [
+        "Trade execution and post-trade services",
+        "Pre-trade: liquidity and price discovery",
+        "Pre-trade: analytics",
+        "Transaction reporting to an ARM"
+      ],
+      "answer": 0,
+      "explanation": "Conversational dealing and order-routing hubs fall under trade execution and post-trade services."
+    },
+    {
+      "id": "C03-088",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "Which of the following statements about Refinitiv are correct according to the workbook?\nI. It supplies real-time prices from over 2,000 market makers and brokers, covering 175 currencies\nII. It provides official daily market fixings for over 50 currencies\nIII. It was founded in 2018, having previously been known as Thomson Reuters\nIV. It was jointly owned by Bloomberg and Thomson Reuters before LSEG acquired it",
+      "options": [
+        "I, II and III",
+        "I and II only",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Statements I to III match the workbook. Refinitiv was jointly owned by Blackstone Group and Thomson Reuters, not Bloomberg."
+    },
+    {
+      "id": "C03-089",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "Which statement correctly distinguishes MiFIR trade reports from MiFIR transaction reports?",
+      "options": [
+        "Trade reports are for public dissemination, whereas transaction reports are private reports to the relevant regulator",
+        "Transaction reports are for public dissemination, whereas trade reports are private reports to the regulator",
+        "Both are sent to trade repositories, which match and pair them",
+        "Trade reports must be made by T+1, whereas transaction reports must be made within one minute"
+      ],
+      "answer": 0,
+      "explanation": "Trade reports (post-trade transparency) are made public via APAs. Transaction reports are private reports to the regulator, used for market abuse detection and surveillance."
+    },
+    {
+      "id": "C03-090",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "An investment firm executes a price-forming off-exchange trade in an ETF. Under MiFIR post-trade transparency (RTS1), when must it be reported?",
+      "options": [
+        "As near to real time as possible, but within five minutes of execution",
+        "Within three minutes of execution",
+        "As near to real time as possible, but within one minute of execution",
+        "By the close of the following working day"
+      ],
+      "answer": 2,
+      "explanation": "RTS1 covers shares, depositary receipts, ETFs, certificates and similar instruments, with a one-minute deadline."
+    },
+    {
+      "id": "C03-091",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "An investment firm executes a price-forming off-exchange trade in a corporate bond. Under MiFIR post-trade transparency (RTS2), when must it be reported?",
+      "options": [
+        "As near to real time as possible, but within one minute of execution",
+        "Within three minutes of execution",
+        "As near to real time as possible, but within five minutes of execution",
+        "By the close of the following working day"
+      ],
+      "answer": 2,
+      "explanation": "RTS2 covers bonds, structured finance products, emission allowances and derivatives, with a five-minute deadline."
+    },
+    {
+      "id": "C03-092",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "Which of the following statements about MiFIR post-trade transparency reports is NOT correct?",
+      "options": [
+        "Only one counterparty makes the report",
+        "Both counterparties must each submit a report of the trade",
+        "Reporting responsibility follows a hierarchy of each side's role in the market",
+        "The data focuses on trade economics such as date/time, instrument identifier, price, currency and quantity"
+      ],
+      "answer": 1,
+      "explanation": "Post-trade transparency reports are single-sided: only one counterparty reports, chosen by a hierarchy of market roles."
+    },
+    {
+      "id": "C03-093",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "For what purposes does the regulator use the data in MiFIR transaction reports?\nI. To try to identify incidents of market abuse\nII. To undertake market surveillance\nIII. To provide public price transparency\nIV. To calculate initial margin for CCP members",
+      "options": [
+        "I, II and III",
+        "I and II only",
+        "II and III only",
+        "I, II and IV"
+      ],
+      "answer": 1,
+      "explanation": "Transaction report data is used to identify market abuse and for market surveillance. Public price transparency is the role of trade reports."
+    },
+    {
+      "id": "C03-094",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "Which of the following are within the scope of MiFIR transaction reporting?\nI. Instruments admitted to trading or traded on a trading venue, or for which admission has been requested\nII. Instruments whose underlying is a financial instrument traded on a trading venue\nIII. Instruments whose underlying is an index or basket of instruments traded on a trading venue\nIV. Only those transactions actually executed on a trading venue",
+      "options": [
+        "I only",
+        "I and IV only",
+        "II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "The scope covers statements I to III, and reporting applies whether or not the transaction was performed on a trading venue."
+    },
+    {
+      "id": "C03-095",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "Which of the following is a key difference between EMIR reporting and MiFIR post-trade transparency reporting?",
+      "options": [
+        "Under EMIR both counterparties report to a trade repository by T+1 and the TR matches and pairs the two sides, whereas MiFIR trade reports are single-sided",
+        "Under EMIR only one counterparty reports, whereas MiFIR trade reports are made by both sides",
+        "EMIR reports go to an APA for publication, whereas MiFIR trade reports go to a TR",
+        "EMIR reports must be made within one minute, whereas MiFIR trade reports are due by T+1"
+      ],
+      "answer": 0,
+      "explanation": "EMIR requires both counterparties to report to TRs by close of business T+1 and TRs match and pair the reports. MiFIR post-trade reports are single-sided."
+    },
+    {
+      "id": "C03-096",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "The SFTR imposes new obligations in which of the following principal areas?\nI. Mandatory reporting of securities financing transactions to authorised or recognised TRs\nII. Documentary and operational requirements for all collateral reuse arrangements\nIII. Transparency and disclosure requirements for UCITS and AIF managers about SFTs and total return swaps\nIV. Mandatory central clearing of all securities financing transactions",
+      "options": [
+        "I only",
+        "I and III only",
+        "I, II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "The three SFTR areas are the Reporting Obligation, the Collateral Reuse Requirements and the Transparency to Fund Investors Requirements. Mandatory clearing is not among them."
+    },
+    {
+      "id": "C03-097",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "Which of the following is NOT a securities financing transaction as defined in the SFTR?",
+      "options": [
+        "A plain vanilla interest rate swap",
+        "A repurchase transaction",
+        "A buy-sell back transaction",
+        "A margin lending transaction"
+      ],
+      "answer": 0,
+      "explanation": "SFTs are repos, securities or commodities lending/borrowing, buy-sell backs/sell-buy backs, and margin lending. Swaps are reported under EMIR."
+    },
+    {
+      "id": "C03-098",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "Which statement about the data granularity of reporting regimes is correct according to the workbook?",
+      "options": [
+        "MiFIR has 155 reportable fields, while SFTR reports may require up to 65 data fields",
+        "EMIR and SFTR each have exactly 65 reportable fields",
+        "MiFIR has 65 reportable fields, while SFTR reports may require up to 155 data fields",
+        "MiFIR has 65 reportable fields, while EMIR has up to 155 data fields"
+      ],
+      "answer": 2,
+      "explanation": "The workbook states that MiFIR has 65 reportable fields and SFTR up to 155."
+    },
+    {
+      "id": "C03-099",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "In which order did the reporting regimes described in the workbook arrive?",
+      "options": [
+        "EMIR (2012), MiFID (2007), SFTR (2018), MiFIR (2020)",
+        "MiFID (2007), MiFIR (2012), EMIR (2018), SFTR (2020)",
+        "MiFID (2007), EMIR (2012), MiFIR (2018), SFTR (2020)",
+        "MiFID (2007), SFTR (2012), EMIR (2018), MiFIR (2020)"
+      ],
+      "answer": 2,
+      "explanation": "MiFID reporting has applied since 2007, EMIR arrived in 2012, MiFIR in 2018 and the more complex SFTR requirement in 2020."
+    },
+    {
+      "id": "C03-100",
+      "level": "advanced",
+      "section": "4. Real-Time Information Sources",
+      "question": "Which of the following data must be covered in transaction reports according to the workbook?\nI. The names and numbers of the instruments bought or sold\nII. The dates and times of execution, and the transaction prices\nIII. A designation identifying the client\nIV. A designation identifying the persons or computer algorithms responsible for the investment decision and execution",
+      "options": [
+        "I, II, III and IV",
+        "I and II only",
+        "I, II and III",
+        "II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "The reported data covers instrument details, quantity, dates and times, prices, a client designation and a designation for the persons or algorithms responsible for the decision and execution."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+/* ================= BOOK SUMMARY (exams/<CODE>/notes/chNN.html) =================
+   Authoring kit. Note fragments use only these classes plus Bootstrap tables/grid:
+   section.ns > h3            topic block              ul.hy > li            high-yield bullet (wrap key facts in <b>)
+   span.kn                    key-number chip          div.mnemonic          memory trick (.mn-word = the hook word)
+   div.trap                   exam trap / confusion    div.numgrid > div.n   big-number cards (<b>value</b><span>label</span>)
+   figure.dg > figcaption     diagram wrapper, containing one of:
+     div.flow > div.step      left-to-right process    div.tiers > div.tier  stacked hierarchy / pyramid (top = smallest)
+     div.tree                 org chart (.node.root + div.children > div.tree or .node)
+     div.compare > div.cc     side-by-side cards       ol.timeline > li      (<span class="t">when</span> what)
+     svg                      classes .s-box .s-box2 .s-line .s-accent .s-text (.inv) - theme-aware
+*/
+.notes { font-size: 1rem; line-height: 1.6; }
+.notes .notes-ch-title { font-size: 1.35rem; font-weight: 700; color: var(--brand); border-bottom: 3px solid var(--brand-2); padding-bottom: .4rem; margin-bottom: 1rem; }
+.notes h3 { font-size: 1.1rem; font-weight: 700; color: var(--brand); margin: 1.6rem 0 .6rem; }
+.notes h4 { font-size: .95rem; font-weight: 700; margin: .9rem 0 .4rem; }
+.notes .ns { margin-bottom: 1.25rem; }
+.notes-tabs .nav-link { padding: .3rem .8rem; font-size: .9rem; }
+.exam-tabs .nav-link { font-weight: 600; }
+
+.notes ul.hy { list-style: none; padding-left: 0; }
+.notes ul.hy > li { position: relative; padding: .3rem 0 .3rem 1.6rem; border-bottom: 1px dashed var(--pal-border); }
+.notes ul.hy > li:last-child { border-bottom: 0; }
+.notes ul.hy > li::before { content: "\2605"; position: absolute; left: .1rem; top: .3rem; color: var(--flag); }
+.notes ul.hy b { color: var(--brand); }
+.notes .kn { display: inline-block; font-weight: 700; font-size: .85em; padding: .05rem .45rem; border-radius: 1rem; background: var(--pal-ans); color: var(--brand); white-space: nowrap; }
+
+.notes .mnemonic, .notes .trap { border-radius: .6rem; padding: .8rem 1rem; margin: .9rem 0; border-left: 6px solid; }
+.notes .mnemonic { background: var(--ok-bg); border-color: var(--ok); }
+.notes .mnemonic::before { content: "Memory trick"; display: block; font-size: .72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--ok); margin-bottom: .2rem; }
+.notes .mnemonic .mn-word { font-size: 1.3rem; font-weight: 800; letter-spacing: .12em; color: var(--ok); }
+.notes .mnemonic p:last-child, .notes .trap p:last-child { margin-bottom: 0; }
+.notes .trap { background: var(--bad-bg); border-color: var(--bad); }
+.notes .trap::before { content: "Exam trap"; display: block; font-size: .72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--bad); margin-bottom: .2rem; }
+
+.notes .numgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: .6rem; margin: .8rem 0; }
+.notes .numgrid .n { background: var(--hover-bg); border-radius: .6rem; padding: .6rem .75rem; border-top: 3px solid var(--brand-2); }
+.notes .numgrid .n b { display: block; font-size: 1.35rem; color: var(--brand); line-height: 1.15; }
+.notes .numgrid .n span { font-size: .82rem; color: var(--muted); }
+
+.notes figure.dg { margin: 1.1rem 0; padding: 1rem; border: 1px solid var(--pal-border); border-radius: .75rem; background: var(--page); overflow-x: auto; }
+.notes figure.dg figcaption { font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: .75rem; }
+.notes figure.dg svg { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+
+.notes .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 1.6rem; counter-reset: step; }
+.notes .flow .step { position: relative; flex: 1 1 8.5rem; background: var(--card); border: 2px solid var(--brand-2); border-radius: .6rem; padding: .55rem .7rem; font-size: .88rem; counter-increment: step; }
+.notes .flow .step::before { content: counter(step); display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--brand-2); color: #fff; font-size: .75rem; font-weight: 700; margin-right: .35rem; }
+.notes .flow .step:not(:last-child)::after { content: "\279C"; position: absolute; right: -1.35rem; top: 50%; transform: translateY(-50%); color: var(--brand-2); font-size: 1.1rem; }
+.notes .flow.nonum .step::before { display: none; }
+
+.notes .tiers { display: flex; flex-direction: column; align-items: center; gap: .35rem; }
+.notes .tiers .tier { width: 100%; text-align: center; padding: .5rem .8rem; border-radius: .5rem; background: var(--brand-2); color: #fff; font-size: .9rem; }
+.notes .tiers .tier:nth-child(1) { width: 46%; }
+.notes .tiers .tier:nth-child(2) { width: 60%; opacity: .93; }
+.notes .tiers .tier:nth-child(3) { width: 74%; opacity: .86; }
+.notes .tiers .tier:nth-child(4) { width: 88%; opacity: .8; }
+.notes .tiers .tier:nth-child(n+5) { opacity: .75; }
+.notes .tiers .tier small { display: block; opacity: .9; }
+
+.notes .tree { text-align: center; }
+.notes .tree .node { display: inline-block; background: var(--card); border: 2px solid var(--brand-2); border-radius: .5rem; padding: .4rem .7rem; font-size: .88rem; margin: .25rem; }
+.notes .tree .node.root { background: var(--brand-2); color: #fff; font-weight: 700; }
+.notes .tree .children { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: .9rem; padding-top: .6rem; border-top: 2px solid var(--brand-2); }
+.notes .tree .children .tree { flex: 1 1 10rem; }
+
+.notes .compare { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .75rem; }
+.notes .compare .cc { background: var(--card); border: 1px solid var(--pal-border); border-top: 4px solid var(--brand-2); border-radius: .6rem; padding: .65rem .8rem; font-size: .9rem; }
+.notes .compare .cc:nth-child(2) { border-top-color: var(--ok); }
+.notes .compare .cc:nth-child(3) { border-top-color: var(--flag); }
+.notes .compare .cc:nth-child(4) { border-top-color: var(--bad); }
+.notes .compare .cc h4 { margin-top: 0; }
+.notes .compare .cc ul { padding-left: 1.1rem; margin-bottom: 0; }
+
+.notes ol.timeline { list-style: none; padding-left: 0; margin: 0 0 0 .4rem; border-left: 3px solid var(--brand-2); }
+.notes ol.timeline li { position: relative; padding: .3rem 0 .55rem 1.2rem; font-size: .9rem; }
+.notes ol.timeline li::before { content: ""; position: absolute; left: -.55rem; top: .6rem; width: .8rem; height: .8rem; border-radius: 50%; background: var(--card); border: 3px solid var(--brand-2); }
+.notes ol.timeline .t { display: inline-block; min-width: 5.5rem; font-weight: 700; color: var(--brand); }
+
+.notes table { font-size: .9rem; }
+.notes .s-box { fill: var(--card); stroke: var(--brand-2); stroke-width: 2; }
+.notes .s-box2 { fill: var(--brand-2); stroke: var(--brand-2); }
+.notes .s-line { stroke: var(--muted); stroke-width: 2; fill: none; }
+.notes .s-accent { fill: var(--ok-bg); stroke: var(--ok); stroke-width: 2; }
+.notes .s-text { fill: var(--bs-body-color); font-size: 13px; font-family: inherit; }
+.notes .s-text.inv { fill: #fff; }
+
+@media (max-width: 575.98px) {
+  .notes .flow { flex-direction: column; gap: 1.4rem; }
+  .notes .flow .step:not(:last-child)::after { content: "\2B07"; right: auto; left: 50%; top: auto; bottom: -1.35rem; transform: translateX(-50%); }
+  .notes .tiers .tier { width: 100% !important; }
+}
+@media print {
+  .app-nav, #crumbs, .no-print { display: none !important; }
+  body { background: #fff; }
+  .card { box-shadow: none !important; border: 0; }
+  .notes figure.dg, .notes .mnemonic, .notes .trap { break-inside: avoid; }
+}

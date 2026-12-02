@@ -1,0 +1,19 @@
+{
+  "code": "OPRISK",
+  "provider": "CISI",
+  "name": "Operational Risk",
+  "level": "Investment Operations Certificate",
+  "edition": "Ed26 · v26.1 (Jun 2025)",
+  "totalQuestions": 50,
+  "passMarkPercent": 70,
+  "mockMinutes": 60,
+  "chapters": [
+    {"chapter": 1, "title": "Risk Basics", "examWeight": 3},
+    {"chapter": 2, "title": "Other Major Risks", "examWeight": 7},
+    {"chapter": 3, "title": "The Nature of Operational Risk", "examWeight": 20},
+    {"chapter": 4, "title": "The Causes and Impacts of Operational Risk Events", "examWeight": 4},
+    {"chapter": 5, "title": "Operational Risks Arising in the Trade Cycle", "examWeight": 5},
+    {"chapter": 6, "title": "The Support and Control Functions", "examWeight": 7},
+    {"chapter": 7, "title": "Operational Risk in the Regulatory Environment", "examWeight": 4}
+  ]
+}

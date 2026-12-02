@@ -1,0 +1,1405 @@
+{
+ "chapter": 2,
+ "questions": [
+  {
+   "id": "C02-001",
+   "level": "intermediate",
+   "section": "Introduction",
+   "question": "Which SCA decision, titled ‘Regulations Manual of the Financial Activities and Status Regularisation Mechanisms’, sets out the obligations for firms applying to be licensed bodies?",
+   "options": [
+    "Decision No. 13 of 2020",
+    "Decision No. 13 of 2021",
+    "Decision No. 31 of 2021",
+    "Decision No. 3 of 2021"
+   ],
+   "answer": 1,
+   "explanation": "The chapter draws on SCA Decision No. 13 of 2021, the ‘Regulations Manual of the Financial Activities and Status Regularisation Mechanisms’, which lays down obligations for firms seeking a licence from the Authority."
+  },
+  {
+   "id": "C02-002",
+   "level": "intermediate",
+   "section": "1. General Provisions",
+   "question": "What is the main reason a licensed body is required to disclose its legal status, including the fact that it is licensed by the Authority?",
+   "options": [
+    "It allows the Authority to calculate the firm’s annual renewal fee",
+    "It enables those who suffer perceived or actual misbehaviour by the firm to raise their concerns with the regulator",
+    "It allows the firm to market its services as endorsed by the Authority",
+    "It enables the capital market institutions to admit the firm as a member"
+   ],
+   "answer": 1,
+   "explanation": "Disclosure of legal status matters because it lets anyone who suffers perceived or actual misbehaviour at the hands of a licensed firm raise their concerns with the regulator."
+  },
+  {
+   "id": "C02-003",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "A licensed firm emails a signed client agreement to a new client. Under the disclosure of legal status requirements (Article 8), what must the letterhead on the agreement show?",
+   "options": [
+    "Only the licence number, because documents delivered by email are exempt from the full letterhead requirement",
+    "That the firm is a body licensed by the Authority, together with its licence number and addresses",
+    "The Authority’s logo alongside the firm’s licence number",
+    "The firm’s licence category and the names of its board members"
+   ],
+   "answer": 1,
+   "explanation": "The letterhead on all documents, whether delivered by hand, fax, email or other electronic means, must state that the firm is licensed by the Authority, with its licence number and addresses. Using the Authority’s logo is prohibited without written permission."
+  },
+  {
+   "id": "C02-004",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "Each of the following is part of a licensed body’s obligation to disclose its legal status EXCEPT:",
+   "options": [
+    "Disclosing to third parties that it is licensed by, and subject to the control and supervision of, the Authority",
+    "Disclosing its licence category and the financial activity it conducts",
+    "Displaying the Authority’s logo on its website and documents as evidence of its licensed status",
+    "Including its licence number and addresses on its letterhead in communications with clients"
+   ],
+   "answer": 2,
+   "explanation": "Article 8 prohibits a licensed body from using or copying the Authority’s logo for any reason; written permission is needed if there is a specific reason to use it. The other items are required disclosures."
+  },
+  {
+   "id": "C02-005",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "A licensed body’s standard client agreement includes a clause limiting the firm’s responsibility for losses arising from practising its financial activity. What is the status of this clause?",
+   "options": [
+    "It is valid provided the client has signed the agreement",
+    "It is valid if the Authority has approved the agreement in writing",
+    "It is null and void unless there is a force majeure or a state of emergency",
+    "It is valid provided it is printed on the firm’s licensed letterhead"
+   ],
+   "answer": 2,
+   "explanation": "A licensed body must refrain from setting any condition that exempts or limits its responsibilities; any such condition is null and void unless there is a force majeure or a state of emergency."
+  },
+  {
+   "id": "C02-006",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "A fire, beyond a licensed firm’s control and unavoidable despite reasonable steps, disrupts its operations. Which statement correctly reflects Article 9?",
+   "options": [
+    "The firm must notify the Authority within ten business days and continue to meet all disclosure requirements",
+    "The firm is relieved of all of its regulatory obligations until the emergency has ended",
+    "The firm is not required to adhere to the normal disclosure of legal status, but must notify the Authority immediately after knowing about the emergency",
+    "The firm must suspend its financial activity and reapply for its licence once the emergency is over"
+   ],
+   "answer": 2,
+   "explanation": "Under Article 9, in an unavoidable emergency the firm need not adhere to the normal disclosure of legal status, but it must notify the Authority immediately after knowing about the emergency."
+  },
+  {
+   "id": "C02-007",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "When notifying the Authority of a state of emergency under Article 9, which of the following must a licensed body indicate?\nI. The expected effects of the emergency\nII. The procedures taken, or suggested to be taken, to deal with it\nIII. How it will be managed or treated as soon as possible to mitigate probable losses for the body and its clients\nIV. A list of the clients who have suffered losses as a result of the emergency",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "The notification must indicate the expected effects, the procedures taken or suggested, and how the case will be managed as soon as possible to mitigate probable losses. A list of affected clients is not specified."
+  },
+  {
+   "id": "C02-008",
+   "level": "intermediate",
+   "section": "1. General Provisions",
+   "question": "Where must the head office of a licensed body be located?",
+   "options": [
+    "Within the geographic boundaries of the State, unless the Authority (and any other concerned authorities) has approved otherwise",
+    "Within the State, with no exceptions permitted",
+    "Anywhere, provided the firm has at least one branch in the State",
+    "In the same emirate as the capital market institution of which it is a member"
+   ],
+   "answer": 0,
+   "explanation": "The head office must be within the geographic boundaries of the State unless the firm has obtained the approval of the Authority, and any other concerned authorities, to practise in another geographic boundary (Article 10)."
+  },
+  {
+   "id": "C02-009",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "Which of the following best describes the ‘head office’ of a licensed body for the purposes of Article 10?",
+   "options": [
+    "The address recorded on its licence application, wherever its decisions are taken",
+    "The location from which the largest number of its clients are serviced",
+    "The location of its largest branch by number of employees",
+    "The place in which it conducts supervision, regulation, management and control, and takes decisions on its operations to practise its financial activity inside the State"
+   ],
+   "answer": 3,
+   "explanation": "The head office is defined as the place where the licensed body conducts supervision, regulation, management and control and takes decisions on its operations; it is also its address for communicating with the Authority and third parties."
+  },
+  {
+   "id": "C02-010",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "A licensed body with a head office in the State wishes to open a second branch to practise its financial activity. What is required?",
+   "options": [
+    "Nothing, provided its head office remains within the State",
+    "It must obtain the Authority’s approval before establishing the branch",
+    "Approval is needed only if the branch will practise a different financial activity",
+    "It must notify the Authority within six months of opening the branch"
+   ],
+   "answer": 1,
+   "explanation": "A licensed body may establish one or more branches to practise the financial activity only after obtaining the Authority’s approval."
+  },
+  {
+   "id": "C02-011",
+   "level": "intermediate",
+   "section": "1. General Provisions",
+   "question": "In which circumstance may communication take place directly between a licensed body’s branch and the Authority?",
+   "options": [
+    "Where a transaction relates to the financial activity conducted by that branch",
+    "Only when the head office is affected by a state of emergency",
+    "Only with the written consent of the head office’s CEO",
+    "Never, as all communication must go through the head office"
+   ],
+   "answer": 0,
+   "explanation": "Where a transaction relates to the financial activity conducted by the branch, communication may take place between the branch and the Authority."
+  },
+  {
+   "id": "C02-012",
+   "level": "intermediate",
+   "section": "1. General Provisions",
+   "question": "Which statement about a licensed body’s premises is correct?",
+   "options": [
+    "The head office and any branch must be actual, physical offices, and the Authority may inspect either to check readiness to practise",
+    "A branch may be a virtual office provided the head office is a physical office",
+    "The Authority may inspect the head office but not the branches",
+    "The Authority may inspect premises only with the licensed body’s prior consent"
+   ],
+   "answer": 0,
+   "explanation": "The head office and any branch must be actual, physical offices, and the Authority has the right to inspect either to check the licensed body’s readiness to practise the financial activity."
+  },
+  {
+   "id": "C02-013",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "Under Article 11, which of the following are obligations of a licensed body in relation to close ties?\nI. Notifying the Authority of any close ties\nII. Ensuring the ties will not impede the Authority’s supervision and control\nIII. Ensuring the person it is tied with has fulfilled the Authority’s efficiency and appropriateness standards\nIV. Obtaining the approval of its shareholders’ general assembly for each close tie",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "I, III and IV only",
+    "II and III only"
+   ],
+   "answer": 1,
+   "explanation": "A licensed body must notify the Authority of close ties, ensure they will not impede supervision and control, and ensure the tied person meets the efficiency and appropriateness standards; it must also provide related documents on request. Shareholder approval is not mentioned."
+  },
+  {
+   "id": "C02-014",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "The Authority concludes that a licensed body’s close ties are inconsistent with the required conditions and may impede its supervision. What may it do?",
+   "options": [
+    "Demand that the close ties be ended or amended, and apply sanctions for non-compliance, which can include cancellation of the licence",
+    "Only serve a notice, as close ties are not a ground for further sanctions",
+    "Require the licensed body to transfer its clients to another licensed body",
+    "Refer the matter to public prosecution, which is the only sanction available for close ties"
+   ],
+   "answer": 0,
+   "explanation": "The Authority may demand that close ties be ended or amended and may take appropriate actions and apply sanctions for failure to comply, which can include cancellation of the licence."
+  },
+  {
+   "id": "C02-015",
+   "level": "intermediate",
+   "section": "1. General Provisions",
+   "question": "What is the principal regulatory concern addressed by the rules on close ties?",
+   "options": [
+    "That close ties may lead to excessive market share for the group",
+    "That close ties may make effective supervision by the Authority difficult or impossible",
+    "That close ties may be used to avoid paying the annual licence fee",
+    "That close ties may cause conflicts between employees and clients"
+   ],
+   "answer": 1,
+   "explanation": "The Authority uses the decision to make sure that any close ties between the licensed firm and others do not make effective supervision difficult or impossible."
+  },
+  {
+   "id": "C02-016",
+   "level": "intermediate",
+   "section": "1. General Provisions",
+   "question": "A licensed body receives an enquiry from the Authority. Within what time must it reply?",
+   "options": [
+    "Within three business days",
+    "Within ten business days",
+    "Within two months",
+    "Within the time determined by the Authority"
+   ],
+   "answer": 3,
+   "explanation": "Licensed bodies must reply to enquiries from the Authority within the time determined by the Authority (Article 12)."
+  },
+  {
+   "id": "C02-017",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "During an inspection, the Authority requests copies of computer data relating to a licensed body’s financial paper transactions. Which statement is correct?",
+   "options": [
+    "The body must provide the data, but copies are made at the Authority’s expense",
+    "The body must provide what is demanded in a timely manner and enable the Authority to access, review and obtain a copy at the body’s head office at the body’s own expense",
+    "The body need provide only non-electronic records unless a court orders otherwise",
+    "The body may refuse until the Authority confirms which violation is under investigation"
+   ],
+   "answer": 1,
+   "explanation": "The licensed body must provide the information in a timely manner and enable the Authority to access, review and obtain a copy at its head office at its own expense."
+  },
+  {
+   "id": "C02-018",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "Which of the following statements about the Authority’s power to request information from a licensed body is NOT correct?",
+   "options": [
+    "It is limited to non-electronic records kept at the head office",
+    "It may request information from the licensed body or its employees",
+    "It may oblige the licensed body to make and use an electronic link with the Authority or a capital market institution",
+    "It covers computer data and technical systems where they relate to financial paper transactions or the licensed activity"
+   ],
+   "answer": 0,
+   "explanation": "The Authority may request information from electronic and non-electronic records, computer data and other technical systems, provided they relate to financial paper transactions or the licensed activity, so the first statement is wrong."
+  },
+  {
+   "id": "C02-019",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "When investigating violations of the applicable legislation, with which of the following may the Authority investigate?\nI. Members of the licensed body’s board of directors\nII. The licensed body’s senior management\nIII. Investors\nIV. Third parties",
+   "options": [
+    "I and II only",
+    "I, II, III and IV",
+    "I, II and III only",
+    "II and IV only"
+   ],
+   "answer": 1,
+   "explanation": "The Authority may investigate with board members, partners, senior management, employees of the licensed body and/or any investors or third parties, including requesting related information or documents."
+  },
+  {
+   "id": "C02-020",
+   "level": "intermediate",
+   "section": "1. General Provisions",
+   "question": "In which language must documents be submitted to the Authority?",
+   "options": [
+    "Arabic",
+    "English",
+    "Arabic or English, at the licensed body’s choice",
+    "Both Arabic and English"
+   ],
+   "answer": 0,
+   "explanation": "Contact with the Authority may be in Arabic or English, but documents must be submitted in Arabic (Article 13)."
+  },
+  {
+   "id": "C02-021",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "The Authority, at its discretion, accepts a document from a licensed body in English. A contradiction later emerges between the English document and the Arabic version. Which prevails?",
+   "options": [
+    "The English version, because it was the one accepted by the Authority",
+    "Whichever version was submitted first",
+    "Whichever version the Authority decides on a case-by-case basis",
+    "The Arabic version"
+   ],
+   "answer": 3,
+   "explanation": "The Authority may accept documents in English at its discretion, but in cases of contradiction the Arabic language supersedes."
+  },
+  {
+   "id": "C02-022",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "A junior employee with no authorisation submits a grievance to the Authority using the licensed body’s official email account. What is the position?",
+   "options": [
+    "The grievance will be accepted, and the employee alone is responsible for its content",
+    "The grievance will be accepted provided it is written in Arabic",
+    "The grievance will not be accepted, and the licensed body remains responsible for contact made using its means of contact by unauthorised persons",
+    "The licensed body bears no responsibility because the employee was not authorised"
+   ],
+   "answer": 2,
+   "explanation": "Applications, complaints or grievances from incompetent or unauthorised persons are not accepted, and the licensed body remains responsible for contact made using its papers, emails or other means by unauthorised persons."
+  },
+  {
+   "id": "C02-023",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "A licensed body cannot use the specified electronic systems to submit information required by the Authority. Which of the following requirements then apply?\nI. The information must be in written form\nII. It must detail the name, job description, capacity and contact number of the person submitting it\nIII. It may be delivered by registered mail, by hand or by email\nIV. It must be certified by the licensed body’s external auditor",
+   "options": [
+    "I and III only",
+    "II, III and IV only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "If electronic submission fails, information must be in written form, identify the submitter’s name, job description, capacity and contact number, and may be delivered by registered mail, by hand or by email (Article 14). External auditor certification is not required."
+  },
+  {
+   "id": "C02-024",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "A licensed body must submit documents to the Authority outside the electronic systems but does not know which department is concerned. Where should it send them?",
+   "options": [
+    "To the Chairman of the Authority’s board",
+    "To the compliance department of the nearest capital market institution",
+    "To any department of its choosing, which will forward them",
+    "To the office of the CEO of the Authority"
+   ],
+   "answer": 3,
+   "explanation": "Documents must be forwarded to the concerned department or, if the concerned department is not known, to the office of the CEO of the Authority or capital market institution."
+  },
+  {
+   "id": "C02-025",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "A licensed body discovers that information it previously submitted to the Authority is incomplete and out of date. What must it do?",
+   "options": [
+    "Notify the Authority within ten business days of the discovery",
+    "Notify the concerned entity at the Authority immediately, identifying the relevant information and the reasons behind the issues",
+    "Correct the information in its next periodic report to the Authority",
+    "Correct its own records; notification is needed only if clients have been harmed"
+   ],
+   "answer": 1,
+   "explanation": "Article 14 requires immediate notification after discovering that submitted information is incorrect, misleading, incomplete, inaccurate, not updated or changed, identifying the information and the reasons."
+  },
+  {
+   "id": "C02-026",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "Each of the following is an obligation of a licensed body under Article 14 regarding information provided to the Authority EXCEPT:",
+   "options": [
+    "Ensuring the information is true, accurate, complete and well-founded",
+    "Maintaining sufficient evidence to prove delivery and submission of the information",
+    "Providing the information through the electronic systems specified for the purpose",
+    "Submitting information only in hard copy so that its authenticity can be verified"
+   ],
+   "answer": 3,
+   "explanation": "Article 14 requires submission through the specified electronic systems, with written submission only as a fallback, so a hard-copy-only rule is wrong; the other items are listed obligations."
+  },
+  {
+   "id": "C02-027",
+   "level": "intermediate",
+   "section": "1. General Provisions",
+   "question": "What is the maximum financial fine the Authority may impose on a licensed body as an administrational sanction under Article 17?",
+   "options": [
+    "AED 50,000",
+    "AED 200,000",
+    "AED 100,000",
+    "AED 1,000,000"
+   ],
+   "answer": 2,
+   "explanation": "Article 17 allows the Authority to impose a financial fine of not more than AED 100,000, without prejudice to fines in the companies’ law or related laws."
+  },
+  {
+   "id": "C02-028",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "What are the maximum suspension periods the Authority may impose on (a) a licensed body and (b) an authorised employee of a licensed body?",
+   "options": [
+    "(a) Two months; (b) one year",
+    "(a) One year; (b) two months",
+    "(a) Six months; (b) two months",
+    "(a) One year; (b) six months"
+   ],
+   "answer": 1,
+   "explanation": "A licensed body may be suspended from practising the financial activity for not more than one year, while an authorised employee may be suspended from practising their profession for not more than two months."
+  },
+  {
+   "id": "C02-029",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "The Authority discovers that a firm is practising a financial activity without a licence. Which action is available to it under Article 17?",
+   "options": [
+    "Suspending the activity and seeking the assistance of the concerned authorities to execute its decision or close the violated head office",
+    "None, as administrational sanctions apply only to licensed bodies",
+    "Granting a provisional licence while the firm regularises its status",
+    "Suspending the firm’s employees for up to two months only"
+   ],
+   "answer": 0,
+   "explanation": "The Authority may suspend any financial activity practised without a licence, prevent any natural person from carrying out related tasks without approval, and seek the help of the concerned authorities to execute its decision or close the violated head office."
+  },
+  {
+   "id": "C02-030",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "A firm obtained its category licence seven months ago but has not yet practised a single financial activity stated in the licence. What is the regulatory position?",
+   "options": [
+    "No action can be taken until twelve months have passed without activity",
+    "The Authority may only serve a notice, as no clients have been harmed",
+    "The Authority must automatically suspend the licence for up to one year",
+    "The Authority may cancel its licence, as it has not practised at least one licensed activity within six months of obtaining the category licence"
+   ],
+   "answer": 3,
+   "explanation": "One ground for cancellation is that the licensed body, for six months from obtaining the category licence, did not practise a single financial activity stated in the licence."
+  },
+  {
+   "id": "C02-031",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "Which of the following are grounds on which the Authority may cancel a licensed body’s licence?\nI. Failing to pay the annual fee prescribed to renew the financial activity\nII. A final judicial judgment declaring the body bankrupt\nIII. The body being party to a lawsuit that would adversely affect its ability to practise the financial activity\nIV. A change in the body’s senior management",
+   "options": [
+    "I and II only",
+    "II, III and IV only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "explanation": "Failure to pay the annual fee or fines, a final judgment declaring bankruptcy, and being party to a lawsuit adversely affecting its ability to practise are listed cancellation grounds. A change of senior management is not."
+  },
+  {
+   "id": "C02-032",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "Which of the following is NOT listed as a ground for the Authority to cancel a licence?",
+   "options": [
+    "Submitting forged documents to the Authority",
+    "The licensed body referring a client complaint to another body",
+    "The licensed body being dissolved or liquidated",
+    "A severe violation of any of its duties or obligations"
+   ],
+   "answer": 1,
+   "explanation": "Submitting incorrect, misleading or forged data, dissolution or liquidation, and severe violation of duties are all cancellation grounds. Referring a complaint to another body is a permitted complaints-handling step."
+  },
+  {
+   "id": "C02-033",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "Which statement correctly describes bankruptcy as a ground for cancelling a licence?",
+   "options": [
+    "The licence may be cancelled only once a final bankruptcy judgment has been issued",
+    "The licence may be cancelled where a final judgment declares bankruptcy or where there are significant risks that will lead to bankruptcy",
+    "The licence may be cancelled only after liquidation is complete",
+    "The licence may be cancelled for bankruptcy only if clients have suffered losses"
+   ],
+   "answer": 1,
+   "explanation": "Cancellation grounds include a final judicial judgment declaring bankruptcy, or significant risks that will lead to bankruptcy, so the Authority need not wait for a judgment."
+  },
+  {
+   "id": "C02-034",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "How must a decision by the Authority to cancel a licence be published?",
+   "options": [
+    "At the licensed body’s expense, in two daily newspapers issued in the State, one of which is in Arabic",
+    "At the Authority’s expense, in one Arabic daily newspaper",
+    "At the licensed body’s expense, on the Authority’s website only",
+    "At the Authority’s expense, in two daily newspapers, both in Arabic"
+   ],
+   "answer": 0,
+   "explanation": "The cancellation decision is published at the expense of the licensed body in two daily newspapers issued in the State, one of which is in Arabic."
+  },
+  {
+   "id": "C02-035",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "Following the cancellation of a licence, what determines how the guarantee deposited at the Authority or a capital market institution is dealt with?",
+   "options": [
+    "The reasons behind the cancellation decision, and it may be kept until the body’s obligations to clients, the institutions or the Authority are settled",
+    "It is always returned to the licensed body within one year of cancellation",
+    "It is always forfeited to the Authority as a penalty",
+    "It is distributed among the body’s clients in proportion to their balances"
+   ],
+   "answer": 0,
+   "explanation": "The reasons for cancellation determine how the guarantee is disposed of, or whether it is kept until all the body’s obligations to clients, the capital market institutions or the Authority are settled."
+  },
+  {
+   "id": "C02-036",
+   "level": "intermediate",
+   "section": "1. General Provisions",
+   "question": "After cancelling a licence, to whom may the Authority oblige the previously licensed body to transfer its clients’ records, accounts and securities?",
+   "options": [
+    "The Authority’s own archive",
+    "Another licensed body or a capital market institution",
+    "The clients directly",
+    "The body’s external auditor"
+   ],
+   "answer": 1,
+   "explanation": "The Authority may oblige the previously licensed body to transfer the records and data of contracted bodies, clients, their accounts and securities to another licensed body or to a capital market institution."
+  },
+  {
+   "id": "C02-037",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "The Authority may impose each of the following administrational sanctions on a licensed body’s authorised employees who commit a violation EXCEPT:",
+   "options": [
+    "Serving a notice",
+    "Suspension from practising their profession for up to one year",
+    "Cancelling the approval",
+    "A financial fine of not more than AED 100,000"
+   ],
+   "answer": 1,
+   "explanation": "For authorised employees, the sanctions are a notice, suspension for not more than two months, cancellation of the approval, and a fine of up to AED 100,000. One year is the maximum suspension for a licensed body, not for an employee."
+  },
+  {
+   "id": "C02-038",
+   "level": "advanced",
+   "section": "1. General Provisions",
+   "question": "Which statement about the publication of violations and referral of violators is correct?",
+   "options": [
+    "Violators’ names may be published only after a final court judgment",
+    "The board of the Authority may publish violators’ names, fines and sanctions in any way it deems appropriate, and the Authority may refer the violator to public prosecution",
+    "Only the names of licensed bodies, never individuals, may be published",
+    "Violations may be published only in two daily newspapers, one of which is in Arabic"
+   ],
+   "answer": 1,
+   "explanation": "The board of the Authority may publish the names of violators and the fines and sanctions in any way it determines appropriate, and the Authority may refer the violator to public prosecution."
+  },
+  {
+   "id": "C02-039",
+   "level": "intermediate",
+   "section": "2. Licensing Financial Activities",
+   "question": "How many financial activities can the Authority license?",
+   "options": [
+    "21",
+    "16",
+    "18",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "The workbook lists 21 financial activities the Authority can license, from trading broker through to credit rating."
+  },
+  {
+   "id": "C02-040",
+   "level": "intermediate",
+   "section": "2. Licensing Financial Activities",
+   "question": "Into how many categories is the financial activities licence divided?",
+   "options": [
+    "Five",
+    "Three",
+    "Four",
+    "Seven"
+   ],
+   "answer": 0,
+   "explanation": "The financial activities licence is divided into five categories, from the first (dealing in securities) to the fifth (arrangement and advice)."
+  },
+  {
+   "id": "C02-041",
+   "level": "intermediate",
+   "section": "2. Licensing Financial Activities",
+   "question": "What does the first category of the financial activities licence cover?",
+   "options": [
+    "Dealing in investment",
+    "Dealing in securities",
+    "Arrangement and advice",
+    "Keeping, clearing and registration"
+   ],
+   "answer": 1,
+   "explanation": "The first category is dealing in securities; dealing in investment is the second category."
+  },
+  {
+   "id": "C02-042",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "A firm applies for the licence category described as ‘keeping, clearing and registration’. Which category is this?",
+   "options": [
+    "The second category",
+    "The third category",
+    "The fourth category",
+    "The fifth category"
+   ],
+   "answer": 1,
+   "explanation": "The third category covers keeping, clearing and registration. The second is dealing in investment, the fourth is credit rating agencies and the fifth is arrangement and advice."
+  },
+  {
+   "id": "C02-043",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "Which of the following pairs a licence category correctly with its description?",
+   "options": [
+    "Fourth category – Arrangement and advice",
+    "Fifth category – Credit rating agencies",
+    "First category – Dealing in investment",
+    "Second category – Dealing in investment"
+   ],
+   "answer": 3,
+   "explanation": "The second category is dealing in investment. Arrangement and advice is the fifth category, and credit rating agencies is the fourth."
+  },
+  {
+   "id": "C02-044",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "Which of the following is NOT one of the financial activities the Authority can license?",
+   "options": [
+    "Insurance brokerage",
+    "Listing adviser",
+    "Registrar of private joint stock companies",
+    "Issuer of covered warrants"
+   ],
+   "answer": 0,
+   "explanation": "Listing adviser, registrar of private joint stock companies and issuer of covered warrants all appear among the 21 financial activities; insurance brokerage does not."
+  },
+  {
+   "id": "C02-045",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "Which of the following appear in the list of financial activities the Authority can license?\nI. Promotion\nII. Definition\nIII. Market maker\nIV. Deposit bank’s agent",
+   "options": [
+    "I, II and IV only",
+    "I and II only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "Promotion, definition and deposit bank’s agent are all listed financial activities; market maker is not among the 21 activities listed."
+  },
+  {
+   "id": "C02-046",
+   "level": "intermediate",
+   "section": "2. Licensing Financial Activities",
+   "question": "The financial activity of ‘financial adviser’ is also described as:",
+   "options": [
+    "Issuance manager",
+    "Listing adviser",
+    "Promotion",
+    "Definition"
+   ],
+   "answer": 0,
+   "explanation": "The list of financial activities includes ‘Financial adviser (issuance manager)’; listing adviser is a separate activity."
+  },
+  {
+   "id": "C02-047",
+   "level": "intermediate",
+   "section": "2. Licensing Financial Activities",
+   "question": "An applicant must show that it has not refrained from paying commercial debts, even where no bankruptcy has been declared. Which initial approval condition does this relate to?",
+   "options": [
+    "Honesty and integrity",
+    "Compliance",
+    "Availability of sufficient resources",
+    "Financial eligibility"
+   ],
+   "answer": 3,
+   "explanation": "Not having refrained from paying commercial debts, even if not accompanied by a bankruptcy declaration, is part of the financial eligibility condition."
+  },
+  {
+   "id": "C02-048",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "Which of the following form part of the ‘financial eligibility’ initial approval condition?\nI. Not having refrained from paying commercial debts, even without a bankruptcy declaration\nII. Not having repeatedly had returned cheques because of commercial works\nIII. Complying with the payment of banking loans for commercial purposes and financial obligations resulting from a judicial decision\nIV. Having no close ties with any other licensed body",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "I, III and IV only",
+    "II and III only"
+   ],
+   "answer": 0,
+   "explanation": "Financial eligibility covers commercial debts, rehabilitation after bankruptcy, repayment of commercial bank loans and judicial obligations, returned cheques and financial capability. Close ties are dealt with separately under Article 11."
+  },
+  {
+   "id": "C02-049",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "Under the compliance condition for initial approval, within what periods before filing the request must the applicant, its partners and board members not have committed (a) a crime or serious violation and (b) a moderate violation, inside or outside the State?",
+   "options": [
+    "(a) Five years; (b) two years",
+    "(a) Two years; (b) five years",
+    "(a) Five years; (b) one year",
+    "(a) Ten years; (b) five years"
+   ],
+   "answer": 0,
+   "explanation": "There must be no crime or serious violation within the five years before filing, and no moderate violation within two years before filing, inside or outside the State."
+  },
+  {
+   "id": "C02-050",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "A member of a licence applicant’s board of directors committed a serious violation outside the State four years before the request was filed. How does this affect the compliance condition for initial approval?",
+   "options": [
+    "The condition is met, because the violation took place outside the State",
+    "The condition is met, because only violations within the last two years are considered",
+    "The condition is not met, because there must be no serious violation inside or outside the State within the five years before filing",
+    "The condition is met, provided the member resigns before the licence is granted"
+   ],
+   "answer": 2,
+   "explanation": "The licensed body, its partners and board members must not have committed any crime or serious violation inside or outside the State within the five years before filing; four years falls within that period."
+  },
+  {
+   "id": "C02-051",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "While its licence application is being studied, an applicant becomes subject to a criminal investigation abroad. How does this affect the compliance condition?",
+   "options": [
+    "The condition is not met, as the applicant must not be subject to administrative or criminal investigations inside or outside the State while the request is filed or studied",
+    "The condition is still met, because the investigation is outside the State",
+    "The condition is still met, because the investigation began after the request was filed",
+    "The condition is still met unless the investigation results in a conviction"
+   ],
+   "answer": 0,
+   "explanation": "The compliance condition requires that the applicant not be subject to any administrative or criminal investigation inside or outside the State while the request is being filed or studied."
+  },
+  {
+   "id": "C02-052",
+   "level": "intermediate",
+   "section": "2. Licensing Financial Activities",
+   "question": "An applicant’s name must not be listed in the sanctions lists issued by the UN and other foreign organisations, particularly those concerned with money laundering and terrorism financing. Under which initial approval condition does this fall?",
+   "options": [
+    "Honesty and integrity",
+    "Professional record",
+    "Compliance",
+    "Appropriateness of the company, its board and senior management"
+   ],
+   "answer": 2,
+   "explanation": "The requirement not to appear on UN and other foreign sanctions lists is set out under the compliance condition."
+  },
+  {
+   "id": "C02-053",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "Which of the following form part of the ‘honesty and integrity’ initial approval condition?\nI. Provision of valid and complete information and documents\nII. No judicial lawsuit, reports or investigations concerning honesty and integrity, inside or outside the State\nIII. No judgment or decision by courts or prosecutions over any breach of honesty, fraud or deception\nIV. Not having repeatedly had returned cheques because of commercial works",
+   "options": [
+    "I and III only",
+    "II, III and IV only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Statements I to III describe honesty and integrity. Returned cheques fall under the financial eligibility condition."
+  },
+  {
+   "id": "C02-054",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "How is the ‘professional record’ initial approval condition (no dismissal or licence cancellation sanction by other supervisory authorities or governmental institutions) to be verified?",
+   "options": [
+    "By a sworn declaration from the applicant’s chairman",
+    "By a certificate from the applicant’s external auditor",
+    "By obtaining a copy of the professional record or by direct communication with those authorities",
+    "By a reference letter from a capital market institution"
+   ],
+   "answer": 2,
+   "explanation": "The professional record condition is ensured by obtaining a copy of the professional record or by direct communication with the relevant supervisory authorities or institutions."
+  },
+  {
+   "id": "C02-055",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "How will the Authority evaluate the feasibility study and work plan submitted by a licence applicant?",
+   "options": [
+    "By analysing the logic of the bases, assumptions and plans relied upon, in comparison with the same sector",
+    "By comparing it with the applicant’s audited results for the previous five years",
+    "By obtaining an independent valuation from the applicant’s external auditor",
+    "By checking that projected revenue covers the annual licence fee"
+   ],
+   "answer": 0,
+   "explanation": "The feasibility study and work plan must be realistic and logical, and are evaluated by analysing the logic of the bases, assumptions and plans relied upon in comparison with the same sector."
+  },
+  {
+   "id": "C02-056",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "Which initial approval condition requires that the financial allocation according to the feasibility study and work plan is sufficient and that the means for managing the risks of the financial activity are available?",
+   "options": [
+    "Financial eligibility",
+    "Feasibility study and work plan",
+    "Experience and efficiency",
+    "Availability of sufficient resources"
+   ],
+   "answer": 3,
+   "explanation": "This describes the ‘availability of sufficient resources’ condition. Financial eligibility concerns debts, loans and cheques, while the feasibility condition concerns the realism of the plan itself."
+  },
+  {
+   "id": "C02-057",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "A licence applicant’s founders have a strong background in real estate development but no previous experience of the financial activity they wish to practise. Which initial approval condition is most directly in question?",
+   "options": [
+    "Honesty and integrity",
+    "Experience and efficiency",
+    "Professional record",
+    "Financial eligibility"
+   ],
+   "answer": 1,
+   "explanation": "Experience and efficiency requires the availability of the required experience, previous experience in the same field, and the ability to practise the financial activity and manage risks effectively."
+  },
+  {
+   "id": "C02-058",
+   "level": "advanced",
+   "section": "2. Licensing Financial Activities",
+   "question": "Which initial approval condition is satisfied by meeting the Authority’s efficiency and appropriateness standards?",
+   "options": [
+    "Experience and efficiency",
+    "Honesty and integrity",
+    "Appropriateness of the company, the members of the board of directors and the senior management",
+    "Compliance"
+   ],
+   "answer": 2,
+   "explanation": "The appropriateness condition for the company, its board and senior management is met by meeting the Authority’s efficiency and appropriateness standards. The similarly named ‘experience and efficiency’ condition concerns experience in the field."
+  },
+  {
+   "id": "C02-059",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licence applicant’s governance guide must specify the number of board and senior management members. What proviso applies to their composition?",
+   "options": [
+    "They must be a sufficient number of members with the knowledge, skill and various experiences to perform their tasks effectively",
+    "They must include at least five members, a majority of them independent",
+    "They must all be resident in the State",
+    "They must include a representative of the Authority"
+   ],
+   "answer": 0,
+   "explanation": "The governance guide must state the number of board and senior management members, provided they are a sufficient number with the knowledge, skill and various experiences to perform their tasks effectively."
+  },
+  {
+   "id": "C02-060",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licence applicant appoints a new member to its board of directors. What must it obtain from the new member upon appointment?",
+   "options": [
+    "A declaration of personal assets for submission to the Authority",
+    "A personal guarantee deposited with the Authority",
+    "An acknowledgment that they have knowledge and full awareness of the limits of their duties and responsibilities",
+    "A certificate of passing the Authority’s qualification examination"
+   ],
+   "answer": 2,
+   "explanation": "The licence applicant must obtain an acknowledgment from board members (or the board of managers) and senior management upon appointment that they know and are fully aware of the limits of their duties and responsibilities."
+  },
+  {
+   "id": "C02-061",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Which of the following must be included in a licence applicant’s governance guide?\nI. Its previously specified commercial targets and the strategies for achieving them\nII. Clear duties and responsibilities of board members, including application of governance\nIII. A framework according to the best standards that protects the interests of clients and stakeholders\nIV. The mechanism of separating tasks and approved jobs to avoid conflicts of interest",
+   "options": [
+    "I and II only",
+    "II, III and IV only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "explanation": "Items I to III belong in the governance guide. The mechanism for separating tasks and approved jobs to avoid conflicts of interest belongs in the administration regulation guide."
+  },
+  {
+   "id": "C02-062",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "In which of the licence applicant’s guides must the mechanism of separating tasks and approved jobs in order to avoid conflicts of interest be set out?",
+   "options": [
+    "The administration regulation guide",
+    "The governance guide",
+    "The employees regulation guide",
+    "The compliance regulation guide"
+   ],
+   "answer": 0,
+   "explanation": "The administration regulation (regulatory structure and management work regulatory guide) must include the mechanism for separating tasks and approved jobs to avoid conflicts of interest."
+  },
+  {
+   "id": "C02-063",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "The administration regulation must specify the senior officer who represents senior management and bears responsibility for mistakes resulting from each of the following EXCEPT:",
+   "options": [
+    "Distributing tasks and responsibilities among employees",
+    "Supervising works and tasks and the extent of compliance with them",
+    "Approving the licence applicant’s commercial targets and strategies",
+    "Observing and appropriately supervising the work of the licensed body’s employees"
+   ],
+   "answer": 2,
+   "explanation": "The senior officer bears responsibility for mistakes in distributing tasks, supervising works and compliance, and observing employees. Commercial targets and strategies are approved by the board of directors."
+  },
+  {
+   "id": "C02-064",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Under the administration regulation, who is responsible for managing the licence applicant’s daily works according to the commercial targets and strategies approved by the board?",
+   "options": [
+    "The board of directors",
+    "The senior management",
+    "The compliance officer",
+    "The internal auditor"
+   ],
+   "answer": 1,
+   "explanation": "The administration guide must specify the senior management’s responsibility for managing daily works according to the board-approved targets and strategies, and for supervising employees effectively."
+  },
+  {
+   "id": "C02-065",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "To whom must the rules and regulations in a licence applicant’s employees regulation guide apply?\nI. Those employed by the applicant\nII. Those assisting for a limited term to perform specific tasks\nIII. Natural persons to whom tasks have been outsourced\nIV. Clients’ authorised representatives",
+   "options": [
+    "I only",
+    "I and II only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "The employees regulation applies to employees, those assisting for a limited term to perform specific tasks, and natural persons to whom tasks have been outsourced."
+  },
+  {
+   "id": "C02-066",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "For how long must a licence applicant keep its employees’ data under the employees regulation?",
+   "options": [
+    "Ten years from the date the employee leaves",
+    "Five years from the date of the last update",
+    "Ten years from the date of the last update",
+    "Six years from the date of appointment"
+   ],
+   "answer": 2,
+   "explanation": "The employees regulation requires employees’ data to be kept for a period of ten years from the date of the last update."
+  },
+  {
+   "id": "C02-067",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licence applicant’s professional code of ethics must prohibit committing, participating in or contributing to which of the following?\nI. A financial crime under the applicable legislation\nII. Wrong practices and violations of the applicable legislation\nIII. Practices or rumours that affect the reputation of the Authority or any capital market institution\nIV. Employees holding personal investment accounts",
+   "options": [
+    "I and II only",
+    "I, II and IV only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "The behaviour regulation must prohibit behaviour that may represent a financial crime, wrong practices and violations, or practices or rumours that affect the reputation of the Authority or the capital market institutions."
+  },
+  {
+   "id": "C02-068",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Which statement about bonuses at a licence applicant is correct?",
+   "options": [
+    "Bonuses are prohibited for employees of licensed bodies",
+    "The applicant must provide evidence clarifying its bonus mechanism, linked to work goals, strategies, risk factors, the nature of jobs and long-term interests",
+    "Bonuses may be paid only to senior management, with the Authority’s prior approval",
+    "Bonuses must be capped at a fixed percentage of annual salary"
+   ],
+   "answer": 1,
+   "explanation": "Licence applicants must provide evidence clarifying any bonus mechanism according to work goals, strategies, specified risk factors, the nature of jobs and roles and their results, and long-term interests."
+  },
+  {
+   "id": "C02-069",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licensed body discovers a breach of its cyber security. According to the guide required for technical systems, what should happen?",
+   "options": [
+    "The Authority must be notified within three business days",
+    "The Authority and the entities concerned with cyber security in the State must be notified immediately",
+    "Only the clients whose data was affected need to be notified",
+    "The breach must be reported to the Authority in its next periodic report"
+   ],
+   "answer": 1,
+   "explanation": "The technical systems guide must include procedures to immediately notify the Authority and the entities concerned with cyber security in the State after any hack or breach of cyber security."
+  },
+  {
+   "id": "C02-070",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "What is the stated purpose of developing and implementing policies and procedures for managing risks in a licence applicant’s risk management guide?",
+   "options": [
+    "To enable the compliance officer to report risks directly to the Authority",
+    "To enable the internal auditor to approve all high-risk transactions",
+    "To enable clients to assess the firm’s risk profile before investing",
+    "To enable the risks officer to provide advice to the board of directors and senior management concerning those risks"
+   ],
+   "answer": 3,
+   "explanation": "Risk policies and procedures are to be developed and implemented so that the risks officer becomes able to provide advice to the board of directors and senior management concerning the risks faced by the firm or its clients."
+  },
+  {
+   "id": "C02-071",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "In relation to risk management, what must a licence applicant acknowledge?",
+   "options": [
+    "That the Authority bears no liability for any losses it suffers",
+    "That it holds insurance against all identified risks",
+    "That its clients have been warned of all risks in writing",
+    "That it has knowledge and awareness of the risks and their likely resultant effects"
+   ],
+   "answer": 3,
+   "explanation": "The licence applicant must acknowledge that it has the knowledge and awareness of the risks and their likely resultant effects."
+  },
+  {
+   "id": "C02-072",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Which of the following should be included in a licence applicant’s risk management guide?\nI. Policies and procedures for managing risks encountered by the firm or its clients\nII. Counting and defining potential risks and the method of dealing with them\nIII. Controlling and reporting on risks sufficient to enable the continuing practice of the firm’s financial activity\nIV. Procedures for immediate reporting of compliance violations and proposed rectification mechanisms",
+   "options": [
+    "I and II only",
+    "I, III and IV only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "explanation": "Items I to III belong in the risk management guide. Immediate reporting of compliance violations belongs in the compliance regulation guide."
+  },
+  {
+   "id": "C02-073",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Which statement about a licence applicant’s compliance officer is correct?",
+   "options": [
+    "The compliance officer may access the board only through the CEO",
+    "The compliance officer may access records only with the board’s prior approval",
+    "The compliance officer must also perform the internal audit function",
+    "Procedures must ensure the compliance officer has access to all records and to the board and senior management without any restrictions"
+   ],
+   "answer": 3,
+   "explanation": "The compliance guide must include procedures ensuring the compliance officer has access to all records and to the board of directors and senior management without any restrictions."
+  },
+  {
+   "id": "C02-074",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licence applicant’s compliance regulation guide must include each of the following EXCEPT:",
+   "options": [
+    "The mechanism of informing the financial auditor immediately of any matter that may affect the licensed body’s financial position",
+    "Procedures giving the compliance officer access to sufficient resources, including enough qualified employees under supervision",
+    "Procedures ensuring the compliance officer has unrestricted access to all records",
+    "Procedures for immediate reporting of compliance violations and the proposed mechanisms for rectifying them"
+   ],
+   "answer": 0,
+   "explanation": "Informing the financial auditor of matters affecting the financial position is part of the internal audit guide, not the compliance guide."
+  },
+  {
+   "id": "C02-075",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licence applicant proposes that its internal auditor should also act as its compliance officer to save costs. Is this acceptable?",
+   "options": [
+    "Yes, provided the board of directors approves the arrangement",
+    "Yes, provided the Authority is notified of the combined role",
+    "Yes, because both roles report to the board of directors",
+    "No, because the internal auditor must be able to act independently without interference and must not merge the job with any other"
+   ],
+   "answer": 3,
+   "explanation": "The internal audit guide must include procedures enabling the internal auditor to act independently, not face interference and not merge the job with any other."
+  },
+  {
+   "id": "C02-076",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licence applicant’s internal audit guide must include a mechanism for immediately informing whom of any matter that may affect the financial position of the licensed body?",
+   "options": [
+    "The Authority",
+    "The compliance officer",
+    "The capital market institutions",
+    "The financial auditor"
+   ],
+   "answer": 3,
+   "explanation": "The internal audit guide must include the mechanism of informing the financial auditor immediately of any matter that may affect the financial position of the licensed body."
+  },
+  {
+   "id": "C02-077",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Which of the following must the procedures in the internal audit guide ensure that the internal auditor can do?\nI. Have access at all times to the relevant records and information\nII. Produce photocopies of the relevant records\nIII. Resort, if required, to the board, the senior officer or the relevant board committee\nIV. Approve all transactions above a specified value before execution",
+   "options": [
+    "I and II only",
+    "I, III and IV only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "explanation": "The internal auditor must at all times have access to the relevant records and information, be able to produce photocopies and, if required, resort to the board, the senior officer or the relevant committee. Transaction approval is not an internal audit role."
+  },
+  {
+   "id": "C02-078",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "In which of the following circumstances may a licensed body disclose confidential information?",
+   "options": [
+    "Where the client agrees to the disclosure",
+    "Where a potential business partner requests it",
+    "Where a group company wishes to use it for marketing",
+    "Where a journalist requests it in the public interest"
+   ],
+   "answer": 0,
+   "explanation": "Permitted disclosure includes where the client agrees, where required by State legislation, where reasonably necessary to perform a service for the client, where the information is no longer confidential, or on request of judicial or supervisory entities in the State."
+  },
+  {
+   "id": "C02-079",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Under the information confidentiality guide, in which of the following circumstances may a licensed body disclose information?\nI. Disclosure is required under applicable legislation in the State\nII. The information is no longer confidential\nIII. Disclosure is reasonably necessary to perform a particular financial service for the client\nIV. Disclosure is requested by a media outlet investigating the market",
+   "options": [
+    "I and III only",
+    "II, III and IV only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "explanation": "Items I to III are permitted circumstances. Disclosure on request is permitted only for judicial or supervisory entities in the State, such as the Authority or the capital market institutions, not the media."
+  },
+  {
+   "id": "C02-080",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "An employee reports an essential violation under the licensed body’s whistleblowing policy. How should the policy protect the employee from unfair prejudice?",
+   "options": [
+    "By granting the whistleblower immunity from all sanctions",
+    "By transferring the whistleblower to another department",
+    "By paying the whistleblower a financial reward",
+    "By keeping the whistleblower’s identity confidential while the reported violation is investigated"
+   ],
+   "answer": 3,
+   "explanation": "Whistleblowing policies should include a mechanism protecting the whistleblower from unfair prejudice by keeping their identity confidential while the reported violation is investigated."
+  },
+  {
+   "id": "C02-081",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Whistleblowing policies encourage employees to inform whom about any essential violations they come across while performing their job tasks?",
+   "options": [
+    "The internal auditor only",
+    "The firm’s clients",
+    "The capital market institutions only",
+    "Senior management and the Authority"
+   ],
+   "answer": 3,
+   "explanation": "Whistleblowing policies encourage employees to inform senior management and the Authority about any essential violations they come across while performing their job tasks."
+  },
+  {
+   "id": "C02-082",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "How must complaints filed by clients be dealt with?",
+   "options": [
+    "Within ten business days of receipt",
+    "Within one month of receipt",
+    "Justly, orderly and immediately",
+    "At the next meeting of the board of directors"
+   ],
+   "answer": 2,
+   "explanation": "Licence applicants’ policies must ensure complaints are dealt with justly, orderly and immediately."
+  },
+  {
+   "id": "C02-083",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Which of the following are required in a licence applicant’s complaints handling policies and procedures?\nI. Recording the complaint immediately and giving the complainant the name and contact details of the employee in charge\nII. Notifying the complainant periodically of the procedures taken\nIII. Notifying the complainant by letter of the date of the decision made on the complaint\nIV. Charging the complainant a fee for a copy of the complaints handling procedures",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "II, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 1,
+   "explanation": "Items I to III are required. A copy of the complaints handling procedures must be provided free of charge to any client upon request."
+  },
+  {
+   "id": "C02-084",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "On what basis must a licensed body provide a copy of its complaints handling procedures?",
+   "options": [
+    "At cost, to any client upon request",
+    "Free of charge, but only to clients who have filed a complaint",
+    "Only by publication on its website",
+    "Free of charge to any client upon request"
+   ],
+   "answer": 3,
+   "explanation": "The complaints policies must include providing a copy of the complaints handling procedures for free to any client upon request."
+  },
+  {
+   "id": "C02-085",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A client complains about the way a particular employee has been managing their portfolio. What must the licensed body ensure?",
+   "options": [
+    "That the employee investigates and responds to the complaint personally",
+    "That the employee who is the subject of the complaint does not participate in managing and providing the financial services concerned",
+    "That the employee is suspended for two months while the complaint is investigated",
+    "That the employee is dismissed before the complaint is decided"
+   ],
+   "answer": 1,
+   "explanation": "The complaints procedures must ensure that the employee who is the subject of the complaint does not participate in managing and providing the financial services concerning which the complaint was filed."
+  },
+  {
+   "id": "C02-086",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licensed body notifies a complainant, by dated letter, that their complaint will be referred to another body. The complainant does not respond within ten business days. What happens next?",
+   "options": [
+    "The complaint is referred to the other body automatically",
+    "The complaint is closed with no further action",
+    "The complaint is considered within the limits of the available documents and information, or returned to the complainant with evidence so it can be filed with the competent body",
+    "The complaint is escalated to the Authority for a decision"
+   ],
+   "answer": 2,
+   "explanation": "If the complainant refuses referral or does not respond within not more than ten business days, the complaint is considered within the limits of the available information or returned to the complainant with evidence."
+  },
+  {
+   "id": "C02-087",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Where a complainant agrees to their complaint being referred to another body, the licensed body must do each of the following EXCEPT:",
+   "options": [
+    "Cease handling every part of the complaint once any part of it has been referred",
+    "Refer the complaint immediately",
+    "Notify the complainant in writing of the referral date and the person responsible at the receiving body",
+    "Provide the complainant with the receiving body’s contact and communication details"
+   ],
+   "answer": 0,
+   "explanation": "On referral, the licensed body must refer immediately, notify the complainant in writing of the referral date, the responsible person and contact details, and continue handling any part of the complaint that was not referred."
+  },
+  {
+   "id": "C02-088",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Which statement about the scope of outsourcing by a licence applicant is correct?",
+   "options": [
+    "Tasks may be outsourced only to parties located inside the State",
+    "Approved jobs may be outsourced provided they are effectively supervised",
+    "Tasks may be outsourced to a specialised legal personality inside or outside the State, but no approved job or tasks may be assigned unless expressly allowed",
+    "Tasks may be outsourced only to natural persons, not legal personalities"
+   ],
+   "answer": 2,
+   "explanation": "The outsourcing guide covers outsourcing to a specialised legal personality inside or outside the State, taking care not to assign any approved job or tasks unless expressly allowed."
+  },
+  {
+   "id": "C02-089",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licence applicant plans to outsource all of its main tasks to third parties, retaining only its board of directors. How do the outsourcing requirements treat this?",
+   "options": [
+    "It is permitted, provided each outsourced party maintains confidentiality",
+    "It is permitted, provided all outsourced parties are inside the State",
+    "It is not permitted, because all the main tasks must not be outsourced so that the entity is left without any essential tasks",
+    "It is permitted, provided the Authority receives copies of the contracts"
+   ],
+   "answer": 2,
+   "explanation": "The general outsourcing provisions state that there must not be outsourcing of all the main tasks of the licence applicant to other parties so that the entity remains without any essential tasks."
+  },
+  {
+   "id": "C02-090",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Which provision must the written outsourcing contract between a licence applicant and its outsourced party include?",
+   "options": [
+    "A provision transferring responsibility for any failure in performing the tasks to the outsourced party",
+    "A provision requiring a minimum contract term of one year",
+    "A provision granting the Authority the right to enter the outsourced party’s headquarters, if required, to review the relevant documents and take any of them",
+    "A provision giving the outsourced party exclusivity over the outsourced tasks"
+   ],
+   "answer": 2,
+   "explanation": "The contract must grant the Authority the right to enter the outsourced party’s headquarters, if required, concerning the financial activity. The Authority must also receive a copy of the contract immediately after signing and of any later amendment."
+  },
+  {
+   "id": "C02-091",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licence applicant is considering an outsourced party whose outsourcing agreement with another licensed body was terminated eight months ago for breach of its obligations. What is the position?",
+   "options": [
+    "It should not be appointed, as the outsourced party must have had no such termination in the year before the outsourcing",
+    "It may be appointed, because more than six months have passed since the termination",
+    "It may be appointed, because the termination involved a different licensed body",
+    "It may be appointed, provided the Authority is notified of the termination"
+   ],
+   "answer": 0,
+   "explanation": "The licence applicant must ensure the outsourced party has had no outsourcing agreement terminated with any other licensed body for breach or violation in the year before the outsourcing."
+  },
+  {
+   "id": "C02-092",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Where must the servers of an outsourced cloud computing provider be located?",
+   "options": [
+    "Inside the State or another GCC country",
+    "Anywhere, with the Authority’s approval",
+    "Inside the State",
+    "Anywhere, provided the data is encrypted"
+   ],
+   "answer": 2,
+   "explanation": "Licence applicants using cloud computing must ensure that the outsourced party’s cloud computing servers and all other servers and computer resources are inside the State."
+  },
+  {
+   "id": "C02-093",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "What audit reporting is required from a cloud computing outsourced party?",
+   "options": [
+    "A quarterly audit report from an external auditor, copied to the Authority only",
+    "An annual report from the licensed body’s internal auditor, copied to the Authority only",
+    "An external audit report every two years, copied to the capital market institutions only",
+    "An annual audit report from an external auditor on data and information security, copied to the Authority and to any capital market institution of which the applicant is a member"
+   ],
+   "answer": 3,
+   "explanation": "The outsourced party must provide an annual external auditor’s report on data and information security, with a copy to the Authority and to the capital market institutions if the applicant is a member."
+  },
+  {
+   "id": "C02-094",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "For how long must a cloud computing outsourced party be able to keep data and information with ‘zero data loss’, together with back-up copies?",
+   "options": [
+    "Five years",
+    "Six years",
+    "Until the outsourcing contract terminates",
+    "Ten years"
+   ],
+   "answer": 3,
+   "explanation": "The outsourced party must be able to keep the data and information with zero data loss and protect them from any violation for ten years, keeping back-up copies during that period."
+  },
+  {
+   "id": "C02-095",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Each of the following is a requirement when a licence applicant uses cloud computing EXCEPT:",
+   "options": [
+    "Providing an exit strategy plan for termination of the contract with the outsourced party",
+    "Allowing the outsourced party to review the client information and data in order to improve its services",
+    "Confirming the applicant’s clear understanding of the risks arising from cloud computing",
+    "Ensuring the outsourced party can meet additional requirements of any capital market institution of which the applicant is a member"
+   ],
+   "answer": 1,
+   "explanation": "The cloud computing provisions require the applicant to ensure that the outsourced party will not review the information and data and will keep it confidential."
+  },
+  {
+   "id": "C02-096",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "A licensed body outsources tasks to a party outside the State. The supervisory authority of the outsourced party asks to review the licensed body’s data. What must the licensed body do?",
+   "options": [
+    "Refuse the request, as foreign authorities may not review its data",
+    "Obtain the written consent of every affected client before allowing it",
+    "Inform the Authority and, if it is a member, the capital market institutions",
+    "Terminate the outsourcing contract under its exit strategy plan"
+   ],
+   "answer": 2,
+   "explanation": "For cross-border outsourcing, the licensed body must inform the Authority and the capital market institutions (if it is a member) if the outsourced party’s supervisory authority requests to review its data."
+  },
+  {
+   "id": "C02-097",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Under the additional provisions for outsourcing to a party outside the State, when may an approved job be outsourced to an entity abroad?",
+   "options": [
+    "Whenever the outsourced party’s servers are located inside the State",
+    "Whenever the licensed body’s board approves the arrangement",
+    "Only where expressly allowed, and provided the economic or legislative conditions of the state in which the outsourced entity works do not prevent it from performing its obligations",
+    "Only where the outsourced party is supervised by a GCC regulator"
+   ],
+   "answer": 2,
+   "explanation": "Approved jobs, tasks or services must not be outsourced abroad unless expressly allowed, provided the economic or legislative conditions of the outsourced party’s state do not prevent it from performing its obligations."
+  },
+  {
+   "id": "C02-098",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "The outsourcing guide requires emergency plans and management of outsourcing risks in line with which body?",
+   "options": [
+    "The board of the Authority",
+    "The capital market institutions",
+    "The entities concerned with cyber security in the State",
+    "The Emergency Crisis and Disasters Management Authority"
+   ],
+   "answer": 3,
+   "explanation": "Outsourcing procedures must ensure there are plans for emergencies and management of outsourcing risks according to the Emergency Crisis and Disasters Management Authority."
+  },
+  {
+   "id": "C02-099",
+   "level": "intermediate",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "The Authority asks a licensed body for an archived client account opening agreement. Within what period must the body’s procedures enable it to recover the record from its archive?",
+   "options": [
+    "Not exceeding ten business days",
+    "Not exceeding three business days",
+    "Not exceeding one business day",
+    "Not exceeding two months"
+   ],
+   "answer": 1,
+   "explanation": "Record keeping mechanisms must enable the licensed body to recover any records or data from the archive within a period not exceeding three business days."
+  },
+  {
+   "id": "C02-100",
+   "level": "advanced",
+   "section": "3. Further Licence Applicant Requirements",
+   "question": "Which of the following statements about a licence applicant’s record keeping procedures are correct?\nI. Records must be kept in a safe place for not less than ten years\nII. Back-up copies must be kept for the same period\nIII. Powers to review the records must be according to the competence, responsibilities and legal duties of the role\nIV. Non-electronic records need not be retained once an electronic copy exists",
+   "options": [
+    "I and II only",
+    "I, III and IV only",
+    "II and III only",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Records must be kept safely for not less than ten years with back-ups for the same period, with review powers based on the role’s competence and duties. The requirements cover both electronic and non-electronic records."
+  }
+ ]
+}

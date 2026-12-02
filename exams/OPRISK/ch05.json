@@ -1,0 +1,1405 @@
+{
+ "chapter": 5,
+ "questions": [
+  {
+   "id": "C05-001",
+   "level": "intermediate",
+   "section": "1. The Primary Business Environment",
+   "question": "Which part of a financial services company provides administrative and support services?",
+   "options": [
+    "The corporate finance function",
+    "The front office",
+    "The middle office",
+    "The back office"
+   ],
+   "answer": 3,
+   "explanation": "The back office (operations) provides administrative and support services; the middle office supports the front office and acts as a point of control."
+  },
+  {
+   "id": "C05-002",
+   "level": "intermediate",
+   "section": "1. The Primary Business Environment",
+   "question": "Systems must be designed and personnel trained so that an institution is continuously alert to operational risks and able to:",
+   "options": [
+    "detect, prevent and measure them",
+    "price, hedge and net them",
+    "transfer, insure and avoid them",
+    "accept, retain and report them"
+   ],
+   "answer": 0,
+   "explanation": "Systems must be designed and personnel trained so the institution is continuously alert to risks and able to detect, prevent and measure them."
+  },
+  {
+   "id": "C05-003",
+   "level": "advanced",
+   "section": "1. The Primary Business Environment",
+   "question": "A firm has outsourced part of its processing to a third-party provider. In the three-part model of a financial services company, which part may act as the point of control over that provider?",
+   "options": [
+    "The corporate finance team",
+    "The middle office",
+    "The front office",
+    "The back office"
+   ],
+   "answer": 1,
+   "explanation": "The middle office acts as a point of control, which may include control over an outsourced provider; the back office provides administrative and support services."
+  },
+  {
+   "id": "C05-004",
+   "level": "advanced",
+   "section": "1. The Primary Business Environment",
+   "question": "Which of the following are included in the front office of a financial services company?\nI. Sales and trading personnel\nII. Investment managers\nIII. Corporate finance\nIV. Administrative and support services",
+   "options": [
+    "I, II and IV only",
+    "II, III and IV only",
+    "I and II only",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "The front office includes sales and trading personnel, investment managers and corporate finance; administrative and support services are provided by the back office."
+  },
+  {
+   "id": "C05-005",
+   "level": "advanced",
+   "section": "1. The Primary Business Environment",
+   "question": "The primary business environment of a financial institution comprises the areas most closely associated with:",
+   "options": [
+    "revenue generation and processing activities",
+    "client complaints handling and redress",
+    "financial and regulatory reporting activities",
+    "independent risk monitoring and internal audit"
+   ],
+   "answer": 0,
+   "explanation": "The primary business environment comprises the areas most closely associated with revenue generation and processing, ie, the front office and related support functions."
+  },
+  {
+   "id": "C05-006",
+   "level": "advanced",
+   "section": "1. The Primary Business Environment",
+   "question": "Which statement about risk exposure during the operations processes is correct?",
+   "options": [
+    "Risk varies so much by service type that few aspects are common",
+    "Risk arises only in the front office, where trading decisions are made",
+    "Risk arises at every stage, and many aspects are common across businesses",
+    "Risk is concentrated at settlement and is identical for every business type"
+   ],
+   "answer": 2,
+   "explanation": "There is potential exposure to risk at every stage of the operations processes; the exact nature varies by business and service type, but many aspects are common."
+  },
+  {
+   "id": "C05-007",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "The front office of a financial institution is best described as the place where:",
+   "options": [
+    "regulatory reports are prepared",
+    "trading and investment decisions take place",
+    "trades are settled and reconciled",
+    "client assets are held in safe custody by the firm"
+   ],
+   "answer": 1,
+   "explanation": "The front office is where trading and investment decisions take place and is populated by the firm's revenue-earners."
+  },
+  {
+   "id": "C05-008",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which of the following is NOT listed among the front-office revenue-earners?",
+   "options": [
+    "Reconciliations staff",
+    "Salespeople",
+    "Market risk managers",
+    "Fund managers"
+   ],
+   "answer": 0,
+   "explanation": "The revenue-earners are the traders, fund managers, salespeople and market risk managers; reconciliation is a post-settlement operations activity."
+  },
+  {
+   "id": "C05-009",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "Who can commit a firm to a contract?",
+   "options": [
+    "Only authorised front-office employees",
+    "Only the head of operations",
+    "Any employee of the middle office",
+    "Any member of trade support staff in the dealing room"
+   ],
+   "answer": 0,
+   "explanation": "Only authorised employees in the front office can commit the firm to a contract."
+  },
+  {
+   "id": "C05-010",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "A member of the dealing room team assists with order handling and provides quotations to clients but does not execute deals. How should this person be classified?",
+   "options": [
+    "As a middle-office controller",
+    "As trade support staff",
+    "As a market risk manager",
+    "As a trader or dealer"
+   ],
+   "answer": 1,
+   "explanation": "A clear distinction is drawn between traders or dealers, who execute trades, and trade support staff, who assist in order handling and provide quotations or prices to clients."
+  },
+  {
+   "id": "C05-011",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "Revenue-earners generally have most involvement in the transaction life cycle up to which point?",
+   "options": [
+    "Settlement",
+    "Trade confirmation",
+    "Transaction execution",
+    "Post-settlement reconciliation"
+   ],
+   "answer": 2,
+   "explanation": "Revenue-earners are most involved up to transaction execution (the commitment of funds), after which support staff administer the transaction."
+  },
+  {
+   "id": "C05-012",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Why do front-office revenue-earners continue to monitor transactions throughout their life?",
+   "options": [
+    "To manage credit risk implicit in daily collateral calls",
+    "To manage settlement risk shown in funding reconciliations",
+    "To manage market risk implicit in the daily P&L",
+    "To manage liquidity risk shown in the daily cash forecast"
+   ],
+   "answer": 2,
+   "explanation": "Revenue-earners monitor transactions throughout their life to manage market risk, which is implicit in the daily profit and loss (P&L) calculation."
+  },
+  {
+   "id": "C05-013",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which of the following statements about front-office revenue-earners are correct?\nI. They are interested primarily in making a profit for the firm\nII. Administration of a transaction after execution is conducted by support staff\nIII. They may deal with sensitive clients or decide on complex transactions\nIV. They reconcile positions with the custodian after settlement",
+   "options": [
+    "I, II and IV only",
+    "II, III and IV only",
+    "I, II and III only",
+    "I and III only"
+   ],
+   "answer": 2,
+   "explanation": "Revenue-earners focus on profit, hand administration to support staff after execution and may handle sensitive clients or complex decisions; reconciliation is a post-settlement function."
+  },
+  {
+   "id": "C05-014",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which pairing of front-office role and responsibility is given as an example of how responsibilities may vary?",
+   "options": [
+    "Fund manager: best execution; dealer: reviewing counterparty credit limits regularly",
+    "Fund manager: daily P&L sign-off; dealer: trade confirmation",
+    "Fund manager: decisions within investment restrictions; dealer: best execution",
+    "Fund manager: best execution; dealer: decisions within investment restrictions"
+   ],
+   "answer": 2,
+   "explanation": "A fund manager may be responsible for investment decisions in line with the fund's investment restrictions, whereas a dealer may be responsible for the best execution of a trade."
+  },
+  {
+   "id": "C05-015",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which of the following are cited as among the most serious operational risk issues that occur in the front office?\nI. Fraud\nII. Missed corporate action announcements\nIII. Exceeding credit limits\nIV. Point-of-trade errors",
+   "options": [
+    "II, III and IV only",
+    "I, II and III only",
+    "I, III and IV only",
+    "I and IV only"
+   ],
+   "answer": 2,
+   "explanation": "Fraud, exceeding credit limits and point-of-trade errors are given as serious front-office risk issues; missed announcements are a corporate actions processing risk."
+  },
+  {
+   "id": "C05-016",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which front-office control most directly prevents the same individual both trading and controlling the processing and recording of those trades?",
+   "options": [
+    "Segregation of duties between trading and support functions",
+    "Defining and controlling after-hours trading",
+    "Continuous reviews of counterparty credit limits at set intervals",
+    "Clear escalation procedures covering all key risks such as limit breaches"
+   ],
+   "answer": 0,
+   "explanation": "Effective segregation of duties should be in place between trading and support functions such as operations, accounting and risk monitoring."
+  },
+  {
+   "id": "C05-017",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "A dealer discovers that an agreed trading limit has been exceeded. Which front-office control is most directly relevant to what should happen next?",
+   "options": [
+    "Adequate research before dealing in any new product or portfolio",
+    "Clear escalation procedures covering key risks",
+    "Effective capital requirement reporting",
+    "Consecutive numbering of dealing tickets"
+   ],
+   "answer": 1,
+   "explanation": "Front offices should have clear escalation procedures covering all key risks, such as exceeding agreed limits."
+  },
+  {
+   "id": "C05-018",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Before a firm begins dealing in a new product, portfolio or counterparty, which control is expected?",
+   "options": [
+    "Adequate prior research, eg, an authorised business plan",
+    "Reconciliation of the product's issuer against official sanctions lists",
+    "Dual keying of the product into reference data",
+    "A peer review of each client suitability letter"
+   ],
+   "answer": 0,
+   "explanation": "Adequate research should be carried out before dealing in a new product, portfolio or counterparty, which may include producing and authorising a detailed business plan."
+  },
+  {
+   "id": "C05-019",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "When might a counterparty's credit limit be reviewed as part of continuous limit reviews?",
+   "options": [
+    "Only when the counterparty itself requests a limit increase from the firm",
+    "Only annually, on the anniversary of onboarding",
+    "Only after a limit breach has been escalated",
+    "At set intervals or after an adverse material change"
+   ],
+   "answer": 3,
+   "explanation": "Counterparty credit limits may be reviewed at set intervals or whenever there is an adverse material change in the counterparty's financial status or market."
+  },
+  {
+   "id": "C05-020",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "Continuous limit reviews in the front office are conducted in order to:",
+   "options": [
+    "satisfy periodic KYC refresh rules",
+    "maximise the desk's trading revenue",
+    "maintain the firm's risk appetite",
+    "reduce the firm's capital requirement"
+   ],
+   "answer": 2,
+   "explanation": "Continuous limit reviews are conducted in order to maintain the firm's risk appetite."
+  },
+  {
+   "id": "C05-021",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Effective control over front-office models is described as particularly important when:",
+   "options": [
+    "trades are executed by authorised dealers after hours",
+    "models use only publicly available market prices",
+    "outputs feed later calculations or results are hard to sanity-check",
+    "spreadsheets are maintained outside the front office"
+   ],
+   "answer": 2,
+   "explanation": "Control is particularly important where complex models chain calculations (one output becomes another's input) or where no easily devised plausibility checks exist on results."
+  },
+  {
+   "id": "C05-022",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "Which practice is given as an example of tightly controlling dealing tickets?",
+   "options": [
+    "Holding them in the dealing room until confirmed",
+    "Filing them by counterparty for weekly review",
+    "Batching them for transmission at the end of the day",
+    "Numbering them consecutively and timestamping them"
+   ],
+   "answer": 3,
+   "explanation": "Dealing tickets should be numbered consecutively, timestamped and transmitted immediately to the settlement department after they are produced in the dealing room."
+  },
+  {
+   "id": "C05-023",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "Dealers should always know the value of which of the following?",
+   "options": [
+    "Their gross positions and the firm's capital usage",
+    "Their net position only, excluding any hedges",
+    "Their long positions and the margin held against them",
+    "Their long, short and net positions and any hedge"
+   ],
+   "answer": 3,
+   "explanation": "Dealers should always know the value of their long, short and net positions, as well as the value of any hedge relating to a position."
+  },
+  {
+   "id": "C05-024",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which of the following would breach the high ethical standards expected in the front office?\nI. Trading at rates that deviate from prevailing market levels\nII. Dealing outside the dealing room without specific authorisation\nIII. Reporting a trading error immediately\nIV. Accepting a token gift in accordance with the rules",
+   "options": [
+    "I and II only",
+    "II and IV only",
+    "I and IV only",
+    "I, II and III only"
+   ],
+   "answer": 0,
+   "explanation": "Off-market rates and unauthorised dealing outside the dealing room breach the ethical controls; immediately reporting errors and accepting token gifts within the rules comply with them."
+  },
+  {
+   "id": "C05-025",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which of the following are given as risk indicators for monitoring the effectiveness of front-office controls?\nI. Number of limit breaches\nII. System availability\nIII. Number of missing SSIs\nIV. Dealing ticket processing times",
+   "options": [
+    "I and II only",
+    "I, III and IV only",
+    "II, III and IV only",
+    "I, II and IV only"
+   ],
+   "answer": 3,
+   "explanation": "Number of limit breaches, system availability and dealing ticket processing times are cited for the front office; missing SSIs is an onboarding (SSI) indicator."
+  },
+  {
+   "id": "C05-026",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which of the following is NOT a typical front-office control?",
+   "options": [
+    "Defining and controlling after-hours trading",
+    "Controlling new market and credit limit requests and ensuring adherence",
+    "Reporting capital requirements and capital usage",
+    "Sending dealing tickets to settlement in a weekly batch"
+   ],
+   "answer": 3,
+   "explanation": "Dealing tickets should be transmitted immediately to settlement after production, not batched; the other options are listed front-office controls."
+  },
+  {
+   "id": "C05-027",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "Besides initial checks such as KYC and account set-up, client onboarding also includes:",
+   "options": [
+    "margin calls, collateral and asset positioning",
+    "periodic review, account maintenance and off-boarding",
+    "trade confirmation, settlement and post-settlement reconciliation",
+    "proxy voting, rights issues and share buy-backs"
+   ],
+   "answer": 1,
+   "explanation": "Client onboarding also includes the periodic review, account maintenance and off-boarding of clients."
+  },
+  {
+   "id": "C05-028",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "A firm must take reasonable steps to hold sufficient personal and financial information about a customer when it is doing which of the following?\nI. Advising a retail customer\nII. Executing an order for an eligible counterparty\nIII. Acting as an investment manager\nIV. Arranging a pension opt-out or transfer for a retail customer",
+   "options": [
+    "I, II and IV only",
+    "I, III and IV only",
+    "I and III only",
+    "II, III and IV only"
+   ],
+   "answer": 1,
+   "explanation": "The requirement applies when advising a retail customer, acting as an investment manager or arranging a pension opt-out or transfer for a retail customer."
+  },
+  {
+   "id": "C05-029",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "As well as possibly being credit-checked, a potential customer may be sent which document before acceptance?",
+   "options": [
+    "A margin call notice",
+    "A trade confirmation",
+    "A suitability letter",
+    "A terms of business letter"
+   ],
+   "answer": 3,
+   "explanation": "Potential customers may be credit-checked and sent a terms of business letter, or may need to complete and return a client agreement letter."
+  },
+  {
+   "id": "C05-030",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which of the following are UK regulatory requirements for marketing investments described in the workbook?\nI. Advertisements must be pre-approved by the Office of Financial Sanctions Implementation\nII. Advertisements must be clear, fair and not misleading\nIII. There are rules relating to cold-calling\nIV. The advertising firm's contact details must be included",
+   "options": [
+    "II, III and IV only",
+    "II and IV only",
+    "I and II only",
+    "I, II and III only"
+   ],
+   "answer": 0,
+   "explanation": "Advertisements must be clear, fair and not misleading, contain minimum information and the firm's contact details, and there are rules on cold-calling and record-keeping; OFSI deals with sanctions licences."
+  },
+  {
+   "id": "C05-031",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which statement about Know Your Customer (KYC) is correct?",
+   "options": [
+    "It is done before transacting and refreshed periodically",
+    "It is done only for clients located in high-risk jurisdictions",
+    "It is done once at onboarding and never refreshed",
+    "It is done after the first transaction has settled"
+   ],
+   "answer": 0,
+   "explanation": "KYC is conducted prior to transacting with a client, forms a key part of onboarding controls and needs to be refreshed periodically."
+  },
+  {
+   "id": "C05-032",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which of the following are given as reasons why KYC requirements are essential to an institution?\nI. They form a key part of anti-money laundering controls\nII. They are central to the firm's ability to give proper advice\nIII. They determine the initial margin called by a clearing house",
+   "options": [
+    "I and III only",
+    "I, II and III",
+    "II and III only",
+    "I and II only"
+   ],
+   "answer": 3,
+   "explanation": "KYC supports AML and counter-terrorist financing, underpins proper advice and helps identify vulnerable customers; initial margin is a clearing house matter."
+  },
+  {
+   "id": "C05-033",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "A long-standing client has recently been bereaved and lost her job. Which response best reflects the workbook's guidance?",
+   "options": [
+    "Restrict her to execution-only services from now on",
+    "Treat her as potentially vulnerable and engage appropriately",
+    "Take no action, as KYC was completed at onboarding",
+    "Off-board her account pending a full credit reassessment of her finances"
+   ],
+   "answer": 1,
+   "explanation": "Bereavement and job loss can make customers vulnerable; firms must identify vulnerable customers and engage with them appropriately, with strong KYC at the heart of this."
+  },
+  {
+   "id": "C05-034",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "Which UK body has issued KYC requirements in its Handbook for firms to abide by?",
+   "options": [
+    "The Depository Trust & Clearing Corporation",
+    "The Financial Conduct Authority",
+    "The Office of Financial Sanctions Implementation",
+    "LCH"
+   ],
+   "answer": 1,
+   "explanation": "In the UK, the FCA has issued requirements in its Handbook; OFSI deals with financial sanctions licences."
+  },
+  {
+   "id": "C05-035",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Financial sanctions placed on organisations or individuals are particularly significant for firms because they:",
+   "options": [
+    "may require extra peer review of suitability letters",
+    "may increase the initial margin called by CCPs",
+    "may pre-empt the provision of financial services",
+    "may trigger a default corporate action election"
+   ],
+   "answer": 2,
+   "explanation": "Sanctions range from economic sanctions on countries to financial sanctions on organisations or individuals, which may pre-empt the provision of financial services."
+  },
+  {
+   "id": "C05-036",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "In the UK, it is a criminal offence not to comply with a financial sanction unless the firm holds a licence or authorisation from:",
+   "options": [
+    "the Financial Conduct Authority's enforcement division",
+    "the firm's compliance department",
+    "the Office of Financial Sanctions Implementation",
+    "the Financial Conduct Authority"
+   ],
+   "answer": 2,
+   "explanation": "Non-compliance with a financial sanction is a criminal offence unless an appropriate licence or authorisation from OFSI is held."
+  },
+  {
+   "id": "C05-037",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "An adviser asks a new client whether a significant market fall tomorrow would be an opportunity or a threat. This is an example of gathering:",
+   "options": [
+    "soft facts to judge acceptable risk exposure",
+    "standing settlement instructions for future sales",
+    "credit reference data on financial standing",
+    "reference data for the client's account record"
+   ],
+   "answer": 0,
+   "explanation": "Soft facts, such as the reaction to a market fall, help the firm determine the client's acceptable level of risk exposure as part of suitability."
+  },
+  {
+   "id": "C05-038",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "Reference data is also known as:",
+   "options": [
+    "settlement data or SSIs",
+    "standing data or static information",
+    "soft facts or suitability data",
+    "market data or pricing data"
+   ],
+   "answer": 1,
+   "explanation": "Reference data is also called standing data or static information, eg, name, address, contact details and investment objectives."
+  },
+  {
+   "id": "C05-039",
+   "level": "intermediate",
+   "section": "2. The Front Office",
+   "question": "Standard (or standing) settlement instructions (SSIs) include details of:",
+   "options": [
+    "bespoke clauses agreed by the firm's legal department with each client",
+    "the customer's investment objectives and attitude to risk",
+    "the customer's name, address and contact details",
+    "how customers pay for purchases and receive sale proceeds"
+   ],
+   "answer": 3,
+   "explanation": "SSIs cover how customers will pay for investment purchases and how they wish to receive settlement monies when selling."
+  },
+  {
+   "id": "C05-040",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which control is designed to stop high-complexity, high-risk products being marketed to retail clients without appropriate risk disclosures?",
+   "options": [
+    "Screening of contact details against external data",
+    "A contact database cross-referenced against campaigns",
+    "Peer review of suitability letters before issue",
+    "Reconciliation of client data against official sanctions lists"
+   ],
+   "answer": 1,
+   "explanation": "A contact database cross-referenced against marketing campaigns prevents products being marketed to unsuitable client groups."
+  },
+  {
+   "id": "C05-041",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Enhanced due diligence (EDD) processes are listed as a set-up control mainly in relation to:",
+   "options": [
+    "politically exposed persons (PEPs)",
+    "standing settlement instructions",
+    "credit assessment",
+    "legal contract negotiation"
+   ],
+   "answer": 0,
+   "explanation": "Robust controls to identify PEPs and EDD processes ensure that the increased level of risk has been understood and addressed."
+  },
+  {
+   "id": "C05-042",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Which of the following are risk indicators listed for KYC, sanctions and PEP risks?\nI. Number of clients from high-risk jurisdictions\nII. Training pass rates\nIII. Number of non-standard agreements\nIV. Value of corporate funding",
+   "options": [
+    "II and IV only",
+    "I and II only",
+    "I, III and IV only",
+    "I, II and III only"
+   ],
+   "answer": 1,
+   "explanation": "Clients from high-risk jurisdictions and training pass rates are KYC-related indicators; non-standard agreements relate to legal contracts and corporate funding to missing SSIs."
+  },
+  {
+   "id": "C05-043",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "'Gone-away tracing' and 'living as stated' services are used as controls over which set-up risk?",
+   "options": [
+    "Weak credit assessment",
+    "Bespoke legal clauses",
+    "Sanctions non-compliance",
+    "Incorrect reference data"
+   ],
+   "answer": 3,
+   "explanation": "Periodic screening of client contact details against external data, including gone-away tracing and living as stated services, controls reference data risk."
+  },
+  {
+   "id": "C05-044",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Several letters from a firm's mailshot are returned marked 'return to sender'. Under the reference data controls, what should the firm do?",
+   "options": [
+    "Stop further communications until a verified address is given",
+    "Report the clients to the sanctions authority",
+    "Close the accounts and return the clients' assets",
+    "Resend all letters by recorded delivery to the address on file immediately"
+   ],
+   "answer": 0,
+   "explanation": "Robust controls should respond to 'return to sender' items by preventing further communications until a verified address has been provided, reducing fraud risk."
+  },
+  {
+   "id": "C05-045",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "Why might missing or incomplete SSIs lead to the firm using its own resources?",
+   "options": [
+    "Client money to fund purchases may arrive late",
+    "The firm must post initial margin for the client",
+    "The client must be compensated for unsuitable advice",
+    "The CCP demands extra default fund contributions"
+   ],
+   "answer": 0,
+   "explanation": "Missing SSIs force manual input and can delay money from clients to fund purchases, so the firm may have to use its own resources to complete the trade (tracked as value of corporate funding)."
+  },
+  {
+   "id": "C05-046",
+   "level": "advanced",
+   "section": "2. The Front Office",
+   "question": "A firm has agreed many bespoke clauses with clients. Which control helps ensure that the bespoke arrangements are actually being provided?",
+   "options": [
+    "A mapping document of bespoke arrangements to controls",
+    "Independent suitability reviews of all affected client portfolios",
+    "Reconciliation of SSIs against third-party sources",
+    "Dual keying of client reference data at set-up"
+   ],
+   "answer": 0,
+   "explanation": "For legal contract negotiation risk, a mapping document of bespoke arrangements against controls ensures they are being provided, alongside an exception approval process and a database of bespoke clauses."
+  },
+  {
+   "id": "C05-047",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Front-office support functions are sometimes referred to as:",
+   "options": [
+    "revenue functions",
+    "dealing functions",
+    "control functions",
+    "advisory functions"
+   ],
+   "answer": 2,
+   "explanation": "The front-office support functions are sometimes referred to as control functions."
+  },
+  {
+   "id": "C05-048",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which of the following is NOT a component of the pre-settlement phase?",
+   "options": [
+    "Calculation of collateral",
+    "Reconciliation",
+    "Trade confirmation",
+    "Asset and cash positioning"
+   ],
+   "answer": 1,
+   "explanation": "Pre-settlement covers transaction capture, trade confirmation, asset and cash positioning, centralised clearing and calculation of collateral; reconciliation is post-settlement."
+  },
+  {
+   "id": "C05-049",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Transaction capture is the process that ensures that:",
+   "options": [
+    "the counterparty recognises the transaction and agrees its key terms",
+    "enough stock or cash is available at the time of settlement",
+    "all transactions are recorded accurately in the books of record",
+    "assets are delivered in exchange for the equivalent cash amount"
+   ],
+   "answer": 2,
+   "explanation": "Transaction capture ensures that all transactions are recorded accurately within the firm's books of record."
+  },
+  {
+   "id": "C05-050",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Errors or delays in transaction capture can result in which of the following?\nI. Incorrect hedging\nII. Missed corporate action announcements\nIII. Inaccurate regulatory reporting\nIV. Incorrect settlement",
+   "options": [
+    "I and III only",
+    "II, III and IV only",
+    "I, III and IV only",
+    "I, II and IV only"
+   ],
+   "answer": 2,
+   "explanation": "Capture errors or delays can cause incorrect hedging, funding and settlement and affect the accuracy of regulatory reporting; missed announcements are a corporate actions risk."
+  },
+  {
+   "id": "C05-051",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which of the following is a KRI for transaction capture?",
+   "options": [
+    "Extra borrowing costs incurred to ensure settlement",
+    "Trades not captured within a set time of execution",
+    "Time taken for counterparties to return confirmations",
+    "Trades missing the internal funding deadlines"
+   ],
+   "answer": 1,
+   "explanation": "Transactions not captured within a specific time from execution is a capture KRI; the others relate to confirmation and positioning."
+  },
+  {
+   "id": "C05-052",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which transaction capture control is classified as preventative?",
+   "options": [
+    "Reviewing errors found by reconciliations",
+    "Funding position reconciliations",
+    "Daily sign-off of front-to-back positions",
+    "Straight-through processing (STP)"
+   ],
+   "answer": 3,
+   "explanation": "STP through system integration or automation is a preventative control; front-to-back sign-off and funding reconciliations are internal detective controls."
+  },
+  {
+   "id": "C05-053",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "When should transactions be confirmed with clients and counterparties?",
+   "options": [
+    "Only when the counterparty disputes the trade",
+    "Before settlement and as close to trade day as possible",
+    "After settlement, once the post-settlement reconciliation is complete",
+    "At month-end, together with the client statement"
+   ],
+   "answer": 1,
+   "explanation": "Transactions are confirmed prior to settlement and as close to the trade day as possible."
+  },
+  {
+   "id": "C05-054",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "What is the prime aim of trade confirmation?",
+   "options": [
+    "To ensure the other party recognises and agrees the trade's key terms",
+    "To ensure enough stock or cash is available to settle the trade",
+    "To ensure the counterparty's credit limit has not been exceeded by the trade",
+    "To ensure the trade is recorded accurately in the books of record"
+   ],
+   "answer": 0,
+   "explanation": "Confirmation ensures the other party recognises the transaction and agrees the key legal, economic and settlement terms, allowing discrepancies to be resolved quickly."
+  },
+  {
+   "id": "C05-055",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Trade confirmations are made in:",
+   "options": [
+    "a durable medium",
+    "the format set by the dealer",
+    "a verbal recorded call",
+    "hard copy only"
+   ],
+   "answer": 0,
+   "explanation": "Confirmations are made in a durable medium, typically electronically, with the format usually agreed in a legal agreement at set-up."
+  },
+  {
+   "id": "C05-056",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which statement about confirmation methods is correct?",
+   "options": [
+    "Listed derivatives are confirmed bilaterally using bespoke hard copy documents",
+    "Uncleared OTC derivatives are confirmed electronically through the CCP",
+    "Some uncleared OTC derivatives use largely standardised hard copy documents",
+    "Products cleared through a CCP are confirmed with little or no automation"
+   ],
+   "answer": 2,
+   "explanation": "CCP-cleared products such as listed derivatives are highly automated; some uncleared OTC derivatives are confirmed bilaterally using largely standardised hard copy documents."
+  },
+  {
+   "id": "C05-057",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Confirmation disputes, errors or delays create operational risk mainly because they could result in:",
+   "options": [
+    "counterparty default without the firm having legal recourse",
+    "the firm breaching its regulatory capital requirement",
+    "a default corporate action election being made for the underlying client",
+    "the clearing house calling additional initial margin"
+   ],
+   "answer": 0,
+   "explanation": "Disputes, errors or delays in confirming trades could result in the counterparty defaulting without the firm having legal recourse."
+  },
+  {
+   "id": "C05-058",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which of the following are KRIs for trade confirmation?\nI. Length of time taken to formalise a legal agreement\nII. Time taken for counterparties to return confirmations\nIII. Number of late-settled transactions due to a lack of funds\nIV. Number of confirmations not yet agreed with the counterparty",
+   "options": [
+    "I, II and IV only",
+    "III and IV only",
+    "II and III only",
+    "I, II and III only"
+   ],
+   "answer": 0,
+   "explanation": "I, II and IV are confirmation KRIs; late settlement due to lack of funds is an asset and cash positioning KRI."
+  },
+  {
+   "id": "C05-059",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which trade confirmation control is preventative?",
+   "options": [
+    "Checking of confirmations by someone other than the creator",
+    "Follow-up of counterparties that have not returned confirmations",
+    "Front-office sign-off of the confirmation's economic terms",
+    "A legal agreement on confirmation protocol before trading"
+   ],
+   "answer": 3,
+   "explanation": "Having a legal agreement covering confirmation protocol in place before trading is preventative; the other three are internal detective controls."
+  },
+  {
+   "id": "C05-060",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "At a small firm, the person who prepares each confirmation also checks it before it is sent. Which key control is missing?",
+   "options": [
+    "Internal funding deadlines for instructions",
+    "Front-office sign-off of the economic terms",
+    "Checking by a person other than the creator",
+    "Follow-up of unreturned confirmations"
+   ],
+   "answer": 2,
+   "explanation": "A key detective control is a confirmation checking function performed by a different person to the creator."
+  },
+  {
+   "id": "C05-061",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Front-office sign-off of a confirmation relates to which of its terms?",
+   "options": [
+    "The settlement terms",
+    "The legal terms",
+    "The custody terms",
+    "The economic terms"
+   ],
+   "answer": 3,
+   "explanation": "Front-office sign-off of the economic terms of the confirmation is an internal detective control."
+  },
+  {
+   "id": "C05-062",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "The asset and cash positioning process ensures that:",
+   "options": [
+    "all trades are recorded in the books of record",
+    "collateral is marked to market at the day's end",
+    "sufficient stock or cash is available at settlement",
+    "positions are signed off front to back each day"
+   ],
+   "answer": 2,
+   "explanation": "Asset and cash positioning ensures that there is sufficient stock or cash available at the time of settlement to fulfil the contract."
+  },
+  {
+   "id": "C05-063",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Why does operational risk arise in asset and cash positioning?",
+   "options": [
+    "Clearing houses review and adjust member default fund contributions quarterly",
+    "Confirmations are often returned late by counterparties",
+    "Reference data is rechecked only on an infrequent basis",
+    "Assets are recycled for maximum return, so may be short when needed"
+   ],
+   "answer": 3,
+   "explanation": "Positioning is part of inventory management: stock and cash are continually recycled to generate maximum return, so assets may be insufficient when required."
+  },
+  {
+   "id": "C05-064",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which of the following are given as potential consequences of insufficient assets being available at settlement?\nI. Interest claims\nII. Potential fines\nIII. Reputational damage\nIV. Higher borrowing costs",
+   "options": [
+    "I, II and III only",
+    "II, III and IV only",
+    "I, II, III and IV",
+    "I and IV only"
+   ],
+   "answer": 2,
+   "explanation": "Delayed settlement exposes the firm to interest claims, fines and reputational damage, and borrowing cash or securities to ensure settlement can raise costs."
+  },
+  {
+   "id": "C05-065",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "A firm's operations manager reports a sharp rise in the extra cost of borrowing securities to ensure settlement. This KRI relates most directly to:",
+   "options": [
+    "transaction capture",
+    "trade confirmation",
+    "proxy voting",
+    "asset and cash positioning"
+   ],
+   "answer": 3,
+   "explanation": "Extra cost of borrowing to ensure settlement is listed as a KRI for asset and cash positioning."
+  },
+  {
+   "id": "C05-066",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which pairing correctly classifies the two asset and cash positioning controls?",
+   "options": [
+    "Funding deadlines and system limits both preventative",
+    "Funding deadlines preventative; system limits detective",
+    "Funding deadlines detective; system limits are preventative",
+    "Funding deadlines and system limits both detective"
+   ],
+   "answer": 1,
+   "explanation": "Internal funding deadlines are a preventative control; system limits warning of insufficient assets for an upcoming settlement are a detective control."
+  },
+  {
+   "id": "C05-067",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Centralised clearing through a central counterparty (CCP) is used mainly to reduce:",
+   "options": [
+    "credit risk",
+    "legal risk",
+    "market risk",
+    "model risk"
+   ],
+   "answer": 0,
+   "explanation": "Central clearing through a CCP is practised on exchanges and other structures globally to reduce credit risk."
+  },
+  {
+   "id": "C05-068",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which organisation is cited as a leading UK CCP?",
+   "options": [
+    "CME Group",
+    "LCH",
+    "OMGEO",
+    "DTCC"
+   ],
+   "answer": 1,
+   "explanation": "LCH is cited as a leading UK CCP; CME Group is the US example, and OMGEO is a DTCC matching service."
+  },
+  {
+   "id": "C05-069",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Members X and Y have both traded through a clearing house. If member X defaults, what happens to member Y's contract?",
+   "options": [
+    "Y bears X's credit risk directly",
+    "Y must claim directly against X's contribution to the default fund",
+    "The clearing house guarantees its performance",
+    "The contract is cancelled at no cost to either party"
+   ],
+   "answer": 2,
+   "explanation": "Rather than counterparties assuming each other's credit risk, the clearing house acts as CCP to each and guarantees performance to the non-defaulting member."
+  },
+  {
+   "id": "C05-070",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which of the following are listed as sources of capital that give a clearing house the financial resources to cope with major default events?\nI. Its members\nII. Its share capital and reserves\nIII. The exchange",
+   "options": [
+    "II and III only",
+    "I and III only",
+    "I, II and III",
+    "I and II only"
+   ],
+   "answer": 2,
+   "explanation": "Clearing houses obtain resources from their members, their share capital and reserves, the exchange, or other parties without a direct relationship with the economics of their market."
+  },
+  {
+   "id": "C05-071",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "How often is a clearing member's contribution to the LCH member default fund reviewed and adjusted?",
+   "options": [
+    "Every month",
+    "Every six months",
+    "Every year",
+    "Every three months"
+   ],
+   "answer": 3,
+   "explanation": "Each member's cash contribution to the LCH default fund is reviewed and adjusted every three months."
+  },
+  {
+   "id": "C05-072",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "In LCH's sources of financial backing, the member default fund is next in line after:",
+   "options": [
+    "capital from unrelated third parties",
+    "the clearing member margin cover held",
+    "capital provided by the exchange on which trades occur",
+    "LCH's own share capital and reserves"
+   ],
+   "answer": 1,
+   "explanation": "The member default fund is the major tranche of support and is next in line after the clearing member margin cover held."
+  },
+  {
+   "id": "C05-073",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Analysis of an individual member's exposure risk in relation to its ability to cover margin liabilities and delivery obligations is known as:",
+   "options": [
+    "position monitoring",
+    "margining",
+    "positioning",
+    "reconciliation"
+   ],
+   "answer": 0,
+   "explanation": "Position monitoring is this analysis, performed intra-day; margining is evaluating the risk of a position and making collateral calls."
+  },
+  {
+   "id": "C05-074",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Initial margin reflects:",
+   "options": [
+    "the previous day's settlement value",
+    "the member's default fund contribution",
+    "the mark-to-market profit or loss",
+    "the typical worst-case one-day price move"
+   ],
+   "answer": 3,
+   "explanation": "Initial margin reflects the typical worst-case scenario of a one-day price move on all registered open positions."
+  },
+  {
+   "id": "C05-075",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which statement correctly describes variation margin as called by a clearing house?",
+   "options": [
+    "It reflects a typical worst-case one-day price move",
+    "It is recalculated every three months by the CCP",
+    "It is the member's interest-bearing contribution to the default fund",
+    "It is marked to market at the prior day's closing prices"
+   ],
+   "answer": 3,
+   "explanation": "Variation margin is based on a mark-to-market calculation at the previous day's closing prices, reflecting profit or loss on open positions; worst-case one-day moves describe initial margin."
+  },
+  {
+   "id": "C05-076",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which of the following are objectives of a traditional operations department?\nI. Monitoring a transaction's life through to settlement, flagging key events\nII. Fulfilling settlement, payment and other actions for each transaction and position\nIII. Committing the firm to contracts on behalf of clients\nIV. Providing transaction, position and cash information for accounting",
+   "options": [
+    "I, II and IV only",
+    "II, III and IV only",
+    "I and IV only",
+    "I, II and III only"
+   ],
+   "answer": 0,
+   "explanation": "Operations monitors transactions to settlement, fulfils settlement and payment actions and supplies information for accounting; only authorised front-office staff commit the firm to contracts."
+  },
+  {
+   "id": "C05-077",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Transaction instruction is the process of:",
+   "options": [
+    "agreeing delivery instructions with a third party",
+    "agreeing a trade's economic terms with the dealer",
+    "recording trades in the firm's books of record",
+    "delivering an asset against the equivalent cash"
+   ],
+   "answer": 0,
+   "explanation": "Transaction instruction is the process of agreeing delivery instructions with a third party."
+  },
+  {
+   "id": "C05-078",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which statement about transaction instruction is correct?",
+   "options": [
+    "For OTC trades, a clearing house always does it via a clearing system",
+    "For ETPs, a clearing house or agent does it via a clearing system",
+    "For OTC trades, it is never agreed verbally between the parties",
+    "For ETPs, it involves a bilateral verbal agreement between the parties"
+   ],
+   "answer": 1,
+   "explanation": "For exchange-traded products a clearing house or clearing agent performs instruction using a clearing system; for OTC trades it often involves a bilateral written or verbal agreement."
+  },
+  {
+   "id": "C05-079",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Settlement date is approaching for a trade, but no SSI details are held for the counterparty for this product. What does this mean?",
+   "options": [
+    "The trade must be cancelled and rebooked at market rates",
+    "The clearing house supplies the SSIs automatically",
+    "A transaction-specific instruction is needed, adding risk",
+    "Settlement can proceed using the client's reference data"
+   ],
+   "answer": 2,
+   "explanation": "Where SSI details are unavailable as settlement approaches, a separate transaction-specific instruction must be used, which introduces additional risk."
+  },
+  {
+   "id": "C05-080",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "The OMGEO automated trade confirmation and matching service is provided by:",
+   "options": [
+    "the CME Group",
+    "LCH",
+    "the Depository Trust & Clearing Corporation",
+    "the Office of Financial Sanctions Implementation"
+   ],
+   "answer": 2,
+   "explanation": "OMGEO is given as an example of a third-party matching service, provided by the DTCC."
+  },
+  {
+   "id": "C05-081",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Settlement in securities operations is best defined as:",
+   "options": [
+    "checking internal records against external statements",
+    "delivery of an asset in exchange for equivalent cash",
+    "confirming a trade's terms with the counterparty",
+    "agreeing delivery instructions with a third party"
+   ],
+   "answer": 1,
+   "explanation": "Settlement is the physical delivery of an asset in exchange for an equivalent amount in cash or payment receipt."
+  },
+  {
+   "id": "C05-082",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "The main operational risk at settlement, failure or delay because earlier steps break down, is exacerbated in markets that:",
+   "options": [
+    "do not employ true delivery versus payment",
+    "use a central clearing counterparty",
+    "require confirmations in a durable medium",
+    "use automated confirmation matching"
+   ],
+   "answer": 0,
+   "explanation": "The risk of settlement failure or delay is exacerbated in markets that do not employ true delivery versus payment (DvP) systems."
+  },
+  {
+   "id": "C05-083",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "A firm uses the number of times it settles late as a measure of process quality. Why must this indicator be interpreted with care?",
+   "options": [
+    "It is only measured on a quarterly basis",
+    "It excludes trades settled through a CCP",
+    "It only covers exchange-traded products",
+    "It can also be affected by market influences"
+   ],
+   "answer": 3,
+   "explanation": "The number of late settlements measures the quality of the overall process but could also be affected by market influences."
+  },
+  {
+   "id": "C05-084",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "In reconciliation, what is meant by the 'external world'?",
+   "options": [
+    "The firm's own record of cash and stock movements",
+    "The regulator's record of transaction reports",
+    "The counterparty's signed trade confirmation",
+    "The firm's statement of balances and holdings"
+   ],
+   "answer": 3,
+   "explanation": "Reconciliation checks that the firm's record of cash and stock movements (the internal world) agrees with its statement of balances and holdings (the external world)."
+  },
+  {
+   "id": "C05-085",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Reconciliation is described as which type of control?",
+   "options": [
+    "A pre-settlement control",
+    "A key preventative control",
+    "A key detective control",
+    "A front-office control"
+   ],
+   "answer": 2,
+   "explanation": "Reconciliation is a key detective control that ensures differences are identified and resolved in a timely manner, and it forms part of the post-settlement phase."
+  },
+  {
+   "id": "C05-086",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "The volume of unreconciled events (breaks) is commonly used as a risk indicator to assess the quality of:",
+   "options": [
+    "client suitability assessments",
+    "corporate action announcements",
+    "marketing and sales activity",
+    "transaction capture and processing"
+   ],
+   "answer": 3,
+   "explanation": "The volume of reconciliation breaks is commonly used to assess the quality of the transaction capture and processing activity."
+  },
+  {
+   "id": "C05-087",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which of the following are KRIs relating to reconciliation?\nI. Amount or value of reconciliation breaks\nII. Overtime worked by the reconciliations team\nIII. Number of clients from high-risk jurisdictions\nIV. Fines for not reconciling records on time",
+   "options": [
+    "II, III and IV only",
+    "I and II only",
+    "I, II and IV only",
+    "I, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "The value of breaks, staff overtime and its cost, and regulatory fines for late or incorrect reconciliation are reconciliation KRIs; high-risk jurisdictions is a KYC indicator."
+  },
+  {
+   "id": "C05-088",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "What happens on the redemption of a fixed-income security?",
+   "options": [
+    "The principal is returned to the investor at maturity",
+    "The issuer buys the bond back from investors at a premium by tender",
+    "The bond is converted into shares at a set price",
+    "The investor receives the next coupon payment"
+   ],
+   "answer": 0,
+   "explanation": "Most fixed-income securities have a maturity date at which the principal (capital element) is returned to the investor."
+  },
+  {
+   "id": "C05-089",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "A shareholder is offered new shares at a discount in proportion to her existing holding but does not want to buy them. What can she usually do?",
+   "options": [
+    "Convert them into a fixed-income bond",
+    "Sell the rights to another investor",
+    "Tender her existing shares at a premium",
+    "Appoint a proxy to take up the rights"
+   ],
+   "answer": 1,
+   "explanation": "In a rights issue, a shareholder who chooses not to take up the rights can usually sell them to another investor."
+  },
+  {
+   "id": "C05-090",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which statement about stock buy-backs is correct?",
+   "options": [
+    "They are offered at a discount to existing shareholders",
+    "They are made only through purchases on the open market",
+    "They reduce the relative value of the remaining shares",
+    "They raise the relative value of the remaining shares"
+   ],
+   "answer": 3,
+   "explanation": "Buy-backs are made via the open market or a tender offer (usually at a premium), and either way increase the relative value of the remaining shares."
+  },
+  {
+   "id": "C05-091",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "What is the main difference between a takeover and a merger?",
+   "options": [
+    "In a merger shares are bought at a discount",
+    "In a takeover the target must always agree",
+    "In a takeover a new company is always formed",
+    "In a merger both companies agree to combine"
+   ],
+   "answer": 3,
+   "explanation": "In a merger both companies agree to combine into one new company, whereas in a takeover this is not always the case."
+  },
+  {
+   "id": "C05-092",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "An investor holds a bond that can be exchanged for a specified number of the issuer's shares, usually at a predetermined price. What does this allow?",
+   "options": [
+    "A move from an equity holding into a bond of a different issuer",
+    "A tender of the bond back to the issuer at a premium",
+    "A move from fixed income into equity of the same issuer",
+    "A sale of rights to buy new shares at a discount"
+   ],
+   "answer": 2,
+   "explanation": "Conversion of convertible bonds lets the investor move from the fixed-income bond into an equity position in the same issuing firm."
+  },
+  {
+   "id": "C05-093",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "The main risks associated with corporate actions processing fall into which two categories?",
+   "options": [
+    "Legal and liquidity",
+    "Financial and reputational",
+    "Market and reputational",
+    "Credit and market"
+   ],
+   "answer": 1,
+   "explanation": "Corporate action risks are financial (compensation claims for errors and omissions) or reputational (damaged client or market relationships)."
+  },
+  {
+   "id": "C05-094",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Which corporate action risk event is increased by timing differences and different methods of communication between brokers, custodians, subcustodians and transfer agents?",
+   "options": [
+    "Missed announcements by asset managers",
+    "Incorrect conversion of convertible bonds",
+    "Complex information and instruction flows",
+    "Late elections triggering default options for clients"
+   ],
+   "answer": 2,
+   "explanation": "The complexity of information and instruction flows between many participants in a global market, with timing differences and different communication methods, increases the possibility of error."
+  },
+  {
+   "id": "C05-095",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "A custodian fails to pass on a client's election before a corporate action deadline. What is the most likely result?",
+   "options": [
+    "Automatic cancellation of the corporate action for that particular client",
+    "Rejection of the trade by the central clearing counterparty",
+    "A margin call on the client's open positions",
+    "A default election that may be contrary to the client's wishes"
+   ],
+   "answer": 3,
+   "explanation": "Failing to respond in time usually triggers a default election, which may be contrary to the client's wishes and cause financial loss."
+  },
+  {
+   "id": "C05-096",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "Besides proxy voting, which alternative way for shareholders to address serious ESG issues is described?",
+   "options": [
+    "Converting bonds into equity",
+    "Shareholder engagement with management",
+    "Selling rights in a rights issue",
+    "Tendering shares in a buy-back"
+   ],
+   "answer": 1,
+   "explanation": "An alternative to voting is shareholder engagement, where shareholders enter into dialogue with management to encourage behavioural change."
+  },
+  {
+   "id": "C05-097",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "How is the value of margin or collateral held typically monitored in practice?",
+   "options": [
+    "Valued only when the obligor actually defaults",
+    "Marked to market daily, at end of day or intra-day",
+    "Marked to market every three months by the clearing house",
+    "Valued at cost and reviewed when a trade settles"
+   ],
+   "answer": 1,
+   "explanation": "Margin or collateral is marked to market and monitored daily, on an end-of-day or intra-day basis, with any shortfall notified to the obligor."
+  },
+  {
+   "id": "C05-098",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "A margin call is a request for additional funds when:",
+   "options": [
+    "a trade settles later than its intended date",
+    "a margin account falls below the minimum requirement",
+    "a counterparty fails to return a confirmation",
+    "a client's SSIs are missing at settlement"
+   ],
+   "answer": 1,
+   "explanation": "A margin call is the request for additional funds when a margin account falls below the minimum requirement, typically following an adverse change in value."
+  },
+  {
+   "id": "C05-099",
+   "level": "intermediate",
+   "section": "3. Front-Office Support Functions",
+   "question": "Under the FCA's record-keeping requirements, records must be capable of being reproduced:",
+   "options": [
+    "within one business day",
+    "in English and on paper",
+    "in electronic form only",
+    "in the client's own language"
+   ],
+   "answer": 1,
+   "explanation": "The medium is not prescribed, but records should be capable of being reproduced in English and on paper, with a translation if kept in another language."
+  },
+  {
+   "id": "C05-100",
+   "level": "advanced",
+   "section": "3. Front-Office Support Functions",
+   "question": "For how long must records of transactions generally be kept in the UK?",
+   "options": [
+    "At least five years",
+    "At least three years",
+    "At least ten years",
+    "At least six years"
+   ],
+   "answer": 0,
+   "explanation": "Although the exact period depends on the products involved, all transaction records must generally be kept for at least five years in the UK."
+  }
+ ]
+}

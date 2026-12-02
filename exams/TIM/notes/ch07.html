@@ -1,0 +1,184 @@
+<div class="numgrid">
+  <div class="n"><b>~5 / 50</b><span>exam questions from this chapter</span></div>
+  <div class="n"><b>5</b><span>FCD sub-departments</span></div>
+  <div class="n"><b>4</b><span>trading (trade capture) systems in the model bank</span></div>
+  <div class="n"><b>7</b><span>basic general ledger account categories</span></div>
+  <div class="n"><b>4 + 4 + 8</b><span>reference / balance / transaction items in a GL account</span></div>
+  <div class="n"><b>A = L + SE</b><span>the accounting equation</span></div>
+  <div class="n"><b>@</b><span>indirect reference in an explosion table</span></div>
+  <div class="n"><b>T / V / S</b><span>stock record: trade, value and actual settlement date postings</span></div>
+</div>
+
+<section class="ns">
+  <h3>1. The Role of the Financial Control Department (FCD)</h3>
+  <ul class="hy">
+    <li>Core function of the FCD: <b>manage the financial resources of the business</b>.</li>
+    <li><b>Management accounting</b> (also called <b>product control</b>) – P&amp;L and balance sheets for individual business units and their products; works with unit managers so income/expenditure is correctly recorded and financial risks are measured and contained.</li>
+    <li><b>Statutory reporting</b> – the firm's own balance sheet and P&amp;L, subject to <b>internal and external audit</b>.</li>
+    <li><b>Regulatory reporting</b> – financial and statistical returns demanded by the <b>regulator</b>.</li>
+    <li><b>Tax management</b> – organises activities so tax liabilities are <b>(legally) minimised</b>.</li>
+    <li><b>Financial operations</b> (accounts / accounts payable/receivable) – <b>pays costs</b> such as suppliers' invoices and staff expenses.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">MR SMITH READS THE FT</div><p><b>M</b>anagement accounting (product control), <b>S</b>tatutory reporting, <b>R</b>egulatory reporting, <b>T</b>ax management, <b>F</b>inancial operations. Five capitals M-S-R-T-F = the five FCD sections.</p></div>
+  <div class="trap"><p><b>Statutory</b> reporting = the firm's own published balance sheet and P&amp;L (audited). <b>Regulatory</b> reporting = returns for the regulator. <b>Management accounting</b> = per business unit. Don't swap them.</p></div>
+</section>
+
+<section class="ns">
+  <h3>2. The Technology Impact of the Financial Control Function</h3>
+  <h4>FCD systems (2.1)</h4>
+  <ul class="hy">
+    <li><b>Corporate general ledger system</b> – records all assets, liabilities, income and expenditure; specialist modules compare P&amp;L with <b>last year and budget</b>, <b>allocate expenses</b> across departments, and manage the <b>purchase ledger</b>.</li>
+    <li>Expense allocation examples: settlements occupies <span class="kn">25%</span> of the building → charged 25% of rent, utilities and property taxes; developers working only for settlements → <b>direct recharge</b>; shared technology (help desk, networks, desktops) → recharged by <b>headcount</b> (settlements has <span class="kn">35%</span> of staff → 35% of general technology costs).</li>
+    <li><b>Regulatory accounting system</b> – calculates the financial and statistical information sent to the regulator.</li>
+    <li>Most GL amounts are <b>"computed" by other business systems</b>: (1) calculating the money amount and (2) deciding <b>which GL account</b> it is posted to. Problems in these upstream systems hit the <b>quality or timeliness</b> of GL figures.</li>
+  </ul>
+
+  <figure class="dg"><figcaption>Typical investment bank configuration – data flow to the general ledger</figcaption>
+    <div class="flow">
+      <div class="step"><b>Trade capture</b><br>Equities, Bonds, FX &amp; money market, Derivatives (fed by market data)</div>
+      <div class="step"><b>Main settlement system</b><br>enrich, confirm, report, instruct, position management</div>
+      <div class="step"><b>Reconciliation system</b><br>vs external agents, trade capture and GL</div>
+      <div class="step"><b>FCD systems</b><br>corporate general ledger + regulatory accounting</div>
+    </div>
+  </figure>
+
+  <h4>Trade capture systems (2.2.1)</h4>
+  <ul class="hy">
+    <li>The model bank has <span class="kn">4</span> trading systems, each linked to <b>market data</b> (prices, rates, news, corporate announcements) from e.g. <b>Refinitiv, Bloomberg</b> and the major stock exchanges. Trades go to the main settlement system, usually <b>electronically and in real time</b>.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>System</th><th>Main FCD calculation</th><th>Extra error risk</th></tr></thead>
+    <tbody>
+      <tr><td>Equities</td><td>Client <b>commissions</b>, exchange and regulatory <b>fees</b> passed on</td><td>Human (buy instead of sell; similar-named stock) and technical (interface sends late, never, twice or wrong)</td></tr>
+      <tr><td>Bonds</td><td><b>Interest</b> due to the holder</td><td><b>Reference data errors</b> – e.g. coupon set up as 5.5% instead of 5%, flowing via settlement to the GL</td></tr>
+      <tr><td>FX &amp; money market</td><td><b>Interest and trade proceeds</b></td><td>Same human and technical errors</td></tr>
+      <tr><td>Derivatives (futures, traded options, IRS, currency swaps)</td><td>Most GL money values for derivatives; complex pricing, <b>'what-if' scenario analysis</b>; positions <b>revalued at end of each business day</b> to measure market risk</td><td>Accuracy depends on market data, reference data (derivative <b>and underlying</b>), human and technical error</td></tr>
+    </tbody>
+  </table>
+
+  <h4>Operations systems (2.2.2)</h4>
+  <ul class="hy">
+    <li><b>Main settlement system</b> functions: enrich trades with settlement instructions; send and <b>match confirmations</b>; <b>report trades to regulators</b> in real time; send settlement instructions to clearing houses, custodians and correspondent banks; receive settlement reports; <b>position management</b>; corporate actions/dividends; feed the reconciliation system; forward GL-relevant activity to the GL and regulatory accounting system.</li>
+    <li>Position management: bonds and equities <b>revalued at close of business</b> (gain/loss to GL); bond positions earn <b>one day's interest per day</b>, accrued and posted.</li>
+    <li>Results usually sent to the GL <b>at end of day</b>, after position management. Its impact on GL values is <b>very great</b>.</li>
+    <li>Accuracy threats: bad standing settlement instructions (wrong GL account), bad prices/FX/coupon data, corporate action problems, <b>system limitations</b> (not enhanced for product innovation), uncorrected trade-entry errors, and interface problems (from trade capture, external agents or to the GL) → data <b>late, duplicated, incomplete or inaccurate</b>.</li>
+    <li><b>Reconciliation system</b> – compares settlement-system transactions, balances and positions with <b>external agents</b> (payment banks, custodians, clearing houses, <b>CSDs</b>); many firms also reconcile settlements vs trade capture vs GL. Without <b>timely</b> reconciliations, the firm can have <b>no confidence</b> in its GL figures.</li>
+  </ul>
+  <div class="trap"><p>The main settlement system does <b>not</b> usually do position management for <b>derivatives</b> – that is done by the <b>derivative clearing system</b>, because it is specialised and complex.</p></div>
+
+  <h4>Conclusion (2.3)</h4>
+  <ul class="hy">
+    <li><b>Development impact</b>: all systems must be continually enhanced for <b>product innovation</b>; interfaces must be <b>robust, automated and valid</b>.</li>
+    <li><b>Support impact</b>: a missing/duplicated/wrong GL entry may originate in the GL or <b>any upstream system</b> – support is complex.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>3. The Technology Requirements of General Ledger Accounts</h3>
+  <ul class="hy">
+    <li>The <b>general ledger</b> (also the <b>nominal ledger</b>) is the main accounting record, using <b>double-entry bookkeeping</b>: every transaction hits at least two accounts, total debits = total credits.</li>
+    <li>Example: shareholder puts in <span class="kn">£1,000</span> cash; buying <span class="kn">£500</span> office equipment moves £500 from cash to equipment – totals stay £1,000.</li>
+    <li>Benefit: accuracy is <b>checked quickly</b> – sum of debit balances should equal sum of credit balances.</li>
+    <li><b>Posting</b> = recording credits (<b>right side</b>) and debits (<b>left side</b>). The list of account names and balances = <b>trial balance</b>, which checks debits = credits early in financial statement preparation.</li>
+    <li>Balance sheet and income statement are both <b>derived from the GL</b>. Accounting equation: <b>Assets = Liabilities + Shareholders' Equity</b> (the mathematical structure of the balance sheet).</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Category (7)</th><th>Normal balance</th><th>Finance sector examples</th></tr></thead>
+    <tbody>
+      <tr><td>Assets</td><td>Debit</td><td>Securities purchased (market value), interest receivable, money due from counterparties/clients, cash at bank, premises and equipment</td></tr>
+      <tr><td>Liabilities</td><td>Credit</td><td>Securities sold (market value), interest payable, money due to counterparties/clients, overdrawn bank accounts</td></tr>
+      <tr><td>Revenue</td><td>Credit</td><td>Net interest income, fees for client advice</td></tr>
+      <tr><td>Expenses</td><td>Debit</td><td>Salaries and benefits, rent, property taxes, heat, light, power</td></tr>
+      <tr><td>Gains</td><td>Credit</td><td>Profit/increase in value of an investment; <b>unrealised</b> if not converted to cash or another asset</td></tr>
+      <tr><td>Losses</td><td>Debit</td><td>Sold for less than cost, or fair value below cost</td></tr>
+      <tr><td>Shareholders' equity</td><td>Credit</td><td>Assets – Liabilities; net value to shareholders</td></tr>
+    </tbody>
+  </table>
+  <div class="mnemonic"><div class="mn-word">DEAL</div><p><b>D</b>ebit = <b>E</b>xpenses, <b>A</b>ssets, <b>L</b>osses. Everything else (liabilities, revenue, gains, shareholders' equity) is normally a credit.</p></div>
+
+  <h4>The individual GL account (3.2)</h4>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Reference data (4)</th><th>Balance information (4)</th><th>Transaction information (8)</th></tr></thead>
+    <tbody><tr>
+      <td>Unique alphanumeric code; name; account type code (e.g. bank, expense); currency</td>
+      <td>Opening balance and its date; closing balance and its date</td>
+      <td>Transaction (business) date; <b>value date</b> (expected settlement); <b>entry date</b> (into GL); money value; description; transaction type code; <b>configuration origin code</b>; unique transaction reference</td>
+    </tr></tbody>
+  </table>
+  <div class="mnemonic"><div class="mn-word">4 – 4 – 8</div><p>Four facts <b>name</b> the account, four facts give its <b>balances</b> (two balances, two dates), eight facts describe each <b>transaction</b>. Count them like a phone number.</p></div>
+  <ul class="hy">
+    <li><b>Configuration origin code</b> = which system produced the entry – an <b>invaluable aid to resolving support calls</b>.</li>
+    <li><b>Unique transaction reference</b> should ideally be shared by trade capture, operations and FCD systems.</li>
+    <li><b>Long</b> position (bought more than sold) = <b>debit</b> balance = <b>asset</b>. <b>Short</b> position (sold more than bought) = <b>credit</b> balance = <b>liability</b>.</li>
+  </ul>
+
+  <figure class="dg"><figcaption>GL structure for equity positions (ABC Investment Bank example)</figcaption>
+    <div class="tiers">
+      <div class="tier">Account type<small>SECPOS (security position)</small></div>
+      <div class="tier">Unique account code<small>POS-LSE / POS-NYSE / POS-DBORSE (one per exchange)</small></div>
+      <div class="tier">Currency sub-account<small>GBP / USD / EUR – 3 exchanges × 3 currencies</small></div>
+      <div class="tier">Instrument sub-sub-account<small>e.g. SONY, LLOYDS – granularity per security</small></div>
+    </div>
+  </figure>
+
+  <h4>Selecting the correct account (explosion table)</h4>
+  <ul class="hy">
+    <li>Account selection is <b>usually a function of the main settlement system</b> (not in every firm).</li>
+    <li>Example: ABC sells <span class="kn">10,000</span> SONY to Client A at <span class="kn">£11.30</span>, no commission → consideration <span class="kn">£113,000</span>; P&amp;L <span class="kn">£3,000</span>.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>#</th><th>Amount</th><th>Dr/Cr</th><th>What</th><th>Account type</th><th>Sub-sub-account</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>113,000</td><td>Cr</td><td>Principal</td><td>SECPOS</td><td>security</td></tr>
+      <tr><td>2</td><td>3,000</td><td>Dr</td><td>P&amp;L</td><td>SECPOS</td><td>security</td></tr>
+      <tr><td>3</td><td>3,000</td><td>Cr</td><td>P&amp;L</td><td>SECPL</td><td>security</td></tr>
+      <tr><td>4</td><td>113,000</td><td>Dr</td><td>Consideration due from client</td><td>SECCLT</td><td>client</td></tr>
+    </tbody>
+  </table>
+  <ul class="hy">
+    <li>All four use the <b>trade currency (GBP) sub-account</b>.</li>
+    <li>The <b>account selection explosion table</b> lets <b>Finance Department users</b> set the business rules: first six columns = transaction type, operation, amount code, Dr/Cr, account type, market code; last three = account code, sub-account rule, sub-sub-account rule.</li>
+    <li>Entries starting with <b>@</b> (<b>@currencyid, @securityid, @clientid</b>) are <b>indirect references</b> – they stop the table becoming <b>millions of rows</b> long.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">@ = "LOOK IT UP"</div><p>Read "@" as "at runtime, look it up": the currency, security or client of the actual posting is plugged in, so one row covers thousands of securities and clients.</p></div>
+</section>
+
+<section class="ns">
+  <h3>4. The Stock Record</h3>
+  <ul class="hy">
+    <li>The stock record applies <b>double-entry to stock quantities</b> (including listed futures and options) as the GL does to cash.</li>
+    <li>Usual account types: <b>book, client (party) and depot</b>.</li>
+    <li>Shows <b>both ownership and location</b> of securities. Often part of the main settlement system, or a stand-alone application interfaced to it.</li>
+    <li>Vendors use debit/credit <b>inconsistently</b> (a purchase may be a credit or a debit of stock), so the workbook uses <b>long/short</b>.</li>
+  </ul>
+  <figure class="dg"><figcaption>Stock record example – Book 1 buys 20,000 XYZ for Client A</figcaption>
+    <ol class="timeline">
+      <li><span class="t">3 Jan (T)</span> Trade-dated: Book 1 <b>long</b> 20,000 / Client A <b>short</b> 20,000. No value-dated balance yet.</li>
+      <li><span class="t">7 Jan (V)</span> Value date, unsettled: value-dated balances now also Book 1 long / Client A short – client still owes the shares.</li>
+      <li><span class="t">10 Jan (S)</span> Actual settlement at <b>Euroclear</b>: Client A replaced by <b>depot</b> (Euroclear short) – shares now held at the depot.</li>
+    </ol>
+  </figure>
+  <div class="trap"><p>The <b>depot</b> position is updated on the <b>actual settlement date</b> (10 Jan), not on trade date or value date. Until then the counterparty (client) account carries the balance.</p></div>
+  <ul class="hy">
+    <li>Uses of the stock record: (1) <b>trade-dated</b> positions to <b>mark-to-market</b>; (2) <b>value-dated</b> bond positions for <b>interest accruals</b>; (3) actual <b>settled depot</b> position; (4) <b>borrowing and lending</b> opportunities.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">MIDB</div><p><b>M</b>ark-to-market (trade-dated) – <b>I</b>nterest accruals (value-dated bonds) – <b>D</b>epot (settled) – <b>B</b>orrowing/lending. The dates run in order T → V → S, then the opportunity.</p></div>
+</section>
+
+<section class="ns">
+  <h3>Last-minute checklist</h3>
+  <ul class="hy">
+    <li>FCD = 5 sections: management accounting (product control), statutory, regulatory, tax, financial operations.</li>
+    <li>Shared technology costs recharged by headcount; dedicated developers recharged directly.</li>
+    <li>Bond reference data errors (wrong coupon) flow trade capture → settlement → GL.</li>
+    <li>Derivative positions revalued daily to measure market risk; position management by the derivative clearing system.</li>
+    <li>Main settlement system posts to GL at end of day, after position management.</li>
+    <li>Reconciliation proves GL = settlement system = external agents; untimely recs = no confidence.</li>
+    <li>GL = nominal ledger; trial balance checks debits = credits.</li>
+    <li>Assets = Liabilities + Shareholders' Equity.</li>
+    <li>Debit balances: assets, expenses, losses; credit: liabilities, revenue, gains, equity.</li>
+    <li>Long = debit = asset; short = credit = liability.</li>
+    <li>Configuration origin code identifies the source system – key for support.</li>
+    <li>Stock record shows ownership and location; depot updated on actual settlement.</li>
+  </ul>
+</section>

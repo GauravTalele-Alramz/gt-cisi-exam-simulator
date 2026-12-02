@@ -1,0 +1,1406 @@
+{
+  "chapter": 9,
+  "title": "Managing Business Change",
+  "questions": [
+    {
+      "id": "C09-001",
+      "level": "intermediate",
+      "section": "1. Introduction",
+      "question": "In modern project governance theory, what is the role of the senior responsible owner (SRO)?",
+      "options": [
+        "The team lead who ensures that all sprint activity is planned, tracked and coordinated",
+        "The individual responsible for the day-to-day delivery of the project's work packages",
+        "An independent auditor who reviews whether the project complies with the governance framework",
+        "A senior executive responsible for ensuring that a project or programme meets its objectives and delivers the projected benefits"
+      ],
+      "answer": 3,
+      "explanation": "The SRO is the senior executive who owns the overall business change and is responsible for the project meeting its objectives and delivering its benefits. Day-to-day delivery is the project manager's role."
+    },
+    {
+      "id": "C09-002",
+      "level": "intermediate",
+      "section": "1. Introduction",
+      "question": "In some project management methodologies, the senior responsible owner (SRO) may also be known as the:",
+      "options": [
+        "Scrum master",
+        "Project manager",
+        "Product owner",
+        "Project sponsor"
+      ],
+      "answer": 3,
+      "explanation": "The workbook states that in some methodologies the SRO may be known as the project sponsor."
+    },
+    {
+      "id": "C09-003",
+      "level": "advanced",
+      "section": "1. Introduction",
+      "question": "Which of the following is NOT given in the workbook as a reason why project governance is vital?",
+      "options": [
+        "It provides a framework to control and manage changes to a project's scope, cost and timeline",
+        "It ensures that all external and internal roles and responsibilities are documented",
+        "It provides a decision framework showing who can make which decisions",
+        "It guarantees that every project will be delivered within its original budget"
+      ],
+      "answer": 3,
+      "explanation": "Governance documents roles, provides a decision framework and controls changes, but it does not guarantee delivery within budget; it helps ensure expenditure is appropriate for the risks being tackled."
+    },
+    {
+      "id": "C09-004",
+      "level": "advanced",
+      "section": "1. Introduction",
+      "question": "Which of the following statements about the senior responsible owner (SRO) are correct?\nI. Their SRO responsibilities should be explicitly included in their personal objectives\nII. They should remain in place throughout, or change only when a distinct phase of benefit delivery has been completed\nIII. The role should be delegated to a junior manager so that senior executives are free for strategic work\nIV. They should be recognised as the owner throughout the organisation",
+      "options": [
+        "I and III only",
+        "I, II and IV",
+        "I, II, III and IV",
+        "II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "The SRO must be senior, have the role in their personal objectives, stay in place (or change only at a distinct phase of benefit delivery) and be recognised as owner. The role must not be delegated to a junior."
+    },
+    {
+      "id": "C09-005",
+      "level": "advanced",
+      "section": "1. Introduction",
+      "question": "A programme board makes the most material decisions and delegates less material ones to sponsors, suppliers and project managers. Which benefit of project governance does this show?",
+      "options": [
+        "It provides a framework to control changes to a project",
+        "It provides a structure to manage resources",
+        "It provides a decision framework",
+        "It provides a framework for reporting and tracking"
+      ],
+      "answer": 2,
+      "explanation": "The workbook gives this as the example of a decision framework, which gives clear guidance on who can make which decisions."
+    },
+    {
+      "id": "C09-006",
+      "level": "intermediate",
+      "section": "1. Introduction",
+      "question": "According to the workbook, what is effective technology project governance mainly about?",
+      "options": [
+        "Ensuring that complex technology projects deliver the value expected of them rather than being an expensive failure",
+        "Allowing the technology department to set the firm's business priorities",
+        "Ensuring that every technology project uses an agile development methodology",
+        "Removing all operational risk from the firm's change programme"
+      ],
+      "answer": 0,
+      "explanation": "Effective technology project governance ensures that complex projects deliver the value expected of them rather than becoming an expensive and embarrassing failure."
+    },
+    {
+      "id": "C09-007",
+      "level": "advanced",
+      "section": "1. Introduction",
+      "question": "Which of the following most accurately describes the consequences of a failed ICT project, according to the workbook?",
+      "options": [
+        "It is a source of market risk only, because it affects the value of the firm's shares",
+        "It is mainly a credit risk issue, because suppliers may not be paid",
+        "It has no strategic effect, provided that the budget was formally approved by the board",
+        "It can place the organisation at a strategic disadvantage to its competitors and is a source of operational risk"
+      ],
+      "answer": 3,
+      "explanation": "Successful ICT delivery should improve competitive position, whereas a failed project can cause strategic disadvantage and is a source of operational risk."
+    },
+    {
+      "id": "C09-008",
+      "level": "advanced",
+      "section": "1. Introduction",
+      "question": "An investment firm has far more change requests than it can fund or staff. Its governance framework helps it to concentrate money, people and technology on the most important and urgent change projects. Which governance benefit is this?",
+      "options": [
+        "Documenting external and internal roles and responsibilities",
+        "Providing a structure to manage resources",
+        "Providing a decision framework",
+        "Providing a framework for reporting and tracking"
+      ],
+      "answer": 1,
+      "explanation": "The workbook says governance provides a structure to manage resources (money, people and technology) so that the organisation can focus on the most important and/or urgent change projects."
+    },
+    {
+      "id": "C09-009",
+      "level": "intermediate",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "What is a software development life cycle (SDLC)?",
+      "options": [
+        "A project management qualification that certifies competence in running projects",
+        "A quality management standard published by the International Organization for Standardization",
+        "A standardised process of developing information systems or applications through the completion of defined steps or phases",
+        "A test technique in which previously successful tests are re-run on modified software"
+      ],
+      "answer": 2,
+      "explanation": "The SDLC is a standardised process of developing information systems or applications by completing defined steps or phases."
+    },
+    {
+      "id": "C09-010",
+      "level": "intermediate",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "Which of the following is NOT listed in the workbook as a synonym for the software development life cycle?",
+      "options": [
+        "Systems Implementation Life Cycle",
+        "Systems Development Life Cycle",
+        "Service Delivery Life Cycle",
+        "Software Implementation Life Cycle"
+      ],
+      "answer": 2,
+      "explanation": "The synonyms given are Systems Development Life Cycle, Systems Implementation Life Cycle and Software Implementation Life Cycle. 'Service Delivery Life Cycle' is not one of them."
+    },
+    {
+      "id": "C09-011",
+      "level": "advanced",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "Which of the following factors are recognised by the SDLC?\nI. The further the project is from completion, the higher the risk and uncertainty\nII. Cost and resource requirements are highest at the start of a project and fall steadily as it progresses\nIII. Changes are easier, cheaper and lower-risk in the early phases than at completion\nIV. Cost and resource requirements taper off dramatically once the project moves into the final closing process",
+      "options": [
+        "II, III and IV",
+        "I, III and IV",
+        "I and II only",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Cost and resource requirements are lower at the beginning and grow as the project progresses, before tapering off at closing, so statement II is false. The other statements are SDLC factors."
+    },
+    {
+      "id": "C09-012",
+      "level": "intermediate",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "In the standardised UK version of the SDLC, what is the life cycle called?",
+      "options": [
+        "The Systems Implementation Life Cycle",
+        "The Systems Life Cycle (SLC)",
+        "PRINCE2",
+        "The waterfall model"
+      ],
+      "answer": 1,
+      "explanation": "The standardised UK version of the SDLC is known as the Systems Life Cycle (SLC), which has nine stages."
+    },
+    {
+      "id": "C09-013",
+      "level": "intermediate",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "In the UK Systems Life Cycle, at which stage does management decide what capabilities and objectives it wants the new system to have?",
+      "options": [
+        "System Specification",
+        "Feasibility Study",
+        "Terms of Reference",
+        "Analysis"
+      ],
+      "answer": 2,
+      "explanation": "Terms of Reference is the first stage, in which management decides what capabilities and objectives the new system should incorporate."
+    },
+    {
+      "id": "C09-014",
+      "level": "advanced",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "In the UK Systems Life Cycle, which stage immediately follows the Feasibility Study?",
+      "options": [
+        "Fact-Finding and Recording",
+        "Analysis",
+        "Design",
+        "Terms of Reference"
+      ],
+      "answer": 0,
+      "explanation": "The order is Terms of Reference, Feasibility Study, Fact-Finding and Recording, Analysis, Design, System Specification, Implementation and Review, Use, Close."
+    },
+    {
+      "id": "C09-015",
+      "level": "advanced",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "A project team has already produced a generic model of the new system describing a 'touchscreen' and a 'GUI operating system'. It now chooses the exact models, brands and suppliers for each application and device. Which stage of the UK Systems Life Cycle is the team now in?",
+      "options": [
+        "Implementation and Review",
+        "Analysis",
+        "Design",
+        "System Specification"
+      ],
+      "answer": 3,
+      "explanation": "Design is deliberately generic and names no brands. System Specification is where exact models, brands and suppliers are chosen."
+    },
+    {
+      "id": "C09-016",
+      "level": "advanced",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "During the Fact-Finding and Recording stage, why does the workbook say that watching staff work is often better than using questionnaires?",
+      "options": [
+        "Staff may be reluctant, through embarrassment, to be entirely honest about the parts of the system they find difficult",
+        "Watching staff removes the need for management to set Terms of Reference",
+        "Questionnaires cannot be used until the System Specification stage has been completed",
+        "Regulators require all fact-finding to be carried out by direct observation"
+      ],
+      "answer": 0,
+      "explanation": "People are often reluctant, through embarrassment, to be fully honest about the parts of the existing system they have trouble with, so watching them work gives a truer picture."
+    },
+    {
+      "id": "C09-017",
+      "level": "advanced",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "Which of the following most accurately describes the Analysis stage of the UK Systems Life Cycle?",
+      "options": [
+        "Exact brands and suppliers are chosen for each software application and hardware device",
+        "The new system is installed, staff are trained and the system is monitored for initial problems",
+        "Management assesses whether its concept is achievable in terms of money, time and end result",
+        "Free from cost or unrealistic constraints, 'wonder systems' can be thought up, but they must include everything management asked for in the Terms of Reference"
+      ],
+      "answer": 3,
+      "explanation": "Analysis lets minds run free of cost constraints, but every idea must still include what management set out in the Terms of Reference."
+    },
+    {
+      "id": "C09-018",
+      "level": "advanced",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "Which stage of the system life cycle does the workbook say is most often forgotten when a system is designed?",
+      "options": [
+        "Close",
+        "Use",
+        "Implementation and Review",
+        "Terms of Reference"
+      ],
+      "answer": 0,
+      "explanation": "Close, the end of the system's life, is most often forgotten. At that stage the system may be closed, migrated to a more modern platform, or have its data migrated into a replacement system."
+    },
+    {
+      "id": "C09-019",
+      "level": "intermediate",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "Management asks whether its concept of a new system is an achievable, realistic goal in terms of money, time and end result. It may decide simply to update the existing system instead. Which stage is this?",
+      "options": [
+        "Feasibility Study",
+        "Terms of Reference",
+        "Fact-Finding and Recording",
+        "Design"
+      ],
+      "answer": 0,
+      "explanation": "The Feasibility Study tests whether management's concept is realistic in money, time and end result, and often leads to a decision to update rather than replace."
+    },
+    {
+      "id": "C09-020",
+      "level": "advanced",
+      "section": "2. Software Development Life Cycles (SDLCs)",
+      "question": "Which of the following shows the correct order of these four stages of the UK Systems Life Cycle?",
+      "options": [
+        "Fact-Finding and Recording, Analysis, Design, System Specification",
+        "Design, Analysis, System Specification, Fact-Finding and Recording",
+        "Analysis, Fact-Finding and Recording, System Specification, Design",
+        "Fact-Finding and Recording, Design, Analysis, System Specification"
+      ],
+      "answer": 0,
+      "explanation": "Stages 3 to 6 of the SLC are Fact-Finding and Recording, Analysis, Design and then System Specification."
+    },
+    {
+      "id": "C09-021",
+      "level": "intermediate",
+      "section": "3. Software Development Methodologies",
+      "question": "Into which three categories does the workbook divide software development process models?",
+      "options": [
+        "IaaS, PaaS and SaaS models",
+        "PRINCE2, PMI and ISO models",
+        "Traditional or waterfall models, iterative/incremental models, and other models",
+        "Unit, integration and acceptance models"
+      ],
+      "answer": 2,
+      "explanation": "Software development models fall into traditional/waterfall, iterative/incremental and other models. PRINCE2, PMI and ISO are project management methodologies."
+    },
+    {
+      "id": "C09-022",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "Waterfall models say that no design or development should start until certain conditions about the requirements are met. Which of the following are among those conditions?\nI. The requirements have been gathered from the users\nII. The requirements are fully understood by the designers\nIII. The requirements have been fully documented by the design team\nIV. A working prototype built from the requirements has been approved by the users",
+      "options": [
+        "I, II, III and IV",
+        "I and II only",
+        "II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "The four preconditions are that the requirements are gathered from users, understood by designers, documented by the design team and signed off by the users. A working prototype is not one of them."
+    },
+    {
+      "id": "C09-023",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "How does the fountain model differ from the basic waterfall model?",
+      "options": [
+        "It releases a working package of software to users every one to four weeks",
+        "It requires all teams to synchronise and stabilise their code regularly",
+        "It returns the solution to the previous phase for rework whenever a problem is found",
+        "It recognises that adjacent phases can overlap, so change control processes must be effective"
+      ],
+      "answer": 3,
+      "explanation": "The fountain model allows overlap between adjacent phases, which needs effective change control. Returning to the previous phase for rework describes the 'waterfall model with backflow'."
+    },
+    {
+      "id": "C09-024",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "Which of the following is NOT one of the drawbacks of waterfall methodologies described in the workbook?",
+      "options": [
+        "Customers often do not know what they want at the start of the project",
+        "It implies a clear division of labour between designers, programmers and testers",
+        "Estimating time and costs accurately is very difficult because customer needs are uncertain",
+        "It produces very little written documentation, so it is seen as undisciplined"
+      ],
+      "answer": 3,
+      "explanation": "Having little written documentation is a criticism of agile methods. Waterfall puts great emphasis on upfront documented requirements."
+    },
+    {
+      "id": "C09-025",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "Which statement most accurately describes the difference between incremental and iterative development?",
+      "options": [
+        "The output of an iteration is released to users, whereas the output of an increment is examined for further modification before release",
+        "The output of an increment is released to users, whereas the output of an iteration is examined for further modification before release",
+        "Incremental development applies only to waterfall projects, whereas iterative development applies only to agile projects",
+        "Incremental development is a rework scheduling strategy, whereas iterative development is a staging strategy"
+      ],
+      "answer": 1,
+      "explanation": "Incremental development is a scheduling and staging strategy whose output is released. Iterative development is a rework strategy whose output is examined for further change before release."
+    },
+    {
+      "id": "C09-026",
+      "level": "intermediate",
+      "section": "3. Software Development Methodologies",
+      "question": "What is prototyping?",
+      "options": [
+        "Writing the unit tests first, then writing the code until the tests pass",
+        "Quickly putting together a working model to test aspects of a design, illustrate ideas or features and gather early user feedback",
+        "Allowing non-professional developers to create or modify software objects",
+        "Modifying the code until the customer is happy, without any formal plan"
+      ],
+      "answer": 1,
+      "explanation": "Prototyping quickly builds a working model to test the design, show ideas and get early user feedback, which is believed to reduce project risk and cost."
+    },
+    {
+      "id": "C09-027",
+      "level": "intermediate",
+      "section": "3. Software Development Methodologies",
+      "question": "The spiral model combines the features of which two models, and what type of project is it intended for?",
+      "options": [
+        "The prototyping model and the waterfall model; large, expensive and complicated projects",
+        "Joint application development and rapid application development; end-user projects",
+        "The waterfall model and build and fix; projects with a time-critical deadline",
+        "The agile model and the fountain model; small projects with experienced developers"
+      ],
+      "answer": 0,
+      "explanation": "The spiral model combines prototyping and waterfall features and is intended for large, expensive and complicated projects."
+    },
+    {
+      "id": "C09-028",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "In the spiral model, a second prototype is evolved by a fourfold procedure. Which of the following form part of that procedure?\nI. Evaluating the first prototype in terms of its strengths, weaknesses and risks\nII. Defining the requirements of the second prototype\nIII. Planning and designing the second prototype\nIV. Releasing the second prototype to the market as a beta version",
+      "options": [
+        "I, II and III",
+        "I, II, III and IV",
+        "I and IV only",
+        "II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "The fourth step of the fourfold procedure is constructing and testing the second prototype, not releasing it to the market."
+    },
+    {
+      "id": "C09-029",
+      "level": "intermediate",
+      "section": "3. Software Development Methodologies",
+      "question": "In the Agile model, how long does an iteration normally last?",
+      "options": [
+        "One to four weeks",
+        "One to two years",
+        "Three to six months",
+        "One to four days"
+      ],
+      "answer": 0,
+      "explanation": "In Agile, software developed during one unit of time is called an iteration, which may last from one to four weeks."
+    },
+    {
+      "id": "C09-030",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "Which of the following most accurately describes an iteration in the Agile model?",
+      "options": [
+        "An entire software project including planning, requirements analysis, design, coding, testing and documentation, with the aim of a deployable bug-free release at its end",
+        "A collaborative workshop in which end users help design the application",
+        "A scaled-down prototype built from a preliminary design and evaluated for its strengths, weaknesses and risks",
+        "A single phase of the life cycle that must be completed and perfected before the next phase begins"
+      ],
+      "answer": 0,
+      "explanation": "Each Agile iteration is a whole software project, aiming to produce a deployable release without bugs, after which the team re-evaluates priorities."
+    },
+    {
+      "id": "C09-031",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "For which of the following projects would the Agile model be MOST suitable, according to the workbook?",
+      "options": [
+        "A project staffed mainly by inexperienced developers spread across three countries",
+        "A mission-critical trading system built by 35 developers",
+        "A regulatory change project with a fixed, time-critical deadline",
+        "A small, co-located team of experienced developers building a non-critical internal tool"
+      ],
+      "answer": 3,
+      "explanation": "Agile is not usually recommended for projects with more than 20 developers, mainly inexperienced or dispersed teams, life- or mission-critical systems, or time-critical deadlines."
+    },
+    {
+      "id": "C09-032",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "Which of the following are criticisms of Agile methods given in the workbook?\nI. There is a lack of formal documentation of the requirements and the project direction and controls\nII. The ultimate solution may 'drift' from the optimal solution, making the budget and end date hard to plan\nIII. Face-to-face communication can be difficult on large or geographically dispersed projects\nIV. Too much emphasis is placed on capturing all requirements up front",
+      "options": [
+        "I, II and III",
+        "II and IV",
+        "I and III only",
+        "I, II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Statements I to III are the listed Agile criticisms. Too much upfront requirements capture is a criticism of waterfall."
+    },
+    {
+      "id": "C09-033",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "In an Agile team, one person represents the stakeholders and users of the product and gives a steer on what needs to be done. This is the most senior role in the group. Which role is this?",
+      "options": [
+        "Product owner",
+        "Scrum master",
+        "Stakeholder",
+        "Team member"
+      ],
+      "answer": 0,
+      "explanation": "The product (or system) owner is the most senior Agile role and represents the stakeholders. The scrum master is like a project manager who plans, tracks and coordinates activity."
+    },
+    {
+      "id": "C09-034",
+      "level": "intermediate",
+      "section": "3. Software Development Methodologies",
+      "question": "What is joint application development (JAD)?",
+      "options": [
+        "A methodology in which teams work in parallel on modules and regularly synchronise their code",
+        "A methodology in which code is modified until the customer is happy",
+        "A methodology in which non-professional developers create their own macros",
+        "A methodology that involves the client or end user in design and development through a series of collaborative workshops"
+      ],
+      "answer": 3,
+      "explanation": "JAD involves the client or end user in design and development through a series of collaborative workshops called 'JAD sessions'."
+    },
+    {
+      "id": "C09-035",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "During the requirements determination phase, a team quickly builds a prototype that looks and acts like the desired product so that its usefulness can be tested. They sometimes use different tools from those planned for the final product. Which methodology is this?",
+      "options": [
+        "Synchronise and stabilise",
+        "Build and fix/fix on fail",
+        "Rapid application development (RAD)",
+        "Joint application development (JAD)"
+      ],
+      "answer": 2,
+      "explanation": "RAD works on the basis that a prototype that looks and acts like the product can be built quickly during requirements determination, sometimes with different tools."
+    },
+    {
+      "id": "C09-036",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "A project using 'build and fix/fix on fail' seems to be running indefinitely. According to the workbook, what is the most likely cause?",
+      "options": [
+        "The project board has not authorised the next stage at the stage boundary",
+        "Users are requesting 'fixes' that are actually enhancements, and effort is being used without adequate planning",
+        "The test bed does not match the production environment",
+        "Too many JAD sessions are being held with end users"
+      ],
+      "answer": 1,
+      "explanation": "Build and fix carries the risk that effort is used without proper planning and that users ask for 'fixes' that are really enhancements, so projects can seem to run forever."
+    },
+    {
+      "id": "C09-037",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "Which of the following are risks of end-user development (EUD) given in the workbook?\nI. The application may not be included in the business continuity plan\nII. The application may not be included in change control procedures\nIII. The application may become unsupportable if the staff member who developed it leaves\nIV. End users have to explain their requirements to professional developers, which causes delays",
+      "options": [
+        "I, II, III and IV",
+        "I and II only",
+        "II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "Statements I to III are EUD risks. EUD's advantage is that end users do NOT need to explain requirements to developers, so statement IV is wrong."
+    },
+    {
+      "id": "C09-038",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "The technology department upgrades a database product. The next morning, an Excel macro that the operations team built years ago, and that IT did not know about, stops working. Which EUD weakness does this show most directly?",
+      "options": [
+        "The application was developed using rapid application development tools",
+        "The application was not fully tested during user acceptance testing by the vendor",
+        "The application was included in an outsourcing decision without being documented",
+        "The application was not included in change control procedures, so a change to software it relied on destabilised it"
+      ],
+      "answer": 3,
+      "explanation": "The workbook warns that an EUD application may sit outside change control, so a change to another product it relies on can destabilise it."
+    },
+    {
+      "id": "C09-039",
+      "level": "advanced",
+      "section": "3. Software Development Methodologies",
+      "question": "Several teams work in parallel on separate application modules. Each must regularly merge its code with the other teams' code and debug it throughout development. Which SDLC approach is this?",
+      "options": [
+        "The spiral model",
+        "Synchronise and stabilise",
+        "Joint application development",
+        "The fountain model"
+      ],
+      "answer": 1,
+      "explanation": "In synchronise and stabilise, teams work in parallel on modules and regularly synchronise and debug (stabilise) their code throughout development."
+    },
+    {
+      "id": "C09-040",
+      "level": "intermediate",
+      "section": "4. Project Management Methodologies",
+      "question": "Which property mainly distinguishes a project from normal operations?",
+      "options": [
+        "A project has no cost constraints, whereas operations must be delivered within budget",
+        "A project is carried out only by external suppliers, whereas operations are carried out in-house",
+        "A project always involves technology, whereas operations never do",
+        "A project is a temporary, one-time undertaking, whereas operations are permanent, repetitive work producing the same product or service"
+      ],
+      "answer": 3,
+      "explanation": "A project is a temporary, one-time endeavour to create a unique product or service. Normal operations are permanent, repetitive work producing the same output again and again."
+    },
+    {
+      "id": "C09-041",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "Project management methodologies are designed to reduce project risk. Which of the following does the workbook include in project risk?\nI. The project may be delivered late\nII. The project may be delivered over budget\nIII. The project may not deliver the benefits expected of it\nIV. The market value of the firm's investment portfolios may fall",
+      "options": [
+        "I and II only",
+        "I, II and III",
+        "II, III and IV",
+        "I, II, III and IV"
+      ],
+      "answer": 1,
+      "explanation": "Project risk is the risk that the project is late, over budget and/or does not deliver the expected benefits. A fall in portfolio value is market risk."
+    },
+    {
+      "id": "C09-042",
+      "level": "intermediate",
+      "section": "4. Project Management Methodologies",
+      "question": "What does the acronym PRINCE stand for?",
+      "options": [
+        "Project Resources in Coordinated Enterprises",
+        "Processes for Running and Implementing Change Effectively",
+        "Projects in Controlled Environments",
+        "Programme Risk and Investment Control Environment"
+      ],
+      "answer": 2,
+      "explanation": "PRINCE stands for Projects in Controlled Environments. It was first developed in 1989 by the CCTA as a UK government standard."
+    },
+    {
+      "id": "C09-043",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "Which of the following are encouraged by good PRINCE2 practice?\nI. A controlled and organised start, middle and end\nII. Regular reviews of progress against the plan and against the business case\nIII. Built-in decision points\nIV. Keeping management and stakeholders out of the project until it closes",
+      "options": [
+        "I, II, III and IV",
+        "I, II and III",
+        "II, III and IV",
+        "I and III only"
+      ],
+      "answer": 1,
+      "explanation": "PRINCE2 encourages management and stakeholders to be involved at the right time and place in the life cycle, so statement IV is wrong. Statements I to III are good-practice points."
+    },
+    {
+      "id": "C09-044",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "In PRINCE2, the project team is appointed, a project brief is prepared, the overall approach is decided and the project board, sponsor and project manager are appointed. Which process is this?",
+      "options": [
+        "Starting up a project (SU)",
+        "Initiating a project (IP)",
+        "Directing a project (DP)",
+        "Planning (PL)"
+      ],
+      "answer": 0,
+      "explanation": "These activities take place in Starting up a project (SU). The board is then asked to authorise the next stage, initiating the project."
+    },
+    {
+      "id": "C09-045",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "During Initiating a project (IP) in PRINCE2, the project brief is expanded into a business case. A software upgrade is expected to improve system performance. Which of the following would be the 'business case'?",
+      "options": [
+        "The upgrade can be delivered in three work packages",
+        "Better performance would improve customer satisfaction",
+        "The upgrade will reduce server response times by half",
+        "The upgrade uses a newer version of the database software"
+      ],
+      "answer": 1,
+      "explanation": "The business case is the non-technical reason for the project. Resources should be used in support of the business, for example better customer satisfaction, not just technical improvement."
+    },
+    {
+      "id": "C09-046",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "PRINCE2 recommends product-based planning. What is the first task when planning under this approach?",
+      "options": [
+        "Appoint the project board",
+        "Schedule activities into a plan",
+        "Identify and analyse the products",
+        "Estimate the effort required for each activity"
+      ],
+      "answer": 2,
+      "explanation": "Under product-based planning, products are identified and analysed first. The activities needed are then identified, effort is estimated and activities are scheduled."
+    },
+    {
+      "id": "C09-047",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "Which PRINCE2 process sets out how work packages are authorised, how progress is monitored and how highlights are reported to the project board?",
+      "options": [
+        "Controlling a stage (CS)",
+        "Managing product delivery (MP)",
+        "Closing a project (CP)",
+        "Directing a project (DP)"
+      ],
+      "answer": 0,
+      "explanation": "Controlling a stage covers authorising work packages, monitoring progress and reporting highlights to the board. Managing product delivery covers how a work package is accepted, executed and delivered."
+    },
+    {
+      "id": "C09-048",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "Near the end of a PRINCE2 stage, the next stage is planned, the project plan, risk log and business case are updated, and action is taken because the stage has gone outside its tolerance levels. Which process is this?",
+      "options": [
+        "Controlling a stage (CS)",
+        "Managing stage boundaries (SB)",
+        "Closing a project (CP)",
+        "Initiating a project (IP)"
+      ],
+      "answer": 1,
+      "explanation": "Managing stage boundaries covers the end of each stage, including planning the next stage, updating the plan, risk log and business case, and handling stages outside tolerance."
+    },
+    {
+      "id": "C09-049",
+      "level": "intermediate",
+      "section": "4. Project Management Methodologies",
+      "question": "What does the PRINCE2 practitioner examination certify?",
+      "options": [
+        "That the holder has understood PRINCE2's principles and terminology",
+        "That the holder's organisation conforms to ISO 9001",
+        "That the holder is a member of the Project Management Institute",
+        "That the holder can apply PRINCE2 competently while running and managing a project"
+      ],
+      "answer": 3,
+      "explanation": "The practitioner exam certifies competence to apply PRINCE2 when running a project. The foundation exam certifies that the principles and terminology have been understood."
+    },
+    {
+      "id": "C09-050",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "Which of the following is NOT one of the five process groups in the PMBOK Guide?",
+      "options": [
+        "Closing",
+        "Benefits realisation",
+        "Initiating",
+        "Controlling and monitoring"
+      ],
+      "answer": 1,
+      "explanation": "The five PMBOK process groups are initiating, planning, executing, controlling and monitoring, and closing."
+    },
+    {
+      "id": "C09-051",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "Which of the following is NOT one of the ten knowledge areas in the PMBOK Guide?",
+      "options": [
+        "Project technology management",
+        "Project integration management",
+        "Project stakeholder management",
+        "Project procurement management"
+      ],
+      "answer": 0,
+      "explanation": "The ten knowledge areas are integration, scope, schedule, cost, quality, resource, communications, risk, procurement and stakeholder management. Technology management is not one of them."
+    },
+    {
+      "id": "C09-052",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "According to the workbook, how many processes, process groups and knowledge areas does the PMBOK Guide recognise?",
+      "options": [
+        "44 processes, ten process groups and five knowledge areas",
+        "Seven processes, five process groups and ten knowledge areas",
+        "44 processes, five process groups and ten knowledge areas",
+        "Ten processes, five process groups and 44 knowledge areas"
+      ],
+      "answer": 2,
+      "explanation": "The Guide recognises 44 processes that fall into five basic process groups and ten knowledge areas."
+    },
+    {
+      "id": "C09-053",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "Which statement about the latest (seventh) edition of the PMBOK Guide, released in August 2021, is accurate according to the workbook?",
+      "options": [
+        "It replaced the five process groups with the seven PRINCE2 processes",
+        "It was the first edition published by the Project Management Institute",
+        "It made PMBOK an ISO standard for quality management systems",
+        "It moved more towards a system of principles rather than its earlier process-based approach"
+      ],
+      "answer": 3,
+      "explanation": "Edition 7 (August 2021) moved towards a system of principles rather than the earlier process-based approach. The first edition was published in 1996."
+    },
+    {
+      "id": "C09-054",
+      "level": "intermediate",
+      "section": "4. Project Management Methodologies",
+      "question": "What is the purpose of the International Organization for Standardization (ISO)?",
+      "options": [
+        "To publish the PMBOK Guide and certify project managers",
+        "To facilitate international trade by providing a single set of standards that people everywhere can recognise and respect",
+        "To regulate project management firms in over 120 countries",
+        "To act as the UK government standard for technology project management"
+      ],
+      "answer": 1,
+      "explanation": "ISO was established in 1947 to facilitate international trade through a single set of standards recognised worldwide."
+    },
+    {
+      "id": "C09-055",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "Which ISO standard sets out the requirements an organisation must fulfil to achieve customer satisfaction through consistent products and services?",
+      "options": [
+        "ISO 19011",
+        "ISO 9004",
+        "ISO 9000:2000",
+        "ISO 9001"
+      ],
+      "answer": 3,
+      "explanation": "ISO 9001 sets out the quality management system requirements. ISO 9000:2000 covers fundamentals and vocabulary, ISO 9004 covers continual improvement and ISO 19011 covers auditing."
+    },
+    {
+      "id": "C09-056",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "When an organisation claims to be 'ISO 9000-compliant', what does this actually mean, according to the workbook?",
+      "options": [
+        "It has had its processes audited under ISO 19011 only",
+        "It conforms to ISO 9001:2000",
+        "It conforms to ISO 9004",
+        "It holds a PRINCE2 practitioner certificate"
+      ],
+      "answer": 1,
+      "explanation": "The workbook states that a claim of ISO 9000 compliance actually means conformance to ISO 9001:2000."
+    },
+    {
+      "id": "C09-057",
+      "level": "advanced",
+      "section": "4. Project Management Methodologies",
+      "question": "In ISO compliance auditing, the auditor asks the firm to 'prove the results'. What is the firm expected to do?",
+      "options": [
+        "Renew its ISO certificate with the certification body",
+        "Refer to the procedure manuals",
+        "Show evidence in documented records",
+        "Describe the business process"
+      ],
+      "answer": 2,
+      "explanation": "The three steps are: tell me what you do (describe the process), show me where it says that (procedure manuals), and prove the results (evidence in documented records)."
+    },
+    {
+      "id": "C09-058",
+      "level": "intermediate",
+      "section": "4. Project Management Methodologies",
+      "question": "Which standard should be applied to the auditing of ISO certifications?",
+      "options": [
+        "ISO 9000:2000",
+        "ISO 19011",
+        "ISO 9004",
+        "ISO 9001"
+      ],
+      "answer": 1,
+      "explanation": "The workbook states that ISO 19011 is the standard to apply when auditing ISO certifications."
+    },
+    {
+      "id": "C09-059",
+      "level": "intermediate",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "According to the workbook, what is the purpose of software testing?",
+      "options": [
+        "To prove that the software is completely free of defects before release",
+        "To replace the need for user acceptance by the business",
+        "To gain confidence that the software has an acceptable defect rate, with any remaining defects understood, documented and covered by adequate workarounds",
+        "To show that the software works identically in every possible configuration"
+      ],
+      "answer": 2,
+      "explanation": "Defect-free complex software is not achievable. Testing aims for an acceptable defect rate, with known defects understood, documented and covered by workarounds."
+    },
+    {
+      "id": "C09-060",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "During testing, an important part of the system is found not to work as intended, but users can process the data another way. Under the workbook's problem-grading matrix, how should this defect be treated?",
+      "options": [
+        "Grade C: the release can go live with a number of such defects, as only a minor part is affected",
+        "Grade B: the release can go live with a very limited number of such defects and an agreed time frame for their resolution",
+        "Grade A: the release cannot go into production while any such defect is outstanding",
+        "Grade D: the release can go live regardless, as it is only a cosmetic error"
+      ],
+      "answer": 1,
+      "explanation": "An important part not working as intended, but with workarounds, is Grade B. A very limited number may be outstanding at go-live if there is an agreed time frame to fix them."
+    },
+    {
+      "id": "C09-061",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "Which grade of defect, if any are outstanding, prevents a release from going into production under the workbook's problem-grading matrix?",
+      "options": [
+        "Grade C: a minor part does not work as intended but there are workarounds",
+        "Grade A: an important part of the system does not work and there are no workarounds",
+        "Grade D: a cosmetic error such as a spelling mistake in a screen heading",
+        "Grade B: an important part does not work as intended but there are workarounds"
+      ],
+      "answer": 1,
+      "explanation": "A release cannot go into production if any Grade A defects are outstanding. Grades B, C and D may be tolerated under the stated conditions."
+    },
+    {
+      "id": "C09-062",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "Which of the following are among the eight software testing axioms?\nI. It is impossible to test a program completely\nII. Testing cannot show that bugs do not exist\nIII. The more bugs you find, the fewer bugs remain\nIV. Product specifications are never final",
+      "options": [
+        "I, II, III and IV",
+        "I and III only",
+        "II, III and IV",
+        "I, II and IV"
+      ],
+      "answer": 3,
+      "explanation": "The axiom is 'the more bugs you find, the more bugs there are', so statement III reverses it. The others are listed axioms."
+    },
+    {
+      "id": "C09-063",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "Under the usual order of test stages in the SDLC, which test comes immediately after unit testing?",
+      "options": [
+        "Volume or load testing",
+        "System testing",
+        "Integration or system integration testing",
+        "User acceptance testing"
+      ],
+      "answer": 2,
+      "explanation": "The usual order is unit, integration, functional, system, volume/load, system integration, user acceptance and penetration testing."
+    },
+    {
+      "id": "C09-064",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "A test team is checking that a new portfolio system is correctly linked to the external and third-party systems defined in its system requirements. Which test stage is this?",
+      "options": [
+        "System integration testing",
+        "Penetration testing",
+        "Functional testing",
+        "Unit testing"
+      ],
+      "answer": 0,
+      "explanation": "System integration testing verifies that a system is integrated with any external or third-party systems defined in the system requirements."
+    },
+    {
+      "id": "C09-065",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "Which of the following statements about alpha and beta testing are correct?\nI. Alpha testing takes place at the developers' site\nII. Beta testing comes after alpha testing and releases versions to a limited audience outside the company\nIII. Both are, in fact, 'user immersion', and their rigour is often unsystematic\nIV. Beta testing is carried out before alpha testing as internal acceptance",
+      "options": [
+        "I and IV only",
+        "II, III and IV",
+        "I, II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "Alpha testing is at the developers' site and comes before beta testing, which goes to a limited external audience. Both are really 'user immersion'."
+    },
+    {
+      "id": "C09-066",
+      "level": "intermediate",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "What is the purpose of regression testing?",
+      "options": [
+        "To simulate an attack from a malicious source such as a hacker",
+        "To add more and more load to find the point at which the system breaks",
+        "To re-run previously successful tests on modified software to check the changes have not broken existing functionality",
+        "To check that messages between two systems are not lost en route"
+      ],
+      "answer": 2,
+      "explanation": "After a change or fix, regression testing re-runs earlier successful tests to make sure previous functionality has not regressed. It can be done at any test level."
+    },
+    {
+      "id": "C09-067",
+      "level": "intermediate",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "A tester has access to the source code and writes tests specific to the area that has been changed. Which test technique is this?",
+      "options": [
+        "White box testing",
+        "Handshake testing",
+        "Black box testing",
+        "Smoke testing"
+      ],
+      "answer": 0,
+      "explanation": "In white box testing the tester has access to the source code. In black box testing the tester uses only the interfaces a user would use."
+    },
+    {
+      "id": "C09-068",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "Which of the following most accurately describes grey box testing?",
+      "options": [
+        "Testing only through the same interfaces that the customer or user would use",
+        "A cursory check of all basic components to make sure they hang together",
+        "A combination in which the tester knows some internal workings, applies limited test cases to them, and takes a black box approach for the rest",
+        "Manually tracing program logic with a small set of test cases"
+      ],
+      "answer": 2,
+      "explanation": "Grey box combines white and black box: the tester knows some internal workings, applies a limited number of test cases to them and uses a black box approach for the rest."
+    },
+    {
+      "id": "C09-069",
+      "level": "intermediate",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "What is smoke testing typically used for?",
+      "options": [
+        "To test a system's security by simulating a hacker attack",
+        "To test the system with a defined volume of data and transactions",
+        "To verify a software build by quickly checking that all basic components hang together",
+        "To trace the programmer's logic manually"
+      ],
+      "answer": 2,
+      "explanation": "Smoke (sanity or skim) testing is a quick check of all basic components to make sure they hang together, and is typically used to verify a build."
+    },
+    {
+      "id": "C09-070",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "A handshake (rattle) test between an order management system and a broker's system passes. Which conclusion is LEAST justified?",
+      "options": [
+        "The two systems correctly understand the content of each other's messages",
+        "Communications can be received between the two systems",
+        "Communications can be sent between the two systems",
+        "Messages are not being lost en route"
+      ],
+      "answer": 0,
+      "explanation": "A handshake test proves only that messages can be sent and received without being lost. It does not prove that the systems understand one another."
+    },
+    {
+      "id": "C09-071",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "In the agile development cycle described in the workbook, which step comes immediately after 'write the code'?",
+      "options": [
+        "Re-factor",
+        "Write the test",
+        "Run the automated tests",
+        "Repeat"
+      ],
+      "answer": 2,
+      "explanation": "The agile cycle is: write the test, write the code, run the automated tests, re-factor, repeat."
+    },
+    {
+      "id": "C09-072",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "During test planning, which document allocates resources to testing and specifies how issues will be reported, actioned and retested before release?",
+      "options": [
+        "The test plan",
+        "The test strategy",
+        "The test script",
+        "The test bed"
+      ],
+      "answer": 0,
+      "explanation": "The test plan allocates resources and sets out issue handling. The strategy sets out stages, techniques and success criteria, and the test bed defines the hardware, OS and database setup."
+    },
+    {
+      "id": "C09-073",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "Which statement correctly distinguishes a test case, a test script and a test scenario?",
+      "options": [
+        "A test case is a set of conditions for deciding whether a requirement is met; a test script details the inputs and expected results; a test scenario is a collection of connected test cases",
+        "A test case details the inputs and expected results; a test script is a collection of connected scenarios; a test scenario defines the hardware configuration",
+        "A test case is a collection of connected scripts; a test script is a set of conditions; a test scenario details the expected results",
+        "A test case defines the hardware and database configuration; a test script allocates resources; a test scenario sets the success criteria"
+      ],
+      "answer": 0,
+      "explanation": "Per the test development phase: a case is a set of conditions, a script details inputs and expected results for each case, and a scenario is a collection of connected cases."
+    },
+    {
+      "id": "C09-074",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "Which of the following statements about test automation is NOT accurate, according to the workbook?",
+      "options": [
+        "Automation tools are particularly useful for regression tests, as a similar set of tests is run for every release",
+        "Automated test tools are a cost-effective replacement for manual testing",
+        "Automated tools can automate only a well-thought-through test script",
+        "Many tools provide record and playback features that compare actual results with expected results"
+      ],
+      "answer": 1,
+      "explanation": "The workbook says automated tools can be expensive to buy and set up, and are an addition to manual testing, not a replacement for it."
+    },
+    {
+      "id": "C09-075",
+      "level": "advanced",
+      "section": "5. Software Testing and Quality Assurance",
+      "question": "Stakeholders need regular reports on the number and severity of outstanding test issues, and on the issues' movement through retest and release. What does the workbook say is usually used for this?",
+      "options": [
+        "A record and playback automation tool",
+        "The test bed definition",
+        "A code walkthrough log",
+        "A help desk management system"
+      ],
+      "answer": 3,
+      "explanation": "An agreed method is needed to report, action, retest and release issues. The type of help desk management system described in chapter 8 is usually used."
+    },
+    {
+      "id": "C09-076",
+      "level": "intermediate",
+      "section": "6. Disruptive Innovation",
+      "question": "Which of the following most accurately describes a disruptive innovation?",
+      "options": [
+        "A regulatory change that forces firms to replace their legacy systems",
+        "A software development methodology that releases small packages of code frequently",
+        "An innovative technology that improves a product or service in ways the market does not expect, creating demand for new services and reducing demand for existing ones",
+        "A minor upgrade to an existing product requested by its established customers"
+      ],
+      "answer": 2,
+      "explanation": "A disruptive innovation improves a product or service in unexpected ways, for example by lowering prices, and so disrupts the existing market."
+    },
+    {
+      "id": "C09-077",
+      "level": "intermediate",
+      "section": "6. Disruptive Innovation",
+      "question": "Who coined the term 'disruptive innovation', and when?",
+      "options": [
+        "Satoshi Nakamoto, in 2009",
+        "Clayton Christensen, in 1997",
+        "John McCarthy, in 1956",
+        "Henry Ford, at the start of the 20th century"
+      ],
+      "answer": 1,
+      "explanation": "The term was coined in 1997 by Harvard academic Clayton Christensen. John McCarthy coined 'AI' in 1956."
+    },
+    {
+      "id": "C09-078",
+      "level": "intermediate",
+      "section": "6. Disruptive Innovation",
+      "question": "How does the workbook define cloud computing?",
+      "options": [
+        "A discipline of AI that allows systems to learn from experience",
+        "The provision of technology resources such as hardware, software, networks and applications on demand via a network",
+        "The storage of all of a firm's data in its own in-house data centre",
+        "A database shared and synchronised across multiple sites, firms or geographies"
+      ],
+      "answer": 1,
+      "explanation": "Cloud computing is the on-demand provision of technology resources via a network, compared to utilities such as electricity and gas."
+    },
+    {
+      "id": "C09-079",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "A cloud provider supplies a fund manager with network, servers, storage and processing power. It also supplies the operating system, manages security and performs backups. The fund manager installs its own application software. Which cloud model is this?",
+      "options": [
+        "Infrastructure as a service (IaaS)",
+        "Platform as a service (PaaS)",
+        "Distributed ledger technology (DLT)",
+        "Software as a service (SaaS)"
+      ],
+      "answer": 1,
+      "explanation": "PaaS adds the operating system, security and backups to IaaS infrastructure. SaaS would also supply all the application software."
+    },
+    {
+      "id": "C09-080",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Under infrastructure as a service (IaaS), which of the following would the provider NOT typically offer?",
+      "options": [
+        "Processing power",
+        "Network",
+        "The operating system, security management and backups",
+        "Servers and storage"
+      ],
+      "answer": 2,
+      "explanation": "IaaS offers only basic infrastructure (network, servers, storage and processing power). The operating system, security and backups are added under PaaS."
+    },
+    {
+      "id": "C09-081",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "In cost terms, what change does an organisation make when it moves from its own data centre to the cloud?",
+      "options": [
+        "It moves from a fixed/step cost model to a variable cost model",
+        "It moves from a variable cost model to a fixed/step cost model",
+        "It moves all technology costs from operating expenditure to its own capital assets",
+        "It removes all technology costs, because cloud services are free"
+      ],
+      "answer": 0,
+      "explanation": "In-house data centres run with excess or inadequate capacity. Cloud capacity tracks actual usage more closely, turning a fixed/step cost into a variable cost."
+    },
+    {
+      "id": "C09-082",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "A UK fund management firm with £6 billion under management gets all its computing from cloud providers. Which of the following benefits does it claim?\nI. Reduced technology costs, with no significant networks, servers or internal technology department\nII. Simpler business recovery plans\nIII. A greater ability to match data resource availability with actual demand\nIV. A guarantee that all its data is held in the UK",
+      "options": [
+        "I, II, III and IV",
+        "I and II only",
+        "II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "Statements I to III are among the claimed benefits. Not knowing which country data is stored in is listed as a concern about cloud computing, not a benefit."
+    },
+    {
+      "id": "C09-083",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Which of the following is NOT one of the concerns about cloud computing listed in the workbook?",
+      "options": [
+        "Uncertainty over whether the supplier complies with the client's data security policies",
+        "It is challenging, complex and costly to move back in-house once a firm has moved to the cloud",
+        "Cloud providers readily negotiate bespoke contract terms with small clients",
+        "Complete reliance on a third-party vendor, so supplier downtime affects the firm"
+      ],
+      "answer": 2,
+      "explanation": "The workbook says there is little room to negotiate contracts. Unless a firm gives the provider a lot of business, it must accept the provider's terms."
+    },
+    {
+      "id": "C09-084",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "A firm is worried that, in the cloud, its data may be held in the same databases as its competitors' data, with unknown dangers. Which concern about cloud computing is this?",
+      "options": [
+        "Data proximity",
+        "Supplier skills and auditing policies",
+        "Data segregation between organisations",
+        "Data location for regulatory purposes"
+      ],
+      "answer": 0,
+      "explanation": "The workbook calls this 'data proximity': the customer never knows whether its data is in the same databases as its competitors'."
+    },
+    {
+      "id": "C09-085",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Which of the following form part of the workbook's definition of big data?\nI. A large amount of data, normally at least about a billion data items\nII. Data in a number of different formats, such as video, images and spreadsheets\nIII. Data that is constantly changing\nIV. Data that can be adequately analysed using normal or traditional techniques",
+      "options": [
+        "I and IV only",
+        "I, II, III and IV",
+        "II, III and IV",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "The fourth element of the definition is that normal or traditional analysis techniques are NOT adequate."
+    },
+    {
+      "id": "C09-086",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "A Gartner report published in 2001 said that big data problems are created by three features of data. What are they?",
+      "options": [
+        "Velocity, visibility and validity",
+        "Volume, value and veracity",
+        "Volume, velocity and variety",
+        "Variety, volatility and value"
+      ],
+      "answer": 2,
+      "explanation": "Gartner pointed to the volume of data, the velocity at which it is created and its growing variety, such as unstructured text, video and pictures."
+    },
+    {
+      "id": "C09-087",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Which of the following is NOT one of the issues with implementing big data identified in the workbook?",
+      "options": [
+        "Analysis depends on data quality, and data may come in different formats, at different times and on different assumptions",
+        "Large amounts of disk space, processing power and efficient software are needed, which can be costly and complex",
+        "Big data sets cannot be stored in cloud-based data centres",
+        "Analysis may find no appropriate patterns, or irrelevant or misleading ones"
+      ],
+      "answer": 2,
+      "explanation": "The workbook says the growth of very large cloud-based data centres has created the chance to store and analyse very large data sets."
+    },
+    {
+      "id": "C09-088",
+      "level": "intermediate",
+      "section": "6. Disruptive Innovation",
+      "question": "Which of the following most accurately describes a cryptocurrency?",
+      "options": [
+        "An asset such as art or real estate stored on another cryptocurrency's blockchain",
+        "A decentralised virtual medium of exchange that uses cryptography to process transactions and control the creation of new units",
+        "A physical coin whose ownership is recorded on a distributed ledger",
+        "A digital currency issued and controlled by a central bank"
+      ],
+      "answer": 1,
+      "explanation": "A cryptocurrency is a virtual, decentralised medium of exchange using cryptography, with no physical coins or notes. Assets stored on another cryptocurrency's blockchain are crypto tokens."
+    },
+    {
+      "id": "C09-089",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Which statement correctly distinguishes crypto tokens from cryptocurrencies?",
+      "options": [
+        "Crypto tokens are assets stored on another cryptocurrency's blockchain and can represent physical or digital assets",
+        "Crypto tokens cannot be traded, whereas cryptocurrencies can",
+        "Crypto tokens are simply another name for cryptocurrencies",
+        "Crypto tokens are issued by central banks, whereas cryptocurrencies are decentralised"
+      ],
+      "answer": 0,
+      "explanation": "The workbook says 'crypto tokens' is often used wrongly for cryptocurrencies. They are assets stored on another cryptocurrency's blockchain, and they can be traded."
+    },
+    {
+      "id": "C09-090",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Which of the following are issues with Bitcoin noted in the workbook?\nI. Transactions can take a long time to clear, in some cases up to 40 minutes\nII. With no central control body like SWIFT, there is no clear method for approving changes\nIII. High transaction costs\nIV. A very volatile price, which discourages investors",
+      "options": [
+        "I, II, III and IV",
+        "I and III only",
+        "I, II and IV",
+        "II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Low transaction costs are listed as an ADVANTAGE of Bitcoin. Slow clearing, no central control body and price volatility are issues."
+    },
+    {
+      "id": "C09-091",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Which piece of cryptocurrency legislation requires stablecoins to be backed one-for-one by US dollars or other low-risk assets?",
+      "options": [
+        "The GENIUS Act",
+        "Markets in Crypto-Assets (MiCA)",
+        "The FIT21 Act",
+        "The Cryptoassets Order 2025 under FSMA 2000"
+      ],
+      "answer": 0,
+      "explanation": "The US GENIUS Act (passed July 2025) requires one-for-one backing of stablecoins. FIT21 splits oversight between the CFTC and the SEC, MiCA is the EU framework and the Cryptoassets Order is the UK route."
+    },
+    {
+      "id": "C09-092",
+      "level": "intermediate",
+      "section": "6. Disruptive Innovation",
+      "question": "According to the workbook, what is artificial intelligence (AI)?",
+      "options": [
+        "The provision of technology resources on demand via a network",
+        "The branch of computer science that focuses on programming computers to behave like humans",
+        "A test technique that writes unit tests before the code",
+        "A database shared and synchronised across multiple sites"
+      ],
+      "answer": 1,
+      "explanation": "AI is the branch of computer science focused on programming computers to behave like humans. The term was coined in 1956 by John McCarthy."
+    },
+    {
+      "id": "C09-093",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Which of the following are uses of AI in asset management described in the workbook?\nI. Developing complex and efficient algorithms for high-frequency trading\nII. Detecting fraudulent and criminal activity by analysing client trades, movements, markets and counterparties\nIII. Personalising the service given to customers by comparing them with similar clients\nIV. Removing the need for firms to comply with complex regulation",
+      "options": [
+        "II, III and IV",
+        "I, II, III and IV",
+        "I and II only",
+        "I, II and III"
+      ],
+      "answer": 3,
+      "explanation": "HFT, fraud detection and personalisation are the listed uses. The need to comply with complex regulation is a reason AI use will GROW, not something AI removes."
+    },
+    {
+      "id": "C09-094",
+      "level": "intermediate",
+      "section": "6. Disruptive Innovation",
+      "question": "What is a distributed ledger?",
+      "options": [
+        "A ledger of a fund's holdings kept by its custodian",
+        "A database shared and synchronised across multiple sites, firms or geographies, with each participant holding an identical copy",
+        "A data warehouse used to analyse very large data sets",
+        "A central database held only by a regulator, which participants may query"
+      ],
+      "answer": 1,
+      "explanation": "A distributed ledger is shared and synchronised across sites, and each participant node has its own identical copy. Changes are copied to all members within seconds."
+    },
+    {
+      "id": "C09-095",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Which statement about blockchain is accurate, according to the workbook?",
+      "options": [
+        "Its blocks can be amended retrospectively, as long as the majority of users agree",
+        "It can only be used for the Bitcoin cryptocurrency",
+        "It is a type of distributed ledger whose blocks each contain a timestamp and a link to the previous block, and the contents cannot be altered retrospectively",
+        "It is a central database controlled by a single trusted organisation"
+      ],
+      "answer": 2,
+      "explanation": "Blockchain is a type of distributed ledger. Each block has a timestamp and a link to the previous block, and contents cannot be changed afterwards. Uses beyond Bitcoin include reward points, digital keys and copyright data."
+    },
+    {
+      "id": "C09-096",
+      "level": "intermediate",
+      "section": "6. Disruptive Innovation",
+      "question": "What is machine learning?",
+      "options": [
+        "A methodology in which end users write their own macros",
+        "The manual tracing of program logic using a small set of test cases",
+        "A cloud model in which the provider supplies all application software",
+        "A discipline of AI that allows systems to learn and improve from experience without being explicitly programmed and with minimal human interaction"
+      ],
+      "answer": 3,
+      "explanation": "Machine learning is a discipline of AI in which systems learn from historic data (observations) without explicit programming and with minimal human interaction."
+    },
+    {
+      "id": "C09-097",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Which statement most accurately describes deep learning?",
+      "options": [
+        "A type of expert system that relies only on databases of predefined rules",
+        "A simpler form of machine learning that needs less data than traditional algorithms",
+        "A big data technique that depends on traditional analysis methods",
+        "A subset of machine learning that uses complex, layered neural networks to mimic the human brain, needing massive amounts of data and processing power"
+      ],
+      "answer": 3,
+      "explanation": "Deep learning is a subset of machine learning that uses neural networks. It copes with more complex situations but needs massive data and processing power."
+    },
+    {
+      "id": "C09-098",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "An asset manager uses machine learning to model its customers' needs so that it can make better recommendations. Which of the workbook's common uses of machine learning is this?",
+      "options": [
+        "Portfolio management",
+        "Fraud management",
+        "Selling of financial products",
+        "Algorithmic trading"
+      ],
+      "answer": 2,
+      "explanation": "Selling financial products uses machine learning to model customer needs for better recommendations. Marketing and customer service model activity and behaviour instead."
+    },
+    {
+      "id": "C09-099",
+      "level": "intermediate",
+      "section": "6. Disruptive Innovation",
+      "question": "What is 'open finance'?",
+      "options": [
+        "The extension of open banking data-sharing principles so that organisations can access customer data across a range of financial sectors, including savings and investments",
+        "A cloud model in which the provider supplies all infrastructure and software",
+        "A decentralised virtual medium of exchange with no central bank",
+        "A public ledger containing every transaction that has ever been processed"
+      ],
+      "answer": 0,
+      "explanation": "Open finance extends open banking data-sharing principles across financial sectors such as savings and investments."
+    },
+    {
+      "id": "C09-100",
+      "level": "advanced",
+      "section": "6. Disruptive Innovation",
+      "question": "Which of the following are effects of open finance identified by the FCA or the workbook?\nI. Consumers can shop around and compare products more easily\nII. Consumers can switch to another provider with minimal friction\nIII. Firms can build a total picture of a client's wealth and present it in a dashboard\nIV. Firms can offer products without having to consider whether they are appropriate to the market",
+      "options": [
+        "I, II, III and IV",
+        "I and II only",
+        "I, II and III",
+        "II, III and IV"
+      ],
+      "answer": 2,
+      "explanation": "Open finance helps consumers compare, choose and switch, and lets firms build a total-wealth dashboard. It pushes firms to offer only appropriate products, so statement IV is the opposite of what the workbook says."
+    }
+  ]
+}

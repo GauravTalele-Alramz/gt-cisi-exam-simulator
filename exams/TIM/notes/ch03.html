@@ -1,0 +1,252 @@
+<div class="numgrid">
+  <div class="n"><b>~3</b><span>exam questions out of 50 from this chapter</span></div>
+  <div class="n"><b>8</b><span>ROIEs currently recognised by the FCA (eg NASDAQ, ASX)</span></div>
+  <div class="n"><b>05:30–13:00</b><span>EUI effective DvP window each business day</span></div>
+  <div class="n"><b>4 auctions</b><span>SETSqx: 08:00, 11:00, 15:00, 16:35</span></div>
+  <div class="n"><b>3 min</b><span>service-level limit for regulatory trade-report messages</span></div>
+  <div class="n"><b>1 min / 5 min</b><span>MiFIR post-trade reports: RTS1 (shares) / RTS2 (bonds, derivatives)</span></div>
+  <div class="n"><b>T+1</b><span>MiFIR transaction reports, EMIR and SFTR reports</span></div>
+  <div class="n"><b>27</b><span>currencies cleared by SwapClear (launched 1999 with 4)</span></div>
+  <div class="n"><b>65 vs 155</b><span>reportable fields: MiFIR vs up to 155 in SFTR</span></div>
+</div>
+
+<section class="ns">
+  <h3>1. Introduction</h3>
+  <ul class="hy">
+    <li>The chapter follows the <b>functional flow</b>: trading venues, then <b>clearing houses</b> (and the trade flows between member firm, exchange and clearing house), then <b>external real-time information sources</b>.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>2. The Roles and Functions of Trading Venues</h3>
+  <ul class="hy">
+    <li><b>MTF</b>: any system bringing together multiple buyers and sellers, often of instruments with no official market; run by approved market operators (eg large investment banks); trades matched electronically by a matching engine. <b>US equivalent = ATS</b> (alternative trading system).</li>
+    <li><b>Investment exchange</b> (regulated market, bourse etc): corporation or mutual organisation providing facilities to trade securities. <b>Cannot trade as principal</b> (cannot take a position).</li>
+    <li><b>OTF</b> (introduced by <b>MiFID II</b>): not a regulated market or MTF; trades bonds, structured finance products, emissions allowances, derivatives. <b>No equities.</b> Aim: bring off-venue trading into a transparent venue.</li>
+    <li><b>Systematic internaliser (SI)</b>: investment firm executing client orders <b>on own account</b>, outside an RM/MTF/OTF, <b>without a multilateral matching system</b>. Must publish firm quotes for liquid instruments; quotes on request for illiquid ones. SIs <b>replaced broker crossing networks</b>.</li>
+    <li><b>Funds platform</b>: used by wealth managers, intermediaries (eg advisers) and direct investors to manage portfolios.</li>
+  </ul>
+
+  <figure class="dg"><figcaption>Trading venue family</figcaption>
+    <div class="tree"><div class="node root">Trading venues &amp; platforms</div>
+      <div class="children">
+        <div class="tree"><div class="node">Investment exchange<br><small>no principal trading</small></div></div>
+        <div class="tree"><div class="node">MTF<br><small>US = ATS</small></div></div>
+        <div class="tree"><div class="node">OTF<br><small>MiFID II, no equities</small></div></div>
+        <div class="tree"><div class="node">SI<br><small>own account, bilateral</small></div></div>
+        <div class="tree"><div class="node">Funds platform<br><small>one-stop shop</small></div></div>
+      </div>
+    </div>
+  </figure>
+
+  <h4>FCA classification of exchanges</h4>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Type</th><th>Based</th><th>Key point</th></tr></thead>
+    <tbody>
+      <tr><td><b>RIE</b> – Recognised Investment Exchange</td><td>UK</td><td>Recognised by the FCA (eg LSE, LME, ICE Futures Europe, Cboe Europe, Aquis, Euronext London, IPSX)</td></tr>
+      <tr><td><b>ROIE</b> – Recognised Overseas Investment Exchange</td><td>Outside UK</td><td>Admits UK banks/securities firms as members; recognised by FCA; <span class="kn">8</span> of them, eg NASDAQ, Australian Securities Exchange</td></tr>
+      <tr><td><b>DIE</b> – Designated Investment Exchange</td><td>Outside UK</td><td>No regulated activity in UK, not a regulated market; firms may treat its trades as if on an RIE. FCA checks consumer protection and holds a <b>public consultation</b> before adding one</td></tr>
+    </tbody>
+  </table>
+  <div class="mnemonic"><div class="mn-word">R · RO · D</div><p><b>R</b>IE = Recognised at home (UK). <b>RO</b>IE = Recognised Overseas, but lets UK firms join. <b>D</b>IE = Distant and Designated only (no UK regulated activity). The extra letter tells you where it sits.</p></div>
+
+  <h4>RIE highlights</h4>
+  <ul class="hy">
+    <li><b>LSE</b>: largest UK formal market; equities, bonds, some derivatives (ETFs, covered warrants).</li>
+    <li><b>LME</b>: futures/options on non-ferrous, ferrous, minor and precious metals. <b>ICE Futures Europe</b>: interest rates, indices, commodities, energy.</li>
+    <li><b>Cboe Europe</b>: <span class="kn">6,000+</span> securities across <span class="kn">18</span> European markets. <b>Aquis</b>: small and mid-sized company equity market. <b>IPSX</b>: world's first regulated exchange for companies owning <b>institutional-grade real estate</b>.</li>
+  </ul>
+
+  <h4>Economic functions &amp; order-handling systems</h4>
+  <ul class="hy">
+    <li><b>Three economic functions</b>: raise new capital (equities, bonds); provide facilities to trade securities; create and trade standardised derivatives.</li>
+    <li><b>Order-driven</b>: no market makers; bids and offers matched by the exchange; parties <b>anonymous</b>; best for <b>liquid</b> products.</li>
+    <li><b>Quote-driven</b>: market makers obliged to make <b>two-way prices</b>; buyer and seller <b>know each other</b>; best for <b>illiquid</b> products.</li>
+    <li><b>Hybrid</b>: order queue for most orders, market makers guarantee execution when the queue lacks liquidity.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">ORDER = LIQUID, QUOTE = QUIET</div><p>Busy liquid stocks look after themselves on an <b>order</b> book; <b>q</b>uiet illiquid stocks need a <b>q</b>uote from a market maker. Raise capital, Trade, Create derivatives = the 3 functions (<b>RTC</b>).</p></div>
+
+  <h4>LSE systems</h4>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>System</th><th>Type</th><th>Used for</th></tr></thead>
+    <tbody>
+      <tr><td><b>SETS</b></td><td>Hybrid</td><td>Flagship order book: FTSE 100, 250, Small Cap, ETFs/ETPs, liquid AIM, Irish, major Dutch stocks; integrated market maker liquidity</td></tr>
+      <tr><td><b>SETSqx</b></td><td>Hybrid</td><td>UK equities not on SETS; <span class="kn">4</span> auctions a day plus quote-driven market making</td></tr>
+      <tr><td><b>SEAQ</b></td><td>Quote-driven</td><td>Fixed-interest market and AIM securities not on SETS/SETSqx</td></tr>
+      <tr><td><b>Order Book for Retail Bonds</b></td><td>Hybrid</td><td>Gilts and sterling corporate bonds (launched Feb <span class="kn">2010</span>); opening auction, continuous trading, <b>no closing auction</b></td></tr>
+    </tbody>
+  </table>
+  <ul class="hy">
+    <li>All run on <b>Millennium Exchange</b> (live <span class="kn">2011</span>), built by MillenniumIT, bought by the LSE for <span class="kn">£18m</span> in <span class="kn">2009</span>.</li>
+    <li>Other LSE systems: <b>RNS</b> (price-sensitive announcements by listed companies), <b>Corporate Events Diary</b> (stock situation notices, ex-dividend dates), <b>SEDOL Masterfile</b> (unique security codes covering all major world markets, not just LSE), <b>European regulatory trade reporting</b> (to detect market abuse), <b>participant services</b> (market share, execution quality).</li>
+  </ul>
+  <div class="trap"><p>Three LSE systems are <b>hybrid</b> (SETS, SETSqx, Order Book for Retail Bonds); only <b>SEAQ</b> is purely quote-driven. Don't call SETS purely order-driven.</p></div>
+
+  <h4>Connectivity: build or buy</h4>
+  <ul class="hy">
+    <li>Connectivity must be <b>real time, high speed and robust</b>: failures in volatile, high-volume markets are very costly.</li>
+    <li><b>In-house development</b> needs from each exchange: <b>data exchange specifications</b> (message formats and sequence), <b>data dictionaries</b>, <b>data security standards</b> (encryption), <b>service level standards</b> (hours; regulatory trade reports within <span class="kn">3 minutes</span>; cancellation/amendment rules), <b>testing facilities</b> (some require mutual testing).</li>
+    <li><b>Packages</b>: avoid build and maintenance cost; often <b>modular</b> and <b>front-to-back</b>. Suit smaller firms; complex firms may need several.</li>
+  </ul>
+
+  <h4>Funds platforms</h4>
+  <ul class="hy">
+    <li><b>One-stop shop</b> for funds and shares: unit trusts, OEICs, investment trusts, SICAVs plus cash, equities, bonds, structured products, property funds.</li>
+    <li>Back-end connectivity via <b>Euroclear EMX</b> or <b>Calastone</b> (fund dealing), <b>SWIFT</b> (cash). Wrappers: <b>ISAs</b>, <b>SIPPs</b> (transferable in).</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>3. Clearing Houses</h3>
+  <ul class="hy">
+    <li>Two services: <b>settlement and custody</b> and/or <b>central counterparty (CCP)</b>. For UK securities, settlement/custody = <b>Euroclear UK &amp; Ireland (EUI)</b>; CCP depends on the exchange.</li>
+    <li>Since the <b>Financial Services Act 2012</b>, UK clearing houses are recognised by the <b>Bank of England</b>: LME Clear, CME Clearing Europe, EUI, LCH, ICE Clear Europe.</li>
+    <li>Under <b>EMIR</b>, EU clearing houses may be recognised by <b>ESMA</b> (eg Eurex Clearing, LCH SA, Cboe Clear Europe, Nasdaq OMX Clearing, KDPW_CCP, Athex Clear).</li>
+  </ul>
+  <div class="trap"><p><b>EUI is a recognised clearing house but NOT a central counterparty.</b> It is a <b>CSD</b> (settlement, custody). Recognition of UK clearing houses is by the <b>Bank of England</b>, not the FCA.</p></div>
+
+  <h4>EUI settlement &amp; custody (securities only)</h4>
+  <ul class="hy">
+    <li>No direct equivalent for derivatives. Members: exchange member firms, institutional investors, custodians, registrars.</li>
+    <li>Settles UK and Irish equities via <b>CREST</b>; usually <b>DvP</b> in GBP, EUR, USD; sometimes <b>free of payment (FoP)</b>. Effective DvP runs <span class="kn">05:30–13:00</span> each business day; the buyer's payment bank guarantees payment to the seller's.</li>
+    <li>Holdings <b>dematerialised</b> (accounting entry) or, increasingly rarely, certificated. Automated interfaces update <b>registrars</b>.</li>
+    <li>Other services: <b>custody, dividends, corporate actions, stock lending/borrowing</b>. Message formats in EUI's <b>Data Exchange Manual (DEX)</b>.</li>
+  </ul>
+
+  <h4>Central counterparty services</h4>
+  <ul class="hy">
+    <li>Provided for <b>securities, exchange-traded futures/options and OTC derivatives</b>.</li>
+    <li><b>Novation</b> = substitution of one party to a contract by another: after matching, the clearing house becomes the CCP and everyone settles with it.</li>
+    <li>Benefits: <b>post-trade anonymity</b>, <b>netting of positions</b>, <b>reduced credit risk</b>. CCP's own soundness monitored by the FCA; CCP monitors members via <b>collateral/margin</b>.</li>
+    <li>For securities, extra benefit: <b>Multilateral Settlement Netting (MSN)</b>, introduced UK <span class="kn">2002</span> via LCH: 100 trades in one stock become <b>one settlement</b> → lower settlement costs.</li>
+  </ul>
+
+  <figure class="dg"><figcaption>Novation: before and after</figcaption>
+    <svg viewBox="0 0 640 200" role="img" aria-label="Before novation A trades with B directly; after novation both A and B face the CCP">
+      <defs><marker id="ch3arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="s-line"/></marker></defs>
+      <text x="130" y="24" text-anchor="middle" class="s-text">Before: bilateral</text>
+      <rect x="20" y="80" width="80" height="44" rx="8" class="s-box"/><text x="60" y="107" text-anchor="middle" class="s-text">Party A</text>
+      <rect x="170" y="80" width="80" height="44" rx="8" class="s-box"/><text x="210" y="107" text-anchor="middle" class="s-text">Party B</text>
+      <line x1="102" y1="102" x2="166" y2="102" class="s-line" marker-start="url(#ch3arr)" marker-end="url(#ch3arr)"/>
+      <text x="134" y="150" text-anchor="middle" class="s-text">credit risk on each other</text>
+      <text x="470" y="24" text-anchor="middle" class="s-text">After: CCP in the middle</text>
+      <rect x="330" y="80" width="80" height="44" rx="8" class="s-box"/><text x="370" y="107" text-anchor="middle" class="s-text">Party A</text>
+      <rect x="430" y="76" width="80" height="52" rx="8" class="s-box2"/><text x="470" y="107" text-anchor="middle" class="s-text inv">CCP</text>
+      <rect x="530" y="80" width="80" height="44" rx="8" class="s-box"/><text x="570" y="107" text-anchor="middle" class="s-text">Party B</text>
+      <line x1="412" y1="102" x2="426" y2="102" class="s-line" marker-start="url(#ch3arr)" marker-end="url(#ch3arr)"/>
+      <line x1="512" y1="102" x2="526" y2="102" class="s-line" marker-start="url(#ch3arr)" marker-end="url(#ch3arr)"/>
+      <rect x="350" y="146" width="240" height="34" rx="8" class="s-accent"/><text x="470" y="168" text-anchor="middle" class="s-text">anonymity · netting · less credit risk</text>
+    </svg>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">A N C (+ M)</div><p>CCP benefits: <b>A</b>nonymity, <b>N</b>etting, <b>C</b>redit risk reduction. Securities members also get <b>M</b>SN (cheaper settlement). RepoClear's four: "<b>C</b>an <b>B</b>anks <b>M</b>ake <b>P</b>rofit?" = Credit risk reduction, Balance sheet netting, Multilateral settlement netting, Post-trade anonymity.</p></div>
+
+  <h4>Margin and collateral</h4>
+  <ul class="hy">
+    <li>Members showing potential losses must pay <b>margin</b> to the CCP. Worked example: future to buy 1,000 ABC at £10; price drops to £8 → <span class="kn">£2,000</span> margin; rises to £9 → £1,000 refunded; falls to £7 → £1,000 more demanded.</li>
+    <li><b>SPAN</b> (Standardised Portfolio Analysis of Risk) calculates <b>initial margin</b> from a whole-portfolio <b>one-day</b> risk assessment; used by most futures/options exchanges.</li>
+  </ul>
+  <div class="trap"><p><b>Variation margin must always be paid in cash.</b> <b>Initial margin</b> may be covered by cash or collateral such as government bonds.</p></div>
+
+  <h4>Competition, SwapClear, RepoClear, membership</h4>
+  <ul class="hy">
+    <li>LSE <b>competitive clearing</b>: <b>LCH</b> (original), <b>SIX x-clear</b>, <b>EuroCCP</b> (owned by Cboe) → <span class="kn">3</span> choices.</li>
+    <li>LCH also clears OTC derivatives and repos; OTC clearing grew due to <b>Dodd-Frank</b> (US) and <b>EMIR</b> (EU).</li>
+    <li><b>SwapClear</b> (LCH, <span class="kn">1999</span>): started with plain vanilla IRS in <span class="kn">4</span> currencies; now <span class="kn">27</span> currencies, tenors <span class="kn">1 month–51 years</span>; OIS out to <span class="kn">2 years</span>. Connect via middleware (<b>MarkitWire</b>, <b>Traiana</b> – owned by CME) or LCH's <b>ClearLink</b>. Trade is given up/novated to the client's SwapClear clearing member.</li>
+    <li><b>RepoClear</b>: LCH's CCP for OTC repo trades.</li>
+    <li><b>GCM</b> (general clearing member) clears for others and manages their margin; needs connectivity to <b>exchange and clearing house</b>. <b>NCM</b> (dealer member) needs connectivity to the <b>exchange only</b>. A firm may clear on one exchange but be an NCM elsewhere (low volume or overseas time zone).</li>
+  </ul>
+
+  <h4>Trade flows</h4>
+  <figure class="dg"><figcaption>SETS equity trade to settlement (CCP route)</figcaption>
+    <div class="flow">
+      <div class="step"><b>Match</b><br>orders matched on SETS</div>
+      <div class="step"><b>Report</b><br>to Member A, its chosen CCP and EUI</div>
+      <div class="step"><b>Novate &amp; net</b><br>CCP nets all trades per stock</div>
+      <div class="step"><b>Margin</b><br>CCP monitors until settlement</div>
+      <div class="step"><b>Settle</b><br>EUI auto-generates instructions; single DvP item on value date</div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li>Worked example: five ABC trades net to Member A receiving <span class="kn">8,500</span> shares for <span class="kn">£43,150</span> (avg ≈ <span class="kn">£5.08</span>); settled as <b>one item</b> in the early evening of value date. Member A still settles the five trades with its clients individually.</li>
+  </ul>
+  <figure class="dg"><figcaption>SETS vs SEAQ settlement</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>SETS (order-driven)</h4><ul><li>CCP novates, MSN applies</li><li>EUI generates instructions automatically</li><li>One net settlement</li></ul></div>
+      <div class="cc"><h4>SEAQ (quote-driven)</h4><ul><li>No CCP, no novation, no netting</li><li>Member must send its own instructions to EUI</li><li>Trades settle individually if instructions match and cash/stock available</li></ul></div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li><b>ICE Futures Europe</b>: matched trades reported to <b>ICE Clear</b> and novated; credit risk managed through margin.</li>
+  </ul>
+
+  <h4>Trade repositories</h4>
+  <ul class="hy">
+    <li>A <b>trade repository / swap data repository</b> centrally collects records of <b>OTC derivatives</b> (and, in Europe, open <b>ETD</b> trades) to give regulators visibility of risk exposures.</li>
+    <li>Supervised in Europe by <b>ESMA</b> under EMIR; in the US the <b>CFTC</b> regulates swap data repositories under Dodd-Frank. EU reporting of OTC and ETD trades compulsory from <span class="kn">Feb 2014</span>.</li>
+    <li>ESMA-recognised examples: <b>DTCC Derivatives Repository (DDRL)</b>, <b>KDPW</b>, <b>Regis-TR</b>, <b>UnaVista</b> (LSEG). Each publishes data exchange manuals.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>4. Real-Time Information Sources</h3>
+  <ul class="hy">
+    <li>Two market leaders: <b>Refinitiv</b> and <b>Bloomberg</b>. Reuters started in the <b>1970s</b>, Bloomberg early <b>1980s</b>. Reuters acquired by Thomson Financial <span class="kn">2007</span>; Refinitiv founded <span class="kn">2018</span> (ex-Thomson Reuters, owned with Blackstone); acquired by <b>LSEG</b> Jan <span class="kn">2021</span>.</li>
+    <li><b>Pre-trade – liquidity and price discovery</b>: vendors act as <b>consolidators</b> of best prices across venues, plus OTC and FX data. Refinitiv: prices from <span class="kn">2,000+</span> market makers/brokers, <span class="kn">175</span> currencies, official daily fixings for <span class="kn">50+</span> currencies.</li>
+    <li><b>Pre-trade – analytics</b>: what-if scenarios, pricing complex derivatives.</li>
+    <li><b>Trade execution and post-trade</b>: conversational dealing (instant messaging), order-routing hubs; Refinitiv <b>Trade Notification Service (TNS)</b> confirms <b>FX</b> trades back to counterparties.</li>
+  </ul>
+
+  <h4>Trade reporting vs transaction reporting</h4>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th></th><th>Trade reporting (MiFIR post-trade)</th><th>Transaction reporting (MiFIR RTS 22)</th></tr></thead>
+    <tbody>
+      <tr><td>Audience</td><td><b>Public</b> – price transparency</td><td><b>Private</b> – to regulator (NCA; UK = FCA)</td></tr>
+      <tr><td>Route</td><td><b>APA</b> (authorised publication arrangement)</td><td>Directly or via an <b>ARM</b> (approved reporting mechanism)</td></tr>
+      <tr><td>Timing</td><td>RTS1 shares/ETFs: within <span class="kn">1 min</span>; RTS2 bonds/derivatives etc: within <span class="kn">5 min</span></td><td>No later than close of <span class="kn">T+1</span></td></tr>
+      <tr><td>Who reports</td><td><b>Single-sided</b> – one party, by hierarchy of roles</td><td>Executing investment firm</td></tr>
+      <tr><td>Purpose</td><td>Trade economics: date/time, ID, price, currency, quantity</td><td>Detect <b>market abuse</b>, market surveillance</td></tr>
+    </tbody>
+  </table>
+  <div class="trap"><p><b>Trade report = public, via APA, near real time.</b> <b>Transaction report = private, via ARM to the NCA, by T+1.</b> On-exchange trades are published by the venues themselves; MiFIR trade reporting covers off-exchange trades.</p></div>
+  <div class="mnemonic"><div class="mn-word">RTS 1 → 1 MINUTE</div><p>Number-peg: <b>RTS1 = 1 minute</b> (shares, the simplest). RTS2 has more product types (bonds, structured, emissions, derivatives) so gets <b>5</b>. APA <b>A</b>nnounces to the public; ARM <b>A</b>lerts the <b>R</b>egulator.</p></div>
+
+  <ul class="hy">
+    <li><b>EMIR</b> (adopted <span class="kn">4 July 2012</span>, in force <span class="kn">16 Aug 2012</span>): all derivatives reported to TRs by close of <b>T+1</b> by <b>both</b> counterparties; TRs match and pair. Additional to MiFIR; amended by the <b>EMIR refit</b> (2020).</li>
+    <li><b>SFTR</b> (applied from <span class="kn">12 Jan 2016</span> with phase-ins): an EU <b>Regulation</b> (direct effect, no national legislation). Three areas: <b>reporting</b> SFTs to TRs, <b>collateral reuse</b> requirements, <b>transparency to UCITS/AIF investors</b>. Origin: FSB and EC concern over <b>shadow banking</b>. Reports to TRs by <b>T+1</b>.</li>
+    <li><b>SFTs</b>: repos; securities/commodities lending and borrowing; buy-sell back/sell-buy back; margin lending.</li>
+    <li>Fields: MiFIR <span class="kn">65</span>; SFTR up to <span class="kn">155</span>. Brexit: separate UK (FCA) reporting from <b>Jan 2021</b>; TRs set up separate UK and EU structures.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">R L B M</div><p>"<b>R</b>eal <b>L</b>enders <b>B</b>uy on <b>M</b>argin" = the four SFTs: <b>R</b>epos, securities/commodities <b>L</b>ending &amp; borrowing, <b>B</b>uy-sell backs (sell-buy backs), <b>M</b>argin lending. If an answer option is a plain share purchase or a swap, it is not an SFT.</p></div>
+
+  <figure class="dg"><figcaption>Reporting regimes timeline</figcaption>
+    <ol class="timeline">
+      <li><span class="t">2007</span> MiFID reporting begins</li>
+      <li><span class="t">2012</span> EMIR</li>
+      <li><span class="t">Feb 2014</span> EU OTC and ETD trades must be reported to TRs</li>
+      <li><span class="t">2018</span> MiFIR reporting (MiFID II, Jan 2018)</li>
+      <li><span class="t">2020</span> SFTR reporting culminates; EMIR refit</li>
+      <li><span class="t">Jan 2021</span> Separate UK reporting to FCA post-Brexit</li>
+    </ol>
+  </figure>
+  <ul class="hy">
+    <li>Reported data includes a <b>client designation</b> and the <b>persons/algorithms</b> responsible for the decision and execution. Poor-quality reports attract substantial fines.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>Last-minute checklist</h3>
+  <ul class="hy">
+    <li>MTF US equivalent = <b>ATS</b>; OTF cannot trade <b>equities</b>.</li>
+    <li>SI = own account, <b>no multilateral matching</b>; replaced broker crossing networks.</li>
+    <li>ROIE = overseas, admits UK members, recognised by FCA (<b>8</b>).</li>
+    <li>Order-driven = liquid &amp; anonymous; quote-driven = illiquid &amp; counterparties known.</li>
+    <li>SEAQ is the only purely quote-driven LSE system; SETSqx has <b>4</b> auctions a day.</li>
+    <li>Novation makes the clearing house the <b>CCP</b>; EUI is <b>not</b> a CCP.</li>
+    <li>UK clearing houses recognised by the <b>Bank of England</b> (FSA 2012).</li>
+    <li>Variation margin = <b>cash only</b>; initial margin via <b>SPAN</b>, cash or collateral.</li>
+    <li>MSN introduced <b>2002</b>; LSE CCP choice: LCH, SIX x-clear, EuroCCP.</li>
+    <li>GCM connects to exchange and clearing house; NCM to exchange only.</li>
+    <li>Trade repositories supervised by <b>ESMA</b> (EU) / <b>CFTC</b> (US swaps).</li>
+    <li>RTS1 <b>1 min</b>, RTS2 <b>5 min</b>; transaction, EMIR and SFTR reports by <b>T+1</b>.</li>
+  </ul>
+</section>

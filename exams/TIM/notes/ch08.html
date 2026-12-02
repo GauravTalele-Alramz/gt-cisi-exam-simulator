@@ -1,0 +1,242 @@
+<div class="numgrid">
+  <div class="n"><b>~8 / 50</b><span>exam questions from this chapter</span></div>
+  <div class="n"><b>7</b><span>Basel operational risk event types</span></div>
+  <div class="n"><b>4</b><span>infrastructure building blocks (client, application, middleware, database)</span></div>
+  <div class="n"><b>Levels 1–4</b><span>help desk, analyst, service specialist, management</span></div>
+  <div class="n"><b>5–15 min</b><span>warm site latency (log shipping)</span></div>
+  <div class="n"><b>Annually</b><span>minimum DR plan testing; critical suppliers in tests</span></div>
+  <div class="n"><b>4 weeks</b><span>no major changes to critical systems before financial year-end</span></div>
+  <div class="n"><b>March 2020</b><span>BoE / PRA / FCA operational resilience papers; COVID-19 move to remote working</span></div>
+</div>
+
+<section class="ns">
+  <h3>1. Technology Infrastructure</h3>
+  <h4>Technology strategy (1.1.1)</h4>
+  <ul class="hy">
+    <li>The <b>corporate strategy</b> sets a vision with interim steps (e.g. grow AUM by <span class="kn">£40bn</span> over 4 years, <span class="kn">£10bn</span> a year); every department, including technology, sets a strategy to <b>support it</b>.</li>
+    <li>Technology strategy covers: <b>infrastructure</b>, <b>applications</b>, <b>innovation</b> (AI, blockchain, IoT), <b>data management</b>, <b>cybersecurity and risk</b>, and <b>IT management</b> structure.</li>
+  </ul>
+
+  <h4>Roles (1.1.2)</h4>
+  <figure class="dg"><figcaption>Typical technology department – all report to the CIO</figcaption>
+    <div class="tree"><div class="node root">CIO (or CTO) – usually board level; sets technology strategy with the business</div>
+      <div class="children">
+        <div class="tree"><div class="node">Head of Production Support</div><div class="node">DBAs</div><div class="node">Help desk analysts</div></div>
+        <div class="tree"><div class="node">Head of Development &amp; Implementation</div><div class="node">Business analysts</div><div class="node">Designers / solution architects</div><div class="node">Programmers</div></div>
+        <div class="tree"><div class="node">Head of Testing</div><div class="node">Test analysts</div></div>
+        <div class="tree"><div class="node">Head of Change</div><div class="node">Programme &amp; project managers</div></div>
+        <div class="tree"><div class="node">Head of Business Continuity &amp; Recovery</div></div>
+        <div class="tree"><div class="node">Head of Information Security (CISO)</div></div>
+      </div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li><b>Production support</b>: all server and desktop facilities and day-to-day running of <b>live</b> systems.</li>
+    <li><b>DBAs</b>: database standards, <b>SQL tuning</b>, <b>back-up and recovery</b>, promoting database changes into production.</li>
+    <li><b>Development &amp; implementation</b>: commissions new applications (in-house, built by others or packages). <b>Business analysts</b> document processes and requirements; <b>designers</b> design to meet them; <b>programmers</b> write code to the design.</li>
+    <li><b>Testing</b>: tests new releases and implements <b>change control procedures</b>.</li>
+    <li><b>CISO</b>: all security for applications, voice/data communications and computing; must know <b>GDPR</b> (and previously the UK <b>DPA 1998</b>).</li>
+  </ul>
+  <div class="trap"><p>The <b>Head of Change</b> may report outside technology (e.g. to the <b>COO</b>) and runs <b>matrix teams</b>; the <b>Head of Business Continuity</b> may report to <b>another board member</b>. Everyone else normally reports to the CIO.</p></div>
+
+  <h4>Building blocks (1.2)</h4>
+  <figure class="dg"><figcaption>Infrastructure layers – a trade entered and matched</figcaption>
+    <div class="flow">
+      <div class="step"><b>Client</b><br>user input/enquiry: thin client (browser), fat client, dedicated terminal, green screen, mobile</div>
+      <div class="step"><b>Application</b><br>logic engine / business rules – validates data, returns errors</div>
+      <div class="step"><b>Database</b><br>inserts/updates rows (e.g. unmatched trade row)</div>
+      <div class="step"><b>Middleware</b><br>real-time messaging to internal/external parties (banks, clearing houses, SWIFT, email, matching service)</div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">CAMD</div><p><b>C</b>lient, <b>A</b>pplication, <b>M</b>iddleware, <b>D</b>atabase – "Can A Machine Decide?" The application makes the decisions; the others capture, store and transmit.</p></div>
+  <ul class="hy">
+    <li><b>Relational database</b> is by far the most common model (<b>OODBs</b> growing for big data). <b>Tables</b> = data items; <b>rows</b> = records; <b>columns</b> = fields; <b>relationships</b> link tables (a trade needs a holding; a holding needs a customer).</li>
+    <li>Standard interface: <b>SQL</b>. Products: Oracle, DB2, Sybase, SQL Server, MySQL (open source, owned by Oracle).</li>
+    <li><b>Distributed systems</b> (hardware linked by transmission technology), used for mission-critical apps to: put processing <b>close to users</b>; gain <b>robustness</b> via data replication; <b>add hardware</b> easily as demand grows. Problems: predicting performance, <b>synchronising clocks</b>, limiting impact of failures, and (since the internet) <b>security</b>. Best-known example: the <b>World Wide Web</b>.</li>
+    <li><b>Data replication</b>: same data on multiple devices; running the same task on many devices = <b>computation replication</b>.</li>
+    <li>Own infrastructure suits large firms seeking competitive advantage; others <b>partially or fully outsource</b>.</li>
+    <li><b>Separate systems</b> ("patch quilt", incl. COBOL and end-user apps): wide skills and <b>vendor management</b>, upgrade overheads, <b>cyber-security and scalability</b> issues, hard to integrate new tech.</li>
+    <li><b>COVID-19</b>: from <span class="kn">March 2020</span> most firms moved almost immediately to remote/hybrid working; now hybrid models.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>2. Measuring Performance and Managing Risk</h3>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Basel event</th><th>Technology angle</th></tr></thead>
+    <tbody>
+      <tr><td>1. Internal fraud</td><td>Password control, <b>segregation of duties</b>, full audit checking</td></tr>
+      <tr><td>2. External fraud</td><td>As (1) plus anti-virus, anti-spyware, <b>firewalls</b>, remote access controls</td></tr>
+      <tr><td>3. Employment practices &amp; workplace safety</td><td><b>No specific technology issue</b> – company-wide</td></tr>
+      <tr><td>4. Clients, products &amp; business practice</td><td>"Product defects" includes <b>software/hardware defects</b>; use standard methodologies, configuration management and change control</td></tr>
+      <tr><td>5. Damage to physical assets</td><td>See (6)</td></tr>
+      <tr><td>6. Business disruption &amp; systems failures</td><td><b>Business recovery plans</b> (section 4)</td></tr>
+      <tr><td>7. Execution, delivery &amp; process management</td><td>Can be caused by product defects</td></tr>
+    </tbody>
+  </table>
+  <ul class="hy">
+    <li>IT risk governance has two categories: <b>business as usual (BAU)</b> – owned by <b>operations</b> – and <b>business change</b>, run in parallel with production; change teams meet more often as <b>go-live</b> approaches.</li>
+    <li>Business change is delivered by a <b>project</b> or <b>programme</b> (collection of related projects). Risks: strategy alignment, alignment to business drivers, managing/making visible risks, <b>over/under-spend</b>, <b>reinventing the wheel</b> (duplicate systems), <b>delivery</b>, <b>complexity</b>, <b>scope creep</b>, external parties.</li>
+    <li><b>"Change as usual"</b>: constant external change (Basel II/III, MiFID II, Brexit, new tech) makes "BAU" an oversimplification.</li>
+    <li><b>Benefits realisation</b> (often ignored): benefits documented and <b>agreed by senior management at the outset</b>; expressed in <b>financial terms</b> (ROI) if possible; beneficiary business units identified; <b>time and resources set aside</b> to measure whether benefits were achieved.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>3. The Management and Support of Applications</h3>
+  <h4>Cyber security (3.1)</h4>
+  <ul class="hy">
+    <li>Protects hardware, software and data from <b>damage, theft, unauthorised use and disruption</b>. A serious breach brings financial loss and, worse for "trusted advisers", <b>reputational damage</b>.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">DTUD – "Don't Touch Unless Directed"</div><p><b>D</b>amage, <b>T</b>heft, <b>U</b>nauthorised use, <b>D</b>isruption – the four things cyber security protects against.</p></div>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Threat</th><th>Key point</th></tr></thead>
+    <tbody>
+      <tr><td>Hacking</td><td>Unauthorised access to steal/corrupt data; can be very <b>low tech</b> (guessed phone PINs; files burned to CD). Main criminal aims: <b>identity fraud</b> and <b>cyber espionage</b></td></tr>
+      <tr><td>Identity fraud</td><td>The more accurate name for "identity theft" – stealing personal data to pose as the victim</td></tr>
+      <tr><td>Spyware</td><td>Hidden data gathering; often installed by bundling – commonly distributed <b>as a Trojan</b></td></tr>
+      <tr><td>Phishing</td><td><b>Fake website</b> + mass emails with links to capture logins/PINs</td></tr>
+      <tr><td>Scamming</td><td><b>Low-tech</b> alternative to phishing, usually <b>by phone</b></td></tr>
+      <tr><td>Virus / worm / Trojan</td><td>Virus copies itself and <b>infects files</b>; worm (subset of viruses) replicates but <b>does not infect files</b>, spreads to other computers; Trojan <b>looks legitimate</b></td></tr>
+      <tr><td>Keylogging / form grabbing</td><td>Records keystrokes (has legitimate testing uses) / intercepts browser form data</td></tr>
+      <tr><td>Botnet</td><td>Network of computers <b>controlled by cybercriminals</b> via a Trojan or other malware</td></tr>
+      <tr><td>DoS / DDoS</td><td>Floods a host with requests to make it unavailable; political motive = <b>"hacktivism"</b>. Can come from a botnet <b>or a single computer</b></td></tr>
+    </tbody>
+  </table>
+  <div class="trap"><p>A <b>worm does not infect other files</b> – a virus does. A <b>DDoS can be launched from one computer</b>, not only a botnet. <b>Scamming</b> is phone-based; <b>phishing</b> uses fake websites and emails.</p></div>
+  <ul class="hy">
+    <li>Prevention starts with an <b>impact analysis</b> (focus where likelihood and consequence are highest), then: staff training (incl. the <b>insider threat</b>), device scanning and <b>encryption</b>, <b>one-time passwords</b> and greeting customers <b>by name</b>, <b>vulnerability scanners</b>, correctly configured <b>firewalls</b>, anti-virus <b>benchmarking</b>, physical security and internal + external <b>penetration tests</b>.</li>
+    <li><b>Anti-keylogger</b> software does <b>not distinguish</b> legitimate from illegitimate keyloggers – it removes both.</li>
+  </ul>
+
+  <h4>Cataloguing applications (3.2)</h4>
+  <ul class="hy">
+    <li>An effective help desk is a <b>prerequisite for minimising operational risk</b>. First build an <b>infrastructure catalogue</b> of <b>users</b>, <b>applications</b> (support organisation, vendor <b>SLAs</b>, criticality, <b>licence details</b>) and <b>hardware</b>.</li>
+    <li>Then decide: which apps are <b>critical</b>, which need <b>round-the-clock</b> support, which need weekend/holiday support.</li>
+  </ul>
+
+  <h4>Help desk (3.3)</h4>
+  <ul class="hy">
+    <li>Requests ("<b>issues</b>") are <b>planned</b> (new user kit, moves, scheduled upgrades) or <b>unplanned emergencies</b>.</li>
+    <li>Help desk role: receive → prioritise → pass to the right person → monitor (close if satisfied, else <b>escalate</b>) → maintain an <b>FAQ</b> database → <b>statistical/trend reports</b> by business unit and application.</li>
+    <li>Help desk systems: <b>auto-assignment</b>, automated emails and <b>workflows</b> (enhancement: business analyst → developer → test analyst → user sign-off). Assignees may action, diarise, clarify, delegate, estimate, split or attach documents.</li>
+  </ul>
+  <figure class="dg"><figcaption>Follow-the-sun support</figcaption>
+    <div class="flow nonum">
+      <div class="step"><b>Europe</b><br>European working hours – supports all users worldwide</div>
+      <div class="step"><b>North America</b><br>takes over when Europe closes</div>
+      <div class="step"><b>Asia</b><br>takes over when North America closes</div>
+    </div>
+  </figure>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Round-the-clock model</th><th>When used</th></tr></thead>
+    <tbody>
+      <tr><td>Follow-the-sun</td><td>Operations in <b>several time zones</b>, same apps used from different countries</td></tr>
+      <tr><td>Extended working hours</td><td><b>Single time zone</b> but 24-hour apps; shifts – the main shift is more heavily manned, the other handles emergencies only</td></tr>
+      <tr><td>Partial outsourcing</td><td>Few but possibly critical out-of-hours calls – overnight cover by a third party</td></tr>
+    </tbody>
+  </table>
+
+  <h4>SLAs and KPIs (3.3.3)</h4>
+  <ul class="hy">
+    <li><b>SLA</b> = the part of a service contract agreeing the level of service – <b>quality and time deadlines</b>; may include <b>penalties</b> for sustained failure. <b>Internal</b> SLA = two groups in the same firm; <b>external</b> = with outside parties.</li>
+    <li><b>KPIs</b> (e.g. availability/downtime, response times) are shown on <b>dashboards</b>, with weak areas flagged by alerts.</li>
+    <li><b>Service level management (SLM)</b> keeps SLAs current; goal: maintain and <b>gradually improve</b> services through monitoring, reporting and agreeing new targets.</li>
+  </ul>
+
+  <h4>Support levels (3.3.4)</h4>
+  <figure class="dg"><figcaption>Support tiers – escalation by urgency, severity, impact or time</figcaption>
+    <div class="tiers">
+      <div class="tier">Level 4 – Management<small>review meetings, escalated problems, business areas with too many problems</small></div>
+      <div class="tier">Level 3 – Service specialists<small>hidden from users; tell level 2 repercussions and timescale; announce major changes</small></div>
+      <div class="tier">Level 2 – Analyst<small>new problems; returns known/incomplete issues to level 1; cleans up level 3 solutions for users</small></div>
+      <div class="tier">Level 1 – Help desk<small>receive, record, prioritise, track; meet SLA targets; first-line support; close with requestor confirmation</small></div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">HASM – "Help Arrives Slowly, Mostly"</div><p>Climb the ladder: <b>H</b>elp desk (1) → <b>A</b>nalyst (2) → <b>S</b>pecialist (3) → <b>M</b>anagement (4). Only level 1 closes incidents with the requestor; level 3 never faces the user.</p></div>
+</section>
+
+<section class="ns">
+  <h3>4. Disaster Recovery (DR), Business Continuity Planning (BCP) and Operational Resilience</h3>
+  <ul class="hy">
+    <li><b>BCP</b> = being able to recover from emergencies such as utility, software and hardware failures (Basel II events).</li>
+    <li><b>DR</b> = regaining access to <b>data, hardware and software</b> to resume critical operations after a natural or human-induced disaster; a DRP should also cover <b>sudden loss of key personnel</b>. <b>DRP is part of BCP.</b></li>
+    <li>Disasters by increasing severity: (1) firm's <b>own</b> application lost; (2) <b>external</b> application lost (exchange, clearing house); (3) <b>lost building</b> (fire, flood, terrorism); (4) <b>natural disaster</b>.</li>
+    <li><b>Operational resilience</b>: <span class="kn">March 2020</span> BoE, PRA and FCA shared policy and consultation papers – firms must own it as a <b>priority</b>.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">I SEE MANY RISKS</div><p>Operational resilience in 4 steps: <b>I</b>dentify important business services; <b>S</b>et impact tolerances (max tolerable disruption); <b>M</b>ap/document the people, processes, technology, facilities and information behind them; <b>R</b>emain within tolerance in severe but plausible scenarios.</p></div>
+  <div class="trap"><p><b>DR is a subset of BCP</b>, not the other way round. And don't confuse dates: FSA <b>BCMP Guide = December 2006</b>; operational resilience papers = <b>March 2020</b>.</p></div>
+
+  <h4>DR planning process (4.2)</h4>
+  <ul class="hy">
+    <li>Primary objective: <b>protect the organisation</b> if operations/computer services are unusable – <b>"preparedness is the key"</b>; also <b>minimise decision-making during a disaster</b>.</li>
+  </ul>
+  <figure class="dg"><figcaption>The 11-step DR planning methodology</figcaption>
+    <div class="flow">
+      <div class="step"><b>Top management commitment</b><br>time and resources; may nominate e.g. the CIO</div>
+      <div class="step"><b>Planning committee</b><br>all functions; ops manager + data processing manager; sets scope and test frequency</div>
+      <div class="step"><b>Risk assessment</b><br>risk + business impact analysis; worst case = loss of main building</div>
+      <div class="step"><b>Priorities</b><br>max time without each system; essential / important / non-essential</div>
+      <div class="step"><b>Recovery strategies</b><br>hot / warm / cold; written agreements</div>
+      <div class="step"><b>Data collection</b><br>inventories, call lists, vendor lists; pre-formatted forms</div>
+      <div class="step"><b>Written plan</b><br>outline, standard format, team approach</div>
+      <div class="step"><b>Testing criteria</b><br>at least annually</div>
+      <div class="step"><b>Test</b><br>start with a structured walk-through</div>
+      <div class="step"><b>Approve</b><br>senior management, annually, in writing</div>
+      <div class="step"><b>Update</b><br>new/retired apps, opened/closed units</div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li>Risk assessment: <b>fire</b> has traditionally been the greatest threat; consider intentional human destruction too. FSA <b>BCMP Guide (Dec 2006)</b> leading practice: plan for <b>wide-area destruction with significant staff loss</b>; take account of local authority/emergency services plans; include procedures <b>agreed with insurers</b>.</li>
+    <li>Written plan: team approach, each team with a manager <b>and an alternate</b>; the <b>management team</b> coordinates and makes final decisions.</li>
+    <li>Test types: <b>checklist, simulation, parallel, full interruption, cross-industry</b>. Test initially <b>in sections and after hours</b>. BCMP Guide: <b>critical suppliers involved at least annually</b>; be ready to show evidence to customers, suppliers and regulators. Exchanges and clearing houses offer back-up connectivity testing.</li>
+    <li>With a <b>service bureau</b>, management must also check its plans are compatible and <b>approve the DR test budget</b>.</li>
+  </ul>
+  <figure class="dg"><figcaption>Recovery site options</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>Hot</h4><ul><li>Every transaction written to production <b>and</b> standby servers simultaneously</li><li>Takeover <b>instantaneous</b></li></ul></div>
+      <div class="cc"><h4>Warm</h4><ul><li>Automated synchronisation, e.g. <b>log shipping</b> (back up, copy, restore)</li><li>Latency <b>5–15 minutes</b></li></ul></div>
+      <div class="cc"><h4>Cold</h4><ul><li>Spare server, same software and service packs</li><li>Restore from back-ups (maybe last night) – re-key data; <b>a few hours</b> delay</li></ul></div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">HOT – WARM – COLD</div><p>The hotter the site, the faster it starts: hot = <b>now</b>, warm = <b>minutes</b> (5–15), cold = <b>hours</b>. Choice depends on each application's criticality.</p></div>
+</section>
+
+<section class="ns">
+  <h3>5. Change Control</h3>
+  <ul class="hy">
+    <li>Change control procedures stop software/hardware being changed <b>without control, auditability and impact review</b>. Two aspects: <b>version control systems</b> and procedures ensuring <b>only authorised changes</b>.</li>
+    <li>Symptoms of poor change control: lost source code, fixed defects <b>reappearing</b>, <b>wrong version deployed or tested</b>, no traceability, nobody knows which modules were delivered.</li>
+    <li><b>VCS</b> functions: (1) stop two developers changing the same object unknowingly; (2) <b>audit trail</b> of who is modifying; (3) changes made to the <b>right version</b>; plus <b>roll back</b> if the wrong version is released.</li>
+    <li>VCS alone is <b>not enough</b> – procedures must impact-assess and approve/reject changes and <b>notify affected parties</b>.</li>
+    <li>Large firms often hold <b>weekly change control meetings</b> with all affected business areas.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">4 WEEKS / 1 WEEK</div><p>Change freezes on critical systems: no major changes in the <b>last 4 weeks of the financial year</b> (protect annual accounts) and the <b>last week of each accounting month</b> (protect monthly accounts).</p></div>
+</section>
+
+<section class="ns">
+  <h3>6. Technology Risk</h3>
+  <ul class="hy">
+    <li>Layers of complexity: integrated in-house/third-party systems; external integration with <b>industry platforms</b> (SWIFT, Euroclear), clients and data providers; <b>outsourced</b> functions (data centre, fund accounting, transfer agency, client reporting); <b>spreadsheets and manual processes</b> bridging functional gaps.</li>
+    <li>The risk: configuration is <b>costly and complex to run</b>, and <b>hard to change</b>. It keeps growing – new products, better data, more regulation, customer needs, cost pressure.</li>
+    <li>Managed by robust governance of: <b>application management</b> (s.3), <b>DR and BCP</b> (s.4), <b>change control</b> (s.5) and an organisation-wide <b>business change process</b> (chapter 9).</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>Last-minute checklist</h3>
+  <ul class="hy">
+    <li>CIO is usually a board-level appointment and sets technology strategy with the business.</li>
+    <li>DBAs report to the Head of Production Support; business analysts to Head of Development.</li>
+    <li>Building blocks: client, application, middleware, database; SQL is the standard relational interface.</li>
+    <li>Employment practices &amp; workplace safety is the only Basel event with no specific technology issue.</li>
+    <li>Benefits realisation: agree benefits up front, in financial terms, and budget time to measure them.</li>
+    <li>Worm = replicates without infecting files; botnet = criminal-controlled network.</li>
+    <li>Follow-the-sun: Europe → North America → Asia.</li>
+    <li>SLA = quality + time deadlines; SLM keeps SLAs current and improves service.</li>
+    <li>Level 1 closes incidents; level 3 is hidden from the user; level 4 reviews.</li>
+    <li>DRP is part of BCP; test at least annually, critical suppliers at least annually.</li>
+    <li>Hot = instant, warm = 5–15 min (log shipping), cold = a few hours.</li>
+    <li>No major changes: last 4 weeks of financial year, last week of each accounting month.</li>
+  </ul>
+</section>

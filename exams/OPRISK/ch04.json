@@ -1,0 +1,1405 @@
+{
+ "chapter": 4,
+ "questions": [
+  {
+   "id": "C04-001",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "All types of operational risk can be traced back to how many root causes?",
+   "options": [
+    "Three",
+    "Four",
+    "Seven",
+    "Five"
+   ],
+   "answer": 1,
+   "explanation": "The workbook traces all operational risk to four root causes: people, processes, systems and external events. Seven is the number of important risk events listed, not root causes."
+  },
+  {
+   "id": "C04-002",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following is NOT one of the four root causes of operational risk?",
+   "options": [
+    "Regulatory non-compliance",
+    "People",
+    "Systems",
+    "External events"
+   ],
+   "answer": 0,
+   "explanation": "Regulatory non-compliance is one of the operational risk events that link root causes to effects; the four root causes are people, processes, systems and external events."
+  },
+  {
+   "id": "C04-003",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which root cause of operational risk is described as the failure of what is developed to support the processes and the people?",
+   "options": [
+    "External events",
+    "Systems",
+    "People",
+    "Processes"
+   ],
+   "answer": 1,
+   "explanation": "Systems risk is the failure of the systems that are developed to support the processes and the people."
+  },
+  {
+   "id": "C04-004",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following are given as examples of external events as a root cause of operational risk?\nI. Tax policy\nII. Pandemics\nIII. The labour market\nIV. Mis-keying of trade details by staff",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "I, II, III and IV",
+    "II, III and IV only"
+   ],
+   "answer": 1,
+   "explanation": "Tax policy, pandemics and the labour market are listed external events; mis-keying through human error is a people cause."
+  },
+  {
+   "id": "C04-005",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "A government change in tax policy forces a firm to re-engineer how it processes client income. Under the workbook's classification, the root cause of any resulting operational risk is best described as:",
+   "options": [
+    "People",
+    "Systems",
+    "Processes",
+    "External events"
+   ],
+   "answer": 3,
+   "explanation": "Tax policy is one of the external events (alongside economic conditions, regulation, law and competition) that impact people, processes and systems."
+  },
+  {
+   "id": "C04-006",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "What does Figure 4.1 (The Causes of Operational Risk) show about the root causes?",
+   "options": [
+    "They are ranked in order of their likely severity of loss",
+    "They are independent of each other and are best managed in isolation",
+    "They are mutually interdependent and each affects the others",
+    "They apply only to events arising inside the organisation"
+   ],
+   "answer": 2,
+   "explanation": "The diagram shows that no cause can be considered in isolation; each affects the others, so poor risk management in one area has knock-on effects on the others."
+  },
+  {
+   "id": "C04-007",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "In Figure 4.1, which root causes sit within internal events, as distinct from external events?",
+   "options": [
+    "People and processes only",
+    "Systems and external suppliers",
+    "People, processes and systems",
+    "Processes, systems and regulation"
+   ],
+   "answer": 2,
+   "explanation": "The figure shows people, processes and systems as internal events, surrounded by external events."
+  },
+  {
+   "id": "C04-008",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "According to the workbook, what dictates how successful an organisation will be in managing its risk?",
+   "options": [
+    "How much capital it holds in reserve to absorb losses arising from operational risk events",
+    "How far it automates its processes to remove any reliance on the integrity of its staff",
+    "How well it adapts to its environment and harmonises its people, processes and technology",
+    "How quickly it transfers its operational risks to outsourced partners and systems providers"
+   ],
+   "answer": 2,
+   "explanation": "Success depends on how well the organisation influences and adapts to its environment and harmonises people, processes and technology."
+  },
+  {
+   "id": "C04-009",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "A firm's staff rely on old, manually intensive and incompatible systems. Which of the following consequences does the workbook identify?\nI. Greater reliance on staff integrity and expertise to deal with system-related problems\nII. Increased complexity of the process design needed to ensure control\nIII. An impact on the firm's ability to adapt to its changing environment\nIV. A reduction in system risk because there is less reliance on IT",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "I, III and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Old, incompatible systems increase reliance on staff and the complexity of control design and affect adaptability; the lower reliance on IT is not presented as a benefit."
+  },
+  {
+   "id": "C04-010",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "A firm replaces its manual settlement procedures with an efficient straight-through processing (STP) system. What effect does the workbook say this will have?",
+   "options": [
+    "People risk increases but system risk falls",
+    "System risk falls but process risk increases",
+    "Both people risk and system risk fall greatly as a result",
+    "People risk falls greatly but system risk increases"
+   ],
+   "answer": 3,
+   "explanation": "STP greatly reduces people risk but increases system risk because of the increased reliance on IT."
+  },
+  {
+   "id": "C04-011",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "How does the workbook define an operational risk event?",
+   "options": [
+    "A loss caused only by market prices moving against a firm's positions",
+    "An actual loss/gain event from inadequate processes, people, systems or external events",
+    "A risk event that took place but did not result in any actual loss",
+    "A potential loss identified in a risk assessment that has not yet happened in practice"
+   ],
+   "answer": 1,
+   "explanation": "An operational risk event is an actual loss/gain event resulting from inadequate processes, people, systems or from external events. An event with no actual loss is a near miss."
+  },
+  {
+   "id": "C04-012",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which statement about operational risk events is consistent with the workbook's definition?",
+   "options": [
+    "They exclude any event caused by external factors",
+    "They arise only from internal causes within the firm",
+    "They may produce an actual gain as well as a loss",
+    "By definition they can only ever produce an actual loss"
+   ],
+   "answer": 2,
+   "explanation": "The definition refers to an actual loss/gain event, and external events are expressly included among the causes."
+  },
+  {
+   "id": "C04-013",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following is NOT one of the important operational risk events listed in the workbook?",
+   "options": [
+    "Counterparty credit default",
+    "Documentary omissions",
+    "Project mismanagement",
+    "Unforeseen litigation"
+   ],
+   "answer": 0,
+   "explanation": "The seven events are incorrect data, delayed processing and documentary omissions, regulatory non-compliance, project mismanagement, fraud and theft, unforeseen litigation and IT failures."
+  },
+  {
+   "id": "C04-014",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following are given as reasons why data held by an institution may be incorrect?\nI. It has been captured or calculated incorrectly\nII. It has been overwritten in error\nIII. It has not been updated to reflect changes\nIV. It is held in more than one place",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "The three listed reasons are incorrect capture or calculation, overwriting in error and failure to update. Holding data in more than one place is described as common, not given as a reason for error."
+  },
+  {
+   "id": "C04-015",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "In the workbook's incorrect data example, data has to be manually keyed into a system because two systems are incompatible. This incompatibility is classified as a:",
+   "options": [
+    "People cause",
+    "Process cause",
+    "System cause",
+    "Event cause"
+   ],
+   "answer": 2,
+   "explanation": "The incompatibility of the two systems is the system cause; the resulting mis-keying is the people cause."
+  },
+  {
+   "id": "C04-016",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "In the workbook's incorrect data example, which pairing of factor and cause is correct?",
+   "options": [
+    "No effective control procedure to detect the error – process cause",
+    "Mis-keying of data through human error – system cause",
+    "Pressure from increasing volumes – people cause",
+    "Incompatible systems that require data to be manually keyed – process cause"
+   ],
+   "answer": 0,
+   "explanation": "The undetected error due to lack of an effective control procedure is the process cause; mis-keying is a people cause, incompatibility a system cause and volume pressure an event cause."
+  },
+  {
+   "id": "C04-017",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "In the incorrect data example, the chance of the problem occurring might be increased by the pressure of increasing volumes. How is this factor classified?",
+   "options": [
+    "An event cause",
+    "A people cause",
+    "A system cause",
+    "A process cause"
+   ],
+   "answer": 0,
+   "explanation": "The pressure of increasing volumes is described as the event cause, alongside the system, people and process causes in the same example."
+  },
+  {
+   "id": "C04-018",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following effects of incorrect data is an INDIRECT loss?",
+   "options": [
+    "Interest claims following a missed payment deadline",
+    "A mispriced transaction with the market moving against the trader",
+    "A failed transaction caused by the incorrect data",
+    "Damaged reputation resulting from incorrect documentation"
+   ],
+   "answer": 3,
+   "explanation": "Reputational damage from incorrect documentation is the indirect loss; failed transactions and late-spotted mispricing are direct losses."
+  },
+  {
+   "id": "C04-019",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which example does the workbook give of a direct loss when an incorrect data error is not spotted early enough?",
+   "options": [
+    "A client query system failing to improve the quality of client service",
+    "A transaction incorrectly priced with the market moving against the trader",
+    "Staff time lost while systems are unavailable during an outage",
+    "Regulatory censure leaving the firm temporarily unable to trade with its clients"
+   ],
+   "answer": 1,
+   "explanation": "If the error is not spotted early enough, a transaction may be incorrectly priced and the market may move against the trader, causing direct loss."
+  },
+  {
+   "id": "C04-020",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Delays and documentary omissions are often early warning signs of:",
+   "options": [
+    "Process weakness or a lack of appropriate controls",
+    "Overspending on the firm's strategic projects",
+    "Poor market liquidity in the instruments processed",
+    "An imminent Section 166 skilled person review by the regulator"
+   ],
+   "answer": 0,
+   "explanation": "The workbook describes delays and documentary omissions as often being early warning signs of process weakness or a lack of appropriate controls."
+  },
+  {
+   "id": "C04-021",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following are given as causes of delayed processing and documentary omissions?\nI. Increases in work volumes\nII. Too much change affecting the business\nIII. A lack of awareness of operational risk issues\nIV. Distributed denial-of-service (DDoS) attacks",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Work volume increases, too much change and a lack of awareness of operational risk issues are cited; DDoS attacks are listed under IT failures."
+  },
+  {
+   "id": "C04-022",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following is a DIRECT loss arising from delays in processing or omissions in documents?",
+   "options": [
+    "The opportunity cost of resources used elsewhere",
+    "Damaged reputation from incorrect documentation",
+    "Interest claims or financial penalties",
+    "Regulatory censure leading to an inability to trade"
+   ],
+   "answer": 2,
+   "explanation": "Interest claims or financial penalties are the direct losses; damaged reputation from incorrect documentation is the indirect loss."
+  },
+  {
+   "id": "C04-023",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following does the workbook give as reasons why a firm may inadvertently transgress regulations?\nI. Incorrect interpretation of the requirements\nII. A lack of adequate people, processes or systems\nIII. A deliberate decision to ignore a regulator's guidance",
+   "options": [
+    "I and II only",
+    "I only",
+    "I, II and III",
+    "II and III only"
+   ],
+   "answer": 0,
+   "explanation": "Inadvertent transgression results from incorrect interpretation or inadequate people, processes or systems; a deliberate decision would not be inadvertent."
+  },
+  {
+   "id": "C04-024",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following is NOT given as an example of how a firm might breach its regulatory obligations?",
+   "options": [
+    "Reporting deadlines being missed",
+    "A competitor bringing an intellectual property claim",
+    "Reports being submitted incorrectly",
+    "Limits being exceeded"
+   ],
+   "answer": 1,
+   "explanation": "Missed deadlines, incorrect reports and exceeded limits are the regulatory examples; a competitor's intellectual property claim is an example of unforeseen litigation."
+  },
+  {
+   "id": "C04-025",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following is an INDIRECT loss arising from regulatory non-compliance?",
+   "options": [
+    "Interest claims arising from a missed funding deadline",
+    "Fines or penalties imposed on the firm by its regulator",
+    "Regulatory censure causing damaged reputation or inability to trade",
+    "Direct loss caused by transactions that fail to settle"
+   ],
+   "answer": 2,
+   "explanation": "Fines or penalties are the direct loss from non-compliance; the indirect loss comes through regulatory censure leading to damaged reputation or inability to trade."
+  },
+  {
+   "id": "C04-026",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "How does the workbook describe projects?",
+   "options": [
+    "Controls designed to detect operational errors",
+    "Rules and guidelines enforced by the regulator",
+    "Packages of work that deliver a defined change",
+    "Routine business-as-usual processing activities"
+   ],
+   "answer": 2,
+   "explanation": "Projects are packages of work that deliver a defined change, usually as part of an integrated programme."
+  },
+  {
+   "id": "C04-027",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "The design and implementation of a new system capable of processing ten times the volume of business with lower risk and for the same cost is an example of:",
+   "options": [
+    "A small, tactical project",
+    "A business-as-usual control",
+    "A large, strategic project",
+    "A regulatory change programme"
+   ],
+   "answer": 2,
+   "explanation": "The workbook gives this as a large, strategic project that would involve people, process or system aspects."
+  },
+  {
+   "id": "C04-028",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "How does the workbook characterise a project to design and implement a client query system to improve the quality of client service?",
+   "options": [
+    "It may vary from a small project in one area to a strategic one involving several departments",
+    "It is always a small, tactical project confined to a single area of operation",
+    "It is not treated as a project, since it does not deliver a defined change",
+    "It is always a large, strategic project because it affects every client and department of the firm"
+   ],
+   "answer": 0,
+   "explanation": "The client query system is given as an example that may vary in size from a small project in one area to a more strategic project involving a number of departments."
+  },
+  {
+   "id": "C04-029",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "In the workbook's examples of projects, what is the purpose of the management training programme?",
+   "options": [
+    "To allow the firm to process ten times the volume for the same cost",
+    "To give middle managers greater autonomy and better decision-making powers",
+    "To support a cultural change to a more consensual style of management",
+    "To help improve the quality of service provided to the firm's clients"
+   ],
+   "answer": 2,
+   "explanation": "The management training programme supports a cultural change to a more consensual management style; greater autonomy for middle managers is the aim of the new organisational structure."
+  },
+  {
+   "id": "C04-030",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "A firm designs and implements a new organisational structure. According to the workbook's project examples, what is it intended to provide?",
+   "options": [
+    "Lower risk processing of a much higher volume of business",
+    "Greater autonomy and better decision-making for middle managers",
+    "Segregation of duties between front and back office functions",
+    "A cultural change to a more consensual style of management"
+   ],
+   "answer": 1,
+   "explanation": "The new organisational structure example aims to provide greater autonomy and better decision-making for middle managers."
+  },
+  {
+   "id": "C04-031",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Project risk is the risk that the failure, or partial failure, of a project to meet its objectives leads to:",
+   "options": [
+    "Market losses, credit losses and funding costs",
+    "Financial loss, lost opportunity and resource costs",
+    "Reputational damage, data loss and system outages",
+    "Regulatory fines, staff demotivation and litigation"
+   ],
+   "answer": 1,
+   "explanation": "Project risk is defined as failure, or partial failure, to meet objectives leading to financial loss, lost opportunity and resource costs."
+  },
+  {
+   "id": "C04-032",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following explain why undertaking a project and assuming project risk can be significant?\nI. Projects can overlap several areas\nII. Projects can take significant time\nIII. Projects can require a great deal of resources to implement\nIV. Projects must always be outsourced to third-party providers",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Project risk can be significant because projects overlap several areas, take significant time and need a great deal of resources; outsourcing is not mentioned."
+  },
+  {
+   "id": "C04-033",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following is a DIRECT loss arising from project mismanagement?",
+   "options": [
+    "The resources not being used more effectively elsewhere",
+    "The project destabilising day-to-day operations",
+    "Cancelling a project midway through its life",
+    "The project belonging to an uncoordinated change programme"
+   ],
+   "answer": 2,
+   "explanation": "Cancelling a project midway is a direct loss; the other three are listed as indirect losses."
+  },
+  {
+   "id": "C04-034",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following is an INDIRECT loss arising from project mismanagement?",
+   "options": [
+    "Setting up further projects to remedy an inadequate solution",
+    "Using more management time to get a delayed project back on course",
+    "Project delays creating higher costs of operating the business",
+    "The project destabilising day-to-day operations"
+   ],
+   "answer": 3,
+   "explanation": "Destabilising day-to-day operations is an indirect loss; extra resources, higher operating costs from delays and remedial projects are direct losses."
+  },
+  {
+   "id": "C04-035",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Line staff are heavily involved in a major project, placing extra pressure on the business. Which knock-on events does the workbook say this can cause?\nI. Incorrect data\nII. Delayed processing and documentary omissions\nIII. Deterioration in client service\nIV. Distributed denial-of-service attacks",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 1,
+   "explanation": "Involving line staff can cause incorrect data, delayed processing and documentary omissions or deteriorating client service, which then lead to financial loss."
+  },
+  {
+   "id": "C04-036",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "A firm is running many projects at once as part of a change programme that is poorly coordinated and inadequately controlled. Which risk does the workbook highlight in this situation?",
+   "options": [
+    "The projects will automatically be classed as large and strategic",
+    "The firm will be subject to a Section 166 skilled person review by the regulator",
+    "Each project will reduce people risk but increase system risk",
+    "The sum total of all projects may be beyond the capacity of the business"
+   ],
+   "answer": 3,
+   "explanation": "An uncoordinated or inadequately controlled change programme is an indirect loss source because the sum total of projects may exceed the capacity of the business."
+  },
+  {
+   "id": "C04-037",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Fraud committed by persons outside the organisation is referred to as:",
+   "options": [
+    "Third-party litigation",
+    "Conduct risk",
+    "Internal fraud",
+    "External fraud"
+   ],
+   "answer": 3,
+   "explanation": "Fraud and theft from within the organisation is internal fraud; by persons outside it is external fraud."
+  },
+  {
+   "id": "C04-038",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "In the workbook's discussion of fraud and theft, the dishonesty of the fraudster and a weakness in process or system design that creates opportunity are classified respectively as:",
+   "options": [
+    "An external event and a system cause",
+    "A people cause and a process cause",
+    "A process cause and a people cause",
+    "A people cause and an external event"
+   ],
+   "answer": 1,
+   "explanation": "The fraudster's dishonesty is the people cause and the design weakness giving the opportunity is the process cause."
+  },
+  {
+   "id": "C04-039",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "For fraud and theft to occur, the workbook states that there must be:",
+   "options": [
+    "An external event",
+    "Opportunity",
+    "Collusion",
+    "A system failure"
+   ],
+   "answer": 1,
+   "explanation": "There must be opportunity, which is usually the result of an operational issue."
+  },
+  {
+   "id": "C04-040",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "A single employee can amend client bank account details stored in the system and also authorise the release of payments. Which control does the workbook link to preventing this kind of exposure?",
+   "options": [
+    "Appointing a skilled person under a Section 166 review",
+    "Straight-through processing of all outgoing client payments",
+    "Reporting of near misses through regularly supplied management information",
+    "Segregation of duties between front and back office functions"
+   ],
+   "answer": 3,
+   "explanation": "End-to-end authority over client payments greatly increases the opportunity for fraud, which is a main reason for segregation of duties between front and back office."
+  },
+  {
+   "id": "C04-041",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "What are the potential effects of fraud and theft?",
+   "options": [
+    "Indirect loss only, as the stolen assets are normally recovered",
+    "Direct loss from interest claims and indirect loss of future projects",
+    "Direct loss through regulatory fines and indirect loss of staff time",
+    "Direct loss from the crime and indirect loss from adverse publicity"
+   ],
+   "answer": 3,
+   "explanation": "Fraud and theft cause direct loss as a result of the crime and indirect loss due to adverse publicity damaging reputation."
+  },
+  {
+   "id": "C04-042",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Unforeseen litigation is described as an aspect of:",
+   "options": [
+    "Market risk",
+    "Project risk",
+    "Credit risk",
+    "Legal risk"
+   ],
+   "answer": 3,
+   "explanation": "The workbook states that unforeseen litigation is an aspect of legal risk."
+  },
+  {
+   "id": "C04-043",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following are given as examples of situations in which a firm may face unforeseen litigation?\nI. Ambiguity about the level of service expected from an outsourced partner\nII. A competitor's claim relating to intellectual property\nIII. An employee grievance over health and safety\nIV. A regulator imposing a fine for a missed reporting deadline",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I, II, III and IV",
+    "I, II and III only"
+   ],
+   "answer": 3,
+   "explanation": "Contractual ambiguities with providers or outsourced partners, competitor claims and employee grievances are listed; a regulatory fine is an effect of non-compliance, not litigation."
+  },
+  {
+   "id": "C04-044",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Employee litigation may result from grievances involving each of the following EXCEPT:",
+   "options": [
+    "Intellectual property",
+    "Employee contracts",
+    "Health and safety",
+    "Equal opportunities"
+   ],
+   "answer": 0,
+   "explanation": "Employee grievances listed are equal opportunities, health and safety, compensation and employee contracts; intellectual property is cited for litigation by competitors."
+  },
+  {
+   "id": "C04-045",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "What is the direct loss associated with unforeseen litigation?",
+   "options": [
+    "Potentially large compensation and legal bills from losing a lawsuit",
+    "The effects of adverse publicity on the reputation of the firm with its clients",
+    "Fines or penalties imposed by the firm's regulator",
+    "Time spent by staff who are unable to proceed with their work"
+   ],
+   "answer": 0,
+   "explanation": "Direct loss is large compensation and legal bills from losing a lawsuit; adverse publicity is the indirect loss."
+  },
+  {
+   "id": "C04-046",
+   "level": "intermediate",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which statement about the causes of technology failures is correct?",
+   "options": [
+    "They arise only from cyber attacks by outside parties",
+    "Some are within the firm's control and some are not",
+    "None are within the firm's control as they are external",
+    "All are within the firm's control and so are avoidable"
+   ],
+   "answer": 1,
+   "explanation": "Technology failures can occur for many reasons, some within the firm's control and some not."
+  },
+  {
+   "id": "C04-047",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Each of the following is given as an example of an information technology failure EXCEPT:",
+   "options": [
+    "Back-up power systems not working",
+    "An ambiguous clause inserted into a contract",
+    "Systems becoming obsolete or insufficient",
+    "Over usage or overloading of systems"
+   ],
+   "answer": 1,
+   "explanation": "An ambiguous contract clause is the event in the workbook's unexpected litigation example; the others are listed IT failures."
+  },
+  {
+   "id": "C04-048",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "How does the workbook describe the number of system dependencies as a business adopts new interconnected systems?",
+   "options": [
+    "It grows in a linear way",
+    "It grows exponentially",
+    "It falls as systems are integrated",
+    "It stays broadly constant"
+   ],
+   "answer": 1,
+   "explanation": "The number of system dependencies grows exponentially as the business adopts new interconnected systems."
+  },
+  {
+   "id": "C04-049",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "A firm upgrades one of several interrelated systems. What risk does the workbook highlight?",
+   "options": [
+    "The upgrade may affect communications and compatibility with other systems, internally and externally",
+    "The upgrade will affect compatibility with other internal systems only, and not with any external systems",
+    "The upgrade will reduce dependencies, as upgraded systems no longer rely on one another",
+    "The upgrade will affect only the system upgraded, as interrelated systems run independently"
+   ],
+   "answer": 0,
+   "explanation": "Upgrades to one system may affect communications and compatibility with other systems, both internally and externally."
+  },
+  {
+   "id": "C04-050",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "According to the workbook, what may happen if a financial services firm fails to plan ahead for systems that can handle its transaction volumes?",
+   "options": [
+    "It will reduce system risk but greatly increase its people risk",
+    "It may harm customers and put the firm into regulatory non-compliance",
+    "It will only cause a near miss, as the firm's controls will detect the problem in time",
+    "It may lead to employee litigation over health and safety issues"
+   ],
+   "answer": 1,
+   "explanation": "Failure to plan for volumes may harm customers and also put the firm into regulatory non-compliance."
+  },
+  {
+   "id": "C04-051",
+   "level": "advanced",
+   "section": "1. The Causes and Impacts of Operational Risk",
+   "question": "Which of the following is listed as an INDIRECT loss arising from technology failures?",
+   "options": [
+    "Interest claims following a missed funding deadline",
+    "Time spent by staff who are unable to proceed with their responsibilities",
+    "Fines or penalties imposed by the regulator following the failure of systems",
+    "Compensation and legal bills from losing a lawsuit"
+   ],
+   "answer": 1,
+   "explanation": "For technology failures, fines or penalties are direct loss, while staff time lost and adverse publicity are indirect losses."
+  },
+  {
+   "id": "C04-052",
+   "level": "intermediate",
+   "section": "2. The Impact of Operational Risk",
+   "question": "As with market and credit risk, the ultimate effect or impact of operational risk being realised is:",
+   "options": [
+    "Financial loss",
+    "System failure",
+    "Regulatory censure",
+    "Staff demotivation"
+   ],
+   "answer": 0,
+   "explanation": "The ultimate effect of operational risk being realised is financial loss, which can be direct or indirect."
+  },
+  {
+   "id": "C04-053",
+   "level": "intermediate",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Indirect loss is sometimes referred to as:",
+   "options": [
+    "Remedial loss",
+    "Residual loss",
+    "Expected loss",
+    "Consequential loss"
+   ],
+   "answer": 3,
+   "explanation": "The workbook states that indirect loss is sometimes referred to as consequential loss."
+  },
+  {
+   "id": "C04-054",
+   "level": "intermediate",
+   "section": "2. The Impact of Operational Risk",
+   "question": "How does the workbook define direct loss?",
+   "options": [
+    "The loss of client opinion of a firm's integrity following adverse publicity",
+    "The direct financial costs or penalty a firm incurs as a result of a risk being realised",
+    "The cost of re-allocating staff away from profitable activities in order to correct the problem",
+    "Any loss that would have occurred had preventative controls failed or been inadequate"
+   ],
+   "answer": 1,
+   "explanation": "Direct loss is the direct financial costs or penalty incurred as a result of a risk being realised."
+  },
+  {
+   "id": "C04-055",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Which of the following are given as sources of direct loss?\nI. Claims for damages for failure to meet contractual obligations\nII. Loss of income from transaction fees, direct fees and commissions\nIII. Corrections to profit and loss due to mistakes in booking\nIV. Re-allocating staff from profitable activities to correct a problem",
+   "options": [
+    "I and III only",
+    "I, II, III and IV",
+    "I, II and III only",
+    "II, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "I to III are on the direct loss list; re-allocating staff from profitable activities is given as an example of indirect loss."
+  },
+  {
+   "id": "C04-056",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Each of the following is listed as a source of direct loss EXCEPT:",
+   "options": [
+    "Compensating client loss arising from poor conduct risk outcomes",
+    "Penalties arising from the revocation of licences",
+    "Loss of assets or cash through unenforceable contracts",
+    "Client dissatisfaction causing the loss of future business"
+   ],
+   "answer": 3,
+   "explanation": "Client dissatisfaction leading to lost future business is a reputational, indirect loss; the others are on the direct loss list."
+  },
+  {
+   "id": "C04-057",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "A firm discovers that a trade was booked at the wrong price and has to make a correction to its profit and loss account. How would the workbook classify this?",
+   "options": [
+    "An indirect loss",
+    "A direct loss",
+    "A near miss",
+    "A reputational risk"
+   ],
+   "answer": 1,
+   "explanation": "Corrections to P&L due to mistakes in booking are listed as a source of direct loss."
+  },
+  {
+   "id": "C04-058",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "To fix an operational weakness, a firm moves experienced staff off revenue-generating work for several weeks. How is the cost of this best classified?",
+   "options": [
+    "As project risk",
+    "As a near miss",
+    "As an indirect loss",
+    "As a direct loss"
+   ],
+   "answer": 2,
+   "explanation": "Indirect loss may arise from remedial costs such as re-allocating staff from profitable activities to help correct the problem."
+  },
+  {
+   "id": "C04-059",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Which statement correctly reflects how the workbook treats the costs of rectifying an operational weakness?",
+   "options": [
+    "All remedial costs are indirect loss, because they arise after the operational risk event has occurred",
+    "Direct remedial or litigation costs are direct loss; re-allocating staff from profitable work is indirect loss",
+    "All remedial costs are direct loss, because they are incurred directly as a result of the operational risk being realised",
+    "Direct remedial or litigation costs are indirect loss; re-allocating staff from profitable work is direct loss"
+   ],
+   "answer": 1,
+   "explanation": "The direct loss list includes the associated direct remedial or litigation costs, while indirect loss includes remedial costs such as re-allocating staff from profitable activities."
+  },
+  {
+   "id": "C04-060",
+   "level": "intermediate",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Reputational damage, which can influence client opinion of the integrity of a financial institution, is known as:",
+   "options": [
+    "Legal risk",
+    "Conduct risk",
+    "Reputational risk",
+    "Project risk"
+   ],
+   "answer": 2,
+   "explanation": "The workbook refers to reputational damage as reputational risk."
+  },
+  {
+   "id": "C04-061",
+   "level": "intermediate",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Why does reputational damage matter to a financial institution?",
+   "options": [
+    "Client opinion of its integrity is a major factor in its competitiveness and success",
+    "It prevents the firm from segregating front and back office duties",
+    "It is the only form of operational risk loss that a regulator will penalise a firm for",
+    "It is always classed as a direct loss in the firm's profit and loss account"
+   ],
+   "answer": 0,
+   "explanation": "Reputational risk can influence client opinion of the institution's integrity, a major factor in its competitiveness and success."
+  },
+  {
+   "id": "C04-062",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Which of the following are given as examples of perceived malpractice that can damage a firm's reputation?\nI. Inflating commissions\nII. Mis-selling\nIII. Concealing losses\nIV. Being associated with criminals",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "I, II, III and IV",
+    "II, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Inflating commissions, mis-selling, concealing losses and accounting irregularities are perceived malpractice; association with criminals falls under adverse publicity from a lack of client suitability."
+  },
+  {
+   "id": "C04-063",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Adverse publicity due to a lack of client suitability refers to a firm:",
+   "options": [
+    "Selling clients products that are unsuitable for them",
+    "Failing to respond to client complaints in a timely way",
+    "Having accounting irregularities identified in its records",
+    "Being associated with criminals, notoriety or scandal"
+   ],
+   "answer": 3,
+   "explanation": "Lack of client suitability means being associated with criminals, notoriety or scandal; mis-selling and accounting irregularities are classed as perceived malpractice."
+  },
+  {
+   "id": "C04-064",
+   "level": "intermediate",
+   "section": "2. The Impact of Operational Risk",
+   "question": "According to the workbook, what can result from not responding to client complaints in a timely manner?",
+   "options": [
+    "Further complaints requiring additional resources to resolve",
+    "A requirement to run a new large strategic project",
+    "The immediate loss of all of the firm's existing clients",
+    "An automatic revocation of the firm's licences to operate"
+   ],
+   "answer": 0,
+   "explanation": "Slow complaint handling leads to further complaints that need additional resources to resolve."
+  },
+  {
+   "id": "C04-065",
+   "level": "intermediate",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Client dissatisfaction can result in the loss of:",
+   "options": [
+    "Regulatory licences and transaction fees",
+    "Existing clients only, not future business",
+    "Future business only, not existing clients",
+    "Existing clients and future business opportunities"
+   ],
+   "answer": 3,
+   "explanation": "The workbook says client dissatisfaction results in loss of not only existing clients but also future business opportunities."
+  },
+  {
+   "id": "C04-066",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "A firm faces enforcement action from its regulator over its protection of client money and assets. Which of the following are DIRECT losses in the workbook's example?\nI. The cost of appointing a skilled person under a Section 166 review\nII. The cost of the regulatory fine\nIII. The cost of implementing new systems\nIV. The loss of future business as a result of the enforcement action",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "explanation": "The skilled person, fine and new systems costs are direct losses; loss of future business is listed as an indirect loss."
+  },
+  {
+   "id": "C04-067",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "In the workbook's example of enforcement action over client money and assets, which of the following is an INDIRECT loss?",
+   "options": [
+    "The cost of implementing new systems",
+    "Loss of productivity due to staff demotivation",
+    "The cost of the regulatory fine imposed",
+    "The cost of appointing a skilled person"
+   ],
+   "answer": 1,
+   "explanation": "Loss of productivity from staff demotivation is an indirect loss, along with the prolonged resource cost of rectification and loss of future business."
+  },
+  {
+   "id": "C04-068",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Following enforcement action, a firm spends many months reviewing and rectifying the process weakness concerned. In the workbook's example, how is this resource cost classified?",
+   "options": [
+    "As a near miss",
+    "As a non-financial impact only",
+    "As an indirect loss",
+    "As a direct loss"
+   ],
+   "answer": 2,
+   "explanation": "The resource cost in reviewing and rectifying the process weakness over a prolonged period is listed among the indirect losses."
+  },
+  {
+   "id": "C04-069",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "The workbook notes that impacts which seem non-financial may ultimately lead to a financial consequence. In its example, a lack of morale leads to a loss of productivity which could in turn result in:",
+   "options": [
+    "A Section 166 skilled person review and a regulatory fine",
+    "Corrections to profit and loss due to mistakes in booking",
+    "Employee litigation over equal opportunities and employee contracts",
+    "Failing to attract new clients or having to hire additional staff"
+   ],
+   "answer": 3,
+   "explanation": "Lower morale reduces productivity, which could result in failing to attract new clients or having to hire additional staff."
+  },
+  {
+   "id": "C04-070",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Which statement about indirect loss is correct?",
+   "options": [
+    "It never results in an eventual financial cost",
+    "It is limited to the firm's regulatory fines",
+    "It is limited to non-financial impacts on the firm",
+    "It can have both financial and non-financial impacts"
+   ],
+   "answer": 3,
+   "explanation": "Indirect loss can have both financial and non-financial impacts, such as reputational damage."
+  },
+  {
+   "id": "C04-071",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "A settlement team misses a funding deadline and the counterparty makes an interest claim against the firm. Which risk event and type of effect does this represent?",
+   "options": [
+    "Incorrect data; an indirect loss",
+    "Delayed processing; a direct loss",
+    "Regulatory non-compliance; a direct loss",
+    "Delayed processing; an indirect loss"
+   ],
+   "answer": 1,
+   "explanation": "A missed payment or funding deadline resulting in interest claims is the direct loss effect of delayed processing."
+  },
+  {
+   "id": "C04-072",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "A regulator censures a firm and it is temporarily unable to trade. Which risk event and type of effect does this represent?",
+   "options": [
+    "Unforeseen litigation; an indirect loss",
+    "Technology failure; a direct loss",
+    "Regulatory non-compliance; an indirect loss",
+    "Regulatory non-compliance; a direct loss"
+   ],
+   "answer": 2,
+   "explanation": "For regulatory non-compliance, fines or penalties are direct loss, while regulatory censure leading to damaged reputation or inability to trade is indirect loss."
+  },
+  {
+   "id": "C04-073",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Which pairing of risk event and effect matches the workbook's table of effects?",
+   "options": [
+    "Technology failures – time spent by staff unable to proceed with their work",
+    "Fraud and theft – large compensation and legal bills resulting from losing a lawsuit",
+    "Incorrect data – regulatory censure resulting in an inability to trade",
+    "Unforeseen litigation – direct loss through regulatory fines or penalties"
+   ],
+   "answer": 0,
+   "explanation": "Staff time lost is an indirect effect of technology failures. Legal bills belong to litigation, fines to non-compliance and technology failures, and censure to non-compliance."
+  },
+  {
+   "id": "C04-074",
+   "level": "intermediate",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Chapter 1 of the workbook, referred to in this chapter, defines risk as:",
+   "options": [
+    "The loss incurred by a firm after a risk event has been realised in full",
+    "The certainty of loss arising from inadequate processes, people, systems and external events",
+    "The chance or possibility of damages, loss, injury or other adverse consequences",
+    "The variability of a firm's earnings relative to its market and credit exposures"
+   ],
+   "answer": 2,
+   "explanation": "Risk is defined as 'the chance or possibility of damages, loss, injury or other adverse consequences'."
+  },
+  {
+   "id": "C04-075",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Which statement correctly distinguishes a risk event from a risk effect?",
+   "options": [
+    "The risk event is the loss event that occurs; the risk effect is the loss the firm incurs",
+    "The risk effect is the loss event that occurs; the risk event is the loss the firm incurs",
+    "The risk event is the root cause of a loss; the risk effect is the control that failed to operate",
+    "The risk event is a potential loss; the risk effect is a loss that has been avoided"
+   ],
+   "answer": 0,
+   "explanation": "For risk to crystallise there must be a risk event, which is essentially the loss event; the risk effect is the loss incurred by the firm."
+  },
+  {
+   "id": "C04-076",
+   "level": "intermediate",
+   "section": "2. The Impact of Operational Risk",
+   "question": "In the workbook's example of data stored in the system incorrectly, what is the event?",
+   "options": [
+    "Traders incorrectly inputting trade details into their systems",
+    "Weak monitoring of open option positions and exercise events",
+    "An error in a credit model allowing a client to exceed its limit",
+    "An ambiguous clause being inserted into a client contract"
+   ],
+   "answer": 0,
+   "explanation": "The event is traders incorrectly inputting trade details; the other options belong to the litigation, non-compliance and delayed processing examples."
+  },
+  {
+   "id": "C04-077",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "In the workbook's example of data stored in the system incorrectly, what is the root cause?",
+   "options": [
+    "Process (mistranslation of the business requirements)",
+    "People (carelessness), compounded by process (the complexity of the job)",
+    "Technology (complex systems) and/or people (lack of training)",
+    "Weak process and controls over open option positions"
+   ],
+   "answer": 2,
+   "explanation": "The root cause is technology (complex systems) and/or people (lack of training)."
+  },
+  {
+   "id": "C04-078",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "In the example of data stored incorrectly, the effects include possible knock-on effects if the failed trade is part of:",
+   "options": [
+    "A structured product or hedge",
+    "An outsourced service agreement",
+    "A client query system project",
+    "A Section 166 skilled person review"
+   ],
+   "answer": 0,
+   "explanation": "Effects include financial loss from the failed trade, possible knock-on effects if the trade is part of a structured product or hedge, and reputational damage."
+  },
+  {
+   "id": "C04-079",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "In the workbook's root cause, event and impact examples, an ambiguous clause inserted into a contract is the event for which operational risk?",
+   "options": [
+    "Regulatory non-compliance",
+    "Incorrect data",
+    "Delayed processing",
+    "Unexpected litigation"
+   ],
+   "answer": 3,
+   "explanation": "The ambiguous contract clause is the event in the unexpected litigation example, leading to contention of the contract by a client or third party."
+  },
+  {
+   "id": "C04-080",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "In the unexpected litigation example, the root cause is given as:",
+   "options": [
+    "Technology (complex trading systems) and/or people (a lack of training in data entry)",
+    "External events (competitor intellectual property claims) compounded by systems",
+    "People (lack of training or carelessness), compounded by process (complexity of the job)",
+    "Technology (poor model design) or process (mistranslated business requirements)"
+   ],
+   "answer": 2,
+   "explanation": "The root cause of the ambiguous clause is people (lack of training or carelessness), compounded by process (the complexity of the job)."
+  },
+  {
+   "id": "C04-081",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "In the regulatory non-compliance example, an error in a credit model results in a client exceeding its credit limit. What root cause does the workbook give?",
+   "options": [
+    "Weak process and controls in identifying and monitoring open positions and exercise events",
+    "Technology (complex systems) and/or people (lack of training)",
+    "Technology (poor model design) or process (mistranslated business requirements)",
+    "People (lack of training or carelessness), compounded by job complexity"
+   ],
+   "answer": 2,
+   "explanation": "The root cause is either technology (a poor design of the model) or process (mistranslation of the business requirements when developing the model)."
+  },
+  {
+   "id": "C04-082",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "In the credit model example, what effects does the workbook identify?",
+   "options": [
+    "Financial loss from not exercising an in-the-money option before its expiry date",
+    "A potentially larger-than-expected loss if the client defaults, and regulatory penalties",
+    "Litigation costs and an inability to claim profits after a contract is contested by a client",
+    "Interest claims on a failed trade and knock-on effects on a related hedge"
+   ],
+   "answer": 1,
+   "explanation": "Effects are a potentially larger-than-expected loss if the client defaults and financial penalties from regulators, with consequential reputational damage."
+  },
+  {
+   "id": "C04-083",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "In the delayed processing example, a firm suffers a financial loss by failing to exercise an in-the-money option. What is the root cause?",
+   "options": [
+    "Weak process and controls in identifying and monitoring open option positions and exercise events",
+    "Technology, in the form of complex systems, and people, through a lack of training on those systems",
+    "Technology, through a poorly designed credit model that allowed a client to exceed its credit limit",
+    "People carelessness compounded by the complexity of the job when drafting the option contract"
+   ],
+   "answer": 0,
+   "explanation": "The root cause is weak process and controls in identifying and monitoring open option positions and exercise events."
+  },
+  {
+   "id": "C04-084",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Why does the workbook say it is necessary to identify the root cause of a risk?",
+   "options": [
+    "To calculate the amount of the regulatory fine that the firm will have to pay",
+    "To decide whether the loss should be recorded as direct or indirect loss",
+    "To determine which individual member of staff should be disciplined for the event",
+    "To be able to identify appropriate controls later in the risk management cycle"
+   ],
+   "answer": 3,
+   "explanation": "Identifying the root cause is required to identify appropriate controls later in the risk management cycle."
+  },
+  {
+   "id": "C04-085",
+   "level": "advanced",
+   "section": "2. The Impact of Operational Risk",
+   "question": "Identifying the risk effects involves recognising the negative impacts on the business. Which of the following types of impact does the workbook mention?\nI. Financial\nII. Reputational\nIII. Operational (ie, reduced capacity)\nIV. Loss of future customers",
+   "options": [
+    "I and II only",
+    "I, II, III and IV",
+    "I, II and IV only",
+    "I, II and III only"
+   ],
+   "answer": 1,
+   "explanation": "Risk effects could be financial, reputational, operational (reduced capacity) or result in the loss of future customers."
+  },
+  {
+   "id": "C04-086",
+   "level": "intermediate",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "What is a near miss in an operational risk context?",
+   "options": [
+    "A risk event that produced a loss below the firm's internal reporting threshold",
+    "A risk event that occurred but did not result in an actual loss",
+    "A loss that was later recovered in full from an insurer",
+    "A risk event whose loss was never reported to management"
+   ],
+   "answer": 1,
+   "explanation": "A near miss is where a risk event has occurred but did not result in an actual loss, ie, the risk effects were not realised."
+  },
+  {
+   "id": "C04-087",
+   "level": "intermediate",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "According to the workbook, a risk event can either:",
+   "options": [
+    "Deliver an actual loss only, or be a near miss",
+    "Deliver an actual gain only, or be a root cause",
+    "Be a root cause, an event or a near miss only",
+    "Deliver an actual loss or gain, or be a near miss"
+   ],
+   "answer": 3,
+   "explanation": "A risk event can either deliver an actual loss or gain or it could be a near miss."
+  },
+  {
+   "id": "C04-088",
+   "level": "advanced",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "Which of the following could represent a near miss?\nI. An event that would have occurred had preventative control measures failed or been inadequate\nII. An event that caused no loss because detective controls operated successfully\nIII. An event where a loss was avoided simply by luck or chance",
+   "options": [
+    "II only",
+    "I and II only",
+    "I, II and III",
+    "II and III only"
+   ],
+   "answer": 2,
+   "explanation": "All three are described: preventative controls working, detective controls operating successfully, or loss avoided by luck or chance."
+  },
+  {
+   "id": "C04-089",
+   "level": "advanced",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "A trader inputs a trade with the wrong price. An operational control system identifies the error, which is investigated, corrected and reconciled without any loss. How should this be treated?",
+   "options": [
+    "As a near miss",
+    "As outside operational risk",
+    "As an indirect loss event",
+    "As a direct loss event"
+   ],
+   "answer": 0,
+   "explanation": "This is the workbook's example of a near miss: the risk event occurred but controls prevented any resulting loss."
+  },
+  {
+   "id": "C04-090",
+   "level": "advanced",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "An incorrect payment instruction is never executed, not because any control caught it, but because the receiving system happened to be offline. Which statement is correct?",
+   "options": [
+    "It need not be recorded, as no actual control has failed",
+    "It is an actual loss event, because the instruction was wrong",
+    "It is a near miss, as a loss may be avoided simply by luck",
+    "It is not a near miss, because no control actually operated"
+   ],
+   "answer": 2,
+   "explanation": "A near miss can arise where a loss was avoided simply by luck or chance; no control needs to have operated."
+  },
+  {
+   "id": "C04-091",
+   "level": "advanced",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "How should the recording, resolution, reporting and escalation of near misses be handled?",
+   "options": [
+    "Only once a similar event later results in an actual financial loss",
+    "Broadly following the same process as any other operational risk event",
+    "Separately by the front office, outside the operational risk process",
+    "Using a simplified process, because no actual loss has occurred in practice"
+   ],
+   "answer": 1,
+   "explanation": "Near misses should broadly follow the same process as any other operational risk event, even if no actual loss occurs."
+  },
+  {
+   "id": "C04-092",
+   "level": "advanced",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "When details of a near miss are reported to management, what does the workbook say must be provided?",
+   "options": [
+    "Only those incidents above a monetary threshold set by the risk committee",
+    "Only the names of the members of staff who were responsible for the error",
+    "The full details of the incident, so there is no misunderstanding of how it occurred",
+    "A summary of the loss figure only, since a detailed narrative of the incident is not required"
+   ],
+   "answer": 2,
+   "explanation": "The full details of the incident need to be provided so that there is no misunderstanding as to how the event actually occurred."
+  },
+  {
+   "id": "C04-093",
+   "level": "intermediate",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "The workbook suggests that a mechanism for reporting near misses may be incorporated in practice as part of:",
+   "options": [
+    "Regularly supplied management information (MI)",
+    "The firm's annual report and accounts",
+    "A Section 166 skilled person report",
+    "The firm's integrated project programme"
+   ],
+   "answer": 0,
+   "explanation": "Companies need a suitable reporting mechanism, which may be incorporated as part of regularly supplied management information."
+  },
+  {
+   "id": "C04-094",
+   "level": "advanced",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "Why is it important to record near misses in operational risk reporting mechanisms?\nI. They help give a complete overall picture of the incidence of risk and its resolution\nII. They provide a clear indicator of failed or inadequate controls\nIII. They give the opportunity to put controls in place before the event recurs\nIV. They are used to measure the direct loss the firm has incurred",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "I to III are the reasons given; by definition a near miss involves no actual loss, so it does not measure direct loss."
+  },
+  {
+   "id": "C04-095",
+   "level": "intermediate",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "Near-miss events provide a clear indicator of:",
+   "options": [
+    "The firm's market risk exposure",
+    "A lack of client suitability",
+    "The level of staff demotivation",
+    "Failed or inadequate controls"
+   ],
+   "answer": 3,
+   "explanation": "Near misses provide a clear indicator of failed or inadequate controls."
+  },
+  {
+   "id": "C04-096",
+   "level": "advanced",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "A manager argues that near misses need not be logged because the firm lost no money. Which response best reflects the workbook?",
+   "options": [
+    "Near misses should be recorded only if the error was detected by the firm's preventative controls",
+    "The manager is correct, because only events that deliver an actual loss or gain count as risk events to be logged",
+    "Near misses should be recorded only where they are later found to have caused an indirect loss",
+    "Near misses should be recorded as they help give a complete picture of risk and expose control weaknesses"
+   ],
+   "answer": 3,
+   "explanation": "Near misses should be recorded because they give a complete overall picture of the incidence of risk and indicate failed or inadequate controls."
+  },
+  {
+   "id": "C04-097",
+   "level": "advanced",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "In the definition of a near miss, which element was NOT realised?",
+   "options": [
+    "The risk event",
+    "The root cause",
+    "The risk effects",
+    "The control failure"
+   ],
+   "answer": 2,
+   "explanation": "In a near miss the risk event has occurred, but the risk effects (the loss) were not realised."
+  },
+  {
+   "id": "C04-098",
+   "level": "advanced",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "Which of the following statements about near misses is INCORRECT?",
+   "options": [
+    "A near miss means that no risk event actually occurred",
+    "A near miss should be reported to management in full",
+    "A near miss may arise because a loss was avoided by chance",
+    "A near miss may arise because detective controls worked"
+   ],
+   "answer": 0,
+   "explanation": "In a near miss the risk event has occurred; it is the loss that does not materialise."
+  },
+  {
+   "id": "C04-099",
+   "level": "intermediate",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "In the workbook's near-miss example involving a trade input with the wrong price, what identifies the error?",
+   "options": [
+    "The firm's regulator",
+    "An external auditor",
+    "The client concerned",
+    "An operational control system"
+   ],
+   "answer": 3,
+   "explanation": "In the example, an operational control system identifies the error and causes it to be investigated, corrected and reconciled."
+  },
+  {
+   "id": "C04-100",
+   "level": "advanced",
+   "section": "3. Near Miss Identification and Reporting",
+   "question": "Why does the workbook say companies need to establish a suitable mechanism for reporting near misses?",
+   "options": [
+    "To calculate indirect loss",
+    "To replace detective controls",
+    "To reduce regulatory fines",
+    "To avoid any misunderstandings"
+   ],
+   "answer": 3,
+   "explanation": "Companies need to establish a suitable reporting mechanism to avoid any misunderstandings about how the event occurred."
+  }
+ ]
+}
