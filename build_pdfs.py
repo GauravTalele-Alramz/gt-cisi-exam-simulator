@@ -4,6 +4,8 @@
 Needs Python Playwright (pip install playwright). It uses Playwright's own Chromium if installed
 (python -m playwright install chromium), otherwise the installed Chrome or Edge.
 
+An optional exams/<CODE>/notes/intro.html is placed before chapter 1 as an exam-wide front chapter.
+
 Run after editing any notes:   python build_pdfs.py        (all exams)
                                python build_pdfs.py TIM    (one exam)
 Then run python build.py so the app's download button picks the PDF up."""
@@ -48,13 +50,16 @@ def find_browser():
     return None
 
 
-def compose(meta, notes):
+def compose(meta, notes, intro=None):
     chapters = [c for c in meta["chapters"] if str(c["chapter"]) in notes]
     total = meta.get("totalQuestions") or sum(c.get("examWeight", 0) for c in meta["chapters"])
     toc = "".join(
         f'<li>{html.escape(c["title"])}<span class="w">~{c.get("examWeight", "?")} of {total} exam questions</span></li>'
         for c in chapters)
-    body = "".join(
+    if intro:   # optional notes/intro.html: exam-wide front chapter (strategy, blueprint), PDF only
+        toc = f'<li>Exam Strategy &amp; Blueprint<span class="w">read first</span></li>' + toc
+    body = (f'<section class="chapter"><div class="notes"><h2 class="notes-ch-title">Exam Strategy &amp; Blueprint</h2>{intro}</div></section>'
+            if intro else "") + "".join(
         f'<section class="chapter"><div class="notes"><h2 class="notes-ch-title">Chapter {c["chapter"]} &middot; '
         f'{html.escape(c["title"])}</h2>{notes[str(c["chapter"])]}</div></section>'
         for c in chapters)
@@ -93,8 +98,10 @@ def main(codes):
             if not notes:
                 print(f'{meta["code"]:>8}: no notes, skipped')
                 continue
+            intro_path = folder / "notes" / "intro.html"
+            intro = intro_path.read_text(encoding="utf-8") if intro_path.exists() else None
             tmp = folder / "notes" / "_book.html"
-            tmp.write_text(compose(meta, notes), encoding="utf-8")
+            tmp.write_text(compose(meta, notes, intro), encoding="utf-8")
             try:
                 page.goto(tmp.as_uri())
                 page.emulate_media(media="print")

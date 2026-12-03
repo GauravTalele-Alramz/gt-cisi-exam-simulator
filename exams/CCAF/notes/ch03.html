@@ -1,0 +1,352 @@
+<div class="numgrid">
+  <div class="n"><b>20% · ~12</b><span>exam weight · items out of 60</span></div>
+  <div class="n"><b>3</b><span>CLAUDE.md levels on the guide: user, project, directory</span></div>
+  <div class="n"><b>3</b><span>SKILL.md frontmatter keys: context: fork · allowed-tools · argument-hint</span></div>
+  <div class="n"><b>-p</b><span>--print: non-interactive mode, the fix for a hanging CI job</span></div>
+  <div class="n"><b>json + schema</b><span>--output-format json plus --json-schema for parseable CI output</span></div>
+  <div class="n"><b>paths:</b><span>glob frontmatter in .claude/rules/ for conditional loading</span></div>
+  <div class="n"><b>2–3</b><span>concrete input/output examples when prose is read inconsistently</span></div>
+  <div class="n"><b>/memory</b><span>first diagnostic: which memory files are loaded</span></div>
+  <div class="n"><b>Exit 2</b><span>a PreToolUse hook blocks the call (enforced, not advisory)</span></div>
+  <div class="n"><b>Scen. 2 · 4 · 5</b><span>Code Generation, Developer Productivity, Claude Code for CI</span></div>
+</div>
+
+<section class="ns">
+  <h3>Domain map: the reach question</h3>
+  <ul class="hy">
+    <li><b>Headline principle (P6): scope follows the sharing requirement.</b> Ask <b>who needs this, and how does it reach them?</b> Tasks 3.1, 3.2, 3.3 and 3.6 mostly come down to this one question.</li>
+    <li>Two sub-questions decide every configuration item: <b>(1) does it travel through git?</b> Repo files (<code>.claude/…</code>, root CLAUDE.md) do. Home-directory files (<code>~/.claude/…</code>) do not. <b>(2) When does it load?</b> Always (CLAUDE.md, <code>.claude/rules/</code> without <code>paths:</code>), when a matching file is touched (<code>.claude/rules/</code> with <code>paths:</code>), or when invoked (skill, command).</li>
+    <li><b>Answer from the exam guide, not the latest docs.</b> The guide (v1.0, July 2026) treats <b>commands and skills as two mechanisms in two directories</b>. Current docs merge them, so <code>commands/deploy.md</code> and <code>skills/deploy/SKILL.md</code> both give <code>/deploy</code>.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Path</th><th>What it is</th><th>Shared via git?</th></tr></thead>
+    <tbody>
+      <tr><td><code>~/.claude/CLAUDE.md</code></td><td>User memory: applies to every project on this machine</td><td>No</td></tr>
+      <tr><td><code>CLAUDE.md</code> or <code>.claude/CLAUDE.md</code></td><td>Project memory (the guide names both)</td><td>Yes</td></tr>
+      <tr><td><code>&lt;subdir&gt;/CLAUDE.md</code></td><td>Directory memory: loads when work touches that subtree</td><td>Yes</td></tr>
+      <tr><td><code>.claude/commands/&lt;name&gt;.md</code></td><td>Project slash command <code>/&lt;name&gt;</code></td><td>Yes</td></tr>
+      <tr><td><code>~/.claude/commands/</code></td><td>Personal commands</td><td>No</td></tr>
+      <tr><td><code>.claude/skills/&lt;name&gt;/SKILL.md</code></td><td>Project skill, with YAML frontmatter</td><td>Yes</td></tr>
+      <tr><td><code>~/.claude/skills/&lt;name&gt;/SKILL.md</code></td><td>Personal skill (give it a different name from any team skill)</td><td>No</td></tr>
+      <tr><td><code>.claude/rules/&lt;topic&gt;.md</code></td><td>Topic rules; add <code>paths:</code> to make them conditional</td><td>Yes</td></tr>
+      <tr><td><code>.mcp.json</code> (repo root)</td><td>Team MCP servers, using <code>${ENV_VAR}</code> for secrets</td><td>Yes</td></tr>
+      <tr><td><code>~/.claude.json</code></td><td>Personal or experimental MCP servers</td><td>No</td></tr>
+      <tr><td><code>.claude/settings.json</code></td><td>Project permissions and hooks (enforced)</td><td>Yes</td></tr>
+      <tr><td><code>.claude/settings.local.json</code></td><td>Your own settings for this repo (gitignored)</td><td>No</td></tr>
+    </tbody>
+  </table>
+  <figure class="dg"><figcaption>Figure 3.1: Configuration tiers, from organisation policy down to your own machine</figcaption>
+    <div class="tiers">
+      <div class="tier"><b>Managed (enterprise policy)</b><small>Cannot be overridden by anyone · from the docs, not a blueprint key</small></div>
+      <div class="tier"><b>User: ~/.claude/</b> CLAUDE.md · settings.json · commands · skills · rules · ~/.claude.json<small>Applies to all your projects · NOT in git · never reaches teammates or CI</small></div>
+      <div class="tier"><b>Project: repo</b> CLAUDE.md · .claude/settings.json · commands · skills · rules · .mcp.json<small>Committed · arrives with clone and pull · the only tier CI sees</small></div>
+      <div class="tier"><b>Directory and local</b> subdir CLAUDE.md (committed, loads on demand) · settings.local.json / CLAUDE.local.md (gitignored)<small>Most specific · CLAUDE.md files ADD to each other · settings follow precedence</small></div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li><b>CLAUDE.md files add together; none overrides another.</b> Broader files load first and more specific ones load later. Nothing is dropped, so if two levels contradict each other the result is <b>ambiguity, not an override</b>.</li>
+    <li><b>settings.json uses precedence</b> (docs): <b>managed &gt; CLI args &gt; local &gt; project &gt; user</b>. In permissions, <b>deny</b> is strongest, and a project rule cannot loosen a managed deny.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization</h3>
+  <ul class="hy">
+    <li><b>Hierarchy (guide):</b> user <code>~/.claude/CLAUDE.md</code>, project <code>CLAUDE.md</code> or <code>.claude/CLAUDE.md</code>, and directory (a CLAUDE.md in a subdirectory). They are read <b>together</b>; they do not compete.</li>
+    <li><b>The user level does not travel.</b> It is not in the repo, so clone, pull and the CI runner never see it. Symptom: <b>"works for the author, invisible to everyone else"</b> (a new hire or CI ignores the conventions), which means the content sits one level too high. Fix: <b>move it to project CLAUDE.md and commit it</b>.</li>
+    <li><b>CLAUDE.md loads on every invocation</b>, so its size costs tokens every time. That cost is the reason for the two modularity tools below.</li>
+    <li><b>@import (modularity):</b> syntax is <code>@path/to/file.md</code>, with no keyword. Each package's CLAUDE.md imports <b>only the standards its maintainers need</b> (e.g. web imports typescript.md and react.md; etl imports python.md, sql.md and security.md). A standard is written once, maintainers choose what to import, and no package carries another package's rules.</li>
+    <li>@import details (docs): relative paths resolve <b>from the file that contains the import</b>. Imports can nest up to <span class="kn">4 hops</span>. A path inside backticks is not imported. Imports are <b>expanded at launch</b>, so they <b>do not reduce context</b>.</li>
+    <li><b><code>.claude/rules/</code> without <code>paths:</code></b> splits one huge file into topic files (testing.md, api-conventions.md, deployment.md). They load <b>with the same standing as project CLAUDE.md</b>. Use this for <b>maintainability</b>: separate owners, fewer merge conflicts, smaller reviews.</li>
+    <li><b>/memory is the first move for diagnosis.</b> If behaviour differs between sessions or people with no code change, check which memory files are actually in scope before changing anything. (Docs also have <code>/context</code> for what loaded this session, but the guide names <b>/memory</b>, so answer /memory.)</li>
+    <li><b>CLAUDE.md is advisory context, not enforcement.</b> For "must never / must always", use a hook or a permission (see the enforcement boundary below).</li>
+    <li><code>CLAUDE.local.md</code> and the managed level are docs-only, <b>not blueprint keys</b>.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Problem stated</th><th>Answer</th></tr></thead>
+    <tbody>
+      <tr><td>New hire or CI does not get the conventions</td><td>Project CLAUDE.md, committed</td></tr>
+      <tr><td>Merge conflicts, review burden, unclear ownership</td><td><code>.claude/rules/</code> topic files (no paths:)</td></tr>
+      <tr><td>Each package needs a different subset of shared standards</td><td>Selective <b>@import</b> per package</td></tr>
+      <tr><td>Irrelevant conventions use up context, or the wrong section gets applied</td><td><code>paths:</code> scoping (3.3)</td></tr>
+      <tr><td>Inconsistent behaviour, cause unknown</td><td><b>/memory</b> first</td></tr>
+    </tbody>
+  </table>
+  <p><b>How it's tested → pick</b> the option whose scope matches who must receive the content and how. <b>Not</b> "each engineer copies it into ~/.claude" (manual and decays), not a CLAUDE.md in every subdirectory for a repo-wide need, not a skill for always-on context, and not a linter that cleans up afterwards.</p>
+  <div class="mnemonic"><div class="mn-word">TILDE STAYS HOME</div><p>Anything under <code>~/</code> lives in your home directory and never leaves it: not on clone, not on pull, not in CI. "Works on my machine only" means the config is in <code>~</code>.</p></div>
+  <div class="trap"><p><b>User scope offered as a team fix.</b> "Ask everyone to add it to their own ~/.claude/CLAUDE.md" sounds helpful, but it is a manual process with no updates and no enforcement, and the next hire hits the same bug. Also watch for the <b>invented</b> <code>.claude/config.json</code> with a <code>commands</code> array (official sample Q4 distractor). Learn the real paths.</p></div>
+</section>
+
+<section class="ns">
+  <h3>3.2 Create and configure custom slash commands and skills</h3>
+  <ul class="hy">
+    <li><b>Scope split (guide):</b> <code>.claude/commands/</code> is project scope, version-controlled, and <b>every developer gets it on clone or pull</b>. <code>~/.claude/commands/</code> is personal. The same split applies to skills.</li>
+    <li><b>Skills:</b> <code>.claude/skills/&lt;name&gt;/SKILL.md</code> with YAML frontmatter (<code>name</code>, <code>description</code>, plus the three tested keys).</li>
+    <li><b><code>context: fork</code></b> runs the skill in an <b>isolated sub-agent context</b>, so its output does not crowd the main conversation and only the result comes back. Use it for <b>verbose</b> skills (codebase analysis) and <b>exploratory</b> ones (brainstorming alternatives).</li>
+    <li><b><code>allowed-tools</code></b> sets which tools the skill can use. The guide frames it as a restriction, e.g. "limiting to file write operations to prevent destructive actions", or <code>Read, Grep, Glob</code> for an audit.</li>
+    <li><b><code>argument-hint</code></b> prompts the developer for a required parameter when the skill is invoked without it (e.g. <code>[package-path]</code>).</li>
+    <li>Docs call allowed-tools <i>pre-approval</i> and argument-hint an <i>autocomplete hint</i>: <b>answer with the guide's framing.</b></li>
+    <li>A forked skill <b>does not see the conversation history</b>; the SKILL.md body is the whole prompt. So fork only <b>skills that contain an actionable task</b>. A forked skill that holds only guidelines comes back with nothing useful.</li>
+    <li><b>Personal variant:</b> do not edit the team skill. Create <code>~/.claude/skills/commit-msg-ticket/</code> with a <b>different name</b> so it does not shadow the team's <code>/commit-msg</code>.</li>
+    <li><b>Skill or CLAUDE.md?</b> A <b>fact about the project</b> goes in CLAUDE.md (always loaded). A <b>procedure you perform</b> goes in a skill (on demand). A 31-step release runbook in CLAUDE.md costs tokens in every bug-fix session. A naming rule inside a skill silently never applies.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Stated defect</th><th>Fix</th></tr></thead>
+    <tbody>
+      <tr><td>Skill output floods the session and the main task gets lost</td><td><code>context: fork</code></td></tr>
+      <tr><td>Skill sometimes changes files it should not touch</td><td><code>allowed-tools</code></td></tr>
+      <tr><td>Developers invoke it without the parameter it needs</td><td><code>argument-hint</code></td></tr>
+      <tr><td>Skill's answer is wrong or low quality</td><td>None of these: it is a prompt-content (Domain 4) problem</td></tr>
+    </tbody>
+  </table>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th></th><th>CLAUDE.md</th><th>Skill</th></tr></thead>
+    <tbody>
+      <tr><td>Loads</td><td>Always, every session</td><td>On demand, when invoked or judged relevant</td></tr>
+      <tr><td>Context cost</td><td>Paid on every invocation</td><td>Paid only when used</td></tr>
+      <tr><td>Right for</td><td>Universal standards</td><td>Occasional task procedures</td></tr>
+      <tr><td>Misuse looks like</td><td>Bloat: unrelated sessions pay for it</td><td>Silence: a standard that never applies</td></tr>
+    </tbody>
+  </table>
+  <p><b>How it's tested → pick</b> by keyword. "every session" or "all code" points to CLAUDE.md. "When we cut a release" or "during incidents" points to a skill. "Everyone on clone" points to <code>.claude/</code>. <b>Not</b> the frontmatter key whose name matches the stem but which does not change the stated symptom.</p>
+  <div class="mnemonic"><div class="mn-word">F·A·A</div><p>The three frontmatter keys: <b>F</b>ork (isolates verbose output), <b>A</b>llowed-tools (limits what the skill can touch), <b>A</b>rgument-hint (asks for the missing parameter). Fork fixes <b>flooding</b>, Allowed fixes <b>damage</b>, Argument fixes <b>missing input</b>. None of them fixes <b>quality</b>.</p></div>
+  <div class="trap"><p><b>Right mechanism, wrong symptom (D16).</b> "Add context: fork" is a true statement, but it does not fix "the skill's recommendations are inconsistent". Read the symptom to the end, then ask what the mechanism actually changes. Also: <b>/compact</b> after a noisy skill wipes detail from the whole session (accommodating the symptom). Invented keys such as <code>isolated: true</code>, <code>sandbox: true</code>, <code>scope: project</code>, <code>tools: readonly</code> do not exist.</p></div>
+</section>
+
+<section class="ns">
+  <h3>3.3 Apply path-specific rules for conditional convention loading</h3>
+  <ul class="hy">
+    <li><b><code>.claude/rules/*.md</code> with YAML <code>paths:</code></b> holding glob patterns turns a rule on conditionally: it <b>loads only when work touches a matching file</b>. Guide examples: <code>paths: ["terraform/**/*"]</code> and <code>**/*.test.tsx</code>.</li>
+    <li><b>Core idea:</b> a directory CLAUDE.md <b>follows the folder tree</b>; a glob rule <b>follows the file type wherever it sits</b>. With colocated files (<code>Button.test.tsx</code> next to <code>Button.tsx</code>), "all test files" is a pattern, not a place.</li>
+    <li>Doing it with directory files means one CLAUDE.md per folder, N edits for every change, and new folders <b>silently left out</b>. Folders can never express "this file type, anywhere".</li>
+    <li><b>Token economy:</b> <code>@import</code> reduces duplication but not context, because it expands at launch. <code>paths:</code> reduces context. If a stem complains that irrelevant conventions use up budget, the answer is <code>paths:</code>, not @import.</li>
+    <li><b>Same folder, two objectives:</b> <code>.claude/rules/</code> without <code>paths:</code> is the 3.1 organisation answer. With <code>paths:</code> it is the conditional-loading answer. The frontmatter is the only difference.</li>
+    <li>If all Terraform sits under one tree, <code>infrastructure/CLAUDE.md</code> is <b>not wrong, just less durable</b>: it breaks if files move and is not grouped with the other rules. The decider is whether the stem says the files are <b>spread across</b> folders or <b>contained in one</b>.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th></th><th>@import</th><th>rules, no paths:</th><th>rules + paths:</th><th>subdir CLAUDE.md</th></tr></thead>
+    <tbody>
+      <tr><td>Loads</td><td>At launch</td><td>Always</td><td>On a matching file</td><td>When that subtree is touched</td></tr>
+      <tr><td>Solves</td><td>Duplication across packages</td><td>Maintainability</td><td>Irrelevant context; scattered file types</td><td>Conventions confined to one folder</td></tr>
+    </tbody>
+  </table>
+  <p><b>How it's tested → pick</b> <code>.claude/rules/</code> + <code>paths:</code> when the stem says <b>"automatically"</b> together with <b>"regardless of location / spread throughout / any service"</b> (official sample Q6). "Automatically" rules out skills, which need invoking. "Anywhere" rules out directory CLAUDE.md. <b>Not</b> "one root CLAUDE.md with a heading per area", because that relies on the model to infer which part applies and is not a mechanism.</p>
+  <div class="mnemonic"><div class="mn-word">AUTO + ANYWHERE = paths:</div><p>Two words in the stem, one answer. Also: "<b>Import tidies, paths trims</b>". @import organises content; paths: cuts what loads.</p></div>
+  <div class="trap"><p><b>Directory CLAUDE.md for colocated files</b> is the most tempting wrong answer in Domain 3. It is a real feature, described correctly, and right for conventions that live in one folder. It fails silently once files are spread around. In the token-cost version of the question, the trap is <b>@import</b> ("move it to standards/terraform.md and import it"): the 180 lines still load for everyone.</p></div>
+</section>
+
+<section class="ns">
+  <h3>The enforcement boundary (cuts across 3.1, 3.6 and 1.5)</h3>
+  <figure class="dg"><figcaption>Figure 3.2: Advisory guidance versus harness-enforced controls</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>Advisory: the model reads it</h4><ul><li>CLAUDE.md (all levels), .claude/rules/, skills</li><li>Followed with judgment; <b>failure rate above zero</b></li><li>Can be forgotten or deprioritised when context is under pressure</li><li>Use for conventions, context, style</li></ul></div>
+      <div class="cc"><h4>Enforced: the harness runs it</h4><ul><li>settings.json permissions (<code>deny</code> / <code>allow</code> / <code>ask</code>) and hooks</li><li><b>Deterministic</b>; the model cannot skip them</li><li>PreToolUse can block (<span class="kn">exit code 2</span>). PostToolUse runs after the tool, so it cannot block but can react or transform</li><li>Use for anything that must happen every time</li></ul></div>
+    </div>
+  </figure>
+  <ul class="hy">
+    <li>"Run <code>npm test</code> after every edit" belongs in a <b>PostToolUse hook</b> with matcher <code>Write|Edit|MultiEdit</code>. "Never touch prod" belongs in a <b>permissions deny</b> rule. You can still mention both in CLAUDE.md for documentation, but the guarantee comes from the hook and the deny rule.</li>
+    <li>Stem words <b>"must always", "never", "every time, no exceptions", "regardless of what the model decides"</b> point to settings or a hook (principle P1).</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">ASK vs MAKE</div><p>CLAUDE.md <b>asks</b> the model; hooks and permissions <b>make</b> it happen. If "most of the time" is not good enough, it must be a hook.</p></div>
+</section>
+
+<figure class="dg"><figcaption>Figure 3.3: Where should this live? Work down the questions and stop at the first "yes"</figcaption>
+<svg viewBox="0 0 720 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Decision tree for choosing a Claude Code configuration mechanism">
+  <defs><marker id="c03-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="s-line"/></marker></defs>
+  <rect x="10" y="10" width="300" height="48" rx="8" class="s-box"/>
+  <text x="20" y="31" class="s-text">Must it hold EVERY time?</text>
+  <text x="20" y="49" class="s-text">("never", "always", no exceptions)</text>
+  <line x1="310" y1="34" x2="376" y2="34" class="s-line" marker-end="url(#c03-ah)"/><text x="326" y="28" class="s-text">yes</text>
+  <rect x="380" y="10" width="330" height="48" rx="8" class="s-box2"/>
+  <text x="390" y="31" class="s-text inv">HOOK (PreToolUse/PostToolUse) or</text>
+  <text x="390" y="49" class="s-text inv">settings.json permission deny (enforced)</text>
+  <line x1="160" y1="58" x2="160" y2="78" class="s-line" marker-end="url(#c03-ah)"/><text x="168" y="73" class="s-text">no</text>
+
+  <rect x="10" y="80" width="300" height="48" rx="8" class="s-box"/>
+  <text x="20" y="101" class="s-text">Needs live access to an</text>
+  <text x="20" y="119" class="s-text">external system (Jira, GitHub)?</text>
+  <line x1="310" y1="104" x2="376" y2="104" class="s-line" marker-end="url(#c03-ah)"/><text x="326" y="98" class="s-text">yes</text>
+  <rect x="380" y="80" width="330" height="48" rx="8" class="s-accent"/>
+  <text x="390" y="101" class="s-text">MCP: .mcp.json (team, ${ENV} secrets)</text>
+  <text x="390" y="119" class="s-text">or ~/.claude.json (personal)</text>
+  <line x1="160" y1="128" x2="160" y2="148" class="s-line" marker-end="url(#c03-ah)"/><text x="168" y="143" class="s-text">no</text>
+
+  <rect x="10" y="150" width="300" height="48" rx="8" class="s-box"/>
+  <text x="20" y="171" class="s-text">Always true for the whole</text>
+  <text x="20" y="189" class="s-text">project (a fact, not a procedure)?</text>
+  <line x1="310" y1="174" x2="376" y2="174" class="s-line" marker-end="url(#c03-ah)"/><text x="326" y="168" class="s-text">yes</text>
+  <rect x="380" y="150" width="330" height="48" rx="8" class="s-accent"/>
+  <text x="390" y="171" class="s-text">CLAUDE.md (+ @import per package;</text>
+  <text x="390" y="189" class="s-text">.claude/rules/ without paths: for topics)</text>
+  <line x1="160" y1="198" x2="160" y2="218" class="s-line" marker-end="url(#c03-ah)"/><text x="168" y="213" class="s-text">no</text>
+
+  <rect x="10" y="220" width="300" height="48" rx="8" class="s-box"/>
+  <text x="20" y="241" class="s-text">Applies only to certain file types</text>
+  <text x="20" y="259" class="s-text">or paths, automatically?</text>
+  <line x1="310" y1="244" x2="376" y2="244" class="s-line" marker-end="url(#c03-ah)"/><text x="326" y="238" class="s-text">yes</text>
+  <rect x="380" y="220" width="330" height="48" rx="8" class="s-accent"/>
+  <text x="390" y="241" class="s-text">.claude/rules/topic.md with</text>
+  <text x="390" y="259" class="s-text">paths: ["**/*.test.tsx"]</text>
+  <line x1="160" y1="268" x2="160" y2="288" class="s-line" marker-end="url(#c03-ah)"/><text x="168" y="283" class="s-text">no</text>
+
+  <rect x="10" y="290" width="300" height="48" rx="8" class="s-box"/>
+  <text x="20" y="311" class="s-text">A procedure someone invokes</text>
+  <text x="20" y="329" class="s-text">(release, review, audit)?</text>
+  <line x1="310" y1="314" x2="376" y2="314" class="s-line" marker-end="url(#c03-ah)"/><text x="326" y="308" class="s-text">yes</text>
+  <rect x="380" y="290" width="330" height="48" rx="8" class="s-accent"/>
+  <text x="390" y="311" class="s-text">Skill .claude/skills/name/SKILL.md</text>
+  <text x="390" y="329" class="s-text">or command .claude/commands/name.md</text>
+  <line x1="160" y1="338" x2="160" y2="358" class="s-line" marker-end="url(#c03-ah)"/><text x="168" y="353" class="s-text">no</text>
+
+  <rect x="10" y="360" width="300" height="48" rx="8" class="s-box"/>
+  <text x="20" y="381" class="s-text">Verbose work that would flood</text>
+  <text x="20" y="399" class="s-text">the main context?</text>
+  <line x1="310" y1="384" x2="376" y2="384" class="s-line" marker-end="url(#c03-ah)"/><text x="326" y="378" class="s-text">yes</text>
+  <rect x="380" y="360" width="330" height="48" rx="8" class="s-accent"/>
+  <text x="390" y="381" class="s-text">Subagent (Explore) or a skill</text>
+  <text x="390" y="399" class="s-text">with context: fork</text>
+  <line x1="160" y1="408" x2="160" y2="438" class="s-line" marker-end="url(#c03-ah)"/><text x="168" y="428" class="s-text">then</text>
+
+  <rect x="10" y="440" width="700" height="48" rx="8" class="s-box2"/>
+  <text x="24" y="461" class="s-text inv">Finally, the SCOPE: whole team and CI → .claude/… or .mcp.json (committed)</text>
+  <text x="24" y="479" class="s-text inv">Just you → ~/.claude/… or ~/.claude.json, with a distinct name if a team version exists</text>
+</svg>
+</figure>
+
+<section class="ns">
+  <h3>3.4 Determine when to use plan mode vs direct execution</h3>
+  <ul class="hy">
+    <li><b>Plan mode</b> is for <b>large-scale changes, multiple valid approaches, architectural decisions, and multi-file changes</b>. It allows safe exploration and design <b>before</b> any edits, which <b>prevents costly rework</b>.</li>
+    <li><b>Direct execution</b> is for <b>simple, well-scoped changes</b>, e.g. adding one validation check to one function, or a single-file fix with a clear stack trace.</li>
+    <li><b>The deciding question is neither size nor risk.</b> It is: <b>is there an open question that reading the code would answer?</b> Plan mode costs tokens and time, so "always plan" is wrong because it pays that cost on every one-line fix.</li>
+    <li><b>Explore subagent</b> is a third option, not a setting between the other two. It runs the <b>verbose discovery</b> (reading and searching files) in isolation and <b>returns a summary</b>, which keeps the main context free. Use it when <b>the amount of discovery is the limit</b>.</li>
+    <li>Plan mode decides <i>what</i> to do. Explore controls <i>where the discovery output goes</i>. Plan mode <b>does not isolate</b> exploration output; that output still lands in your session.</li>
+    <li><b>Combining is the guide's own pattern:</b> (Explore →) plan mode to investigate, then <b>direct execution</b> to implement, batch by batch. Stop planning once the open questions are answered.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Signal in the stem</th><th>Mode</th></tr></thead>
+    <tbody>
+      <tr><td>"multiple valid approaches", "decisions about service boundaries", different infra needs (LRU vs Redis vs CDN)</td><td>Plan mode</td></tr>
+      <tr><td>"45+ files", "restructure", "migrate a library"</td><td>Plan mode</td></tr>
+      <tr><td>"clear stack trace", "one function", "same fix done in four other services"</td><td>Direct execution</td></tr>
+      <tr><td>Pattern already settled, but the call sites are unknown across 900 files; context runs out during discovery</td><td>Explore subagent, then direct execution</td></tr>
+    </tbody>
+  </table>
+  <figure class="dg"><figcaption>Figure 3.4: Plan mode, direct execution or Explore subagent</figcaption>
+    <div class="tree">
+      <div class="node root">Are the cause and the approach already known?</div>
+      <div class="children">
+        <div class="tree"><div class="node"><b>Yes</b>, nothing left to decide</div><div class="children"><div class="node"><b>DIRECT EXECUTION</b><br>NPE at line 87; one validation check</div></div></div>
+        <div class="tree"><div class="node"><b>No</b>, a design question is open</div><div class="children"><div class="node"><b>PLAN MODE</b><br>explore → design → agree → then execute directly</div></div></div>
+        <div class="tree"><div class="node"><b>Approach known</b>, but discovery is huge</div><div class="children"><div class="node"><b>EXPLORE SUBAGENT</b><br>summary of call sites → then execute directly</div></div></div>
+      </div>
+    </div>
+  </figure>
+  <p><b>How it's tested → pick</b> plan mode when the stem already states the complexity (official sample Q5). Pick direct execution for a well-diagnosed small fix. Pick Explore for context running out during discovery. <b>Not</b> a larger context window or a higher model tier (bigger hammer), and not /compact after discovery, which summarises away the inventory you just built.</p>
+  <div class="mnemonic"><div class="mn-word">OPEN → PLAN · KNOWN → GO · MUCH READING → EXPLORE</div><p>An open design question means plan. Known cause and approach means go direct. Lots of reading with nothing to decide means Explore. Size alone does not select plan mode; an unresolved decision does.</p></div>
+  <div class="trap"><p><b>"Start with direct execution and switch to plan mode if complexity appears"</b> is the most attractive wrong answer (D12: postpones a decision the stem already made). If the stem says "dozens of files" or "architectural decisions", the complexity is a given fact, not a possibility. The opposite trap: <b>plan mode for a one-line fix</b> (over-engineering).</p></div>
+</section>
+
+<section class="ns">
+  <h3>3.5 Apply iterative refinement techniques for progressive improvement</h3>
+  <ul class="hy">
+    <li><b>Concrete input/output examples</b> are "the most effective way" to show a transformation <b>when prose is interpreted inconsistently</b>. Use <span class="kn">2–3</span> examples, each covering a <b>different edge case</b> (punctuation before a suffix, all-lowercase input, &amp; inside a name), not three copies of the easy case.</li>
+    <li><b>Inconsistent across attempts</b> (the same description gives different defensible results) means the description is ambiguous. That is not the same as "wrong output". An example gives one reading nobody can argue with.</li>
+    <li><b>Test-driven iteration:</b> write the test suite <b>first</b>, covering <b>expected behaviour, edge cases and performance requirements</b>, then iterate by <b>sharing the test failures</b>. The suite does the checking and gives specific, machine-generated feedback. Performance is the requirement most often left out.</li>
+    <li><b>Interview pattern:</b> have Claude <b>ask you questions before implementing</b>, to bring up things you had not thought of (cache invalidation, failure modes, tenant fairness). Trigger word: <b>unfamiliar</b> (new domain, first build).</li>
+    <li><b>Batching:</b> issues that <b>interact</b> (fixing one changes the right fix for another) go <b>in one message, with the interaction stated</b>. <b>Independent</b> issues go <b>one at a time</b>, so any regression can be traced to a single change.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Trigger in the stem</th><th>Technique</th><th>Distractor to reject</th></tr></thead>
+    <tbody>
+      <tr><td>Prose read differently on each attempt</td><td>2–3 I/O examples</td><td>More emphatic wording; validator; bigger model</td></tr>
+      <tr><td>Behaviour can be checked automatically</td><td>Tests first, feed back failures</td><td>Generate code then tests; manual review</td></tr>
+      <tr><td>Developer does not know the requirements</td><td>Interview pattern</td><td>"Write a detailed spec first"</td></tr>
+      <tr><td>Fixes depend on each other</td><td>One batched message</td><td>One at a time by severity</td></tr>
+      <tr><td>Fixes are unrelated</td><td>One at a time</td><td>One big batch; a fresh session per fix</td></tr>
+    </tbody>
+  </table>
+  <p><b>How it's tested → pick</b> the technique whose trigger matches the stem. <b>Not</b> downstream validators (D13), stronger models (D10) or louder instructions (D1). The batching question can be framed either way, so read for <b>interaction</b>, not for how many issues there are.</p>
+  <div class="mnemonic"><div class="mn-word">SHOW · TEST · ASK · BUNDLE</div><p><b>Show</b> examples when prose is ambiguous. <b>Test</b> first when behaviour can be checked. <b>Ask</b> (interview) when the domain is unfamiliar. <b>Bundle</b> issues that interact; send independent ones in turn.</p></div>
+</section>
+
+<section class="ns">
+  <h3>3.6 Integrate Claude Code into CI/CD pipelines</h3>
+  <ul class="hy">
+    <li><b><code>-p</code> / <code>--print</code></b> is non-interactive mode: prompt in, result to stdout, then exit. Without it the job <b>hangs waiting for input</b> until the runner times out (official sample Q10).</li>
+    <li><b><code>--output-format json</code></b> makes the output machine-readable. <b><code>--json-schema</code></b> fixes the shape (field names and types). You need <b>both</b>, because JSON with unpredictable keys is as hard to parse as prose.</li>
+    <li>Docs: <code>--output-format</code> takes <code>text</code> (default), <code>json</code> or <code>stream-json</code>. <code>--json-schema</code> <b>requires print mode</b>. <b>stream-json changes how output is delivered, not its shape.</b></li>
+    <li>Schema good practice: <b>enums</b> for severity and category (no unexpected values) and a <b>nullable</b> <code>detail</code> field (no invented filler).</li>
+    <li><b>CLAUDE.md is the only project-context channel that reaches CI.</b> The runner has no history and no user scope. Document <b>testing standards, valuable-test criteria, fixtures and review severity definitions</b> there to cut low-value tests.</li>
+    <li><b>Feed prior review findings back in</b> on a re-run and ask for <b>only new or still-unaddressed</b> issues; otherwise every round posts duplicate comments. <b>Pass existing test files</b> to generation so it does not repeat covered scenarios. Both give the run information it would otherwise have to guess.</li>
+    <li><b>Session context isolation:</b> the session that <b>wrote</b> the code reviews it less well than an <b>independent instance</b>, because it already believes its approach is right. CI review should be a fresh invocation. More passes from the same session do not help.</li>
+  </ul>
+  <figure class="dg"><figcaption>Figure 3.5: CI pipeline with claude -p and schema-validated output</figcaption>
+    <div class="flow">
+      <div class="step"><b>git clone</b><br>Brings CLAUDE.md, rules, commands, skills, .mcp.json. Not ~/.claude</div>
+      <div class="step"><b>Add context</b><br>Prior findings JSON; existing tests; diff</div>
+      <div class="step"><b>claude -p</b><br>--output-format json --json-schema "$(cat schema.json)"; a fresh instance, not the session that wrote the code</div>
+      <div class="step"><b>Validated JSON</b><br>findings[]: file, line, severity enum, category enum, message, detail|null</div>
+      <div class="step"><b>Consume</b><br>jq → inline PR comments; save findings for the next run</div>
+    </div>
+  </figure>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>CI symptom</th><th>Fix</th><th>Not</th></tr></thead>
+    <tbody>
+      <tr><td>Job hangs waiting for input</td><td><code>-p</code></td><td>CLAUDE_HEADLESS, --batch, &lt; /dev/null, longer timeout</td></tr>
+      <tr><td>Regex parser drops findings</td><td><code>--output-format json</code> + <code>--json-schema</code></td><td>"Always use this text format"; a looser regex; stream-json</td></tr>
+      <tr><td>Required fields sometimes missing</td><td><code>--json-schema</code></td><td>json alone</td></tr>
+      <tr><td>Duplicate PR comments on each re-run</td><td>Pass prior findings; report only new or unaddressed ones</td><td>Deduplicate afterwards</td></tr>
+      <tr><td>Generated tests repeat existing coverage</td><td>Supply existing test files</td><td>"Don't duplicate" instruction; filter; bigger model</td></tr>
+      <tr><td>Low-value tests, or findings that ignore team standards</td><td>Testing standards and severity definitions in project CLAUDE.md</td><td>~/.claude/CLAUDE.md</td></tr>
+      <tr><td>Self-review misses defects</td><td>Independent review instance</td><td>More passes in the same session</td></tr>
+    </tbody>
+  </table>
+  <p><b>How it's tested → pick</b> the real flag for recall items. In application items, <b>supply the missing context</b>. <b>Not</b> instructions ("don't duplicate tests" it cannot see), post-filters or more capacity.</p>
+  <div class="mnemonic"><div class="mn-word">PRINT · JSON · SHAPE</div><p><b>-p</b> stops the hang, <b>--output-format json</b> makes it parseable, <b>--json-schema</b> fixes the shape. Three real flags. Anything that sounds like --ci, --batch, --quiet, --format=json or --non-interactive is invented.</p></div>
+  <div class="trap"><p><b>Invented CLI features (D5)</b> make up most of the wrong options here: <code>CLAUDE_HEADLESS=true</code>, <code>--batch</code> (borrows the real Batches API name), <code>--ci</code>, <code>--non-interactive</code>, <code>--format=json</code>, <code>--quiet</code>. In Q10 two of the four options are invented. You cannot reason your way to "that flag doesn't exist"; you have to know the real ones.</p></div>
+</section>
+
+<section class="ns">
+  <h3>Decision cheat-table</h3>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>If the scenario says…</th><th>Pick…</th><th>Not…</th></tr></thead>
+    <tbody>
+      <tr><td>New hire or CI ignores conventions that work for the author</td><td>Move them to project CLAUDE.md and commit</td><td>Everyone copies into ~/.claude; linter</td></tr>
+      <tr><td>Behaviour differs between sessions, cause unknown</td><td>/memory first</td><td>Merge files; emphatic rewrite</td></tr>
+      <tr><td>Each package needs its own subset of shared standards</td><td>@import per package CLAUDE.md</td><td>Paste into every package</td></tr>
+      <tr><td>Huge CLAUDE.md, merge conflicts, ownership unclear</td><td>.claude/rules/ topic files</td><td>One bigger file with headings</td></tr>
+      <tr><td>"Automatically", "regardless of location"</td><td>.claude/rules/ + paths: glob</td><td>Directory CLAUDE.md; skill; headings</td></tr>
+      <tr><td>Irrelevant conventions use up tokens</td><td>paths: scoping</td><td>@import (still loads at launch)</td></tr>
+      <tr><td>Team command available on clone</td><td>.claude/commands/</td><td>~/.claude/commands/; .claude/config.json</td></tr>
+      <tr><td>Rare 31-step runbook bloating CLAUDE.md</td><td>Project skill</td><td>Trim and keep it; personal skill; paths: rule</td></tr>
+      <tr><td>Skill output floods the session</td><td>context: fork</td><td>allowed-tools; /compact</td></tr>
+      <tr><td>Must hold every time</td><td>Hook or permission deny</td><td>CLAUDE.md wording</td></tr>
+      <tr><td>Stated complexity: many files or architectural choices</td><td>Plan mode up front</td><td>Start direct and switch later</td></tr>
+      <tr><td>Discovery runs out of context</td><td>Explore subagent</td><td>Bigger window; plan mode; /compact</td></tr>
+      <tr><td>Prose interpreted inconsistently</td><td>2–3 I/O examples</td><td>Stronger wording; validator</td></tr>
+      <tr><td>Interacting findings</td><td>One message stating the link</td><td>Sequential by severity</td></tr>
+      <tr><td>CI hangs; CI output unparseable</td><td>-p; json + --json-schema</td><td>Invented flags; regex</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="ns">
+  <h3>Last-minute checklist</h3>
+  <ul class="hy">
+    <li>Three CLAUDE.md levels: <code>~/.claude/CLAUDE.md</code> (personal, not in git), <code>CLAUDE.md</code> or <code>.claude/CLAUDE.md</code> (project), subdir CLAUDE.md.</li>
+    <li>CLAUDE.md levels add together, broad first; contradictions cause ambiguity, not overrides.</li>
+    <li>@import uses <code>@path</code> syntax, nests up to 4 hops, expands at launch, and organises without reducing context.</li>
+    <li><code>.claude/rules/</code> without paths: is organisation; with paths: it is conditional loading.</li>
+    <li>"Automatically" + "anywhere" means a <code>paths:</code> glob.</li>
+    <li>Skills live in <code>.claude/skills/&lt;name&gt;/SKILL.md</code>; commands in <code>.claude/commands/</code>; personal versions under <code>~/.claude/</code>.</li>
+    <li>Frontmatter: <code>context: fork</code> (isolation), <code>allowed-tools</code> (restriction), <code>argument-hint</code> (missing parameter).</li>
+    <li>Facts go in CLAUDE.md; procedures go in skills.</li>
+    <li>CLAUDE.md and rules are advisory; hooks and permissions are enforced (PreToolUse blocks with exit 2).</li>
+    <li>Plan mode when a decision is open; direct execution when cause and approach are known; Explore for heavy discovery.</li>
+    <li>Use 2–3 diverse examples, tests first (behaviour, edge cases, performance), the interview pattern for unfamiliar domains, and batch only interacting issues.</li>
+    <li>CI uses <code>-p</code>, <code>--output-format json</code> and <code>--json-schema</code>; nothing else is real.</li>
+    <li>CI sees only the repo: put standards in project CLAUDE.md, pass prior findings and existing tests, and review with an independent instance.</li>
+    <li><code>.mcp.json</code> is shared and uses <code>${ENV_VAR}</code>; <code>~/.claude.json</code> is personal; all configured servers' tools are available at the same time.</li>
+  </ul>
+</section>

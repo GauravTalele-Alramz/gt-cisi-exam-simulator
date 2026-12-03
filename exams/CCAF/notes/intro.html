@@ -1,0 +1,212 @@
+<div class="numgrid">
+  <div class="n"><b>60</b><span>scored items, scenario-framed</span></div>
+  <div class="n"><b>120 min</b><span>about 2 minutes per item</span></div>
+  <div class="n"><b>720</b><span>pass mark, scaled 100–1,000 (NOT 72%)</span></div>
+  <div class="n"><b>4 of 6</b><span>scenarios drawn at random</span></div>
+  <div class="n"><b>5</b><span>domains · 30 task statements</span></div>
+  <div class="n"><b>27%</b><span>Domain 1, the heaviest (~16 items)</span></div>
+  <div class="n"><b>12 months</b><span>validity of the credential</span></div>
+  <div class="n"><b>14 / 30 / 90</b><span>days to wait after the 1st / 2nd / 3rd fail</span></div>
+</div>
+
+<section class="ns">
+  <h3>1. Blueprint: where the marks are</h3>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>#</th><th>Domain</th><th>Weight</th><th>≈ Items</th><th>Task statements</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Agentic Architecture &amp; Orchestration</td><td>27%</td><td>16</td><td>1.1–1.7 loops, multi-agent, subagents, enforcement, hooks, decomposition, sessions</td></tr>
+      <tr><td>2</td><td>Tool Design &amp; MCP Integration</td><td>18%</td><td>11</td><td>2.1–2.5 descriptions, errors, tool distribution, MCP config, built-in tools</td></tr>
+      <tr><td>3</td><td>Claude Code Configuration &amp; Workflows</td><td>20%</td><td>12</td><td>3.1–3.6 CLAUDE.md, commands &amp; skills, rules, plan mode, refinement, CI/CD</td></tr>
+      <tr><td>4</td><td>Prompt Engineering &amp; Structured Output</td><td>20%</td><td>12</td><td>4.1–4.6 criteria, few-shot, schemas, validation-retry, batches, multi-pass review</td></tr>
+      <tr><td>5</td><td>Context Management &amp; Reliability</td><td>15%</td><td>9</td><td>5.1–5.6 context, escalation, error propagation, codebase context, human review, provenance</td></tr>
+    </tbody>
+  </table>
+  <ul class="hy">
+    <li><b>Criterion-referenced:</b> no curve. A scaled <span class="kn">720</span> is not 72% correct and the raw-to-scaled mapping is not published.</li>
+    <li><b>No per-domain minimum.</b> Domain percentages in the score report are feedback only; the pass is decided by the total scaled score.</li>
+    <li><b>Multiple-response items exist.</b> Each item says how many answers to select; read that line every time.</li>
+    <li>Domains <b>1 + 3 = 47%</b>. If time is short, study these first. Some study material scrambles the domain numbers, so trust the table above.</li>
+    <li>Fee in the official guide: <span class="kn">$125</span>. Maximum <span class="kn">4</span> attempts in a rolling 12 months, and each attempt is paid.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">A-T-C-P-C</div><p><b>A</b>gents (27), <b>T</b>ools (18), <b>C</b>laude Code (20), <b>P</b>rompts (20), <b>C</b>ontext (15): "<b>A</b>ll <b>T</b>ools <b>C</b>ome <b>P</b>re-<b>C</b>onfigured". The weights read 27-18-20-20-15, so the heaviest is first and the lightest is last.</p></div>
+</section>
+
+<section class="ns">
+  <h3>2. The six scenarios (you get four)</h3>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Scenario</th><th>Primary domains</th><th>What it tests most</th></tr></thead>
+    <tbody>
+      <tr><td>1 · Customer Support Resolution Agent (get_customer, lookup_order, process_refund, escalate_to_human; 80%+ first-contact resolution)</td><td>1, 2, 5</td><td>Prerequisite gates, refund-cap hooks, escalation triggers, structured handoff, case facts</td></tr>
+      <tr><td>2 · Code Generation with Claude Code</td><td>3, 5</td><td>CLAUDE.md, commands and skills, plan mode, team scope</td></tr>
+      <tr><td>3 · Multi-Agent Research System</td><td>1, 2, 5</td><td>Coordinator decomposition, context passing, error propagation, provenance</td></tr>
+      <tr><td>4 · Developer Productivity with Claude</td><td>2, 3, 1</td><td>Built-in tools, codebase exploration, MCP vs built-ins</td></tr>
+      <tr><td>5 · Claude Code for Continuous Integration</td><td>3, 4</td><td><code>claude -p</code>, JSON output, false positives, independent reviewer, batch vs sync</td></tr>
+      <tr><td>6 · Structured Data Extraction</td><td>4, 5</td><td>tool_use + JSON Schema, nullable fields, validation-retry, human review</td></tr>
+    </tbody>
+  </table>
+  <ul class="hy">
+    <li><b>Study the 30 objectives, not the 6 scenarios.</b> The scenario gives the vocabulary; the objective gives the answer.</li>
+    <li><b>Exposed objectives</b> have only one natural scenario, so they may come up in an unfamiliar setting: <span class="kn">1.4</span> <span class="kn">1.5</span> <span class="kn">5.2</span> (S1), <span class="kn">5.3</span> <span class="kn">5.6</span> (S3), <span class="kn">2.5</span> (S4), <span class="kn">3.6</span> (S5).</li>
+    <li>In Scenario 1 the <b>human escalation queue cannot see the transcript</b>, which is why a structured handoff (customer ID, root cause, amount, recommended action) is required.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>3. Scope: skip these, star these</h3>
+  <div class="compare">
+    <div class="cc"><h4>OUT of scope (official exclusion list)</h4>
+      <ul class="hy">
+        <li>Cloud-provider setup (Bedrock, Vertex, Azure)</li>
+        <li>RAG internals: embeddings, vector DBs, chunking</li>
+        <li>Prompt caching <b>mechanics</b> (you only need to know it exists)</li>
+        <li>Streaming / SSE, vision, computer use</li>
+        <li>Auth, OAuth, billing, rate limits, pricing maths</li>
+        <li>Fine-tuning, RLHF, Constitutional AI, model internals</li>
+        <li>Benchmarks and model comparisons; token-counting algorithms</li>
+        <li><b>Hosting</b> MCP servers (containers, transports, ports)</li>
+      </ul>
+    </div>
+    <div class="cc"><h4>IN scope (official technology list)</h4>
+      <ul class="hy">
+        <li>Agent SDK: agentic loop, <code>stop_reason</code>, hooks, subagents via the Task tool, <code>allowedTools</code></li>
+        <li>MCP: tools, resources, <code>isError</code>, descriptions, <code>.mcp.json</code>, env-var expansion</li>
+        <li>Claude Code: CLAUDE.md hierarchy, <code>.claude/rules/</code>, <code>commands/</code>, <code>skills/</code> (SKILL.md), plan mode, <code>/memory</code>, <code>/compact</code>, <code>--resume</code>, <code>fork_session</code>, Explore subagent</li>
+        <li>CLI: <code>-p/--print</code>, <code>--output-format json</code>, <code>--json-schema</code></li>
+        <li>API: tool_use + JSON Schema, <code>tool_choice</code>, <code>max_tokens</code>, system prompts, Message Batches, Pydantic</li>
+        <li>The six built-in tools: Read, Write, Edit, Bash, Grep, Glob</li>
+      </ul>
+    </div>
+  </div>
+  <div class="trap"><p><b>Four near-miss pairs.</b> In each pair, the first is out of scope and the second is tested:</p>
+    <p>(1) prompt-caching mechanics <b>vs</b> context-window management; (2) the Citations API feature <b>vs</b> provenance you build into structured output; (3) token-counting algorithms <b>vs</b> token budgeting (trimming tool output, <code>/compact</code>); (4) hosting an MCP server <b>vs</b> designing and configuring one.</p></div>
+  <div class="trap"><p><b>"Batch" has two meanings.</b> Client-side batch tool use (several tool calls in one turn) is <b>not</b> the Message Batches API. The exam's batch means <span class="kn">50% cheaper</span>, <span class="kn">up to 24 h</span>, no latency SLA, <code>custom_id</code> to match results, and no multi-turn tool calling inside a request.</p>
+    <p><b>"Structured data" (prefill + stop sequence) is not structured output.</b> The tested answer is <b>tool_use with a JSON schema</b>; prefill is a real but weaker technique that shows up as a distractor.</p></div>
+</section>
+
+<section class="ns">
+  <h3>4. The eight decision principles (how the exam thinks)</h3>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>#</th><th>Principle</th><th>Typical right answer</th><th>Typical wrong answer</th></tr></thead>
+    <tbody>
+      <tr><td>P1</td><td><b>A guarantee needs structure, not wording</b></td><td>Programmatic prerequisite, hook, JSON schema, nullable field</td><td>"Add to the system prompt that X is mandatory"</td></tr>
+      <tr><td>P2</td><td><b>Fix the root cause at the lowest-effort leverage point</b></td><td>Improve the deficient description, criteria or schema</td><td>New classifier, routing layer, trained model</td></tr>
+      <tr><td>P3</td><td><b>Follow the evidence to the component it points at</b></td><td>Blame what the stem shows to be defective</td><td>Blame a component the stem says "works correctly"</td></tr>
+      <tr><td>P4</td><td><b>Preserve information for the next decision-maker</b></td><td>Structured error context, claim-source mapping, dates</td><td>Generic "failed", or an empty result marked success</td></tr>
+      <tr><td>P5</td><td><b>Least privilege, scoped to the common case</b></td><td>Scoped tool for the 85% case; route the 15% exception</td><td>Give every agent every tool (18 instead of 4–5)</td></tr>
+      <tr><td>P6</td><td><b>Scope follows the sharing requirement</b></td><td>Team: project files in git. Personal: <code>~/.claude</code></td><td>User scope for a team need</td></tr>
+      <tr><td>P7</td><td><b>Match the mechanism to the workload</b></td><td>Batch for overnight work, sync for blocking work; split passes</td><td>Bigger context window or model for an attention problem</td></tr>
+      <tr><td>P8</td><td><b>Distrust self-report and proxies</b></td><td>Explicit triggers; calibrated, segment-validated confidence</td><td>Self-rated confidence as a gate; sentiment; 2-of-3 consensus</td></tr>
+    </tbody>
+  </table>
+  <div class="mnemonic"><div class="mn-word">SLEEP-SMD</div><p><b>S</b>tructure for guarantees · <b>L</b>owest-effort root fix · <b>E</b>vidence decides · <b>E</b>rror context preserved · <b>P</b>rivilege least · <b>S</b>cope = who shares · <b>M</b>echanism fits workload · <b>D</b>istrust self-report. Say "Don't <b>SLEEP</b> on <b>SMD</b>" before the exam.</p></div>
+  <div class="trap"><p><b>Proportionality has limits.</b> P2 ("smallest fix") gives way to P1 whenever the requirement is a <b>guarantee</b>. If money, identity, compliance or a downstream contract is at stake, go straight to enforcement.</p></div>
+</section>
+
+<section class="ns">
+  <h3>5. Distractor families: name them to eliminate them</h3>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Family</th><th>Looks like</th><th>Beaten by</th></tr></thead>
+    <tbody>
+      <tr><td>D1 Prompt instead of enforcement</td><td>"Tell the agent the policy is mandatory"</td><td>P1</td></tr>
+      <tr><td>D2 Over-engineering</td><td>New classifier, ML model, extra pipeline</td><td>P2</td></tr>
+      <tr><td>D3 Unreliable proxy</td><td>Self-reported confidence, sentiment, guessing between matches</td><td>P8</td></tr>
+      <tr><td>D4 Solves a different problem</td><td>Fixes tool availability when the defect is tool order</td><td>P3</td></tr>
+      <tr><td>D5 Invented feature</td><td><code>CLAUDE_HEADLESS=true</code>, <code>--batch</code>, <code>.claude/config.json</code> (none of these exist)</td><td>Know the real surface</td></tr>
+      <tr><td>D6 Wrong scope / mechanism</td><td>User scope for a team; a skill where automatic loading is needed</td><td>P6</td></tr>
+      <tr><td>D7 Blames a healthy component</td><td>Blames a subagent the stem says completed correctly</td><td>P3</td></tr>
+      <tr><td>D8 Destroys information</td><td>Generic error, or empty result marked successful</td><td>P4</td></tr>
+      <tr><td>D9 Over- or under-reacts</td><td>Abort the whole workflow, or silently continue</td><td>P4</td></tr>
+      <tr><td>D10 Bigger hammer</td><td>Larger context, higher-tier model, more retries</td><td>P7</td></tr>
+      <tr><td>D11 Valid but disproportionate</td><td>Re-architect when asked for a "first step"</td><td>P2</td></tr>
+      <tr><td>D12 Defers a decided question</td><td>"Start direct, switch to plan mode if it gets complex" when complexity is already stated</td><td>Read the premise</td></tr>
+      <tr><td>D13 Patches the symptom downstream</td><td>Filter or dedupe the output instead of fixing the step</td><td>Fix at the source</td></tr>
+      <tr><td>D14 Distributed-systems trap</td><td>Shared memory, direct subagent calls, event bus, assumed context inheritance</td><td>Coordinator passes context explicitly</td></tr>
+      <tr><td>D15 Legacy technique</td><td>Prefill + stop sequence for JSON</td><td>Use the technique the objective names</td></tr>
+      <tr><td>D17 Accommodates the symptom</td><td>Raise iteration cap, timeout or token limit</td><td>P2 / P7</td></tr>
+      <tr><td>D18 Enumerates instead of generalising</td><td>"Add this case to the list in CLAUDE.md"</td><td>Meet the stated requirement</td></tr>
+    </tbody>
+  </table>
+  <ul class="hy">
+    <li>The three wrong options usually come from <b>different</b> families. If you tagged two options with the same family, look again.</li>
+    <li>Distractors often differ from the answer by <b>one layer of the stack</b> (prompt, tool definition, or hook), not in kind.</li>
+    <li>The correct answer is often the <b>least elaborate</b> option and uses the guide's own vocabulary (programmatic prerequisite, structured error context, glob patterns, per-file + integration pass).</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>6. Decisions tested in both directions</h3>
+  <p>For these three, the two correct answers act as distractors for each other. Remember the <b>discriminator</b>, not one answer.</p>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Decision</th><th>Discriminator</th><th>If YES</th><th>If NO</th></tr></thead>
+    <tbody>
+      <tr><td>Resume vs fresh start</td><td>Are the prior tool results still valid?</td><td>Resume (and name the files that changed)</td><td>Fresh session plus an injected structured summary</td></tr>
+      <tr><td>Fixed pipeline vs adaptive decomposition</td><td>Are the aspects knowable up front?</td><td>Prompt chaining / fixed sequence</td><td>Dynamic subtasks generated from findings</td></tr>
+      <tr><td>Confidence: gate vs router</td><td>Does anything get thrown away?</td><td>Illegitimate gate: never suppress on a confidence score</td><td>Legitimate router: calibrated confidence decides review order</td></tr>
+    </tbody>
+  </table>
+  <div class="trap"><p>Elapsed time is <b>not</b> the resume discriminator. A one-hour-old session whose files were rewritten is stale; a week-old session on unchanged code is not. <b>Fork</b> is for exploring divergent approaches from one shared baseline, not for asking independent questions.</p></div>
+</section>
+
+<section class="ns">
+  <h3>7. Working an item in about two minutes</h3>
+  <figure class="dg">
+    <figcaption>The six-step item procedure</figcaption>
+    <div class="flow">
+      <div class="step"><b>Read the last sentence</b>: root cause, first step or best design?</div>
+      <div class="step"><b>Note the qualifier</b>: "first step" means proportionality (P2)</div>
+      <div class="step"><b>Extract the facts</b>: exonerations and numbers (12%, 85%, 14 files)</div>
+      <div class="step"><b>Is it a guarantee?</b> Money, identity or compliance means P1</div>
+      <div class="step"><b>Tag distractors</b> D1–D18; an option you can't tag is a candidate</div>
+      <div class="step"><b>Check vocabulary</b>: the survivor speaks the guide's language</div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">Q-Q-F-G-T-V</div><p>"<b>Q</b>uick <b>Q</b>uestions <b>F</b>avour <b>G</b>ood <b>T</b>est <b>V</b>ocab": <b>Q</b>uestion, <b>Q</b>ualifier, <b>F</b>acts, <b>G</b>uarantee?, <b>T</b>ag, <b>V</b>ocabulary.</p></div>
+  <ul class="hy">
+    <li><b>Exoneration clauses</b> ("the subagents complete successfully", "syntax errors are gone") tell you where the cause is <b>not</b>, and usually eliminate two options.</li>
+    <li><b>Multi-part cases:</b> count the problems first, then map one fix to each. If two picks fix the same half, one of them is wrong.</li>
+    <li>About 1 in 6 sample items is <b>pure recall</b> (which flag, which directory, which tool). These are easy marks, so learn them by heart.</li>
+  </ul>
+</section>
+
+<section class="ns">
+  <h3>8. The router: seven frames and their default reflexes</h3>
+  <figure class="dg">
+    <figcaption>Diagnose the frame first, then apply its default reflex</figcaption>
+    <div class="tree">
+      <div class="node root"><b>What kind of problem is this?</b></div>
+      <div class="children">
+        <div class="node"><b>1 Output reliability</b><br>tool not called: expand its description · tools confused: rename both · "must/never": deterministic mechanism</div>
+        <div class="node"><b>2 Codebase navigation</b><br>content: Grep · names: Glob · entry points, then follow imports</div>
+        <div class="node"><b>3 Orchestration</b><br>everything goes through the coordinator · put constraints in each subagent's own prompt · parallel = several calls in one response</div>
+        <div class="node"><b>4 Context &amp; state</b><br>prune bloated output but keep exact values · stale cache: fresh session with a summary</div>
+        <div class="node"><b>5 Config placement</b><br>path: rules · procedure: skill · universal: CLAUDE.md · by hand: command · guarantee: hook</div>
+        <div class="node"><b>6 Human escalation</b><br>asked for a human: honour it now · policy silent: escalate · several matches: ask for an ID</div>
+        <div class="node"><b>7 Execution mode</b><br>multi-file or architectural: plan · blocking: sync · overnight: batch · review: an independent instance</div>
+      </div>
+    </div>
+  </figure>
+  <figure class="dg">
+    <figcaption>The reliability ladder: climb only as far as one failure justifies</figcaption>
+    <div class="tiers">
+      <div class="tier"><b>Architecture</b>: hooks, gates <small>money moved wrongly justifies this rung</small></div>
+      <div class="tier"><b>Tool design</b>: contracts, schemas</div>
+      <div class="tier"><b>Context</b>: what is in the window</div>
+      <div class="tier"><b>Few-shot</b>: worked examples</div>
+      <div class="tier"><b>Instruction</b>: prose in a prompt <small>a request, not a mechanism</small></div>
+    </div>
+  </figure>
+  <div class="mnemonic"><div class="mn-word">REQUESTS ASK, MECHANISMS IMPOSE</div><p>Ask "what happens if it fails <b>once</b>?" A wrongly moved refund justifies a gate. One wasted API call does not. If you go too high you over-engineer (a trained classifier where a description would do); if you go too low you only patch it (asking the model nicely).</p></div>
+</section>
+
+<section class="ns">
+  <h3>9. Exam-day checklist</h3>
+  <ul class="hy">
+    <li>Your registration name must match your ID <b>exactly</b>, and accommodations must be approved <b>before</b> you schedule.</li>
+    <li>The exam is under NDA: don't share or look for live items.</li>
+    <li>Budget about 2 minutes per item: read the last sentence first and flag long items to come back to.</li>
+    <li>Use the numbers in the stem. If you are ignoring a number, you are probably about to answer wrongly.</li>
+    <li>Check how many answers a multiple-response item wants.</li>
+    <li>When torn: guarantee means <b>structure</b>; "first step" means the <b>smallest fix at the root</b>; information goes <b>forward</b>, never discarded.</li>
+    <li>Never pick: shared memory between subagents, sentiment-based escalation, self-confidence as a gate, a bigger model for an attention problem, or invented flags.</li>
+  </ul>
+</section>

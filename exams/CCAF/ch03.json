@@ -1,0 +1,1405 @@
+{
+ "chapter": 3,
+ "questions": [
+  {
+   "id": "C03-001",
+   "level": "intermediate",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "Which file holds Claude Code instructions that apply to every project a developer opens on their own machine, but are never shared with teammates through version control?",
+   "options": [
+    "~/.claude/CLAUDE.md in the home directory",
+    ".claude/CLAUDE.md committed inside the repository",
+    "A CLAUDE.md placed in a repository subdirectory",
+    "CLAUDE.md committed at the repository root"
+   ],
+   "answer": 0,
+   "explanation": "The user-level file lives in the home directory, so it applies to all of that user's projects and never travels with git clone or pull. The other three are all committed to the repository and therefore shared."
+  },
+  {
+   "id": "C03-002",
+   "level": "intermediate",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "According to the exam guide, which locations count as PROJECT-level CLAUDE.md files?",
+   "options": [
+    "README.md at the repository root, or .claude/CLAUDE.md",
+    "~/.claude/CLAUDE.md, or CLAUDE.md at the repository root",
+    "CLAUDE.md at the repository root, or .claude/CLAUDE.md",
+    ".claude/CLAUDE.md, or a commands array in .claude/config.json"
+   ],
+   "answer": 2,
+   "explanation": "The guide names both the root CLAUDE.md and .claude/CLAUDE.md as project level. ~/.claude/CLAUDE.md is user level, and .claude/config.json with a commands array is an invented feature."
+  },
+  {
+   "id": "C03-003",
+   "level": "intermediate",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "How does a CLAUDE.md file pull in the contents of a separate standards file such as standards/sql.md?",
+   "options": [
+    "With an {{include standards/sql.md}} template directive",
+    "With a standards array in .claude/config.json naming the file",
+    "With an import: key listing the file in YAML frontmatter",
+    "With an @path reference such as @../../standards/sql.md"
+   ],
+   "answer": 3,
+   "explanation": "The @import syntax is simply @path/to/file inside the CLAUDE.md; there is no import keyword or config array. The other forms are plausible-sounding inventions (D5)."
+  },
+  {
+   "id": "C03-004",
+   "level": "intermediate",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "Which command does the exam guide name for verifying which memory files are loaded, to diagnose inconsistent behavior across sessions?",
+   "options": [
+    "/init",
+    "/memory",
+    "/compact",
+    "/clear"
+   ],
+   "answer": 1,
+   "explanation": "The guide assigns the verification role to /memory, which lists the memory files in scope. /compact and /clear manage conversation context, and /init generates a starter CLAUDE.md rather than showing what loaded."
+  },
+  {
+   "id": "C03-005",
+   "level": "intermediate",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "How do user-level, project-level and directory-level CLAUDE.md files combine when Claude Code works in a subdirectory?",
+   "options": [
+    "Additively: broader files first, more specific ones later",
+    "The user-level file wins on every conflict because it loads last",
+    "Only the project-level file loads whenever one is present in the repo",
+    "The most specific file replaces every broader file for that session"
+   ],
+   "answer": 0,
+   "explanation": "The levels layer rather than override, so nothing is silently dropped; that is also why contradictions between levels create ambiguity instead of a clean override. The replacement and precedence options describe a model Claude Code does not use."
+  },
+  {
+   "id": "C03-006",
+   "level": "intermediate",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "Which statement about instructions written in CLAUDE.md is accurate?",
+   "options": [
+    "Advisory context: it raises compliance but cannot guarantee it",
+    "They are enforced by the harness before every tool call is executed",
+    "They take precedence over permission rules defined in settings files",
+    "They are ignored unless they are repeated inside each user prompt"
+   ],
+   "answer": 0,
+   "explanation": "CLAUDE.md is context the model reads, so it has a non-zero failure rate. Guarantees come from harness-enforced mechanisms such as permission deny rules and hooks (P1), not from memory files."
+  },
+  {
+   "id": "C03-007",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "Your nine-person team shares a Node monorepo. You wrote detailed error-handling and logging conventions, and Claude Code has followed them in your sessions for weeks. Two engineers who joined last week say generated code ignores all of it, and a CI job that runs Claude Code produces the same non-conforming output. The conventions live in ~/.claude/CLAUDE.md. What change fixes this?",
+   "options": [
+    "Add a CI lint step that reformats non-conforming generated code before merge",
+    "Move the conventions into the project CLAUDE.md and commit them",
+    "Ask each engineer to copy the conventions into their own ~/.claude/CLAUDE.md",
+    "Put a CLAUDE.md holding the conventions inside each service subdirectory"
+   ],
+   "answer": 1,
+   "explanation": "The symptom reaches everyone who got the repository rather than your home directory, so the content sits one level too high; project-level CLAUDE.md travels with clone and pull and is present in CI (P6). Copying into each user file works today but decays with the next hire, and the linter patches output while the model still never sees the conventions."
+  },
+  {
+   "id": "C03-008",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "A 40-engineer platform team reports that the same refactoring request gives conforming output in one session and non-conforming output in another, with no code changes. Conventions are spread across a root CLAUDE.md, two subdirectory CLAUDE.md files, and three files under .claude/rules/. Nobody can reproduce the failure reliably. What should you examine FIRST?",
+   "options": [
+    "Run /memory to see which memory files are actually in scope for each session",
+    "Consolidate all six files into one root CLAUDE.md as the single source of truth",
+    "Move the conventions into .claude/skills/ so they load explicitly on invocation",
+    "Rewrite the conventions in more emphatic language so deviation is less likely"
+   ],
+   "answer": 0,
+   "explanation": "When behavior varies with no change in input, first establish what the input was: subdirectory files load only when work touches their subtree, so sessions can genuinely see different context (P2, diagnose first). Consolidation is a large change made on a hypothesis, and emphasis cannot help a file that never loaded."
+  },
+  {
+   "id": "C03-009",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "A new engineer is starting on your service, and you want Claude Code to know the project's architecture, naming conventions and key patterns in every session from day one, for every team member, without anyone repeating it. Where should this information live?",
+   "options": [
+    "In the README.md at the root, which every engineer is told to read first",
+    "In a CLAUDE.md committed at the project root",
+    "In the new engineer's ~/.claude/CLAUDE.md, prepared during onboarding",
+    "In a message each developer pastes into the chat at the start of a session"
+   ],
+   "answer": 1,
+   "explanation": "Project-level CLAUDE.md is the persistent context Claude Code loads automatically and it reaches everyone who clones the repo. The README is written for humans, pasting per session is a manual process with no update path, and a user-level file reaches only one person."
+  },
+  {
+   "id": "C03-010",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "An engineer wants her personal shortcuts and style preferences applied in every repository she works in, while the team's conventions for this repository must reach everyone who clones it. Which pairing is correct?",
+   "options": [
+    "~/.claude/CLAUDE.md for hers; the repository's CLAUDE.md for the team's",
+    "~/.claude/config.json for hers; the repository's CLAUDE.md for the team's",
+    ".claude/settings.yaml for hers; .claude/rules/ files for the team's conventions",
+    "The repository's CLAUDE.md for both, with hers in a clearly marked section"
+   ],
+   "answer": 0,
+   "explanation": "Scope follows the sharing requirement: personal and cross-project means user level, team and repository means project level (P6). Putting her preferences in the shared file pushes them onto teammates, and config.json and settings.yaml here are invented locations."
+  },
+  {
+   "id": "C03-011",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "A monorepo has web, api and etl packages and a shared standards/ folder (typescript.md, react.md, python.md, sql.md, security.md). Today each package's CLAUDE.md contains pasted copies of the standards it uses, and the copies have drifted apart. Package maintainers know which standards apply to their code. What is the best organization?",
+   "options": [
+    "Write each standard once; each package's CLAUDE.md @imports only what it needs",
+    "Turn each standards file into a skill that engineers invoke before editing a package",
+    "Merge all five standards into the root CLAUDE.md so that every package sees every standard",
+    "Keep the pasted copies but add a weekly job that diffs them against standards/"
+   ],
+   "answer": 0,
+   "explanation": "Selective @import writes each standard once and lets maintainers choose what their package loads, so no package carries another's rules. One merged file makes the ETL team carry React rules, the diff job detects drift instead of preventing it, and skills only apply when someone remembers to invoke them."
+  },
+  {
+   "id": "C03-012",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "Your project CLAUDE.md has grown to 500 lines covering testing, API conventions and deployment, all of which apply to the whole repository. Three different owners edit it, merge conflicts are frequent, and reviewers must re-read deployment policy to approve a testing change. What change addresses the stated problem?",
+   "options": [
+    "Move each owner's section into that owner's own ~/.claude/CLAUDE.md file",
+    "Split it into topic files under .claude/rules/ without path scoping",
+    "Split it into topic files under .claude/rules/, each with a paths: glob",
+    "Keep one file but add clearer headers and a table of contents at the top"
+   ],
+   "answer": 1,
+   "explanation": "The problem is maintainability, and unscoped rules files keep the same always-loaded standing while letting three owners edit three files. Adding paths: would change when repository-wide content loads, which is a conditional-loading answer to an organization problem; user-level files would stop the content reaching anyone else."
+  },
+  {
+   "id": "C03-013",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "Since yesterday, every engineer on the team is getting commit messages padded with emoji and a fixed sign-off line. Nobody else changed anything, but one engineer recently edited the repository's root CLAUDE.md to add 'my commit message style'. What is the right fix?",
+   "options": [
+    "Ask every other engineer to override it in their own user-level file",
+    "Convert the preference into a team skill that people opt into",
+    "Add a contrary instruction to a CLAUDE.md in each subdirectory",
+    "Move that preference into the engineer's own ~/.claude/CLAUDE.md"
+   ],
+   "answer": 3,
+   "explanation": "A personal preference was placed one level too low, so it travelled through version control to everyone; moving it to user scope keeps it personal (P6). The override options leave the shared file wrong and create contradictions, since levels combine additively rather than replacing each other."
+  },
+  {
+   "id": "C03-014",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "A compliance rule says Claude Code must never run database commands against the production host. It is written in bold in the project CLAUDE.md, yet last month a session ran a psql command against production once. What should the team do?",
+   "options": [
+    "Ask every engineer to repeat the rule in their own ~/.claude/CLAUDE.md file",
+    "Move the rule into .claude/rules/ scoped to the database directories",
+    "Restate the rule in capitals at the very top of the project CLAUDE.md",
+    "Add a deny rule for those commands in the shared .claude/settings.json"
+   ],
+   "answer": 3,
+   "explanation": "A 'must never' requirement needs harness enforcement, and a settings permission deny (or a PreToolUse hook) is applied deterministically regardless of what the model decides (P1). Every other option is still advisory text, just louder, narrower or duplicated."
+  },
+  {
+   "id": "C03-015",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "Your team placed its service conventions in src/services/CLAUDE.md. They apply equally to code in scripts/ and to the shared libraries in lib/, but Claude Code output in those folders never follows them, while output under src/services/ does. What is the most appropriate change?",
+   "options": [
+    "Run /memory at the start of every session in scripts/",
+    "Package the conventions as a skill and invoke it in those folders",
+    "Move the conventions up to the project-level CLAUDE.md",
+    "Copy the same file into scripts/ and lib/ as well"
+   ],
+   "answer": 2,
+   "explanation": "Directory-level files apply only when work touches that subtree, so a repository-wide convention placed there fails silently elsewhere; the project level is the matching scope. Copying enumerates directories and drifts, /memory only diagnoses a cause that is already known, and a skill needs invoking."
+  },
+  {
+   "id": "C03-016",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "A CI runner performs a fresh git clone of your repository and then runs claude -p. Which of the following will the CI invocation be able to use?\nI. The CLAUDE.md committed at the repository root\nII. Rules files committed under .claude/rules/\nIII. The tech lead's ~/.claude/CLAUDE.md on her laptop\nIV. Skills committed under .claude/skills/",
+   "options": [
+    "I, II and III only",
+    "I, II, III and IV",
+    "I and II only",
+    "I, II and IV only"
+   ],
+   "answer": 3,
+   "explanation": "A CI checkout sees only what version control delivered: root CLAUDE.md, .claude/rules/ and .claude/skills/ all travel with the clone. A user-level file on someone's laptop is never part of the repository."
+  },
+  {
+   "id": "C03-017",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "A developer's ~/.claude/CLAUDE.md says 'prefer tabs for indentation', while the project CLAUDE.md says 'indent with two spaces'. His generated files mix tabs and spaces from one session to the next. What best explains and fixes this?",
+   "options": [
+    "Both files load together, so remove the conflicting line from his user file",
+    "Restate the project rule more emphatically so it outweighs the user file",
+    "The project file always overrides user files, so the cause must lie elsewhere",
+    "Add a directory-level CLAUDE.md repeating the two-space rule everywhere"
+   ],
+   "answer": 0,
+   "explanation": "CLAUDE.md levels are additive, so contradictory instructions create ambiguity rather than a clean override; removing the conflict removes the ambiguity. Assuming a precedence override misreads the load model, and louder or duplicated rules leave the contradiction in context."
+  },
+  {
+   "id": "C03-018",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "The team's error-handling convention is in the committed project CLAUDE.md and works for everyone except a new hire, whose sessions keep using the Result pattern from her previous employer. What should be done FIRST?",
+   "options": [
+    "Copy the project convention into her ~/.claude/CLAUDE.md as reinforcement",
+    "Move the convention into a skill she is asked to invoke before each change",
+    "Rewrite the project's error-handling section in stronger, more explicit terms",
+    "Run /memory in her session to check whether a user-level file contradicts it"
+   ],
+   "answer": 3,
+   "explanation": "Only one person is affected, which points at her machine-level configuration; /memory shows which memory files are in play so you can confirm a leftover personal file before changing anything (P2). Rewriting the shared section treats a loading conflict as a wording problem."
+  },
+  {
+   "id": "C03-019",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "Each developer on a team pastes the same block of coding conventions into the chat at the start of every Claude Code session. Results vary by who pasted which version, and new conventions take weeks to reach everyone. What is the best change?",
+   "options": [
+    "Resume one long-running session for everyone so the conventions persist",
+    "Have each developer save the block in their own user-level CLAUDE.md file",
+    "Version the conventions in the repository's CLAUDE.md",
+    "Store the block in the team wiki and link to it from the onboarding checklist"
+   ],
+   "answer": 2,
+   "explanation": "Durable, versioned project assets make behavior reproducible and give every clone the same current conventions. A wiki is not read by Claude, a shared long session is not a configuration mechanism, and per-user copies reproduce the same drift."
+  },
+  {
+   "id": "C03-020",
+   "level": "advanced",
+   "section": "3.1 Configure CLAUDE.md files with appropriate hierarchy, scoping, and modular organization",
+   "question": "An engineering lead is rolling Claude Code out to a 30-person team. Early adopters each configured it differently, producing inconsistent code style and duplicated effort on the same custom commands. What is the most effective enablement step?",
+   "options": [
+    "Add a CI step that rejects generated code that does not match the agreed style",
+    "Publish a recommended ~/.claude/CLAUDE.md template that each developer copies into their home directory",
+    "Commit shared project configuration that all clones inherit; personal files hold only preferences",
+    "Have a senior engineer review each developer's personal configuration every month"
+   ],
+   "answer": 2,
+   "explanation": "Shared project-level CLAUDE.md, commands and skills reach everyone automatically and stay in sync, while user scope remains for individual taste. A copied template decays at the first edit, and the CI gate or monthly review catch the symptom rather than supplying the configuration."
+  },
+  {
+   "id": "C03-021",
+   "level": "intermediate",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "Where should a custom slash command live so that every developer gets it automatically after cloning or pulling the repository?",
+   "options": [
+    "~/.claude/commands/ on each machine",
+    ".claude/commands/ in the repository",
+    "A Commands section in the root CLAUDE.md",
+    "A commands array in .claude/config.json"
+   ],
+   "answer": 1,
+   "explanation": "Project-scoped commands in .claude/commands/ are version-controlled and arrive with clone or pull. ~/.claude/commands/ is personal, CLAUDE.md carries context rather than command definitions, and the config.json array does not exist."
+  },
+  {
+   "id": "C03-022",
+   "level": "intermediate",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "What file defines a skill inside .claude/skills/<name>/?",
+   "options": [
+    "A skill.json manifest with a prompt field",
+    "A SKILL.md file with YAML frontmatter",
+    "A CLAUDE.md placed inside that folder",
+    "An index.md file with no frontmatter"
+   ],
+   "answer": 1,
+   "explanation": "The guide describes skills as .claude/skills/ directories containing SKILL.md files whose frontmatter supports options such as context: fork, allowed-tools and argument-hint."
+  },
+  {
+   "id": "C03-023",
+   "level": "intermediate",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "Which SKILL.md frontmatter setting runs the skill in an isolated sub-agent context so its intermediate output does not pollute the main conversation?",
+   "options": [
+    "sandbox: true",
+    "context: fork",
+    "scope: project",
+    "isolated: true"
+   ],
+   "answer": 1,
+   "explanation": "context: fork is the guide's named option for isolation; the others are plausible inventions (D5)."
+  },
+  {
+   "id": "C03-024",
+   "level": "intermediate",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "In the exam guide's framing, what does the allowed-tools frontmatter field do for a skill?",
+   "options": [
+    "Restricts which tools the skill may use while it runs",
+    "Lists the files the skill is permitted to read before it starts",
+    "Runs the skill in a forked sub-agent conversation",
+    "Prompts the invoker for any missing required argument"
+   ],
+   "answer": 0,
+   "explanation": "The guide frames allowed-tools as restricting tool access during execution, for example limiting a skill to safe operations. Prompting for a parameter is argument-hint, and isolation is context: fork."
+  },
+  {
+   "id": "C03-025",
+   "level": "intermediate",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "In the exam guide's framing, what problem does the argument-hint frontmatter field solve?",
+   "options": [
+    "The skill is invoked without the parameter it needs",
+    "The skill modifies files that it has no business touching",
+    "The skill's recommendations are inconsistent across runs",
+    "The skill's verbose output floods the main conversation"
+   ],
+   "answer": 0,
+   "explanation": "argument-hint tells the invoker what parameter the skill requires so it is not run blind. Verbose output maps to context: fork, unwanted file changes map to allowed-tools, and poor recommendations are a prompt-content problem."
+  },
+  {
+   "id": "C03-026",
+   "level": "intermediate",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "You want a personal variant of the team's /commit-msg skill that also appends a ticket ID. Where should it go?",
+   "options": [
+    "In .claude/skills/ under the same name",
+    "In ~/.claude/skills/ under a different name",
+    "In ~/.claude/skills/ under the same name",
+    "In .claude/commands/ under a new, distinct filename"
+   ],
+   "answer": 1,
+   "explanation": "The guide's pattern is a personal skill at user scope with a distinct name, so it does not shadow the shared one and does not appear for teammates. Anything under .claude/ is committed and changes the team's tooling."
+  },
+  {
+   "id": "C03-027",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "Your team wants a /review slash command that runs its standard pre-merge checklist. It must be available to every developer automatically when they clone or pull the repository. Where should the command be defined?",
+   "options": [
+    "In a commands array inside .claude/config.json",
+    "In .claude/commands/review.md, committed to the repository",
+    "In the root CLAUDE.md under a section titled /review",
+    "In ~/.claude/commands/review.md on each developer's machine"
+   ],
+   "answer": 1,
+   "explanation": "Project-scoped commands in .claude/commands/ are version-controlled and arrive with every clone or pull. The user directory is personal, CLAUDE.md does not define commands, and .claude/config.json with a commands array is an invented feature (D5)."
+  },
+  {
+   "id": "C03-028",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "Your /architecture-map skill reads about 60 files and emits a long chain of intermediate findings before a four-paragraph summary that engineers value. After running it mid-task, engineers find their session has lost the thread of what they were doing and they must re-explain the task. Which change addresses this?",
+   "options": [
+    "Add allowed-tools: Read, Grep, Glob to the frontmatter",
+    "Move the traversal steps into CLAUDE.md so no invocation is needed",
+    "Add context: fork to the skill's frontmatter",
+    "Tell engineers to run /compact right after the skill finishes"
+   ],
+   "answer": 2,
+   "explanation": "The answer is good; the byproduct is the problem, and context: fork runs the traversal in an isolated context so only the summary returns. Restricting tools changes what the skill may touch, not how much lands in the session, and /compact summarizes away the very task context engineers are losing (D17)."
+  },
+  {
+   "id": "C03-029",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "Your 380-line project CLAUDE.md includes a 240-line, 31-step release runbook. The team releases about twice a month, and engineers report Claude increasingly misses simple conventions near the top of the file. Where should the runbook live?",
+   "options": [
+    "In .claude/skills/release/SKILL.md, invoked when releasing",
+    "Condensed to 60 lines in CLAUDE.md, with detail in the wiki",
+    "In ~/.claude/skills/release/SKILL.md for whoever is on duty",
+    "In .claude/rules/release.md scoped to release config files"
+   ],
+   "answer": 0,
+   "explanation": "A procedure performed occasionally belongs in an on-demand container, and paying for it in every session is degrading adherence to always-relevant conventions. Path-scoped rules trigger on file edits, not on a human starting a release, and a user-level skill hides a team procedure from next month's release owner."
+  },
+  {
+   "id": "C03-030",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "A team has a nine-step release procedure run about twice a month and a naming convention that applies to every file in the repository. How should these be configured?",
+   "options": [
+    "Both as skills, so that neither one loads until it is relevant",
+    "Both in CLAUDE.md, so that neither can ever be missed",
+    "Release procedure in CLAUDE.md; naming convention as a skill",
+    "Release procedure as a skill; naming convention in CLAUDE.md"
+   ],
+   "answer": 3,
+   "explanation": "If it is a fact true all the time it belongs in always-loaded CLAUDE.md; if it is a procedure you perform it belongs in a skill. A universal convention hidden in a skill silently never applies, while a procedure in CLAUDE.md taxes every unrelated session."
+  },
+  {
+   "id": "C03-031",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "A read-only /schema-audit skill is meant to compare the schema against migration history and report drift. Twice this month it 'helpfully' edited migration files while running. The audit's reports are otherwise accurate. Which change addresses this?",
+   "options": [
+    "Add argument-hint so the invoker must supply the schema path first",
+    "Set allowed-tools to read-oriented tools only, such as Read, Grep and Glob",
+    "Add context: fork so the audit runs in an isolated sub-agent context",
+    "Add a sentence to SKILL.md telling Claude never to modify any project files"
+   ],
+   "answer": 1,
+   "explanation": "The defect is the skill touching files it has no business touching, which is exactly what allowed-tools constrains. Forking isolates output rather than capability (D16), and a prose instruction is advisory where a structural limit is available (D1)."
+  },
+  {
+   "id": "C03-032",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "Developers often invoke /dep-audit without the package path it needs. The skill then guesses the repository root and spends ten minutes analyzing the wrong scope. Its results are good when a path is supplied. Which frontmatter change addresses this?",
+   "options": [
+    "context: fork",
+    "description: audit one package",
+    "allowed-tools: Read, Grep, Glob",
+    "argument-hint: [package-path]"
+   ],
+   "answer": 3,
+   "explanation": "argument-hint exists for a skill that needs a parameter the invoker did not supply. Forking and tool limits are real options aimed at other symptoms (D16)."
+  },
+  {
+   "id": "C03-033",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "Engineers complain that the /perf-review skill gives inconsistent and sometimes wrong recommendations. Its output is short and it only reads files. A colleague proposes adding context: fork to fix the quality problem. What is the best response?",
+   "options": [
+    "Improve the skill's instructions, criteria and examples",
+    "Accept the proposal, since isolation improves answer quality",
+    "Move the skill to ~/.claude/skills/ for the loudest critic",
+    "Restrict allowed-tools further so it can read fewer files"
+   ],
+   "answer": 0,
+   "explanation": "context: fork is correctly described but changes where the work happens, not how good the answer is; a quality defect is a prompt-content problem. This is the signature right-mechanism, wrong-symptom trap (D16)."
+  },
+  {
+   "id": "C03-034",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "A team turned its API style guidelines ('use these naming rules, these error shapes') into a skill with context: fork. When invoked, the skill returns almost nothing useful. What is the most likely reason?",
+   "options": [
+    "The guidelines exceed the forked context's limit and are silently truncated",
+    "context: fork is only valid for personal skills stored under ~/.claude/skills/",
+    "A forked skill runs its SKILL.md as a task prompt, and guidelines give it no task",
+    "Forked skills can only use the Read tool, so they cannot reach the guidelines file"
+   ],
+   "answer": 2,
+   "explanation": "A forked skill does not see the conversation; its SKILL.md becomes the sub-agent's prompt, so fork suits actionable tasks, not reference guidelines that need to sit alongside the main work. The other explanations describe restrictions that do not exist."
+  },
+  {
+   "id": "C03-035",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "The rule 'every route handler returns Result<T, ApiError>' was placed in a /error-handling skill to keep CLAUDE.md short. Most new handlers ignore it, except when someone remembers to run the skill first. What should change?",
+   "options": [
+    "Rewrite the skill description so Claude invokes it more often",
+    "Add context: fork so the skill output stays out of the session",
+    "Move the rule into always-loaded context such as CLAUDE.md",
+    "Add a team checklist item reminding engineers to invoke it"
+   ],
+   "answer": 2,
+   "explanation": "A universal standard must apply in every session without anyone asking, which a skill cannot guarantee because it loads on demand. Better descriptions and reminders still depend on invocation, and forking addresses output volume."
+  },
+  {
+   "id": "C03-036",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "A developer edited the shared .claude/skills/commit-msg/SKILL.md to append the ticket ID from his branch name, and accidentally committed it; teammates whose branches have no ticket IDs now get broken messages. What should he have done instead?",
+   "options": [
+    "Create ~/.claude/skills/commit-msg/SKILL.md to override the team's shared one",
+    "Create ~/.claude/skills/commit-msg-ticket/SKILL.md as a personal skill",
+    "Keep the edit in the shared skill behind a 'personal' note at the top",
+    "Describe the ticket-ID format in the root CLAUDE.md for all sessions"
+   ],
+   "answer": 1,
+   "explanation": "A personal variant belongs at user scope under a distinct name, so it neither changes the team's tooling nor shadows the shared skill. Reusing the same name invites collision, and anything committed reaches the whole team."
+  },
+  {
+   "id": "C03-037",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "A team is deciding what to move out of an always-loaded CLAUDE.md into on-demand skills to reduce the context every session carries. Which items belong in skills?\nI. A 31-step release runbook\nII. The repository-wide naming convention\nIII. An incident-response triage procedure used a few times a quarter\nIV. The build and test commands for the project",
+   "options": [
+    "II and IV only",
+    "I, II and III only",
+    "I and III only",
+    "I only"
+   ],
+   "answer": 2,
+   "explanation": "Procedures performed occasionally are paid for only when invoked if they live in skills. The naming convention and the build commands are standing facts every task needs, so they stay in always-loaded context."
+  },
+  {
+   "id": "C03-038",
+   "level": "advanced",
+   "section": "3.2 Create and configure custom slash commands and skills",
+   "question": "A developer built a useful /flaky-test-triage skill in ~/.claude/skills/. Teammates cannot find it, and the nightly CI job that runs claude -p against the repository cannot use it either. What change makes it available to both?",
+   "options": [
+    "Describe in the root CLAUDE.md how teammates can recreate it",
+    "Copy it into each teammate's ~/.claude/skills/ directory",
+    "Register it in a skills array in .claude/config.json",
+    "Move it to .claude/skills/flaky-test-triage/ and commit it"
+   ],
+   "answer": 3,
+   "explanation": "Skills under ~/.claude/ are personal; the project directory .claude/skills/ is version-controlled and therefore present for teammates and in a CI checkout. Manual copies decay and never reach CI, and the config.json array is invented."
+  },
+  {
+   "id": "C03-039",
+   "level": "intermediate",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "Which frontmatter field in a .claude/rules/ file makes the rule load only when work touches matching files?",
+   "options": [
+    "include, containing a list of directory names",
+    "paths, containing a list of glob patterns",
+    "match, containing a regular expression",
+    "scope, set to the value conditional"
+   ],
+   "answer": 1,
+   "explanation": "The guide specifies YAML frontmatter paths fields containing glob patterns, for example paths: [\"terraform/**/*\"]. The other keys are invented."
+  },
+  {
+   "id": "C03-040",
+   "level": "intermediate",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "Test files are colocated with source files throughout a React codebase. Which paths: glob matches all of them, wherever they live?",
+   "options": [
+    "**/*.test.tsx",
+    "src/*.test.tsx",
+    "test/**/*.tsx",
+    "tests/*.test.tsx"
+   ],
+   "answer": 0,
+   "explanation": "The ** segment matches any directory depth, so **/*.test.tsx follows the file type everywhere. The other patterns are bound to a single folder."
+  },
+  {
+   "id": "C03-041",
+   "level": "intermediate",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "What happens to a .claude/rules/ file that has NO paths: frontmatter?",
+   "options": [
+    "It loads unconditionally, like the project CLAUDE.md",
+    "It is ignored until someone invokes it by name as a skill",
+    "It loads only for the user who created the file",
+    "It loads only when files in .claude/ are edited"
+   ],
+   "answer": 0,
+   "explanation": "Without paths:, a rules file is organization, not conditional loading: it carries the same standing as the project CLAUDE.md. Adding paths: is what makes it conditional."
+  },
+  {
+   "id": "C03-042",
+   "level": "intermediate",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "What is the token-economy benefit of path-scoped rules stated in the exam guide?",
+   "options": [
+    "They replace CLAUDE.md, so no memory file loads at session start",
+    "They are cached across sessions so they load once per day at most",
+    "They are compressed by Claude Code before they are loaded at session launch",
+    "They load only when editing matching files, cutting irrelevant context"
+   ],
+   "answer": 3,
+   "explanation": "Path-scoped rules enter context only when work touches a matching file, which reduces irrelevant context and token usage. The other options describe mechanisms that do not exist."
+  },
+  {
+   "id": "C03-043",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "Your codebase keeps React test files next to their components (Button.test.tsx beside Button.tsx) across dozens of folders. You want Claude Code to apply your testing conventions automatically whenever it edits a test file, regardless of where it sits. What is the most maintainable approach?",
+   "options": [
+    "One root CLAUDE.md with a heading for each area's conventions",
+    "A CLAUDE.md in every folder that contains component tests",
+    "A .claude/rules/testing.md file with paths: [\"**/*.test.tsx\"]",
+    "A testing skill that engineers invoke before writing any test file"
+   ],
+   "answer": 2,
+   "explanation": "'Automatically' rules out invocation and 'regardless of location' rules out directory-bound files; a glob-scoped rule satisfies both in one file. The root-file option relies on the model inferring which section applies, which is not explicit matching."
+  },
+  {
+   "id": "C03-044",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "Your platform repo has 14 services, each with its own migrations/ directory of SQL files, and new services appear every few weeks. Migration conventions (reversible, a -- down: section, no DROP COLUMN outside a two-phase deploy) are followed in only about half the services. You need them applied automatically whenever a migration is written, in any service. What is the most maintainable approach?",
+   "options": [
+    "A CLAUDE.md in each service's migrations/ directory",
+    "A Migrations section in the root CLAUDE.md for Claude to apply",
+    "A write-migration skill that engineers invoke before each migration",
+    ".claude/rules/migrations.md with paths: [\"**/migrations/*.sql\"]"
+   ],
+   "answer": 3,
+   "explanation": "One glob covers all 14 services and every service added later, with nothing to maintain. Per-directory files reproduce the half-coverage the stem describes, a root section depends on inference, and a skill applies only when someone remembers to invoke it."
+  },
+  {
+   "id": "C03-045",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "About 180 lines of your 420-line root CLAUDE.md are Terraform conventions. Terraform lives in infrastructure/ and in services/*/infra/. Frontend engineers never touch Terraform but load those lines every session, a measured share of their startup context. You need the conventions to reach anyone editing a .tf file, in either place, and nobody else. What should you do?",
+   "options": [
+    "Place a CLAUDE.md containing them in the infrastructure/ directory",
+    "Move them to standards/terraform.md and @import it from the root CLAUDE.md",
+    "Move them to .claude/rules/terraform.md with paths: [\"**/*.tf\", \"**/*.tfvars\"]",
+    "Keep them in CLAUDE.md with an instruction to read them only when working on Terraform"
+   ],
+   "answer": 2,
+   "explanation": "A path-scoped rule reaches every .tf file in both trees and costs nothing to a frontend session. The @import is expanded at launch, so the lines still load for everyone; the infrastructure/ file misses services/*/infra/; and the instruction leaves the tokens in place."
+  },
+  {
+   "id": "C03-046",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "All of a team's Terraform currently lives under infrastructure/. One engineer proposes infrastructure/CLAUDE.md for the Terraform conventions; another proposes .claude/rules/terraform.md with paths: [\"infrastructure/**/*\"]. Which assessment is most accurate?",
+   "options": [
+    "Neither saves context, because both are always expanded at session launch",
+    "Both scope correctly today; the rule file survives .tf files appearing elsewhere",
+    "Only the directory file works, because globs cannot match a directory tree",
+    "Only the rule file is conditional; the directory file loads in every single session"
+   ],
+   "answer": 1,
+   "explanation": "For a directory-shaped convention both mechanisms express the scope; the glob rule is more durable and sits with the team's other rule files. A directory-level CLAUDE.md does load only when work touches its subtree, and globs such as infrastructure/**/* match trees fine."
+  },
+  {
+   "id": "C03-047",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "To shrink startup context, a team moved 200 lines of backend conventions out of CLAUDE.md into backend-standards.md and referenced it with @backend-standards.md. Measurements show frontend sessions load exactly as much context as before. What explains this, and what would actually help?",
+   "options": [
+    "The file is too long to defer; split it into several smaller imports",
+    "The import path is relative; switch to an absolute path to defer loading",
+    "Imports expand at launch; use a paths:-scoped rule for backend files",
+    "Imports nest too deeply; flatten them into one more imported file"
+   ],
+   "answer": 2,
+   "explanation": "@import improves organization and reuse but the imported content is expanded at launch, so it does not reduce what loads; paths: does. The path-style and nesting explanations misdiagnose a mechanism that never defers loading."
+  },
+  {
+   "id": "C03-048",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "Your codebase has React components (functional style with hooks), API handlers (async/await with a specific error pattern) and data-access modules (repository pattern), and the file types are mixed across feature folders. Today everything is in one root CLAUDE.md with a heading per area, and Claude sometimes applies API rules inside components. What is the most maintainable fix?",
+   "options": [
+    "A comment at the top of each source file naming the conventions to follow",
+    "Stronger headings in the root CLAUDE.md telling Claude which part applies",
+    "A CLAUDE.md in every feature folder repeating all three convention sets",
+    "Separate .claude/rules/ files, each scoped with globs to its file type"
+   ],
+   "answer": 3,
+   "explanation": "Glob-scoped rules apply each convention set by explicit path matching, so the model no longer has to infer which section applies. Headings still rely on inference, file comments are not configuration, and per-folder copies enumerate instead of generalizing."
+  },
+  {
+   "id": "C03-049",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "Which statements about Claude Code rules and imports are correct?\nI. A rules file with paths: loads when work touches a matching file.\nII. A rules file without paths: loads with the same standing as the project CLAUDE.md.\nIII. Referencing a file with @import defers loading it until it becomes relevant.\nIV. One glob can cover matching files in directories that are created later.",
+   "options": [
+    "I, II and IV only",
+    "I and II only",
+    "I, III and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Statements I, II and IV describe how rules load and why globs generalize to new directories. Statement III is false: imported files are expanded at launch, so @import does not defer anything."
+  },
+  {
+   "id": "C03-050",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "Storybook conventions were placed in a CLAUDE.md inside each folder that holds *.stories.tsx files. A new feature folder added last sprint gets stories that ignore the conventions, and a convention change last month required edits in 11 files. The team wants the conventions applied only when a story file is edited. What should they do?",
+   "options": [
+    "Move the conventions into the root CLAUDE.md so they always load",
+    "Turn the conventions into a skill that story authors run first",
+    "Add a CLAUDE.md to the new folder and a checklist for new folders",
+    "Replace the copies with one rule scoped to \"**/*.stories.tsx\""
+   ],
+   "answer": 3,
+   "explanation": "One glob-scoped rule covers every current and future folder and needs a single edit when conventions change. Adding another copy repeats the failure, the root file loads them for unrelated work, and a skill needs invoking."
+  },
+  {
+   "id": "C03-051",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "A rules file uses paths: [\"src/**/*.test.ts\"]. The team later added packages/*/src/ with tests in both .test.ts and .test.tsx form, and Claude ignores the testing conventions there. What is the best fix?",
+   "options": [
+    "Add a CLAUDE.md with the conventions in each packages/* folder",
+    "Move the testing conventions into the root CLAUDE.md file",
+    "Change the globs to \"**/*.test.ts\" and \"**/*.test.tsx\"",
+    "Delete the paths: field so the rule applies to every file"
+   ],
+   "answer": 2,
+   "explanation": "The rule is the right mechanism with too narrow a pattern; broadening the globs covers both locations and extensions. The alternatives either duplicate by directory or load testing conventions into every session."
+  },
+  {
+   "id": "C03-052",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "Conventions for SQL query files, which sit in about 20 directories, must load automatically only when such a file is being edited, including in directories added later, and must not occupy context otherwise. Each of the following FAILS that requirement EXCEPT:",
+   "options": [
+    "A CLAUDE.md inside each directory holding SQL",
+    "A SQL section in the root CLAUDE.md file",
+    "A .claude/rules/ file with paths: [\"**/*.sql\"]",
+    "A sql-conventions skill with a clear description"
+   ],
+   "answer": 2,
+   "explanation": "Only the glob-scoped rule is automatic, file-type based, covers new directories, and stays out of unrelated sessions. A skill depends on invocation, the root section always loads, and per-directory files miss directories added later."
+  },
+  {
+   "id": "C03-053",
+   "level": "advanced",
+   "section": "3.3 Apply path-specific rules for conditional convention loading",
+   "question": "A repo has CLAUDE.md, plus .claude/rules/code-review.md (no paths:), rules/testing.md (paths: [\"**/*.test.tsx\"]) and rules/terraform.md (paths: [\"**/*.tf\"]). A frontend engineer edits Button.tsx, then Button.test.tsx, and never touches Terraform. What loads?",
+   "options": [
+    "CLAUDE.md and code-review.md at start; testing.md when the test is touched",
+    "All four files at start, because every rules file is read at launch",
+    "CLAUDE.md, testing.md and terraform.md at start; code-review.md on review",
+    "Only CLAUDE.md, until a rule is invoked by name from the session"
+   ],
+   "answer": 0,
+   "explanation": "Unscoped rules load like CLAUDE.md, while path-scoped rules load when a matching file is touched; terraform.md never loads in this session. That is the 'reduce irrelevant context' benefit in concrete form."
+  },
+  {
+   "id": "C03-054",
+   "level": "intermediate",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "According to the exam guide, plan mode is designed for which kind of task?",
+   "options": [
+    "Large, multi-file changes with several valid approaches",
+    "Any change that will eventually be deployed to production",
+    "Single-line fixes whose cause is already well understood",
+    "Read-only questions that need no exploration of the code"
+   ],
+   "answer": 0,
+   "explanation": "Plan mode targets large-scale changes, multiple valid approaches, architectural decisions and multi-file modifications. It is not a blanket safety setting for every production change."
+  },
+  {
+   "id": "C03-055",
+   "level": "intermediate",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "Which task does the exam guide give as an example suited to direct execution?",
+   "options": [
+    "Migrating a library that is used across 45 or more files",
+    "Splitting a monolith into separate services",
+    "Choosing between three caching architectures",
+    "Adding a single validation check to one function"
+   ],
+   "answer": 3,
+   "explanation": "Direct execution fits simple, well-scoped changes such as one validation check in one function. The others involve scale or open design decisions, which is plan mode territory."
+  },
+  {
+   "id": "C03-056",
+   "level": "intermediate",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "What is the purpose of the Explore subagent in Claude Code?",
+   "options": [
+    "Approving plans before any file is modified",
+    "Running the test suite after every file edit",
+    "Isolating verbose discovery and returning a summary",
+    "Giving the main session a much larger context window"
+   ],
+   "answer": 2,
+   "explanation": "The guide describes the Explore subagent as isolating verbose discovery output and returning summaries to preserve main-conversation context. It does not approve plans, run tests, or add capacity."
+  },
+  {
+   "id": "C03-057",
+   "level": "intermediate",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "What does plan mode give you before any file is changed?",
+   "options": [
+    "Automatic rollback of every edit that fails the test suite later",
+    "An isolated sub-agent whose reading never enters your session",
+    "A larger context window reserved for the planning phase only",
+    "A codebase exploration and a proposed approach you can redirect"
+   ],
+   "answer": 3,
+   "explanation": "Plan mode enables safe exploration and design before committing to changes, preventing costly rework. It does not isolate exploration output; that is what the Explore subagent does."
+  },
+  {
+   "id": "C03-058",
+   "level": "intermediate",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "Which combination of modes does the exam guide recommend for a task such as a library migration?",
+   "options": [
+    "Direct execution first, then plan mode if complexity later appears",
+    "Plan mode to investigate, then direct execution to implement",
+    "Plan mode for every individual edit until the task is done",
+    "The Explore subagent for implementation, then plan mode"
+   ],
+   "answer": 1,
+   "explanation": "The guide pairs plan mode for investigation with direct execution once the approach is settled. Starting direct and switching later defers a decision the task already makes clear (D12)."
+  },
+  {
+   "id": "C03-059",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "You must restructure a monolithic application into microservices. The work touches dozens of files and requires decisions about service boundaries and module dependencies. Which approach should you take?",
+   "options": [
+    "Start with direct execution and switch to plan mode if complexity appears",
+    "Enter plan mode to explore and design before changing any files",
+    "Use direct execution with exhaustive upfront instructions for each service",
+    "Start direct execution and let the service boundaries emerge from the code"
+   ],
+   "answer": 1,
+   "explanation": "The stem states the complexity, so plan mode up front is correct: it explores dependencies and settles boundaries before costly edits. Switching later treats a stated fact as a contingency (D12), and exhaustive instructions assume the structure you have not explored yet."
+  },
+  {
+   "id": "C03-060",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "A production alert points at InvoiceRenderer.formatDueDate(). The stack trace shows a parse exception on line 142 because one partner still sends two-digit years. The fix is one conditional in that function, and the team made the identical fix in two other parsers this quarter. Which approach should you take?",
+   "options": [
+    "Plan mode to design the fix, then direct execution to implement it",
+    "Direct execution, because cause, location and fix are all known",
+    "The Explore subagent, to map every date-parsing call site in the repo",
+    "Plan mode first, so the change is designed before any file is edited"
+   ],
+   "answer": 1,
+   "explanation": "Plan mode earns its cost only when an open question remains, and the stem closes every one. Plan-then-execute is the guide's combining pattern applied where planning contributes nothing (D11), and a repository-wide inventory solves a problem the stem does not describe."
+  },
+  {
+   "id": "C03-061",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "You are adding structured logging to a 900-file service. The logging pattern was ratified two sprints ago and is in CLAUDE.md; the work is finding every outbound call site across four client wrappers and their re-exports. Two attempts stalled because the search-and-read phase used most of the context window. What should you change?",
+   "options": [
+    "Run the whole task with a larger context window so both phases fit",
+    "Use plan mode for the whole task so that exploration happens before any edits",
+    "Run /compact when discovery ends and implement from the summary",
+    "Run discovery in an Explore subagent that returns only a call-site inventory"
+   ],
+   "answer": 3,
+   "explanation": "The constraint is discovery volume, not an open decision, and the Explore subagent isolates the traversal and returns a summary. A bigger window holds more transcript you will never reread (D10), /compact loses inventory detail (D17), and plan mode does not isolate its reading (D16)."
+  },
+  {
+   "id": "C03-062",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "A team must add tracing spans to every outbound network call in a large monorepo. The instrumentation pattern is settled, but nobody knows where all the call sites are; finding them means following four wrapper libraries through re-exports. A colleague says 'this is a big task, so use plan mode'. What is the best approach?",
+   "options": [
+    "Use direct execution immediately, grepping for call sites in the main conversation",
+    "Use the Explore subagent for discovery, then execute the known pattern directly",
+    "Use plan mode, then rerun the discovery in plan mode for each package",
+    "Use plan mode for the whole task, since its size alone justifies planning"
+   ],
+   "answer": 1,
+   "explanation": "Scale alone does not select plan mode; an unresolved decision does, and here none remains. The discovery is voluminous, which is exactly what the Explore subagent isolates before direct execution applies the settled pattern."
+  },
+  {
+   "id": "C03-063",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "You are replacing the HTTP client library across a service: 45 call sites, two of which use a streaming API the new client handles differently, plus a retry wrapper whose semantics may or may not survive the swap. Which approach is best?",
+   "options": [
+    "The Explore subagent alone, which will apply the edits as it surveys them",
+    "Direct execution of the mechanical replacements, fixing failures afterwards",
+    "Plan mode first to resolve the streaming and retry questions, then execute",
+    "Direct execution, switching to plan mode if streaming sites cause trouble"
+   ],
+   "answer": 2,
+   "explanation": "Real open questions exist, and answering them after 40 mechanical edits means redoing the edits; that is the guide's 'preventing costly rework' rationale. The switch-later option defers a decision the stem already made (D12)."
+  },
+  {
+   "id": "C03-064",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "A product manager asks for 'caching' on a slow catalog endpoint. It could be an in-process LRU cache, a shared Redis cache, or a CDN edge cache, and each has different infrastructure requirements and invalidation trade-offs. How should you approach the work?",
+   "options": [
+    "Ask Claude to implement all three options so the team can compare them",
+    "Use plan mode to lay out the options and trade-offs before choosing one",
+    "Implement Redis directly and record the decision in the project CLAUDE.md",
+    "Implement the in-process LRU directly, since it is the simplest option"
+   ],
+   "answer": 1,
+   "explanation": "Multiple valid approaches with different infrastructure requirements is an architectural decision, and a wrong early cache layer is expensive to unwind. Plan mode surfaces the options before code commits to one."
+  },
+  {
+   "id": "C03-065",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "A tech lead proposes a policy that every Claude Code task, including typo fixes and one-line config changes, must start in plan mode 'to be safe'. What is the best assessment?",
+   "options": [
+    "Replace it with a policy of always running the Explore subagent first",
+    "Adopt it only for files longer than 200 lines, where planning pays off",
+    "Reject it: plan mode has a real cost and pays off only with an open question",
+    "Adopt it: planning is harmless, and caution is always the safer default choice"
+   ],
+   "answer": 2,
+   "explanation": "Always-on plan mode turns a variable research cost into a fixed one paid on every trivial fix (D2, P7). The discriminator is whether reading the code would answer an open question, not file length."
+  },
+  {
+   "id": "C03-066",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "Which statements about the Explore subagent are accurate?\nI. It isolates verbose discovery output from the main conversation.\nII. It returns a summary, preserving main-conversation context.\nIII. It replaces plan mode for resolving architectural decisions.\nIV. It is the mode the guide recommends for implementing edits.",
+   "options": [
+    "II and IV only",
+    "I, II and IV only",
+    "I and II only",
+    "I, II and III only"
+   ],
+   "answer": 2,
+   "explanation": "The Explore subagent controls where discovery output lands; it is not a decision-making or implementation mode. Plan mode decides what to do, and direct execution implements it."
+  },
+  {
+   "id": "C03-067",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "Your team has added the same feature-flag check to four services this quarter using an identical pattern. You now need to add it to a fifth service at one known entry point. Which approach fits best?",
+   "options": [
+    "The Explore subagent, to inventory all flag usages first",
+    "Direct execution, since the approach and location are known",
+    "Plan mode for the design, then direct execution to apply it afterwards",
+    "Plan mode, because each service may hide new complexity"
+   ],
+   "answer": 1,
+   "explanation": "'We have done this same change before' means the approach is known, so there is nothing for planning to decide. Planning or a repository-wide inventory adds cost without buying anything here."
+  },
+  {
+   "id": "C03-068",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "Which pairings of task and mode are appropriate?\nI. A single-file bug with a clear stack trace: direct execution.\nII. A library migration across 45+ files with open questions: plan mode.\nIII. Adding caching with three viable architectures: direct execution of the simplest.\nIV. A settled pattern applied at unknown call sites in 900 files: Explore subagent for discovery.",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "I, II and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "III is wrong because several valid architectures is a real design decision for plan mode. The other three match the guide: known fix means direct, open migration questions mean plan, and voluminous discovery means Explore."
+  },
+  {
+   "id": "C03-069",
+   "level": "advanced",
+   "section": "3.4 Determine when to use plan mode vs direct execution",
+   "question": "Midway through a migration, plan mode surfaced the two hard cases and the team decided them: hand-migrate the streaming call sites and reimplement the retry wrapper. The remaining 43 call sites are mechanical. The team keeps re-entering plan mode for each batch. What should they do now?",
+   "options": [
+    "Run the Explore subagent before each batch to re-survey the call sites",
+    "Restart planning in a fresh session to confirm the earlier decisions",
+    "Stay in plan mode until every call site is migrated, for consistency",
+    "Switch to direct execution for the remaining, now well-scoped batches"
+   ],
+   "answer": 3,
+   "explanation": "The planning phase ends when the open questions close; after that each change is well-scoped work with a known approach, and further planning is pure overhead. Re-surveying or re-planning buys nothing new."
+  },
+  {
+   "id": "C03-070",
+   "level": "intermediate",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "Per the exam guide, what is the most effective way to communicate an expected transformation when prose descriptions are interpreted inconsistently?",
+   "options": [
+    "A longer and more detailed prose description",
+    "A higher sampling temperature for more variety",
+    "Two or three concrete input/output examples",
+    "The same instruction restated in capital letters"
+   ],
+   "answer": 2,
+   "explanation": "Examples demonstrate the transformation, removing the multiple readings that prose admits. Emphasis and length restate the same ambiguity, and temperature increases variation rather than reducing it."
+  },
+  {
+   "id": "C03-071",
+   "level": "intermediate",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "What is the 'interview pattern' in iterative refinement?",
+   "options": [
+    "Claude asks questions to surface considerations before implementing",
+    "Two Claude instances debate the design and then a third one picks the winner",
+    "The developer quizzes Claude to check that it understood the task",
+    "Claude interviews end users after release to collect their feedback"
+   ],
+   "answer": 0,
+   "explanation": "The guide defines the interview pattern as having Claude ask questions to surface considerations the developer may not have anticipated, before implementation begins."
+  },
+  {
+   "id": "C03-072",
+   "level": "intermediate",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "Which sequence describes test-driven iteration as the exam guide frames it?",
+   "options": [
+    "Generate the code, then review each line of it by hand",
+    "Write tests first, then iterate by sharing the failures",
+    "Generate the code first, then write tests that match its behavior",
+    "Ship the code first, then add tests for reported bugs"
+   ],
+   "answer": 1,
+   "explanation": "The guide orders it explicitly: write a suite covering expected behavior, edge cases and performance before implementation, then iterate by feeding failures back. Tests written after the code tend to encode whatever the code does."
+  },
+  {
+   "id": "C03-073",
+   "level": "intermediate",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "When should several review findings be sent to Claude in one message rather than one at a time?",
+   "options": [
+    "Always, because a single message is cheaper than several separate ones",
+    "Never, because sequential fixes are always easier to verify",
+    "When they interact, so that fixing one changes the fix for another",
+    "When there are more than three, regardless of how they relate"
+   ],
+   "answer": 2,
+   "explanation": "Interacting issues are batched so the fixes are made against a consistent decision; independent issues are sent sequentially so each change can be verified in isolation. The deciding factor is interaction, not count."
+  },
+  {
+   "id": "C03-074",
+   "level": "advanced",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "You have asked Claude four times, with a paragraph of prose each time, to convert legacy CSV rows into the new order schema. All four versions run, and all differ: some emit ISO dates and some locale dates, some drop empty optional columns, some round currency. Each behavior is a defensible reading of your paragraph. What is the most effective next step?",
+   "options": [
+    "Rewrite the paragraph with stronger wording and 'follow exactly'",
+    "Add a schema validator that rejects rows of the wrong shape",
+    "Re-run the same request against a higher-capability model tier",
+    "Supply two or three input/output examples covering those cases"
+   ],
+   "answer": 3,
+   "explanation": "Inconsistency from an unchanged description means the description admits several readings; examples pin each divergence by demonstration. Emphasis keeps the ambiguity (D1), the validator catches wrong output rather than eliciting right output (D13), and a stronger model cannot remove ambiguity in the input (D10)."
+  },
+  {
+   "id": "C03-075",
+   "level": "advanced",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "A review of a generated payments module found four issues. Three are linked: Money.add() truncates to two decimals, reconciliation compares truncated sums with untruncated totals and reports false drift, and a test asserts the truncation. The fourth is a misspelled log message in an unrelated file. How should you communicate these?",
+   "options": [
+    "Send them one at a time in severity order, verifying each fix before the next",
+    "Send only the most severe finding now and re-review once it has been fixed",
+    "Send the three linked findings together, stating the link; send the typo separately",
+    "Start a fresh session for each finding so no fix is influenced by another"
+   ],
+   "answer": 2,
+   "explanation": "Deciding the rounding mode changes the right fix in all three linked places, so they must be handled together; the typo shares nothing with them. Sequential handling is the right technique for independent issues and produces rework here."
+  },
+  {
+   "id": "C03-076",
+   "level": "advanced",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "A team is adding rate limiting to a service for the first time. Nobody on the team has built it before, and they are unsure what they even need to specify. Which refinement technique fits best?",
+   "options": [
+    "Have Claude ask questions to surface considerations before implementing",
+    "Enter plan mode so that a design is reviewed before implementation",
+    "Implement a first version directly and refine it as gaps appear",
+    "Provide input/output examples of limited and unlimited requests"
+   ],
+   "answer": 0,
+   "explanation": "When the developer cannot list the requirements, the interview pattern lets Claude elicit the considerations they have not anticipated. Examples and plans both presuppose knowing what to specify, and iterating on a first version bakes in early guesses."
+  },
+  {
+   "id": "C03-077",
+   "level": "advanced",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "A module's expected behavior, including edge cases and a latency budget, is already captured in a suite of failing tests, and Claude is now writing the implementation. Which refinement technique fits?",
+   "options": [
+    "Have Claude interview the team about the module's design",
+    "Enter plan mode before writing any of the implementation",
+    "Provide two or three concrete input/output examples of the module",
+    "Iterate by sharing the test failures until the suite passes"
+   ],
+   "answer": 3,
+   "explanation": "With the specification already executable, the tests produce specific, machine-generated feedback, and handing back failures drives the iteration. The other techniques address ambiguity or unknown requirements, which the stem rules out."
+  },
+  {
+   "id": "C03-078",
+   "level": "advanced",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "You have three findings: a typo in an AuthMiddleware error message, a missing index on orders.tenant_id, and a README example that uses a deprecated flag. Fixing any one does not affect the others. How should you hand them to Claude?",
+   "options": [
+    "Each in a fresh session, so no fix can affect another one",
+    "Only the most severe one, then re-review the rest later",
+    "All together in one message, so Claude sees the whole picture",
+    "One at a time, verifying each change before the next"
+   ],
+   "answer": 3,
+   "explanation": "Independent issues are best fixed sequentially so each change is verified in isolation and any regression is attributable to one change. Batching is for interacting issues, and fresh sessions per fix are over-engineering (D2)."
+  },
+  {
+   "id": "C03-079",
+   "level": "advanced",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "A generated cache layer passed every functional test written before implementation, but in staging it was far too slow under realistic key counts. The team wants to avoid discovering this late next time. What change to their refinement approach fits the guide?",
+   "options": [
+    "Add the phrase 'make it fast and efficient' to the implementation prompt next time",
+    "Use a higher-capability model tier for any task that has performance needs",
+    "Include a performance requirement as a test in the suite written before implementation",
+    "Have a senior engineer profile each change by hand after it has been merged"
+   ],
+   "answer": 2,
+   "explanation": "The guide's test-first suite covers expected behavior, edge cases and performance requirements; encoding performance as a test turns 'feels slow' into a failing assertion during iteration. Vague wording and a bigger model leave the requirement unverifiable."
+  },
+  {
+   "id": "C03-080",
+   "level": "advanced",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "A team's prose request to 'normalize vendor names: strip legal suffixes, collapse whitespace, title-case' produced three different behaviors. They will replace it with three examples. Which example set is best?",
+   "options": [
+    "Three examples of clean names with Inc. at the end, so the core rule is easy to see",
+    "Three examples, each carrying a different edge: a comma before the suffix, an all-lowercase name, and a suffix variant with an ampersand",
+    "One carefully chosen example, so the model is not distracted by special cases",
+    "Twelve examples covering every suffix the team has ever seen in any vendor feed"
+   ],
+   "answer": 1,
+   "explanation": "Good examples cover the diversity of cases, so each should carry a distinct edge that the prose left ambiguous. Three of the same easy case teach nothing new, one example may look like a special case, and a dozen is a specification better written as code."
+  },
+  {
+   "id": "C03-081",
+   "level": "advanced",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "You have never built a multi-tenant background job scheduler and want to avoid baking wrong assumptions into the schema. Which prompt best applies the interview pattern?",
+   "options": [
+    "'Before writing code, ask me what you need to know, focusing on decisions that are costly to change. Do not propose an implementation yet.'",
+    "'Implement a multi-tenant job scheduler, then list the assumptions you made at the end.'",
+    "'Implement the scheduler, but ask me to confirm before you edit each individual file.'",
+    "'Here is my full specification of the scheduler; implement it exactly as it is written.'"
+   ],
+   "answer": 0,
+   "explanation": "The interview pattern has Claude elicit requirements before implementation, surfacing items such as tenant fairness or idempotency you did not know to specify. Listing assumptions afterwards finds them too late, and per-file confirmation is approval, not elicitation."
+  },
+  {
+   "id": "C03-082",
+   "level": "advanced",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "A developer iterates on generated code by reading it and replying 'this still doesn't feel right'. After six rounds the behavior keeps shifting and bugs surface later. The required behavior can be checked mechanically. What should change?",
+   "options": [
+    "Write a test suite first and iterate by feeding its failures back",
+    "Provide input/output examples in place of the vague feedback",
+    "Review the generated code more carefully before giving each round's reply",
+    "Switch to a higher-capability model for the remaining rounds"
+   ],
+   "answer": 0,
+   "explanation": "When behavior is verifiable, a test suite gives specific, machine-generated feedback in place of subjective judgment. Examples suit an ambiguous transformation, and bigger models or more careful reading keep the vague feedback loop."
+  },
+  {
+   "id": "C03-083",
+   "level": "advanced",
+   "section": "3.5 Apply iterative refinement techniques for progressive improvement",
+   "question": "A developer sent three linked issues one at a time: first 'RetryPolicy.backoff() should return milliseconds', then 'OrderSync retries too fast', then 'add a unit test for backoff'. Each fix forced rework of the previous one. What should she have done?",
+   "options": [
+    "Sent all three together, stated the link, and settled the unit first",
+    "Moved to a more capable model so each fix anticipates the next",
+    "Started a new session for every issue to avoid carry-over",
+    "Split the issues even more finely and sent each in its own smaller message"
+   ],
+   "answer": 0,
+   "explanation": "Deciding the canonical unit changes the right fix at every call site and what the test asserts, so these interact and belong in one message with the dependency stated. Finer splitting or fresh sessions make the churn worse."
+  },
+  {
+   "id": "C03-084",
+   "level": "intermediate",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Which flag runs Claude Code non-interactively, so it processes a prompt, writes the result to stdout and exits?",
+   "options": [
+    "--batch",
+    "--headless",
+    "--non-interactive",
+    "-p (or --print)"
+   ],
+   "answer": 3,
+   "explanation": "-p / --print is the documented non-interactive mode the guide names for pipelines. The others are plausible-sounding inventions (D5)."
+  },
+  {
+   "id": "C03-085",
+   "level": "intermediate",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Which CLI flags does the exam guide name for enforcing structured output from Claude Code in CI?",
+   "options": [
+    "--output-format stream-json used on its own",
+    "--output-format json and --json-schema",
+    "--quiet together with --json",
+    "--format=json and --strict-schema"
+   ],
+   "answer": 1,
+   "explanation": "--output-format json makes the output machine-readable and --json-schema pins its shape. stream-json changes delivery, not structure, and the other flags are invented."
+  },
+  {
+   "id": "C03-086",
+   "level": "intermediate",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "What does --output-format stream-json change compared with --output-format json?",
+   "options": [
+    "How strictly field names are kept stable",
+    "Which schema the output is validated against",
+    "How output is delivered, as incremental events",
+    "Whether the run can prompt for interactive input"
+   ],
+   "answer": 2,
+   "explanation": "stream-json delivers output incrementally as events; it does not constrain shape. That is why it is a well-formed distractor wherever the real problem is structure."
+  },
+  {
+   "id": "C03-087",
+   "level": "intermediate",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Why is the same session that generated code less effective at reviewing it than an independent review instance?",
+   "options": [
+    "It has a smaller context window than a freshly started review instance would",
+    "It cannot be run with the -p flag once it has generated code",
+    "It carries the reasoning that produced the code, so it tends to confirm it",
+    "It cannot read the files it wrote earlier in the same session"
+   ],
+   "answer": 2,
+   "explanation": "A review's value comes from distance: the generating session already decided its approach was right and is inclined to confirm rather than challenge it. The other options describe limits that do not exist."
+  },
+  {
+   "id": "C03-088",
+   "level": "intermediate",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Which mechanism supplies testing standards, fixture conventions and review criteria to Claude Code when it runs in CI?",
+   "options": [
+    "The ~/.claude/CLAUDE.md on the lead's laptop",
+    "The project CLAUDE.md in the repository",
+    "History from the developer's last chat session",
+    "A --resume of a developer's interactive session"
+   ],
+   "answer": 1,
+   "explanation": "A CI runner sees only the checkout plus the prompt, so project context must live in the repository. User-level files and earlier sessions never reach the runner."
+  },
+  {
+   "id": "C03-089",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Your pipeline script runs claude \"Analyze this pull request for security issues\", but the job hangs indefinitely; logs show Claude Code waiting for interactive input. What is the correct fix?",
+   "options": [
+    "Add the -p flag: claude -p \"Analyze this pull request for security issues\"",
+    "Set CLAUDE_HEADLESS=true in the job's environment before running",
+    "Redirect stdin from /dev/null when invoking the command in the job",
+    "Add the --batch flag to the command so it runs in batch mode"
+   ],
+   "answer": 0,
+   "explanation": "-p is the documented non-interactive mode: it processes the prompt, prints the result and exits. CLAUDE_HEADLESS and --batch are invented features, and the stdin redirect is a real Unix technique aimed past the actual command behavior."
+  },
+  {
+   "id": "C03-090",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Your CI job runs claude -p to review pull requests, and a shell step uses a regex to pull file, line and severity out of the prose output for inline comments. Over a month the parser silently dropped about 30% of findings because the wording varies between runs. What makes the pipeline reliable?",
+   "options": [
+    "Run with --output-format json and --json-schema for the finding shape",
+    "Broaden the regex to cover the wording variations seen so far",
+    "Switch to --output-format stream-json to consume discrete events",
+    "Instruct the model to always emit its findings in one fixed text format"
+   ],
+   "answer": 0,
+   "explanation": "A downstream parser that must always work needs a guarantee, and guarantees come from structure: json fixes the format and the schema fixes the fields (P1). A formatting instruction still has a failure rate, the broader regex breaks on the next variation (D13), and streamed prose is still prose (D16)."
+  },
+  {
+   "id": "C03-091",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "A script walks a package and invokes Claude Code once per source file to generate missing unit tests. The package already has about 200 tests, and roughly 60% of the generated tests cover scenarios the existing suite already covers. The generated tests are otherwise correct. What is the most effective change?",
+   "options": [
+    "Include the existing test files in the context of each invocation",
+    "Tell Claude in the prompt not to duplicate any existing coverage",
+    "Re-run generation with a higher-capability model tier instead",
+    "Post-process the output to drop tests resembling existing ones"
+   ],
+   "answer": 0,
+   "explanation": "Each invocation knows only what it is given, so it cannot avoid duplicating scenarios it has never seen; supplying the existing tests gives it that state. An instruction without the information cannot be followed (D1), filtering pays for duplicates and then discards them (D13), and a stronger model still cannot see unseen files (D10)."
+  },
+  {
+   "id": "C03-092",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Your CI review re-runs on every new commit to a pull request. After four rounds, each original finding appears as four separate comments, and developers have stopped reading them. What should change?",
+   "options": [
+    "Run the review only once, when the pull request is first opened for review",
+    "Deduplicate the posted comments with a scheduled cleanup job after each review run",
+    "Review only the diff of the newest commit instead of the whole pull request",
+    "Feed the prior findings back and ask for only new or still-unaddressed issues"
+   ],
+   "answer": 3,
+   "explanation": "Supplying the previous findings gives the run the state it otherwise has to guess at, so it reports only what is new or still open. Reviewing only the newest commit misses interactions with earlier changes, cleanup treats the symptom, and a single run abandons re-review."
+  },
+  {
+   "id": "C03-093",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Tests generated by your CI job are low value: getter assertions, inline-constructed fixtures instead of the shared ones, and coverage of paths nobody depends on. What is the most effective change?",
+   "options": [
+    "Raise the model tier used by the CI job's test-generation step",
+    "Ask the CI job to generate fewer tests on each pipeline run",
+    "Have a second instance review generated tests before commit",
+    "Document testing standards, valuable-test criteria and fixtures in CLAUDE.md"
+   ],
+   "answer": 3,
+   "explanation": "The CI run has only the repository for context, so the team's notion of a valuable test and its available fixtures must be written in the project CLAUDE.md. A larger model or a reviewer still lack the standards, and fewer tests is not better tests."
+  },
+  {
+   "id": "C03-094",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "A team uses one Claude Code session both to write a change and then to review it. Reviews of these changes rarely raise issues, yet defects keep reaching production. Which adjustment most directly improves review quality?",
+   "options": [
+    "Have the same session review the whole change again, more carefully",
+    "Review in an independent instance that lacks the authoring context",
+    "Enable extended thinking for the same session's review pass",
+    "Have the session self-rate its confidence for each finding"
+   ],
+   "answer": 1,
+   "explanation": "The authoring session carries the reasoning that produced the defect and tends to confirm it; an independent instance has the distance a review needs. More passes, more thinking or self-reported confidence from the compromised session do not restore that distance."
+  },
+  {
+   "id": "C03-095",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Your team wants Claude Code to review pull requests automatically in CI. The review must run with no human present, and the pipeline must fail the build when a blocker-severity issue is found. Which setup achieves this?",
+   "options": [
+    "A /review slash command in .claude/commands/ that a developer runs from the job",
+    "Plan mode, so Claude proposes its review findings before the pipeline acts on them",
+    "A root CLAUDE.md with review instructions, read by the job's default invocation",
+    "claude -p with --output-format json and a --json-schema that includes severity, checked by a pipeline step"
+   ],
+   "answer": 3,
+   "explanation": "-p removes interaction, and schema-constrained JSON with a severity field gives the pipeline a reliable value to gate the build on. Plan mode expects a human to approve, a slash command is invoked interactively, and CLAUDE.md supplies context without making the run non-interactive."
+  },
+  {
+   "id": "C03-096",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Your CI review already runs with --output-format json, but the posting step still fails intermittently: some runs name the field 'file', others 'path', and severity sometimes arrives as 'high' instead of blocker/major/minor. What is the best fix?",
+   "options": [
+    "Add a normalization step that maps variant keys to the expected ones",
+    "Switch to --output-format stream-json for discrete events",
+    "Add a prompt line listing the exact field names to use",
+    "Add --json-schema with required fields and a severity enum"
+   ],
+   "answer": 3,
+   "explanation": "JSON with unpredictable keys is no more parseable than prose; --json-schema pins field names and the severity enum. stream-json changes delivery (D16), the prompt line is advisory (D1), and normalization repairs output downstream (D13)."
+  },
+  {
+   "id": "C03-097",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "A pipeline step running claude \"Summarize test failures\" hangs until the runner's 30-minute timeout kills it, because Claude Code is waiting for input. Which of these changes actually stop the hang?\nI. Adding -p to the invocation\nII. Raising the job timeout to 60 minutes\nIII. Setting CLAUDE_HEADLESS=true in the environment\nIV. Adding --batch to the invocation",
+   "options": [
+    "I and III only",
+    "I only",
+    "I and II only",
+    "I, III and IV only"
+   ],
+   "answer": 1,
+   "explanation": "Only -p makes the run non-interactive. A longer timeout just wastes more runner minutes (D17), and CLAUDE_HEADLESS and --batch are invented (D5)."
+  },
+  {
+   "id": "C03-098",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Claude Code edits many files in automated pull requests, and some of those changes are merged without the test suite ever running. What should the team require?",
+   "options": [
+    "Automated tests and CI checks as merge gates for generated changes",
+    "Broader repository permissions so Claude can fix failures post-merge",
+    "Merging whenever the diff looks plausible to the on-call reviewer",
+    "A line in the prompt asking Claude to confirm that tests have passed"
+   ],
+   "answer": 0,
+   "explanation": "Generated code is untrusted until verified, so it must pass the same automated gates as any other change. Self-reported confirmation is not verification, and wider permissions increase blast radius rather than catching defects."
+  },
+  {
+   "id": "C03-099",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "A platform team wants to scale Claude Code use across many repositories without adding operational risk. Which practices best support this?\nI. Keep shared configuration, standards and workflows in version control so teams inherit them\nII. Constrain what automated runs may execute, for example with permission deny rules and protected branches\nIII. Give CI invocations unrestricted credentials to remove friction\nIV. Adopt every new tool and flag as soon as it is released",
+   "options": [
+    "I, II and IV only",
+    "II and III only",
+    "I and II only",
+    "I only"
+   ],
+   "answer": 2,
+   "explanation": "Shared versioned configuration spreads proven practice, and harness-level constraints limit blast radius. Unrestricted credentials and adopt-everything policies add exactly the operational risk the team wants to avoid."
+  },
+  {
+   "id": "C03-100",
+   "level": "advanced",
+   "section": "3.6 Integrate Claude Code into CI/CD pipelines",
+   "question": "Your CI review classifies findings against blocker/major/minor definitions. Locally, the tech lead's reviews apply the definitions correctly, but the CI job's severities are inconsistent and include stylistic nits. The definitions exist only in her ~/.claude/CLAUDE.md. What should change?",
+   "options": [
+    "Add a post-step that drops findings labelled as stylistic",
+    "Have the CI job --resume one of her interactive sessions",
+    "Raise the CI job's model tier so it infers the definitions",
+    "Move the severity definitions into the project CLAUDE.md"
+   ],
+   "answer": 3,
+   "explanation": "The CI runner sees only the checkout, so review criteria in a user-level file never reach it; committing them to project CLAUDE.md supplies the same criteria to every run. Inference, filtering and resuming personal sessions do not provide the missing definitions."
+  }
+ ]
+}

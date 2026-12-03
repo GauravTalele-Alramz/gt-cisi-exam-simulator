@@ -1,0 +1,1405 @@
+{
+ "chapter": 1,
+ "questions": [
+  {
+   "id": "C01-001",
+   "level": "intermediate",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "In an agentic loop built on the Messages API, which stop_reason value tells your code to execute the requested tools and call the API again?",
+   "options": [
+    "\"tool_use\"",
+    "\"max_tokens\"",
+    "\"stop_sequence\"",
+    "\"end_turn\""
+   ],
+   "answer": 0,
+   "explanation": "Only \"tool_use\" means Claude is waiting for tool results; every other value is terminal. \"end_turn\" is the normal completion signal, not a reason to continue."
+  },
+  {
+   "id": "C01-002",
+   "level": "intermediate",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "What is the most robust way to write the termination test of an agentic loop?",
+   "options": [
+    "Break as soon as the assistant message contains any text block",
+    "Break only when stop_reason is exactly equal to \"end_turn\"",
+    "Break once a fixed number of loop iterations has been completed",
+    "Break whenever stop_reason is anything other than \"tool_use\""
+   ],
+   "answer": 3,
+   "explanation": "The negative test handles end_turn, max_tokens and any other terminal value without enumerating them. An equality check on \"end_turn\" lets a max_tokens truncation fall through and loop with no tool calls to run."
+  },
+  {
+   "id": "C01-003",
+   "level": "intermediate",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "When your code returns the result of a tool call to Claude, which field links the tool_result block to the request that produced it?",
+   "options": [
+    "name, set to the name of the tool that was executed",
+    "call_index, set to the position of the tool_use block in the content list",
+    "tool_use_id, set to the id of the matching tool_use block",
+    "request_id, copied from the API response headers"
+   ],
+   "answer": 2,
+   "explanation": "The request block carries id and the result block carries tool_use_id with the same value. Position is not a reliable pairing because one assistant turn can contain several tool_use blocks."
+  },
+  {
+   "id": "C01-004",
+   "level": "intermediate",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "Which statement best describes model-driven decision-making in an agentic loop, as opposed to a pre-configured tool sequence?",
+   "options": [
+    "Claude reasons over the current context to choose which tool to call next",
+    "The application walks a fixed decision tree that selects each tool call in turn",
+    "The system prompt lists the exact tool order the model must follow every time",
+    "A router classifies the request once and then runs a predefined tool chain"
+   ],
+   "answer": 0,
+   "explanation": "In an agentic loop you supply tools and a goal and the model sequences them from what it observes. The other options are all pre-configured sequences, which is the workflow side of the trade-off."
+  },
+  {
+   "id": "C01-005",
+   "level": "intermediate",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "Claude's response contains three tool_use blocks. How should your loop return the results?",
+   "options": [
+    "In one user message holding a tool_result block for each tool_use block",
+    "In three user messages, one per result, in the order the tools were requested",
+    "As one text block that concatenates all three outputs into a single string",
+    "As a new assistant message that repeats each tool's output after the call"
+   ],
+   "answer": 0,
+   "explanation": "All results for one assistant turn go back in a single user message whose content is a list of tool_result blocks keyed by tool_use_id. Splitting them across messages or flattening them to text breaks the request-result pairing."
+  },
+  {
+   "id": "C01-006",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "Your support agent loops over get_customer, lookup_order and process_refund. In production, 23% of sessions end right after the first tool call with the question unanswered. The loop exits as soon as the assistant message contains a text block, and traces show Claude often writes a one-sentence explanation next to its tool_use block. What fixes the root cause?",
+   "options": [
+    "Add a system prompt rule telling Claude to emit tool calls with no explanatory text",
+    "Raise the loop's maximum iteration limit so that more turns are attempted per session before it exits",
+    "Drive the loop from stop_reason: continue while it is \"tool_use\", stop on any other value",
+    "Have Claude write TASK_COMPLETE when finished and stop when that string appears"
+   ],
+   "answer": 2,
+   "explanation": "Text and tool_use blocks travel together in one message, so text is not a completion signal; stop_reason is the field the API sets for this. The prompt rule only lowers the rate of narration (P1: guarantees need structure, not wording), and the sentinel is another unreliable prose signal."
+  },
+  {
+   "id": "C01-007",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "A research coordinator's loop continues on \"tool_use\", breaks on \"end_turn\" and raises an exception on any other stop_reason. Over a week, 4% of runs raise the exception, all of them on unusually long document summaries. Which single change makes the loop handle this correctly?",
+   "options": [
+    "Increase max_tokens so that long document summaries fit inside the response budget every time",
+    "Add an explicit max_tokens branch that appends a continue instruction and loops again",
+    "Catch the exception and retry the same request up to three times before failing the run",
+    "Stop on any stop_reason other than \"tool_use\" and let the caller inspect the final value"
+   ],
+   "answer": 3,
+   "explanation": "Every value except \"tool_use\" is terminal, so the inequality handles max_tokens and any future value. The explicit max_tokens branch is tempting but enumerates one more case instead of generalizing, and raising max_tokens only changes how often the crash happens."
+  },
+  {
+   "id": "C01-008",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "To save tokens, a developer sends the tools parameter only on the first messages.create call of each session. From the second turn on, the agent picks tools erratically and passes malformed arguments to tools whose results it has just received. What is the most likely cause and fix?",
+   "options": [
+    "The API is stateless, so the full tool schema list must be re-sent on every request",
+    "tool_choice should force a specific tool on every turn to stop the erratic selection",
+    "The task is too complex for the current model, so a higher-tier model is required",
+    "The model needs few-shot examples of correct tool calls added to the system prompt"
+   ],
+   "answer": 0,
+   "explanation": "The Messages API keeps nothing between requests; without the schemas the model no longer has definitions for the tools it is using, which looks like a model problem but is plumbing. Few-shot examples or a bigger model treat the symptom while the definitions are still missing."
+  },
+  {
+   "id": "C01-009",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "A research agent's loop stops after 10 iterations and reports the run as complete. On complex requests, 18% of runs hit the cap and deliver partial reports labelled as finished. What is the best redesign?",
+   "options": [
+    "Remove the iteration cap entirely so the loop always runs until the model decides to stop",
+    "Raise the cap to 40 iterations so that complex requests have room to finish before the loop stops",
+    "Use stop_reason as the completion test and keep a turn budget only as a circuit breaker that returns a distinct budget-exhausted status",
+    "Instruct the agent in its system prompt to finish every task within ten tool calls at the most"
+   ],
+   "answer": 2,
+   "explanation": "A cap cannot tell finished from still working; it is fine as a safety limit only if exhausting it is reported as an abnormal exit. Raising the cap changes when the failure happens, not whether it is visible (accommodating the symptom)."
+  },
+  {
+   "id": "C01-010",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "An agent's loop reads response.content[0] as the tool call whenever stop_reason is \"tool_use\". About 15% of tool turns crash because the first block is a text block such as \"Let me check that order.\" What is the correct fix?",
+   "options": [
+    "Wrap the handler in try/except and resend the same request after a crash",
+    "Iterate over the content list and execute every block whose type is tool_use",
+    "Instruct Claude in the system prompt to always place its tool call first in the response",
+    "Set temperature to 0 so the order of content blocks becomes predictable"
+   ],
+   "answer": 1,
+   "explanation": "Content is a list of blocks and text can precede a tool_use block, so the loop must filter by type. The prompt and temperature options try to make generated output satisfy an assumption the code should not be making."
+  },
+  {
+   "id": "C01-011",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "When lookup_order receives a malformed order ID it raises a Python exception, which aborts the whole agent run. Customers often mistype IDs. What is the best change to the loop?",
+   "options": [
+    "Return an empty result marked as successful so that the run continues and Claude can decide what to tell the customer",
+    "Retry the same call silently three times inside the tool and return a generic failure message if all of the attempts fail",
+    "Terminate the session on any tool exception and escalate the conversation to a human agent with the stack trace attached",
+    "Catch the error and return it as a tool_result with is_error set to true and the error text, so Claude can correct the arguments"
+   ],
+   "answer": 3,
+   "explanation": "Errors ride in-band: an is_error tool_result tells Claude what went wrong so it can ask for or fix the ID and retry. Returning empty success hides the failure, and terminating over-reacts to a recoverable input error."
+  },
+  {
+   "id": "C01-012",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "Which of the following does NOT describe how a correctly built agentic loop operates?",
+   "options": [
+    "The application parses the assistant's prose to decide whether the task is complete",
+    "Tool results are appended to the conversation history sent with the next request",
+    "At each step the model decides whether to call another tool or give its answer",
+    "It continues while the model returns tool_use and ends when the model returns end_turn"
+   ],
+   "answer": 0,
+   "explanation": "Loop termination comes from the structured stop_reason field, never from interpreting generated text. The other three statements are accurate descriptions of the loop's lifecycle."
+  },
+  {
+   "id": "C01-013",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "A code reviewer audits the termination logic of several agent loops. Which of the following are anti-patterns?\nI. Stopping when the assistant text contains the string TASK_COMPLETE\nII. Stopping as soon as the assistant message contains any text\nIII. Relying on a maximum iteration count as the primary stopping mechanism\nIV. Stopping when stop_reason is not \"tool_use\"",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 1,
+   "explanation": "The guide names all three: parsing natural-language signals, arbitrary iteration caps as the primary stop, and treating assistant text as completion. IV is the correct, generalized termination test."
+  },
+  {
+   "id": "C01-014",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "A support agent appends the assistant message to history only when stop_reason is \"tool_use\". When the customer sends a follow-up after a final answer, the next request has two consecutive user messages, the final answer is missing, and Claude repeats work. What should change?",
+   "options": [
+    "Raise max_tokens so the final answer is kept in the tool_use turn",
+    "Append every assistant message to history before testing stop_reason",
+    "Start a fresh session for each follow-up so history is always clean and short",
+    "Prepend a summary of the previous answer to each follow-up message"
+   ],
+   "answer": 1,
+   "explanation": "Appending the assistant turn before the stop_reason test keeps history well-formed even on the turn that ends the loop. Summaries or new sessions work around a bookkeeping defect and lose detail the model had."
+  },
+  {
+   "id": "C01-015",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "A logistics firm processes freight quotes. Every request goes through the same three steps: extract shipment details from an email, validate them against a rate card, and generate a quote. Requirements are stable and each step must be testable on its own. Which design fits best?",
+   "options": [
+    "One prompt that performs extraction, validation and quoting in a single call",
+    "A fixed prompt chain with a validation check between each of the steps",
+    "A coordinator that delegates each of the three steps to its own subagent",
+    "An agentic loop that gets all three tools and decides the order itself"
+   ],
+   "answer": 1,
+   "explanation": "When the steps are known up front, a workflow gives narrow, testable steps and higher per-step accuracy; prefer it over an agent. An agentic loop or coordinator adds flexibility the task does not need and makes it harder to evaluate."
+  },
+  {
+   "id": "C01-016",
+   "level": "advanced",
+   "section": "1.1 Design and implement agentic loops for autonomous task execution",
+   "question": "A financial-analysis assistant gets varied requests. Some need document analysis, some need calculations, and some need follow-up queries that only become necessary partway through the task. Which pattern fits best?",
+   "options": [
+    "An agentic loop in which Claude chooses each next step from the results so far",
+    "A router that sends each request into one of five pre-built processing pipelines",
+    "A fixed workflow with plenty of predefined steps that covers most of the cases",
+    "A batch job that runs every analysis for each request and discards unused output"
+   ],
+   "answer": 0,
+   "explanation": "When the path only emerges during execution, you pay for an agent's flexibility because no pre-written sequence can anticipate it. The router and fixed workflow both assume the path is known in advance."
+  },
+  {
+   "id": "C01-017",
+   "level": "intermediate",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "In a hub-and-spoke multi-agent system, how does information get from one subagent to another?",
+   "options": [
+    "Only through the coordinator, which routes all communication between subagents",
+    "Through a shared memory store that every subagent can read from and write to",
+    "Through an event bus that each subagent subscribes to for the results it needs",
+    "Directly, with each subagent calling the next one when its own work is finished"
+   ],
+   "answer": 0,
+   "explanation": "The coordinator manages all inter-subagent communication, error handling and information routing. Direct calls, shared stores and event buses are the rejected wrong architectures."
+  },
+  {
+   "id": "C01-018",
+   "level": "intermediate",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "Which responsibility belongs to the coordinator in a coordinator-subagent research system, rather than to a subagent?",
+   "options": [
+    "Running the web searches for one assigned subtopic",
+    "Deciding which subagents a particular query actually needs",
+    "Extracting claims and page numbers from an assigned document",
+    "Writing the narrative from the findings it has been handed"
+   ],
+   "answer": 1,
+   "explanation": "Dynamic selection is one of the coordinator's four jobs, with decomposition, delegation and aggregation. The others are scoped work done by spokes."
+  },
+  {
+   "id": "C01-019",
+   "level": "intermediate",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "Three search subagents run in parallel on the same research topic. What does the guide recommend to avoid duplicated work?",
+   "options": [
+    "Give all three the same question and deduplicate afterwards",
+    "Run them one after another so each sees earlier results",
+    "Let the subagents share a list of URLs already visited",
+    "Assign each subagent a distinct subtopic or source type"
+   ],
+   "answer": 3,
+   "explanation": "Scope partitioning by subtopic or by source type prevents duplication at the source. Identical prompts converge on the same high-ranking sources, and deduplication afterwards does nothing for coverage."
+  },
+  {
+   "id": "C01-020",
+   "level": "intermediate",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "What does an iterative refinement loop in a coordinator-subagent system consist of?",
+   "options": [
+    "The synthesis subagent rewrites its own report repeatedly until it judges itself to be confident",
+    "The coordinator checks synthesis output for gaps, re-delegates targeted queries, then re-runs synthesis",
+    "Each search subagent keeps retrying its query until its result count passes a fixed threshold",
+    "The entire pipeline is re-run from scratch with the same plan whenever the report looks weak"
+   ],
+   "answer": 1,
+   "explanation": "The guide describes evaluating synthesis for gaps, re-delegating narrow queries aimed at those gaps, and re-invoking synthesis until coverage is sufficient. Re-running everything is a retry, not refinement."
+  },
+  {
+   "id": "C01-021",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "Your research coordinator calls the web-search, document-analysis, synthesis and report subagents for every query. For the 38% of queries that are single-fact lookups, median latency is 51 seconds and synthesis discards the document-analysis output unused. Which change best addresses this?",
+   "options": [
+    "Let the search subagent send its answer straight to the report subagent when it is sure",
+    "Have the coordinator assess each query's needs and invoke only the subagents it requires",
+    "Run all four subagents concurrently instead of one after another to cut total latency for every query",
+    "Train a classifier on past queries to predict which subagents each new query will need"
+   ],
+   "answer": 1,
+   "explanation": "Dynamic subagent selection is a named coordinator job and avoids routing every query through the full pipeline. Parallelizing still produces and pays for the discarded work, the direct handoff removes the hub, and a trained classifier is over-engineering."
+  },
+  {
+   "id": "C01-022",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "A coordinator splits a research topic across three search subagents. On \"industrial decarbonization\" they return 47 sources, 31 of which are the same eight URLs, and the report covers policy only, omitting technology and finance, which the user asked for. Each subagent's log shows it completed its query and returned relevant results. What is the most likely root cause?",
+   "options": [
+    "The synthesis subagent ran out of context before it reached the other subtopics",
+    "The coordinator gave the subagents overlapping scopes that did not span the request",
+    "The subagents share no memory, so each rediscovered the same top-ranked sources independently",
+    "The search subagents have no deduplication step, so repeated URLs reach synthesis"
+   ],
+   "answer": 1,
+   "explanation": "One cause explains both symptoms: overlapping scopes cause duplicates and a union that misses two subtopics causes the gaps (P3: the subagents did their work; the assignment was wrong). Deduplication fixes only the duplicates, and shared memory is a wrong architecture."
+  },
+  {
+   "id": "C01-023",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "A coordinator hands collected findings to synthesis once. Synthesis now emits a gaps field listing subtopics with no supporting sources; on 29% of runs the field is non-empty, yet those reports are delivered unchanged. Which change makes the system act on it?",
+   "options": [
+    "Re-delegate targeted queries for each reported gap and re-run synthesis, within a bounded budget",
+    "Strip the gaps field from delivered reports so that readers are not shown incomplete coverage at all",
+    "Raise the number of sources each search subagent returns from 10 to 30 to make gaps less likely",
+    "Give the synthesis subagent its own web search tool so that it can fill gaps as it detects them"
+   ],
+   "answer": 0,
+   "explanation": "This is the guide's iterative refinement loop, run by the coordinator. Giving synthesis search pulls delegation out of the hub, and stripping the field hides information the reader needs."
+  },
+  {
+   "id": "C01-024",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "A research system produced a report on \"the impact of AI on creative industries\" that covers only visual arts. The coordinator's log shows it assigned the subtopics digital art, graphic design and photography. Every subagent completed its assignment successfully. What is the root cause?",
+   "options": [
+    "The document-analysis subagent filtered out sources that were not about art",
+    "The coordinator's decomposition was too narrow for the topic it was given",
+    "The synthesis subagent dropped the music, writing and film material it got",
+    "The search subagent's queries were too weak to find sources outside visual arts"
+   ],
+   "answer": 1,
+   "explanation": "The log shows the omission is in the assignment itself; the subagents did exactly what they were told (P3). Options blaming downstream components accuse parts the stem says worked correctly."
+  },
+  {
+   "id": "C01-025",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "In a research system, the web-search subagent times out while gathering sources for one subtopic. What should it return to the coordinator?",
+   "options": [
+    "An exception that propagates to the top level and terminates the whole research workflow immediately",
+    "Nothing until it has retried internally several times, then a generic \"search unavailable\" status message",
+    "Structured error context: the failure type, the query attempted, any partial results and possible alternatives",
+    "An empty result set marked as successful so that the overall workflow is not interrupted by the timeout"
+   ],
+   "answer": 2,
+   "explanation": "The coordinator owns error handling and needs enough context to retry differently, re-delegate or annotate a coverage gap (P4). An empty success hides the failure entirely, and terminating discards recoverable work."
+  },
+  {
+   "id": "C01-026",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "A coordinator always spawns the same five subagents with a fixed split of the topic. Narrow questions come back with heavily overlapping material; broad questions leave whole areas uncovered. The subagent prompts and the synthesis prompt were reviewed and are sound. What is the root cause?",
+   "options": [
+    "The decomposition is fixed instead of being derived from the scope of each query",
+    "The subagents cannot see each other's work, so they do not notice the overlap as it happens",
+    "The synthesis step has no criteria for resolving overlapping claims from sources",
+    "Five subagent reports are more than the coordinator can hold before synthesis"
+   ],
+   "answer": 0,
+   "explanation": "Only a fixed split explains both directions of failure at once: too many agents for narrow topics and too few for broad ones. Subagent isolation is true but explains only overlap, and synthesis was ruled out by the review."
+  },
+  {
+   "id": "C01-027",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "A claims system uses four specialist agents: intake, fraud screening, policy validation and payout calculation. The business requires an ordered audit trail of every decision, and later stages must not run if an earlier stage flags an exception. Which orchestration fits?",
+   "options": [
+    "A coordinator that calls each specialist in order, records each outcome, and halts on an exception",
+    "All four specialists run in parallel, with their outputs merged at the end of the run",
+    "Peer-to-peer handoffs in which each specialist decides which agent should be invoked next",
+    "A shared message board that all four specialists watch and respond to when relevant"
+   ],
+   "answer": 0,
+   "explanation": "Central sequencing gives one place to record the ordered trail and to stop the chain, which meets both requirements. Peer-to-peer handoffs and a shared board make ordering and halting emergent rather than guaranteed."
+  },
+  {
+   "id": "C01-028",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "One operations agent handles HR, IT and finance requests with 35 tools and a 6,000-token system prompt. Its tool-selection accuracy has declined as capabilities were added, and procurement is next. What is the strongest recommendation?",
+   "options": [
+    "Keep a single agent but double the system prompt so that every domain is covered in depth with examples",
+    "Split it into domain subagents behind a coordinator, each with a focused tool set and prompt",
+    "Force a tool call on every request so the agent stops answering from general knowledge",
+    "Add the procurement tools now and schedule a system prompt rewrite for the next quarter"
+   ],
+   "answer": 1,
+   "explanation": "Declining selection as tools accumulate is the signal that one agent is overloaded; specialists with scoped tools keep each selection problem small. Adding tools or prompt length makes the existing problem worse."
+  },
+  {
+   "id": "C01-029",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "A team is deciding whether a due-diligence task justifies a coordinator with several subagents instead of a single agent. Which characteristics most strongly support the multi-agent design?\nI. Distinct subtasks need different tools and context that would overload one agent\nII. Several subtasks are independent and could run in parallel\nIII. Overall request volume is expected to be very high\nIV. Stakeholders have asked for the most sophisticated architecture available",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "II and III only",
+    "I and IV only"
+   ],
+   "answer": 1,
+   "explanation": "Specialized context that would overload one agent and independent work that can run in parallel are the reasons to pay for orchestration. Request volume is a scaling concern, not a reason to decompose, and sophistication is not a requirement."
+  },
+  {
+   "id": "C01-030",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "An engineer proposes letting the web-search subagent pass its results straight to the report subagent whenever it judges the answer complete, saving about 9 seconds per query. What is the strongest objection?",
+   "options": [
+    "A direct handoff only works if fork_session is enabled on both subagents, which adds its own overhead",
+    "The report subagent's context window would overflow if it received raw search results without filtering",
+    "Subagents cannot make tool calls, so the search subagent has no way to reach the report subagent at all",
+    "It bypasses the coordinator, losing observability, consistent error handling and control of information flow"
+   ],
+   "answer": 3,
+   "explanation": "All communication goes through the hub so one place sees every result and failure and decides what each spoke sees. The other objections are factually wrong or invented prerequisites."
+  },
+  {
+   "id": "C01-031",
+   "level": "advanced",
+   "section": "1.2 Orchestrate multi-agent systems with coordinator-subagent patterns",
+   "question": "A coordinator runs a refinement loop capped at three rounds. After the third round, synthesis still reports two subtopics with no supporting sources. What should the coordinator do?",
+   "options": [
+    "Keep looping until synthesis reports no gaps, however many rounds that takes in total",
+    "Deliver the report with a coverage note listing the gaps that remain unfilled",
+    "Re-run the original decomposition from scratch with all of the subagents",
+    "Delete the two subtopics from the report so the coverage looks complete"
+   ],
+   "answer": 1,
+   "explanation": "The loop is bounded, and exhausting the budget should produce an annotated report rather than a silent one (P4). Removing subtopics hides incomplete coverage from the reader, and an unbounded loop can burn the whole budget."
+  },
+  {
+   "id": "C01-032",
+   "level": "intermediate",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "What does a newly spawned subagent automatically inherit from the coordinator that spawned it?",
+   "options": [
+    "Its own memory of the work it did in earlier invocations",
+    "Nothing beyond what the coordinator explicitly puts in its prompt",
+    "The coordinator's system prompt, unless the definition overrides it",
+    "The coordinator's full conversation history up to the spawn point"
+   ],
+   "answer": 1,
+   "explanation": "The guide states that subagent context must be provided explicitly; subagents do not inherit parent context or share memory between invocations. Assuming inheritance is a factual error, not a design choice."
+  },
+  {
+   "id": "C01-033",
+   "level": "intermediate",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "Which tool must appear in a coordinator's allowedTools for it to spawn subagents with the Agent SDK?",
+   "options": [
+    "Delegate",
+    "Spawn",
+    "Task",
+    "fork_session"
+   ],
+   "answer": 2,
+   "explanation": "Spawning is a tool call to Task, so it must be allowed. fork_session is a real session mechanism, but it branches a session; it does not spawn subagents."
+  },
+  {
+   "id": "C01-034",
+   "level": "intermediate",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "Three subtasks are independent of one another. How does a coordinator get them to run as parallel subagents?",
+   "options": [
+    "Emit one Task call per turn, in quick succession, across turns of the loop",
+    "Set a concurrency option on each subagent's AgentDefinition",
+    "Emit all three Task tool calls in a single coordinator response",
+    "Fork the coordinator's session once for each of the subtasks"
+   ],
+   "answer": 2,
+   "explanation": "The guide names the mechanism: multiple Task calls in one response rather than across separate turns. A concurrency option is an invented setting, and forking serves a different purpose."
+  },
+  {
+   "id": "C01-035",
+   "level": "intermediate",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "Which part of an AgentDefinition mainly determines when the coordinator decides to invoke that subagent?",
+   "options": [
+    "Its system prompt",
+    "Its description",
+    "Its position in the agent list",
+    "Its tools list"
+   ],
+   "answer": 1,
+   "explanation": "The description is the selection mechanism, the same principle as tool descriptions. The prompt governs the subagent's own behaviour, and the tools list governs what it may do."
+  },
+  {
+   "id": "C01-036",
+   "level": "intermediate",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "According to the guide, what should a coordinator's prompt to a research subagent specify?",
+   "options": [
+    "Research goals and quality criteria, leaving the route to the subagent",
+    "A fixed number of tool calls the subagent must make before returning",
+    "The coordinator's own system prompt, so the subagent shares its view",
+    "The exact search terms to use and the order in which to run them every time"
+   ],
+   "answer": 0,
+   "explanation": "Goals and quality criteria let the subagent adapt to what it finds; you delegate precisely because the steps depend on the findings. Reusing the coordinator's prompt makes the subagent think it is the coordinator."
+  },
+  {
+   "id": "C01-037",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "A research coordinator has allowedTools [\"Read\", \"Grep\", \"WebSearch\"] and a system prompt telling it to delegate document analysis to a specialist subagent. In 100 test runs it never spawns one: it analyzes the documents itself, and quality drops sharply on filings over 40 pages. No errors are logged. What explains this?",
+   "options": [
+    "The analysis subagent's definition has no description to trigger delegation",
+    "The delegation instruction in the system prompt is not worded emphatically",
+    "\"Task\" is missing from the coordinator's allowedTools, so it cannot spawn",
+    "Spawning requires fork_session to be enabled on the coordinator's session"
+   ],
+   "answer": 2,
+   "explanation": "Without Task the coordinator has no way to delegate, so it silently does the work itself in one context. A thin description causes unreliable invocation but cannot matter when the spawn tool is absent, and wording cannot provide a missing tool."
+  },
+  {
+   "id": "C01-038",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "A coordinator needs three independent literature searches (policy, technology, finance). It emits one Task call, waits for the result, then emits the next. The search phase takes 71 seconds; the searches take 22, 24 and 25 seconds individually. How should it run them in parallel?",
+   "options": [
+    "Use fork_session to branch the coordinator once per search",
+    "Set a concurrency option on the coordinator's AgentDefinition",
+    "Pass the other two prompts to the first subagent to launch",
+    "Emit all three Task calls in a single coordinator response"
+   ],
+   "answer": 3,
+   "explanation": "Multiple Task calls in one response is the parallel spawning mechanism; 71 seconds against a 25-second longest leg shows the work is serialized. Having one spoke launch others removes the hub, and fork_session is for divergent approaches from a shared baseline."
+  },
+  {
+   "id": "C01-039",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "The synthesis subagent writes coherent prose, but 62% of its claims have no source attribution, even though the search subagent returns a URL per finding and the document subagent returns page numbers. The coordinator passes synthesis one concatenated plain-text digest of both subagents' summaries. What is the most effective fix?",
+   "options": [
+    "Pass synthesis structured records that keep each finding's content apart from its source metadata",
+    "Have search and document analysis write findings to a shared store that synthesis reads directly at any time",
+    "Add a system prompt instruction telling the synthesis subagent to cite a source for every claim",
+    "Give synthesis a lookup_source tool so it can recover the attribution after drafting each claim"
+   ],
+   "answer": 0,
+   "explanation": "The prose digest has already destroyed the claim-to-source mapping, and the subagent knows only what is in its prompt. An instruction to cite sources it was never given invites guessing, and a shared store replaces explicit context passing."
+  },
+  {
+   "id": "C01-040",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "A specialist refund subagent receives a prompt naming its task and the customer ID. Its resolutions repeatedly violate constraints the customer stated earlier to the coordinator, such as \"no store credit\". The subagent's role prompt and tool set were reviewed and are sound. What explains this?",
+   "options": [
+    "Subagents share memory with the coordinator only within a single turn, and the constraint was older",
+    "The subagent lacks Task in its allowed tools, so it cannot ask the coordinator for the missing details",
+    "The coordinator's own context degraded over the conversation before it wrote the delegation message",
+    "The constraints were never in its prompt, and subagents do not inherit the coordinator's conversation"
+   ],
+   "answer": 3,
+   "explanation": "Subagent context is isolated, so anything it must honour has to be placed in its prompt by the coordinator. Missing Task would stop delegation, not cause ignored constraints, and turn-scoped shared memory does not exist."
+  },
+  {
+   "id": "C01-041",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "In a research system, the search subagent's output is a plan for delegating searches to other agents rather than search results. The configuration reuses COORDINATOR_SYSTEM_PROMPT as the prompt for every AgentDefinition. What should change?",
+   "options": [
+    "Add Task to the search subagent's tools so it can carry out its plan itself",
+    "Give each subagent its own system prompt that describes its own role",
+    "Raise the search subagent's turn limit so it gets past the planning",
+    "Have the coordinator remind each subagent of its role in every task"
+   ],
+   "answer": 1,
+   "explanation": "A subagent given the coordinator's system prompt thinks it is the coordinator, which is a known anti-pattern. Adding Task would let it actually delegate, deepening the problem and breaking the hub-and-spoke topology."
+  },
+  {
+   "id": "C01-042",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "The synthesis subagent's AgentDefinition gives it Read, Write and Edit tools. Twice this month it overwrote source documents while \"tidying\" findings. What is the best fix?",
+   "options": [
+    "Add a PostToolUse hook that reverts any file that synthesis writes or edits",
+    "Add a system prompt rule telling synthesis never to modify any of its input files",
+    "Log every write made by synthesis and review the log at the end of each week",
+    "Restrict synthesis to the tools it needs, with no write access in its definition"
+   ],
+   "answer": 3,
+   "explanation": "Least privilege removes the capability, so the failure cannot happen (P5). A prompt rule keeps a non-zero failure rate, and reverting or reviewing after the write are compensating controls applied after the damage."
+  },
+  {
+   "id": "C01-043",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "A research pipeline feeds a synthesis subagent from three sources: a financial agent (JSON), a news agent (prose summaries) and a patent agent (bulleted lists). Executive briefings are losing attributions and the links between figures and sources. What is the best architectural fix?",
+   "options": [
+    "Add an instruction telling the synthesis subagent to take more care to preserve every source attribution",
+    "Have the coordinator convert all outputs to common records (claim, evidence, source, date) for synthesis",
+    "Let synthesis read the three agents' raw outputs from a shared store whenever it needs more detail on a claim",
+    "Replace the three specialist agents with one general agent that gathers and summarizes all the material"
+   ],
+   "answer": 1,
+   "explanation": "Structured formats that separate content from metadata preserve attribution across handoffs. An instruction is probabilistic, and a shared store replaces explicit context passing by the coordinator."
+  },
+  {
+   "id": "C01-044",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "An architect reviews statements about subagent configuration in the Agent SDK. Which are correct?\nI. A subagent's tool list restricts which tools that subagent may use\nII. A coordinator can spawn subagents only if Task is in its allowedTools\nIII. A subagent automatically inherits the coordinator's conversation history\nIV. A subagent inherits the coordinator's system prompt unless it is overridden",
+   "options": [
+    "I and II only",
+    "I, II and IV only",
+    "II and III only",
+    "I, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Tool restrictions are set per subagent, and spawning requires Task. III and IV both assume inheritance, but subagents start with only what their own definition and prompt give them."
+  },
+  {
+   "id": "C01-045",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "Search-subagent logs show 30 findings returned to the coordinator, but the synthesis report mentions none of them. The coordinator's Task prompt to synthesis reads: \"Synthesize the findings from the search phase into a report.\" What is the fix?",
+   "options": [
+    "Enable context inheritance on the synthesis AgentDefinition so it sees the history",
+    "Tell the synthesis subagent more firmly that it must use the search phase findings in full",
+    "Have the search subagent call the synthesis subagent directly with its 30 findings",
+    "Put the findings themselves into the synthesis subagent's prompt as structured data"
+   ],
+   "answer": 3,
+   "explanation": "The prompt refers to findings the subagent never received; the coordinator must pass prior output directly into the next subagent's prompt. There is no inheritance setting, and direct spoke-to-spoke calls bypass the hub."
+  },
+  {
+   "id": "C01-046",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "A legal research pipeline analyzes 12 independent precedents one after another, taking over 3 minutes against a 60-second latency target. Each precedent analysis is self-contained before a final comparison. What is the most effective change?",
+   "options": [
+    "Spawn one subagent per precedent in a single response, then synthesize the results",
+    "Move the pipeline to a more capable model so each analysis completes more quickly than before",
+    "Put all 12 precedents in one larger-context call and analyze them all together",
+    "Cache the final synthesis output so that repeated queries return immediately"
+   ],
+   "answer": 0,
+   "explanation": "Independent items are a natural fan-out: parallel subagents cut latency to roughly the longest single analysis, and the comparison runs afterwards. A bigger model or context window does not remove the serialization, and caching helps only repeat queries."
+  },
+  {
+   "id": "C01-047",
+   "level": "advanced",
+   "section": "1.3 Configure subagent invocation, context passing, and spawning",
+   "question": "A coordinator sends search subagents prompts such as \"Search these four terms, then summarize the top three results.\" When the terms return thin results, the subagents return thin summaries and never try other angles. What is the best change?",
+   "options": [
+    "Add more search terms to each prompt so that thin results become much less likely to occur",
+    "Let subagents call back to the coordinator to request a new list of search terms when stuck",
+    "State the goal and quality bar, such as two primary sources per jurisdiction, and leave the route open",
+    "Raise the number of results each search returns so that the top three are of better quality"
+   ],
+   "answer": 2,
+   "explanation": "Procedural prompts hard-code a plan against information the coordinator does not have; goals and quality criteria let the subagent adapt. Callbacks to the coordinator are a wrong architecture, and more terms are still a fixed procedure."
+  },
+  {
+   "id": "C01-048",
+   "level": "intermediate",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "According to the guide, why are prompt instructions alone insufficient for enforcing identity verification before a financial operation?",
+   "options": [
+    "Instructions only apply to the first tool call in each conversation",
+    "Models stop reading the system prompt after the first few turns of a long session",
+    "System prompts are not allowed to refer to tools by their names",
+    "They have a non-zero failure rate, so they cannot guarantee compliance"
+   ],
+   "answer": 3,
+   "explanation": "The guide states that when deterministic compliance is required, prompt instructions alone have a non-zero failure rate. They usually work, which is why they are tempting, but usually is not a guarantee."
+  },
+  {
+   "id": "C01-049",
+   "level": "intermediate",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "An agent escalates a case to a human who cannot see the conversation transcript. Which handoff contents does the guide describe?",
+   "options": [
+    "The last three customer messages and the agent's confidence score",
+    "A link to the session and the time the escalation was raised",
+    "The full transcript plus a customer sentiment score from the agent",
+    "Customer ID, root cause, refund amount and recommended action"
+   ],
+   "answer": 3,
+   "explanation": "A structured summary lets the human approve or override rather than start over. Transcripts and links assume access or time the human does not have, and sentiment or confidence are unreliable proxies."
+  },
+  {
+   "id": "C01-050",
+   "level": "intermediate",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "A programmatic prerequisite gate guards process_refund. Which condition should it test?",
+   "options": [
+    "The model has stated that it already verified the customer",
+    "get_customer returned a verified customer ID in this session",
+    "get_customer was called at least once earlier in this session",
+    "The requested refund amount is below the policy threshold"
+   ],
+   "answer": 1,
+   "explanation": "The predicate must test what the prerequisite achieved, not that it ran: a failed lookup satisfies \"was called\" but not \"returned a verified ID\". The model's own statement is a self-report, and the amount check is a different rule."
+  },
+  {
+   "id": "C01-051",
+   "level": "intermediate",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "A customer's single message raises three separate issues. What handling does the guide recommend?",
+   "options": [
+    "Escalate any message that contains more than one concern to a human agent for manual handling",
+    "Resolve the first issue now and invite the customer to raise the other two issues separately later on",
+    "Split it into distinct items, investigate each using shared context, then send one unified reply",
+    "Open three separate cases so each issue gets its own investigation and its own customer reply"
+   ],
+   "answer": 2,
+   "explanation": "The guide asks for decomposing multi-concern requests, investigating each (in parallel where possible) with shared context, then synthesizing one resolution. Partial or split replies are what cost first-contact resolution."
+  },
+  {
+   "id": "C01-052",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "Your support agent must verify identity with get_customer before calling process_refund. The rule is in bold in the system prompt and repeated in the process_refund tool description. Of 8,400 refunds last quarter, 19 went to sessions where get_customer never returned a verified ID. Which change meets the requirement?",
+   "options": [
+    "Two few-shot examples in the system prompt that show the verify-then-refund order being followed",
+    "Have the agent report its confidence that verification occurred and block refunds below 0.9",
+    "Log every refund issued without prior verification and review those exceptions each morning",
+    "A programmatic prerequisite that blocks process_refund until a verified customer ID exists in the session"
+   ],
+   "answer": 3,
+   "explanation": "19 in 8,400 is the non-zero failure rate of an instruction, so the guarantee needs structure (P1). Daily review detects the problem after money has moved, and self-reported confidence replaces a fact your code already knows."
+  },
+  {
+   "id": "C01-053",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "A developer-productivity agent triages failing CI builds and hands unresolved ones to an on-call engineer through a ticket. The engineer sees only the ticket. Of 60 handoffs last month, 41 were reopened to ask what the agent had already investigated and ruled out. What should the handoff contain?",
+   "options": [
+    "The agent's full session transcript, attached to the ticket so the engineer can see everything it saw",
+    "A structured summary: failing job and commit, root cause, what was checked and excluded, and a next step",
+    "The agent's confidence score for its diagnosis, so the engineer knows how much weight to give it",
+    "A system prompt instruction telling the agent to write longer and more detailed ticket descriptions"
+   ],
+   "answer": 1,
+   "explanation": "The human needs the agent's conclusions, including what was excluded, not its raw material. The transcript restores access but leaves the engineer to re-derive the diagnosis, which is exactly what the reopen rate measures."
+  },
+  {
+   "id": "C01-054",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "Production logs show your support agent skips get_customer in 12% of cases and calls lookup_order with only the customer's stated name, occasionally misidentifying accounts and issuing wrong refunds. What change most effectively addresses this?",
+   "options": [
+    "Block lookup_order and process_refund in code until get_customer has returned a verified customer ID",
+    "Add few-shot examples to the prompt that show the agent always calling get_customer before anything else",
+    "Add a routing classifier that analyzes each request and enables only a subset of tools for that request",
+    "Strengthen the system prompt to state that customer verification is mandatory before any order action"
+   ],
+   "answer": 0,
+   "explanation": "A required tool order with financial consequences needs deterministic enforcement, which prompt-based approaches cannot provide. The routing classifier is real engineering aimed at tool availability, but the defect is tool ordering."
+  },
+  {
+   "id": "C01-055",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "A document pipeline agent sometimes calls enrich_record before extract_metadata, which breaks downstream processing. A prompt instruction about the order was added, but failures continue at about 3%. A colleague suggests forcing extract_metadata with tool_choice on every request. What is the best fix?",
+   "options": [
+    "Keep forcing extract_metadata with tool_choice on every request for the rest of the conversation",
+    "Repeat the ordering instruction more prominently, in capitals, at the top of the system prompt",
+    "Add a check after each run that retries the whole pipeline if metadata turns out to be missing again",
+    "Gate enrich_record in code so it is rejected, with a reason, until extract_metadata has succeeded"
+   ],
+   "answer": 3,
+   "explanation": "A prerequisite gate makes the wrong order unrepresentable and tells the model what to do instead. Forcing a tool on every request removes the model's ability to give a final answer or choose any other tool, and retrying after failure is detection, not prevention."
+  },
+  {
+   "id": "C01-056",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "A refund gate is in place, yet 0.4% of refunds still go to unverified customers. In every case get_customer was called but returned \"no match\" or \"verification failed\". What is the root cause?",
+   "options": [
+    "The gate needs a second, independent check placed in front of process_refund as a backup",
+    "The gate records that get_customer ran rather than that it returned a verified ID",
+    "The system prompt does not tell the agent to stop when verification has failed",
+    "The refunds should be logged and reviewed every day for unverified customers"
+   ],
+   "answer": 1,
+   "explanation": "The predicate must test the outcome of the prerequisite, not the attempt. A second gate with the same predicate repeats the flaw, and the prompt or daily review options do not fix the faulty check."
+  },
+  {
+   "id": "C01-057",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "A prerequisite gate rejects process_refund with a generic \"Operation not permitted\" error. Traces show the agent retries the same refund three times, then tells the customer the system is broken. What should change?",
+   "options": [
+    "Remove the gate and state the verification rule more clearly in the system prompt",
+    "Raise the agent's retry limit so that a later refund attempt eventually gets through",
+    "Return the block as an is_error result whose message says to call get_customer first",
+    "Escalate every blocked refund to a human automatically, without telling the agent anything"
+   ],
+   "answer": 2,
+   "explanation": "A gate needs a reason that reaches the model: denial and justification together let the agent call get_customer next. Removing the gate trades a guarantee for an instruction, and more retries just repeat a call that cannot succeed."
+  },
+  {
+   "id": "C01-058",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "Human agents who receive escalations spend about 11 minutes per case re-verifying identity and re-checking order status the AI agent had already checked. The escalate_to_human tool has a single free-text notes field. What change most directly fixes this?",
+   "options": [
+    "Attach the full conversation transcript to every escalation so the human agent can read everything that happened",
+    "Tell the agent in its system prompt to write longer and more complete notes when it escalates each case",
+    "Replace notes with required fields: customer ID, root cause, checks done and excluded, amount and recommended action",
+    "Add the agent's confidence in its own diagnosis to each escalation so the human knows how much to trust it"
+   ],
+   "answer": 2,
+   "explanation": "Structured fields, especially what was investigated and excluded, stop the human repeating the agent's work. A transcript shifts the re-derivation onto the human, and longer notes are still an instruction with no field that guarantees the content."
+  },
+  {
+   "id": "C01-059",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "A customer writes: \"I was charged twice for order 4411, my other order is a week late, and please cancel my subscription.\" The agent answers the double charge thoroughly, and 31% of such conversations are reopened for the other issues. What is the best change?",
+   "options": [
+    "Open a separate case for each concern so each one gets its own investigation and its own reply",
+    "Escalate any message that contains more than one concern to a human agent to protect quality",
+    "Record each concern first, investigate all of them with one shared customer lookup, then send one reply",
+    "Ask customers in the system greeting to send only one issue per message so each is handled fully"
+   ],
+   "answer": 2,
+   "explanation": "The concerns can be listed directly from the message, so decomposition is fixed: investigate each against shared context and synthesize one resolution. Separate cases or replies are what first-contact resolution penalizes."
+  },
+  {
+   "id": "C01-060",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "A deployment agent must run the test suite and get a passing result before calling promote_build. The rule is in the system prompt and in the tool description. Two of the last 300 promotions happened without a passing run. What should you implement?",
+   "options": [
+    "A prerequisite that blocks promote_build unless a passing test run for that build is recorded in session state",
+    "A post-deployment check that automatically rolls back any build that was promoted without a passing run",
+    "An extra line in the project CLAUDE.md that states that tests must always pass before any promotion runs",
+    "A requirement that the agent confirm in its final response that the tests passed before it promoted"
+   ],
+   "answer": 0,
+   "explanation": "The requirement is a guarantee, so the gate must check recorded state before the action. The rollback detects the problem after promotion, and the agent's confirmation is a self-report rather than a fact the code checks."
+  },
+  {
+   "id": "C01-061",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "A data-pipeline agent must run validate_schema successfully before calling write_to_warehouse. A gate blocks the write unless validate_schema has succeeded earlier in the session. An incident shows the agent validated the orders table and then wrote an unvalidated customers table, which the gate allowed. What should change?",
+   "options": [
+    "Run a nightly audit that lists warehouse writes that had no matching validation for their table",
+    "Add a system prompt rule telling the agent to validate every table before writing any table to it at all times",
+    "Have the agent validate the table again after the write and roll the write back if validation fails",
+    "Key the gate to the target: allow a write only if a successful validation is recorded for that same table"
+   ],
+   "answer": 3,
+   "explanation": "A state-dependent gate must test what the prerequisite achieved for the thing being acted on, not merely that some validation happened. The audit and post-write check detect bad writes instead of preventing them."
+  },
+  {
+   "id": "C01-062",
+   "level": "advanced",
+   "section": "1.4 Implement multi-step workflows with enforcement and handoff patterns",
+   "question": "A team must guarantee that refunds are never issued to unverified customers. Which mechanisms meet that requirement?\nI. A programmatic prerequisite in the tool-dispatch path that checks for a verified ID\nII. A PreToolUse hook that checks session state for a verified ID before process_refund runs\nIII. A bold instruction in both the system prompt and the process_refund description\nIV. A daily reconciliation report that lists refunds to unverified customers",
+   "options": [
+    "I, II and III only",
+    "I and II only",
+    "I and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 1,
+   "explanation": "Both I and II are deterministic checks outside the model that block the call before money moves. III is an instruction with a non-zero failure rate, and IV is an audit control that detects after the fact."
+  },
+  {
+   "id": "C01-063",
+   "level": "intermediate",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "Which hook point can prevent a tool call from executing at all?",
+   "options": [
+    "PostToolUse",
+    "Either one, since both run before the model sees the tool result",
+    "PreToolUse",
+    "Neither one, since hooks can only observe and log tool activity"
+   ],
+   "answer": 2,
+   "explanation": "PreToolUse runs before the tool executes, so a denial means the side effect never happens. PostToolUse runs after execution: it can transform the result but it is too late to block."
+  },
+  {
+   "id": "C01-064",
+   "level": "intermediate",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "Which task is a PostToolUse hook best suited for?",
+   "options": [
+    "Choosing which tool the model should call next based on the conversation",
+    "Rewriting a tool result into a canonical format before the model sees it",
+    "Stopping a refund from being issued when it is above the policy threshold",
+    "Blocking a Read of a secrets file before any of its contents are returned"
+   ],
+   "answer": 1,
+   "explanation": "PostToolUse sits between the tool's raw output and the model's view of it, so it is the place to normalize data. Blocking a refund or a Read needs PreToolUse, because by PostToolUse the action has already run."
+  },
+  {
+   "id": "C01-065",
+   "level": "intermediate",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "Under the Claude Code hook convention, how does a PreToolUse command hook block a call and tell the model why?",
+   "options": [
+    "It runs past its timeout so the tool call is abandoned",
+    "It exits with code 2 and writes the reason to stderr",
+    "It exits with code 1 and writes the reason to a log file",
+    "It exits with code 0 and prints \"deny\" to stdout"
+   ],
+   "answer": 1,
+   "explanation": "Exit code 2 blocks the call and stderr becomes the reason given to the model, so denial and justification travel together. Exit 0 allows the call."
+  },
+  {
+   "id": "C01-066",
+   "level": "intermediate",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "A developer edits the hook configuration during a running session, but the new hook never fires in that session. What is the most likely reason?",
+   "options": [
+    "Hook configuration is read at startup, so the session must be restarted",
+    "Hook matchers only take effect after the first PostToolUse event runs",
+    "A hook must be approved by the model before its first execution can run",
+    "Hooks only apply to MCP tools and never to built-in tools such as Read or Edit"
+   ],
+   "answer": 0,
+   "explanation": "Hook configuration is loaded when the session starts, so edits do not affect a session that is already running. The other options describe restrictions that do not exist."
+  },
+  {
+   "id": "C01-067",
+   "level": "advanced",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "Your support agent reads dates from three MCP tools: lookup_order returns Unix epoch seconds, get_customer returns ISO 8601, and track_shipment returns MM/DD/YYYY. In a 500-session sample, 46 sessions stated a wrong delivery date, and every one of them involved comparing dates from two different tools. What fixes this deterministically?",
+   "options": [
+    "A PreToolUse hook that blocks track_shipment until lookup_order has returned, so dates arrive in order",
+    "Add a convert_timestamp tool that the agent calls whenever it compares dates from different sources",
+    "Document each tool's date format explicitly in its tool description so the model converts it correctly every time",
+    "A PostToolUse hook that rewrites each tool's dates into one canonical format before the model sees them"
+   ],
+   "answer": 3,
+   "explanation": "Normalizing heterogeneous formats before the agent processes them is the guide's headline PostToolUse case; it removes the inference step. Documenting formats still leaves the model converting, and a conversion tool depends on the model choosing to call it."
+  },
+  {
+   "id": "C01-068",
+   "level": "advanced",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "A developer-productivity agent must never read .env files. You add a PreToolUse hook with matcher Read that exits 2 when the path contains .env. In 300 later sessions, 7 still surfaced .env contents, all through a repository-wide content search. What is the correct fix?",
+   "options": [
+    "Extend the matcher to every tool that can return file contents, such as Read|Grep|Bash",
+    "Add .env to the repository's ignore file so search tools skip it by default",
+    "Add a rule to the project CLAUDE.md telling the agent never to search .env files",
+    "Move the check to a PostToolUse hook that strips secrets from the returned content of each call"
+   ],
+   "answer": 0,
+   "explanation": "A matcher must cover every tool that can produce the forbidden outcome; a content search reads file contents just as a read does. A PostToolUse redaction acts after the secret is already exposed, and the CLAUDE.md rule is an instruction against a \"never\" requirement."
+  },
+  {
+   "id": "C01-069",
+   "level": "advanced",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "Policy says refunds above $500 need human approval. The limit is stated in the system prompt and the process_refund description, yet 0.6% of refunds issued exceed $500. Which change enforces the policy and keeps the case moving?",
+   "options": [
+    "Few-shot examples in the system prompt showing the agent escalating refunds that are above $500",
+    "A PostToolUse hook that flags any refund over $500 for supervisor review after it has been issued to the customer",
+    "A PreToolUse hook that blocks process_refund over $500 and tells the agent to call escalate_to_human",
+    "Ask the agent to report its confidence that each refund is within policy and block low scores"
+   ],
+   "answer": 2,
+   "explanation": "Interception before execution blocks the violating call, and the reason redirects to the escalation workflow so the agent is not stuck. A PostToolUse flag fires after the money has moved, and examples or confidence scores remain probabilistic."
+  },
+  {
+   "id": "C01-070",
+   "level": "advanced",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "Policy says deletions of more than 1,000 records must never run without a recorded approval. A deletion can be requested at any point in a session. Which mechanism enforces this?",
+   "options": [
+    "tool_choice set to force the approval tool on the request that follows any deletion request",
+    "A PostToolUse hook that records the approval in the audit log once the deletion has been completed",
+    "A PreToolUse hook that checks the size and approval record, blocks the call, and redirects to approval",
+    "A system prompt rule stating the 1,000-record threshold, supported by two worked examples of correct escalation"
+   ],
+   "answer": 2,
+   "explanation": "Because the action can happen at any point, enforcement must intercept the call itself before it runs. Forcing a tool on a later request depends on a position in the sequence that is not fixed, and PostToolUse acts after the irreversible deletion."
+  },
+  {
+   "id": "C01-071",
+   "level": "advanced",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "A purchasing agent drafts supplier emails, updates internal records, and issues purchase orders up to $50,000. The business wants human oversight without slowing every interaction. Where should the approval gate go?",
+   "options": [
+    "Require a human approval before every action the agent takes, so that nothing happens unreviewed",
+    "Have a human review each purchase order after it has been issued, using a daily report of orders",
+    "Intercept issue_purchase_order calls and route them for approval; let drafting and record updates proceed",
+    "Require approval for the first ten requests each day as a statistical sample of agent behaviour"
+   ],
+   "answer": 2,
+   "explanation": "Gate the irreversible, high-impact action and let low-risk actions proceed automatically; interception with redirection to approval does exactly that. Approving everything slows every interaction, and after-the-fact review is detection."
+  },
+  {
+   "id": "C01-072",
+   "level": "advanced",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "One MCP tool returns order status as integer codes 0 to 4; another returns words such as \"shipped\". Agents sometimes tell customers \"your order status is 3\" or treat code 2 as delivered. What is the best fix?",
+   "options": [
+    "A decode_status tool that the agent is told to call whenever it sees a numeric code",
+    "A table of the status codes and their meanings added to the agent's system prompt",
+    "A PostToolUse hook that maps the status codes to words before the result reaches the model",
+    "A PreToolUse hook that rewrites the request parameters so the tool returns a status word instead"
+   ],
+   "answer": 2,
+   "explanation": "Transforming the result so the model only ever sees one representation removes the error-prone interpretation step. A code table or decoding tool still depends on the model applying it correctly every time."
+  },
+  {
+   "id": "C01-073",
+   "level": "advanced",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "A PreToolUse hook with matcher Edit blocks changes to files under migrations/. An audit finds migration files were still modified, through Write and through sed commands run via Bash. What is the correct fix?",
+   "options": [
+    "Add a PostToolUse hook that runs git checkout to revert any change made under migrations/",
+    "Add Write to the matcher now, and add other tools later if further bypasses are found in audits",
+    "Match every tool that can modify files, such as Edit|MultiEdit|Write|Bash, and check the target path",
+    "Add a CLAUDE.md rule telling the agent to never change migration files by any method at all"
+   ],
+   "answer": 2,
+   "explanation": "Enumerate matchers by outcome (anything that can modify a file), not by tool names that sound related. Adding tools one bypass at a time leaves the next route open, and reverting afterwards is a weaker control than blocking."
+  },
+  {
+   "id": "C01-074",
+   "level": "advanced",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "A team maps each requirement to a hook point. Which pairing is INCORRECT?",
+   "options": [
+    "Prevent a production deploy that lacks an approval record: PostToolUse",
+    "Convert Unix timestamps to ISO 8601 before Claude reasons over them: PostToolUse",
+    "Block refunds above the agent's $500 authority: PreToolUse",
+    "Replace numeric status codes with readable words in tool results: PostToolUse"
+   ],
+   "answer": 0,
+   "explanation": "Preventing an action requires PreToolUse, because PostToolUse runs after the deploy has already happened. The other pairings are correct: blocking is pre-execution, while normalizing results is post-execution."
+  },
+  {
+   "id": "C01-075",
+   "level": "advanced",
+   "section": "1.5 Apply Agent SDK hooks for tool call interception and data normalization",
+   "question": "A compliance lead reviews statements about Agent SDK hooks. Which are accurate?\nI. A PostToolUse hook can prevent the side effect of the call it observes\nII. A PreToolUse denial can return a reason so the model can take a different path\nIII. Hooks give deterministic enforcement, while prompt instructions give probabilistic compliance\nIV. A matcher on Read also covers Grep, because both tools read file contents",
+   "options": [
+    "I, II and III only",
+    "II, III and IV only",
+    "II and III only",
+    "III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "II and III follow from the guide and the hook lifecycle. I is false because PostToolUse runs after execution, and IV is false because a matcher selects named tools, so Grep needs its own entry."
+  },
+  {
+   "id": "C01-076",
+   "level": "intermediate",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "Which question should decide between a fixed sequential pipeline and dynamic adaptive decomposition?",
+   "options": [
+    "Whether a more capable model tier is available to run the task",
+    "Whether the total number of input files is above a set threshold for the task",
+    "Whether the results are needed in real time or can be delayed",
+    "Whether the aspects to cover can be known before the work starts"
+   ],
+   "answer": 3,
+   "explanation": "If the aspects are enumerable up front, chain fixed passes and get testability; if they only emerge from looking, decompose adaptively. File count and model tier do not decide it."
+  },
+  {
+   "id": "C01-077",
+   "level": "intermediate",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "What is prompt chaining?",
+   "options": [
+    "Letting the model generate new subtasks as it discovers the structure of the problem",
+    "One long prompt that lists every step of the task as numbered instructions to follow",
+    "A sequence of focused passes, each with one job, each using the previous pass's output",
+    "Running the same prompt several times and keeping the answer that most runs agree on overall"
+   ],
+   "answer": 2,
+   "explanation": "The guide defines prompt chaining as sequential decomposition into focused passes. Generating subtasks from discoveries is adaptive decomposition, the other side of the decision."
+  },
+  {
+   "id": "C01-078",
+   "level": "intermediate",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "For adding tests to an undocumented legacy codebase, which decomposition does the guide describe?",
+   "options": [
+    "Write tests for the largest files first, then for the remaining files in order of their size",
+    "List every file up front and assign one test-writing pass to each file in alphabetical order",
+    "Generate tests for every function in parallel and then discard any tests that fail to compile",
+    "Map the structure, find high-impact areas, then build a prioritized plan that adapts as dependencies appear"
+   ],
+   "answer": 3,
+   "explanation": "The plan is created after mapping and is allowed to change as dependencies are discovered, which is what makes it adaptive. Enumerating files up front is a fixed plan built on unchecked assumptions."
+  },
+  {
+   "id": "C01-079",
+   "level": "intermediate",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "A pull request review uses per-file passes followed by a cross-file integration pass. What is the integration pass's input?",
+   "options": [
+    "The full raw diff of every changed file once again",
+    "The pull request description with no file content",
+    "Only the file with the largest number of changes",
+    "The findings collected from the per-file passes"
+   ],
+   "answer": 3,
+   "explanation": "The integration pass reads findings, not files, which keeps its input small and lets it find contradictions, duplicated logic and contract mismatches. Re-reading the whole diff recreates the single undifferentiated pass."
+  },
+  {
+   "id": "C01-080",
+   "level": "advanced",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "You must add test coverage to a 340-file legacy service with no documentation and unknown dependencies. A first attempt listed all 340 files and ran one test-writing pass per file; 61% of the generated tests failed because they mocked collaborators that do not exist as assumed. Which strategy fits?",
+   "options": [
+    "List every plausible dependency pattern up front and assign one agent to each of the patterns",
+    "Keep the per-file pipeline and give every pass a context window holding the whole repository",
+    "Keep the per-file pipeline and add a validation pass that discards tests which fail to compile",
+    "Map the structure, find high-impact areas, then follow a prioritized plan that adapts as dependencies appear"
+   ],
+   "answer": 3,
+   "explanation": "The fixed plan encoded assumptions nobody had checked; adaptive decomposition derives subtasks from what mapping finds. Enumerating patterns up front is a fixed decomposition dressed as adaptive, and the bigger context adds capacity without a dependency map."
+  },
+  {
+   "id": "C01-081",
+   "level": "advanced",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "A CI review agent checks each pull request in one pass over all changed files. On 14-file PRs, findings on middle files are shallow and two findings in one review contradicted each other. The diff fits in the context window with room to spare. What is the best restructuring?",
+   "options": [
+    "Move the review to a higher-tier model with a substantially larger context window and budget",
+    "Require developers to split their changes into PRs of no more than five files each",
+    "Per-file review passes, then a separate cross-file pass over the collected findings",
+    "Run the review three times and keep only findings that appear in two of the runs"
+   ],
+   "answer": 2,
+   "explanation": "This is attention dilution, not a capacity limit: focused per-file passes give consistent depth and the integration pass handles cross-file issues. The larger window is pre-empted by the stem, and 2-of-3 consensus suppresses real findings caught only once."
+  },
+  {
+   "id": "C01-082",
+   "level": "advanced",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "A CI review job runs an autonomous agent that decides what to review in each PR. Results vary from run to run, and no single step can be tested. The review aspects (security, error handling, style) and the changed-file list are known before the review starts. What is the best change?",
+   "options": [
+    "Give the autonomous agent a larger turn budget so that it explores more of each pull request",
+    "Let the agent generate its own list of review aspects fresh for every pull request it gets",
+    "Run the autonomous agent three times per PR and report only the findings that they share in common",
+    "Replace it with a prompt chain: per-file passes for the fixed aspects plus an integration pass"
+   ],
+   "answer": 3,
+   "explanation": "When the aspects and inputs are known up front, a fixed chain gives narrow, separately testable passes, so take the workflow. More autonomy or budget leaves the variance in place, and consensus filtering discards real findings."
+  },
+  {
+   "id": "C01-083",
+   "level": "advanced",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "One prompt asks Claude to read a 60-page RFP, assess compliance against 40 internal policies, score the opportunity and draft a go/no-go recommendation. Some policies are skipped and the scoring rationale is shallow. The wording has been refined twice. What is the most effective next step?",
+   "options": [
+    "Lower the temperature so that the model follows the instructions more deterministically",
+    "Move to the largest available model and raise the maximum output tokens for the whole request",
+    "Add more few-shot examples of well-written go/no-go recommendations to the existing prompt",
+    "Chain focused steps (extract, assess per policy group, score, recommend) passing structured output"
+   ],
+   "answer": 3,
+   "explanation": "Skipped items and shallow reasoning on a long multi-part task are a decomposition problem; focused passes give each step a small, relevant context. A bigger model adds capacity to an attention problem, and temperature affects randomness, not coverage."
+  },
+  {
+   "id": "C01-084",
+   "level": "advanced",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "To investigate a recurring outage, a team lists five candidate causes up front (null checks, scheduler race, pool exhaustion, clock skew, serialization) and assigns one agent to each. All five report \"not the cause\". The real cause, an expired certificate, was never examined. What should change?",
+   "options": [
+    "Add more candidate causes to the list so that the next run covers a wider range of causes",
+    "Give each of the five investigating agents a more capable model and a larger context window",
+    "Have the five agents vote on the most likely cause and investigate the winner in more depth",
+    "Generate each next investigation step from what the previous log queries actually reveal"
+   ],
+   "answer": 3,
+   "explanation": "Fan-out over an imagined list is fixed decomposition, so the cause nobody thought of has no agent. Adaptive decomposition derives subtasks from observations. Lengthening the list is enumeration, not generalization."
+  },
+  {
+   "id": "C01-085",
+   "level": "advanced",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "Requests to a back-office assistant each need exactly one of four well-defined processing flows (invoice dispute, address change, refund, account closure), and which one is clear from the request. Which pattern fits best?",
+   "options": [
+    "A routing step that classifies the request, then the matching specialized workflow",
+    "One all-purpose agent with the tools for all four flows, deciding its own steps",
+    "Running all four flows on every request and keeping whichever output looks best",
+    "A coordinator that adaptively decomposes each request into newly generated subtasks"
+   ],
+   "answer": 0,
+   "explanation": "When the first decision selects a known path, route once and then run that fixed workflow. An all-purpose agent overloads tool selection, and adaptive decomposition is for paths that cannot be known in advance."
+  },
+  {
+   "id": "C01-086",
+   "level": "advanced",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "A travel platform's design hands every booking step (validate traveller details, compute fare, issue ticket) to an autonomous agent. Outcomes vary run to run and steps cannot be tested in isolation. Only interpreting free-text special requests is genuinely ambiguous. Which design is most defensible?",
+   "options": [
+    "A fully autonomous agent for all steps, given more tools so it can handle extra edge cases",
+    "The same autonomous agent, with a stricter system prompt listing the correct order of the steps",
+    "A deterministic workflow in code, with a bounded Claude step to interpret the special requests",
+    "Several cooperating agents, each owning one booking step, with no explicit contracts between them"
+   ],
+   "answer": 2,
+   "explanation": "Predictable steps belong in a workflow, with Claude used where interpretation is actually needed. A stricter prompt leaves the order probabilistic, and more agents add coordination risk without adding testability."
+  },
+  {
+   "id": "C01-087",
+   "level": "advanced",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "An architect is choosing between a fixed workflow and an autonomous agent for a new solution. Which characteristics favour the fixed workflow?\nI. The processing steps are known in advance and are the same for every request\nII. Each step must be individually auditable and reproducible\nIII. Inputs arrive in unpredictable formats that need dynamic handling\nIV. The model should recover on its own from unexpected tool failures",
+   "options": [
+    "I, II and III only",
+    "II and IV only",
+    "I and II only",
+    "III and IV only"
+   ],
+   "answer": 2,
+   "explanation": "Known, repeatable steps and per-step auditability are exactly what a workflow provides. Unpredictable inputs and autonomous recovery favour model-driven decision-making."
+  },
+  {
+   "id": "C01-088",
+   "level": "advanced",
+   "section": "1.6 Design task decomposition strategies for complex workflows",
+   "question": "A coordinator is producing a comparative market report on three companies. Which step CANNOT run in parallel with the others?",
+   "options": [
+    "Retrieving the last four quarterly filings for each of the three companies",
+    "Searching recent news coverage about each of the three companies separately",
+    "Writing the assessment that weighs the three companies against one another",
+    "Collecting the current analyst ratings from the two subscription data sources"
+   ],
+   "answer": 2,
+   "explanation": "The comparative assessment consumes the outputs of the other steps, so it must wait for them. The retrieval steps are independent and can be dispatched in parallel."
+  },
+  {
+   "id": "C01-089",
+   "level": "intermediate",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "Which Claude Code command continues a specific named prior session?",
+   "options": [
+    "claude --reopen <session-name>",
+    "claude --restore <session-name>",
+    "claude --load-session <session-name>",
+    "claude --resume <session-name>"
+   ],
+   "answer": 3,
+   "explanation": "Named sessions are continued with --resume <session-name>. The other flags look plausible but are not part of the documented surface."
+  },
+  {
+   "id": "C01-090",
+   "level": "intermediate",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "What is fork_session designed for?",
+   "options": [
+    "Creating independent branches from a shared analysis baseline to compare different approaches",
+    "Running several unrelated questions in parallel, each starting from a completely empty context",
+    "Compressing a long session into a short summary so the context window is freed for new work",
+    "Resuming a stale session with all of its earlier tool results automatically refreshed"
+   ],
+   "answer": 0,
+   "explanation": "Forking gives divergent explorations, such as two refactoring strategies, the same expensive baseline. Unrelated questions share no baseline, so they need separate sessions rather than forks."
+  },
+  {
+   "id": "C01-091",
+   "level": "intermediate",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "How do /compact and /clear differ from --resume and fork_session?",
+   "options": [
+    "They copy the current session into a new one so the original remains available for comparison",
+    "They are the Agent SDK equivalents of the two CLI flags and behave the same way across sessions",
+    "They create named sessions that can later be resumed or forked by other members of the team",
+    "They edit context within the current session rather than choosing which prior session new work builds on"
+   ],
+   "answer": 3,
+   "explanation": "/compact summarizes and /clear wipes the conversation you are in; --resume, fork_session and starting fresh with a summary are decisions about state across sessions. Confusing the two is a common distractor."
+  },
+  {
+   "id": "C01-092",
+   "level": "intermediate",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "Which question decides whether to resume a prior session or start fresh with an injected summary?",
+   "options": [
+    "How many turns does the prior session hold?",
+    "Are the prior tool results still valid?",
+    "How long ago did the prior session run?",
+    "Was the prior session given a name?"
+   ],
+   "answer": 1,
+   "explanation": "Validity of prior tool results is the discriminator: an hour-old session over rewritten files is stale, while a three-week-old one over unchanged material is not. Elapsed time correlates with staleness but does not decide it."
+  },
+  {
+   "id": "C01-093",
+   "level": "advanced",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "Three weeks ago, a named session payments-audit mapped a 200-file payments module. A merged refactor has since renamed 60% of those files and changed every call site. Resuming with --resume payments-audit and an instruction to prefer current file contents produced an audit plan citing 24 paths that no longer exist. What should you do?",
+   "options": [
+    "Resume payments-audit and run /compact first so the stale file listings are summarized",
+    "Resume payments-audit and re-run every original tool call so all the results are refreshed",
+    "Start a fresh session with a structured summary of the audit's conclusions and open questions",
+    "Resume payments-audit and list the specific files that changed so they are re-analyzed"
+   ],
+   "answer": 2,
+   "explanation": "Most prior tool results are now invalid, and starting fresh with a summary is more reliable than resuming with stale results. Naming changed files is right only when most context still holds, and re-running tools leaves old and new results competing in history."
+  },
+  {
+   "id": "C01-094",
+   "level": "advanced",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "A session finished an expensive dependency analysis of a 90-file module. You want to compare two refactoring strategies, extract-interface and inline-and-delete, against that analysis. Asking both in the same session produced a second plan that reused three of the first plan's assumptions word for word. What should you do?",
+   "options": [
+    "Use fork_session to create two independent branches from the completed analysis",
+    "Resume the session twice with --resume, giving a different strategy each time",
+    "Start two fresh sessions and re-run the dependency analysis in each of them separately",
+    "Run /clear between the two questions so the second one is not influenced"
+   ],
+   "answer": 0,
+   "explanation": "Forking gives isolated branches from a shared baseline, removing the contamination. /clear also discards the analysis you wanted to share, and two fresh analyses work but pay for the baseline twice."
+  },
+  {
+   "id": "C01-095",
+   "level": "advanced",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "A named session audited a 200-file service last week. Since then exactly three files changed: the refund retry logic, a ledger column and a test file. The rest of the analysis is still accurate. A teammate plans to start a fresh session and redo the audit. What is the best approach?",
+   "options": [
+    "Resume the session without comment, since three files are too few to make a difference",
+    "Start a fresh session with a summary, because any change makes the old session stale",
+    "Resume the session and re-run every original tool call to refresh all of the results",
+    "Resume the session and name the three changed files so the agent re-reads only those"
+   ],
+   "answer": 3,
+   "explanation": "When most prior context is valid, resume and tell the session which files changed so it re-analyzes narrowly. Starting fresh over-reacts and throws away valid work, and silent resumption leaves three stale observations in place."
+  },
+  {
+   "id": "C01-096",
+   "level": "advanced",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "You return to a customer investigation paused five days ago. Of 26 cached tool results, 24 are order statuses that have since changed; the reasoning about the customer's entitlement is still valid. What should you do?",
+   "options": [
+    "Resume the session and re-fetch only the two tool results that have not changed since then",
+    "Start a fresh session, inject a summary of the entitlement reasoning, and re-fetch the statuses",
+    "Fork the session so that both the old and the new lines of investigation are preserved",
+    "Resume the session and add a note to the reply that some order statuses may be out of date"
+   ],
+   "answer": 1,
+   "explanation": "Most cached results are stale, so carry forward the durable conclusions and observe the present state. Resuming leaves 24 known-bad results in context, and forking preserves a branch nobody needs."
+  },
+  {
+   "id": "C01-097",
+   "level": "advanced",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "A support session paused for six hours. On resumption the agent repeats an earlier tool result, \"Expected resolution: 24h\", although the issue was resolved three hours ago. The team's first idea is a system prompt line telling the agent to prefer fresh data. What is the better fix?",
+   "options": [
+    "Shorten the session timeout so that long pauses no longer happen during customer conversations",
+    "Start a fresh session with a structured summary of the case, so current status is fetched again",
+    "Ask the agent to state how confident it is that each status it repeats is still up to date and correct",
+    "Add the instruction to prefer fresh data, written emphatically at the top of the system prompt"
+   ],
+   "answer": 1,
+   "explanation": "Stale tool results in history read like current facts, and an instruction cannot out-argue them; carrying forward conclusions and re-observing the present avoids the problem. Shorter timeouts reduce exposure without fixing it."
+  },
+  {
+   "id": "C01-098",
+   "level": "advanced",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "A named session explored a third-party payments API three weeks ago. The API, its documentation and your integration code are unchanged since then. A colleague insists on starting fresh \"because the session is old\". What is the best approach?",
+   "options": [
+    "Resume the named session, because its prior tool results are still valid",
+    "Start fresh with a summary, because sessions older than two weeks are stale",
+    "Fork the named session so a fresh branch exists if staleness becomes a problem",
+    "Run /clear in a resumed session first, then continue the exploration work"
+   ],
+   "answer": 0,
+   "explanation": "The discriminator is whether prior tool results still describe reality, not elapsed time. Nothing changed, so resuming keeps the expensive context at no risk."
+  },
+  {
+   "id": "C01-099",
+   "level": "advanced",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "An engineer forks a completed codebase-analysis session three ways to answer three unrelated questions: licence compliance, CI speed-ups and onboarding docs. None of them uses the analysis. What is the best assessment?",
+   "options": [
+    "Forking adds nothing here; the branches share no costly baseline, so separate sessions are enough",
+    "This is the intended use of forking, since each branch keeps an isolated context of its own",
+    "The engineer should have run /compact on the analysis session first and only then forked it",
+    "The engineer should have used --resume three times on the analysis session, one per question"
+   ],
+   "answer": 0,
+   "explanation": "Forking is for divergent approaches built on one expensive baseline; with nothing shared, three ordinary sessions do the job. --resume continues a single line of work and would contaminate each question with the previous one."
+  },
+  {
+   "id": "C01-100",
+   "level": "advanced",
+   "section": "1.7 Manage session state, resumption, and forking",
+   "question": "After forking two branches from a shared analysis, an engineer expects branch B to reuse a migration script branch A generated later, but branch B has no knowledge of it. What is the correct interpretation?",
+   "options": [
+    "This is expected: forks are isolated after the fork point, so A's output must be passed to B explicitly",
+    "Shared memory between forks has to be switched on in the session configuration before forking",
+    "The fork failed partway through, so branch B should be deleted and the fork run again from the start of the analysis",
+    "Branch B should be resumed with --resume pointing at branch A so it picks up the generated script"
+   ],
+   "answer": 0,
+   "explanation": "Session context isolation is what makes forked comparisons meaningful: a fork does not see what its sibling did. Shared memory between forks is an invented setting."
+  }
+ ]
+}

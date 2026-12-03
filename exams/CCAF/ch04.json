@@ -1,0 +1,1405 @@
+{
+ "chapter": 4,
+ "questions": [
+  {
+   "id": "C04-001",
+   "level": "intermediate",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "In an automated code-review pipeline, what does precision measure?",
+   "options": [
+    "The share of reported findings that turn out to be real defects",
+    "The share of real defects in the change that the review reports",
+    "How closely severity ratings match the team's written rubric",
+    "How consistently each finding follows the required output format"
+   ],
+   "answer": 0,
+   "explanation": "Precision is the fraction of reported findings that are real; the share of real defects found is recall. Format consistency and severity agreement are quality properties, not precision."
+  },
+  {
+   "id": "C04-002",
+   "level": "intermediate",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "Which review instruction is a categorical criterion rather than a vague instruction?",
+   "options": [
+    "Flag a comment only when its claimed behavior contradicts what the code does.",
+    "Report the comment problems that a senior engineer on the team would care about.",
+    "Check that comments and docstrings are accurate and reasonably up to date.",
+    "Be conservative and report only comment issues you are highly confident in."
+   ],
+   "answer": 0,
+   "explanation": "A categorical criterion states a test with a definite subject and object (claim vs. behavior). 'Be conservative' and 'high confidence' only change volume, and 'accurate' or 'what a senior would care about' name a quality without a test."
+  },
+  {
+   "id": "C04-003",
+   "level": "intermediate",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "According to the Domain 4 guidance, why does adding 'be conservative' to a review prompt fail to improve precision?",
+   "options": [
+    "It is overridden by any severity definitions that appear later in the prompt",
+    "It only takes effect when extended thinking is enabled for the review step",
+    "It makes the model ignore the other review criteria",
+    "It reduces volume without changing which kinds of finding qualify"
+   ],
+   "answer": 3,
+   "explanation": "A threshold instruction moves volume, not composition: the model has no calibration signal, so dropped findings come from the same population as kept ones and the ratio barely moves. The other options invent mechanisms."
+  },
+  {
+   "id": "C04-004",
+   "level": "intermediate",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "How should severity levels be defined in a review prompt so that classification stays consistent across runs?",
+   "options": [
+    "With adjectives such as serious, moderate, and minor",
+    "By letting the model choose levels and normalizing them afterwards",
+    "With a concrete code example illustrating each severity level",
+    "With a self-reported confidence threshold attached to each level"
+   ],
+   "answer": 2,
+   "explanation": "The guide names severity criteria 'with concrete code examples for each severity level'. Adjectives give the model nothing to match against, and confidence thresholds or post-hoc normalization leave the scale undefined."
+  },
+  {
+   "id": "C04-005",
+   "level": "intermediate",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "What effect does one high-false-positive review category typically have on a team that receives findings from several categories?",
+   "options": [
+    "Developers start discounting findings from the accurate categories too",
+    "Trust rises, because a higher volume of findings looks more thorough",
+    "Only trust in that one category's findings is reduced by the noise",
+    "There is little effect while the overall acceptance rate stays above half"
+   ],
+   "answer": 0,
+   "explanation": "Developers triage by source, not category, so a noisy category teaches them to stop reading the whole report; the guide says high false-positive categories undermine confidence in accurate ones. Treating the damage as confined to one category is the common misreading."
+  },
+  {
+   "id": "C04-006",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "Your CI pipeline runs Claude Code on every pull request and posts inline findings. The prompt says 'report meaningful test gaps.' Over 250 pull requests, developers dismissed 68% of test-gap findings, most of them about untested trivial getters, while accepting 90% of security findings. Tool descriptions and repository context have not changed. What is the most effective first step to improve precision for test-gap findings?",
+   "options": [
+    "Train a classifier on the dismissed findings from the 250 pull requests and filter the model's output through it before posting",
+    "Have the model attach a confidence score to each test-gap finding and suppress any finding scored below 0.8 before posting",
+    "Append 'be conservative and report only high-confidence test gaps' to the review prompt so the volume of findings drops",
+    "Replace it with a criterion: report an untested branch only if its false path writes, calls the network, or returns an error"
+   ],
+   "answer": 3,
+   "explanation": "The cause is an instruction that names a quality ('meaningful') without a test, so a categorical criterion that changes which findings are eligible is the fix (P2: fix the deficient artifact). 'Be conservative' and confidence suppression move volume, not composition, and a trained classifier is disproportionate as a first step."
+  },
+  {
+   "id": "C04-007",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "A review bot reports five categories. Four run at dismissal rates of 8-14% with well-calibrated criteria. The fifth, 'documentation style', runs at 61% and produces about a third of all comments. Two teams have muted the bot. Rewriting and validating the documentation-style criteria will take about a month. What should you do in the meantime?",
+   "options": [
+    "Disable the documentation-style category while its criteria are rewritten, and leave the other four categories running",
+    "Switch off automated review entirely until the whole review prompt has been rewritten and revalidated",
+    "Raise the reporting threshold across all five categories until total comment volume falls by roughly a third",
+    "Keep all five categories enabled and add 'be more selective about documentation style' to the prompt"
+   ],
+   "answer": 0,
+   "explanation": "Temporarily disabling the one noisy category is scoped, temporary, and paired with the real fix, which protects the signal value of the four accurate categories. A global threshold discards real findings from healthy categories, and switching review off over-reacts to a localized defect."
+  },
+  {
+   "id": "C04-008",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "Your team wants turning a noisy review category off to be a quick, auditable change, and wants to stop a 'temporary' disablement from silently becoming permanent. Which design best supports this?",
+   "options": [
+    "Drop that category's findings in the comment-posting script after the model has produced them",
+    "Add 'ignore documentation-style issues for now' to the project CLAUDE.md used by the pipeline",
+    "Delete the category from the prompt and note it in the team wiki",
+    "Store categories as config data with an enabled flag and a recorded disable reason"
+   ],
+   "answer": 3,
+   "explanation": "Making the report list data turns disablement into a configuration change and gives a place to record why it is off, which is what stops it becoming permanent. Post-filtering in the posting script is downstream symptom-patching that leaves the criteria untouched (D13)."
+  },
+  {
+   "id": "C04-009",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "A review prompt lists the issue classes to report (bugs, security issues, contract violations) but says nothing about what to skip. Most dismissed findings concern deliberately broad exception handling in the retry wrapper and the team's established naming conventions. Developers agree these never count as defects. What is the most effective change?",
+   "options": [
+    "Have the model rate its confidence in each finding and hide findings rated below a set threshold",
+    "Add an explicit skip list (minor style, deliberate local patterns) next to the report list",
+    "Ask the model to re-read and critique its findings, discarding any it cannot fully justify",
+    "Tell the model to use its judgment about what matters"
+   ],
+   "answer": 1,
+   "explanation": "The guide recommends writing criteria as two explicit lists, report and skip, and names minor style and local patterns as the skip side. The model is often confident about such findings, and correct that the pattern exists, so neither confidence filtering nor self-critique removes them."
+  },
+  {
+   "id": "C04-010",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "A developer proposes having the review model output a confidence score with each finding and discarding every finding below 0.7 before it is posted. Which statement best explains why this is the wrong way to raise precision?",
+   "options": [
+    "Self-reported confidence is not calibrated, so a suppression gate permanently discards real findings when it is wrong",
+    "The idea is sound, but the threshold must be at least 0.9 to have any measurable effect on precision",
+    "Confidence scores cannot be returned inside structured output, so the gate would need a separate API call",
+    "Confidence gating only works when the review step runs with extended thinking enabled throughout"
+   ],
+   "answer": 0,
+   "explanation": "P8: confidence used to suppress findings is illegitimate, because a miscalibration destroys a real finding and nothing recovers it. Raising the threshold makes the same mistake larger, and the other two options invent constraints."
+  },
+  {
+   "id": "C04-011",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "A pull-request review posts about 15 findings per change and developers act on 4. The noise is concentrated in style observations about conventions this repository has deliberately adopted. A developer proposes adding 'only report high-confidence issues' to the prompt. What is the most effective change?",
+   "options": [
+    "Have the agent critique its own findings and drop those it cannot justify",
+    "Attach a confidence score to each finding and suppress those below a threshold",
+    "Add the proposed instruction, since it directly targets over-reporting",
+    "Define explicit criteria for which issue classes to report and which to skip"
+   ],
+   "answer": 3,
+   "explanation": "Categorical report/skip criteria change which findings can be reported, which is what moves precision. The proposed instruction is the 'be conservative' failure the guide names, self-critique still flags conventions it is confident about, and confidence suppression is P8's illegitimate use."
+  },
+  {
+   "id": "C04-012",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "A review bot's system prompt says 'keep each finding brief' in one place and 'explain your reasoning fully for every finding' in another. Finding length swings between one line and several paragraphs, and developers complain they cannot scan the report. What is the best fix?",
+   "options": [
+    "Move the review to a higher-tier model that is better at balancing competing instructions",
+    "Truncate every finding to 200 characters in a post-processing step before posting it",
+    "Set temperature to zero so each run reads the rules the same way",
+    "State in one delimited criteria section which of the two rules governs findings"
+   ],
+   "answer": 3,
+   "explanation": "The defect is the prompt itself: two instructions conflict and nothing says which wins, so explicit, clearly delimited criteria with stated precedence fix the cause. A bigger model or temperature zero leave the contradiction in place, and truncation patches the output downstream."
+  },
+  {
+   "id": "C04-013",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "A review prompt defines severity as 'high: serious problems; medium: worth fixing; low: minor'. The same SQL built by string concatenation is rated high on one run and medium on the next, and developers dispute ratings with nothing in the prompt to settle the argument. What is the most effective change?",
+   "options": [
+    "Run the review three times and post the severity chosen by the majority of runs",
+    "Set the temperature to zero for repeatable ratings",
+    "Define each severity level with a concrete code example at that level",
+    "Move the review to a higher-tier model that judges severity more consistently"
+   ],
+   "answer": 2,
+   "explanation": "Adjective-based levels give the model nothing to match against; a code example per level makes the scale reproducible and gives developers something concrete to dispute. Temperature, majority voting, and bigger models leave the scale itself undefined."
+  },
+  {
+   "id": "C04-014",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "A CI review has poor precision on comment-accuracy findings. Which of the following changes would improve precision?\nI. Replace 'check that comments are accurate' with 'flag a comment only when its claim contradicts the code's behavior'.\nII. Add 'only report findings you are highly confident in' to the prompt.\nIII. Add an explicit skip list: terseness, missing detail, stale TODOs.\nIV. Suppress findings whose self-reported confidence is below 0.8.",
+   "options": [
+    "I, II and III only",
+    "I and III only",
+    "II and IV only",
+    "I and IV only"
+   ],
+   "answer": 1,
+   "explanation": "I and III change which findings are eligible, which is what moves precision. II is a threshold instruction that only reduces volume, and IV uses uncalibrated confidence as a suppression gate (P8)."
+  },
+  {
+   "id": "C04-015",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "To cut noise, a team adds a filter to the posting script that drops comment-accuracy findings containing the word 'terse'. Dismissals fall. Six weeks later, another team consuming the raw review output reports the same noise, now phrased as 'brief' and 'sparse'. What was the underlying mistake?",
+   "options": [
+    "The filter patched the output downstream and left the vague criterion that produces the noise unchanged",
+    "The keyword list was too short and should have included synonyms such as 'brief' and 'sparse' from the start",
+    "The model's sampling temperature was too high, so its wording varied between runs and evaded the filter",
+    "Raw review output should never be visible to other teams, because it has not yet passed the posting filter"
+   ],
+   "answer": 0,
+   "explanation": "Post-filtering is symptom-patching downstream (D13): it 'works' narrowly while the vague instruction keeps generating the same false positives. Extending the keyword list is enumeration (D18) and recurs with the next phrasing."
+  },
+  {
+   "id": "C04-016",
+   "level": "advanced",
+   "section": "4.1 Design prompts with explicit criteria to improve precision and reduce false positives",
+   "question": "One review category has a 65% dismissal rate; four others are well calibrated and their findings are accepted. All of the following are appropriate parts of the response EXCEPT:",
+   "options": [
+    "Validating the rewritten criteria on sampled pull requests before re-enabling",
+    "Rewriting that category's criteria as explicit report and skip lists",
+    "Raising a global confidence threshold that applies to every review category",
+    "Temporarily disabling the one high-dismissal category while it is fixed"
+   ],
+   "answer": 2,
+   "explanation": "A global threshold pays for one broken category by discarding real findings from four working ones. Scoped disablement, rewriting the criteria, and validating before re-enabling are the three steps the guide describes."
+  },
+  {
+   "id": "C04-017",
+   "level": "intermediate",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "How many few-shot examples does the exam guide recommend for ambiguous scenarios?",
+   "options": [
+    "Ten to twenty examples",
+    "One example per expected input format",
+    "Two to four targeted examples",
+    "As many as the context window allows"
+   ],
+   "answer": 2,
+   "explanation": "The guide specifies 2-4 targeted examples for ambiguous scenarios. Large example sets cost context on every call and start to act like a lookup table instead of teaching a rule."
+  },
+  {
+   "id": "C04-018",
+   "level": "intermediate",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "Which property most helps a few-shot example generalize to patterns that are not in the example set?",
+   "options": [
+    "It is placed after the input document",
+    "It shows only the input and the exact expected output, with no commentary",
+    "It shows why one action was chosen over plausible alternatives",
+    "It is copied from the most common case seen in production traffic"
+   ],
+   "answer": 2,
+   "explanation": "An example with reasoning teaches the decisive feature, so the model can apply the same test to new code. Input-to-output pairs teach a mapping, and common-case examples teach nothing the instruction did not already cover."
+  },
+  {
+   "id": "C04-019",
+   "level": "intermediate",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "Why does the guidance recommend wrapping few-shot examples in XML tags such as <example>, <input>, and <output>?",
+   "options": [
+    "Because the API converts tagged content into structured fields that the schema validates",
+    "Because tags make the model answer in XML",
+    "To clearly separate demonstrations from instructions and the input document",
+    "Because tagged examples are cached automatically and do not count toward input tokens"
+   ],
+   "answer": 2,
+   "explanation": "Tags are delimiting, not an incantation: a prompt with instructions, examples, and a document is otherwise one long undelimited string. The other options attribute features to tags that they do not have."
+  },
+  {
+   "id": "C04-020",
+   "level": "intermediate",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "According to the guide, in which situation are few-shot examples the most effective technique?",
+   "options": [
+    "When a required value is absent from the source",
+    "When the prompt has no instructions yet and nothing has been specified",
+    "When detailed instructions exist but outputs stay inconsistent",
+    "When the output must be guaranteed to parse as schema-compliant JSON"
+   ],
+   "answer": 2,
+   "explanation": "The guide calls few-shot most effective when detailed instructions alone produce inconsistent results. With no instructions, write them first (P2). Guaranteed parsing is tool_use with a schema (4.3), and absent values need nullable fields (4.3/4.4)."
+  },
+  {
+   "id": "C04-021",
+   "level": "intermediate",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "For an extraction prompt, which example should be part of a well-designed few-shot set?",
+   "options": [
+    "Only well-formed table documents, since they are the most common",
+    "One where the value is genuinely absent and the output is null",
+    "Only cases where the value was found, to reinforce finding it",
+    "Several examples from a single site, to keep the format uniform"
+   ],
+   "answer": 1,
+   "explanation": "Show the null case too: examples that only ever find a value teach the model that a value must always be found, which creates fabrication pressure. The example set should cover the range, including absent values."
+  },
+  {
+   "id": "C04-022",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "Your review prompt lists 18 code patterns that must not be flagged, such as defensive null checks in generated adapters. Last month the bot produced 27 new false positives, none matching a listed pattern, and the team expects more as new modules are added. The list lives in the project CLAUDE.md, loaded on every run. What is the most effective way to reduce this class of false positive?",
+   "options": [
+    "Route findings the model rates as uncertain to a human triage queue before they are posted as comments",
+    "Move the exclusion list into a glob-scoped rules file so it loads only for the directories it affects",
+    "Add the 27 new patterns to the exclusion list and schedule a monthly review to append any further patterns",
+    "Add two to four few-shot examples that contrast an acceptable pattern with a real issue and explain each classification"
+   ],
+   "answer": 3,
+   "explanation": "The stem says the case set is open, which rules out any approach that depends on listing patterns in advance; contrastive examples with reasoning teach a discriminator that generalizes. Extending the list is D18 (enumerate instead of generalize), and the rules-file move cuts context cost without changing classification."
+  },
+  {
+   "id": "C04-023",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "Your pipeline extracts repair-cost estimates from insurance claim files sent by 12 regional offices. Four offices write estimates in adjuster narrative ('roughly two and a half thousand for the bumper and paint'); the rest use a cost table. On narrative files the field is null 41% of the time, against under 3% elsewhere. Manual review of 50 failing files finds the estimate in the text every time. What is the most effective change?",
+   "options": [
+    "Add few-shot examples showing correct extraction from narrative files, including how informal amounts are normalized",
+    "Add an instruction telling the model to read the whole claim file carefully before extracting any fields",
+    "Send the four offices' files to a separate pipeline that runs a higher-tier model with a larger context",
+    "Make the repair-cost field nullable so records from the four offices stop failing validation"
+   ],
+   "answer": 0,
+   "explanation": "The failure is confined to one document structure and the value is confirmed present, so this is a demonstration problem that examples with normalization reasoning solve. Making the field nullable is the right mechanism for absent data, aimed here at the wrong symptom (D16), and would turn recoverable values into permanent nulls."
+  },
+  {
+   "id": "C04-024",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "A weekly report generator must follow a house style: fixed section order, set heading names, and tables in a particular layout. Detailed written instructions describing the format produce reports that are close but vary from week to week. What is the most effective next refinement?",
+   "options": [
+    "Add one or two complete, correctly formatted example reports",
+    "Generate each section in a separate request",
+    "Increase max_tokens so the model has room to follow every formatting rule",
+    "Raise the temperature to give the model more flexibility in reading the style"
+   ],
+   "answer": 0,
+   "explanation": "When detailed instructions still give inconsistent results, showing beats telling, and a format is a shape that is easier to demonstrate than describe. Higher temperature adds variance, max_tokens addresses length, and splitting into separate requests adds machinery without fixing the format of each section."
+  },
+  {
+   "id": "C04-025",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "Your pipeline extracts citations from research papers. Some papers cite sources inline in the body; others collect them in a bibliography. Extraction is consistent within each style but differs between them, and every record satisfies the JSON schema. What best addresses this?",
+   "options": [
+    "Post-process the extracted citations into a common shape after extraction completes",
+    "Retry with validation feedback when styles differ",
+    "Give few-shot examples of correct extraction from both citation styles",
+    "Tighten the citation fields in the schema so both styles must produce the same shape"
+   ],
+   "answer": 2,
+   "explanation": "The schema is already satisfied, so the variation is in content across document structures, which is what few-shot examples for varied structures address. Tightening the schema cannot express the difference, there is no validation error to feed a retry, and post-processing patches downstream."
+  },
+  {
+   "id": "C04-026",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "Your review prompt already contains explicit report/skip criteria. One construct, a silent default of a missing field to zero, is flagged in some modules and not in others. On inspection, the right answer depends on context: it is fine in generated adapters but a real defect in hand-written billing code. What is the best change?",
+   "options": [
+    "Add a contrastive example pair for this construct, each explaining its verdict",
+    "Rewrite the criteria as a longer prose explanation of when silent defaults are acceptable",
+    "Have the model attach a confidence score to these findings and hide the low-scoring ones",
+    "Add every module where the default is acceptable to an exclusion list in the prompt"
+   ],
+   "answer": 0,
+   "explanation": "Criteria already exist and are being applied inconsistently at a boundary, which is 4.2's territory: a contrastive pair teaches the discriminator (generated vs. hand-written, does the value reach money). Longer prose is the detailed-instruction approach already failing, and a module list is enumeration (D18)."
+  },
+  {
+   "id": "C04-027",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "Review findings are returned through a tool with a JSON schema and always parse. However, the 'issue' field ranges from five words to two hundred, and 'suggested_fix' is sometimes one sentence and sometimes a full diff. Downstream consumers want consistent, scannable findings. What should you add?",
+   "options": [
+    "Forced tool selection for the findings tool so the structure is guaranteed",
+    "A post-processing step that rewrites every suggested fix into one sentence",
+    "A higher-tier model with better judgment",
+    "A few-shot example showing the expected detail in each field"
+   ],
+   "answer": 3,
+   "explanation": "Structure is already guaranteed; what varies is content within a valid structure, which is what few-shot examples influence (schemas and examples are complementary). Forcing the tool fixes a problem that does not exist, and the rewrite step patches the output downstream."
+  },
+  {
+   "id": "C04-028",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "About 15% of supplier invoices do not print a tax registration number at all; it is held in the vendor master system. The extraction returns null for these. An engineer proposes adding few-shot examples showing where tax registration numbers are usually found on invoices. What is the best assessment?",
+   "options": [
+    "It is unnecessary, because setting the temperature to zero stops fields from being returned empty",
+    "It would teach the model to infer values that are not on the page and degrade documents that currently work",
+    "It is the right fix, provided the example set is kept to between two and four targeted examples",
+    "It is the right fix, because few-shot examples are the named remedy for empty extraction fields"
+   ],
+   "answer": 1,
+   "explanation": "Few-shot is the remedy when a value is present in an unfamiliar form, not when it is absent. Examples that 'find' absent values teach inference and push fabrication (D16: right mechanism, wrong symptom); the null here is the correct output, and the value should come from the vendor master."
+  },
+  {
+   "id": "C04-029",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "An extraction prompt includes three few-shot examples, all clean tabular invoices. Failures cluster on invoices where amounts appear inside prose paragraphs and on invoices that genuinely lack a due date, where the model invents one. How should the example set change?",
+   "options": [
+    "Swap two tabular examples for a prose-amount case and an absent due date returning null",
+    "Move the three examples to the end of the prompt, after the invoice that is being processed",
+    "Add ten more tabular invoices so the model sees more instances of the correct field mapping",
+    "Keep the examples and add an instruction noting that invoices are sometimes written as prose"
+   ],
+   "answer": 0,
+   "explanation": "Targeted examples belong at the boundaries: the hard structural variant and the absent-value case, where the null example also relieves fabrication pressure. More tabular examples teach nothing new, and an added instruction is the detailed-instruction route the failures show is not enough."
+  },
+  {
+   "id": "C04-030",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "Your ingestion contract supports exactly six document types, fixed by agreement with the customer and not expected to change. The model's document_type output varies between 'Invoice', 'invoice ', 'INV' and 'tax invoice'. What is the best design?",
+   "options": [
+    "Add contrastive few-shot examples for each new spelling variant as it appears",
+    "Make document_type an enum of the six agreed values in the schema",
+    "Tell the model to write types in lowercase",
+    "Normalize the spellings in a post-processing map that is maintained downstream"
+   ],
+   "answer": 1,
+   "explanation": "Enumeration is right when the set is genuinely closed and small: an enum in the schema guarantees one of six values. Examples generalize open sets, a downstream map patches symptoms and grows over time, and a casing instruction does not stop 'INV' or 'tax invoice'."
+  },
+  {
+   "id": "C04-031",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "You are building a few-shot set for extracting dosage data from clinical protocols written by 11 sites with different layouts. Which items belong in the set?\nI. A narrative-dosage example with reasoning on how informal measurements are normalized.\nII. An example where no dosage is stated and every field is returned as null.\nIII. Fifteen further examples of the standard dosage table.\nIV. One well-formed table example as a baseline.",
+   "options": [
+    "I, II and IV only",
+    "I and III only",
+    "II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 0,
+   "explanation": "The guide's shape is a baseline, the hard structural variant with reasoning, and the absent case, within 2-4 examples. Fifteen more table examples blow the count, teach nothing new, and push the set toward a lookup table."
+  },
+  {
+   "id": "C04-032",
+   "level": "advanced",
+   "section": "4.2 Apply few-shot prompting to improve output consistency and quality",
+   "question": "A support assistant's system prompt holds one critical rule ('never quote internal discount tiers') in the middle of 11,000 tokens of product reference material. The rule is followed inconsistently, and rewording it has not helped. What is most likely to improve adherence?",
+   "options": [
+    "Put the rule first, in its own XML-tagged section separate from the reference text",
+    "Move all of the product reference material into the user turn instead of the system prompt",
+    "Rewrite the rule in capital letters so the model treats it as a higher-priority instruction",
+    "Repeat the rule word for word after every paragraph of the product reference material"
+   ],
+   "answer": 0,
+   "explanation": "Separating instructions from reference content with clear structure, and putting critical rules where they are not buried, is the structural fix. Repetition bloats and dilutes the prompt further, capitals are superstition, and relocating the reference block leaves the rule buried."
+  },
+  {
+   "id": "C04-033",
+   "level": "intermediate",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "What does tool_choice set to \"any\" guarantee?",
+   "options": [
+    "The model may call a tool or may reply with text instead",
+    "The model may call tools in parallel, then must reply in text",
+    "The model must call one specific tool named in the request",
+    "The model must call a tool but chooses which one to call"
+   ],
+   "answer": 3,
+   "explanation": "\"any\" guarantees a tool call while leaving the choice of tool to the model. \"auto\" permits a text reply, and forcing a named tool uses {\"type\": \"tool\", \"name\": ...}."
+  },
+  {
+   "id": "C04-034",
+   "level": "intermediate",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "Which tool_choice value forces the model to call the extract_metadata tool specifically?",
+   "options": [
+    "{\"type\": \"auto\", \"require\": \"extract_metadata\"}",
+    "{\"type\": \"tool\", \"name\": \"extract_metadata\"}",
+    "{\"type\": \"any\", \"name\": \"extract_metadata\"}",
+    "{\"type\": \"required\", \"tool\": \"extract_metadata\"}"
+   ],
+   "answer": 1,
+   "explanation": "Forced selection is the object form with type \"tool\" and the tool's name. \"any\" never takes a name, and the other two forms do not exist."
+  },
+  {
+   "id": "C04-035",
+   "level": "intermediate",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "If tool_choice is not set in a request that includes tools, what is the behavior?",
+   "options": [
+    "It defaults to any, so a call to one of the provided tools is always made",
+    "It defaults to auto, so the model may reply in prose instead",
+    "It forces the first tool in the tools array to be called on every request",
+    "It ignores tools the prompt does not name"
+   ],
+   "answer": 1,
+   "explanation": "\"auto\" is the default, which is why a pipeline that 'sometimes returns prose instead of the tool call' usually has no tool_choice set. The other options describe behaviors the default does not have."
+  },
+  {
+   "id": "C04-036",
+   "level": "intermediate",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "Which property does strict tool_use with a JSON schema guarantee for an extraction?",
+   "options": [
+    "Line items whose amounts always add up to the stated invoice total",
+    "Valid JSON with required fields present and declared types",
+    "Fields that never contain a value the source document did not state",
+    "Values read from the right place"
+   ],
+   "answer": 1,
+   "explanation": "Schemas eliminate syntax errors and enforce structure and types; they do not prevent semantic errors such as sums that do not reconcile, values in the wrong field, or fabricated values in required fields."
+  },
+  {
+   "id": "C04-037",
+   "level": "intermediate",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "When forced tool selection is used purely to obtain structured output, where is the extracted record read from?",
+   "options": [
+    "The content that precedes the stop sequence at the end of the reply",
+    "The text block that the model writes after the tool_use block ends",
+    "The input field of the tool_use block, already a parsed object",
+    "The tool_result message you send back after executing the tool"
+   ],
+   "answer": 2,
+   "explanation": "The 'tool' is a schema wearing a tool's clothes: you read block.input and stop. You never execute it or send a tool_result."
+  },
+  {
+   "id": "C04-038",
+   "level": "intermediate",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "In an extensible enum design, what is the difference between the 'other' and 'unclear' values?",
+   "options": [
+    "'other' is used when a field is null, and 'unclear' is used when the JSON fails to parse",
+    "They mean the same thing, and either one may be chosen whenever no listed value is a good fit",
+    "'unclear' with a detail string covers real types outside the list; 'other' covers sources that do not determine the type",
+    "'other' plus detail covers real types outside the list; 'unclear' covers sources that do not determine the type"
+   ],
+   "answer": 3,
+   "explanation": "They are different facts with different remedies: 'other' plus detail exposes a taxonomy gap, and 'unclear' marks a document that needs a human or a better source. Collapsing them loses information downstream needs."
+  },
+  {
+   "id": "C04-039",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "Your contract-extraction schema has a required contract_type field with an enum of five values. An audit of 600 records finds 41 contracts that are hybrids the taxonomy does not cover and 9 whose type cannot be determined from the text. In all 50, the model chose one of the five values, the records passed validation, and type-specific routing mishandled them. Which schema change best addresses this?",
+   "options": [
+    "Add enum values covering the hybrid contract types that the audit found, and repeat the audit every quarter",
+    "Add 'other' with a required contract_type_detail string, plus 'unclear' for contracts whose type the text does not establish",
+    "Keep the field required and tell the model to pick the closest value and explain the mismatch in a notes field",
+    "Make contract_type nullable so that the model can return null whenever none of the five enum values fits"
+   ],
+   "answer": 1,
+   "explanation": "A required closed enum is an instruction to produce a listed value, so the schema causes the fabrication and is where it is fixed. A bare nullable field is the near-miss: it merges 'outside the taxonomy' and 'cannot tell' into one value with no detail, and adding audited values is enumeration (D18)."
+  },
+  {
+   "id": "C04-040",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "A real-estate extraction pipeline classifies property_type with a closed enum of house, apartment, and condo. Validation keeps failing on listings described as 'studio', 'converted warehouse', and 'live-work unit', and each failure stops the record. What is the best schema fix?",
+   "options": [
+    "Drop the schema and use free text",
+    "Add each newly seen property type to the enum and redeploy as they appear",
+    "Add a separate classification model to map property types before extraction",
+    "Add 'other' to the enum with a free-text property_type_detail field"
+   ],
+   "answer": 3,
+   "explanation": "The resilient catch-all pattern keeps the pipeline running on novel values and records what they were, which shows what to add to the enum later. Adding values as they appear never ends (D18), free text gives up validation, and a separate classifier is over-engineering (D2)."
+  },
+  {
+   "id": "C04-041",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "Your pipeline handles three document types, each with its own extraction tool and schema. For about 10% of incoming documents the upstream classifier fails, so the type is unknown at call time. On those documents, with tool_choice left at its default, 15% of responses contain no tool call because the model asks which format is wanted, and the loader fails. Which change guarantees a structured extraction on every document?",
+   "options": [
+    "Set tool_choice to any on these calls",
+    "Force the most common type's tool",
+    "Tell the model to always call a tool",
+    "Prefill a JSON fence with a stop sequence"
+   ],
+   "answer": 0,
+   "explanation": "\"any\" guarantees some tool is called while letting the model pick the matching schema, which is exactly what an unknown type needs. Forcing one tool applies the wrong schema to the other types, prefill validates nothing (D15), and a prompt instruction leaves \"auto\" able to reply in text (D1)."
+  },
+  {
+   "id": "C04-042",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "An extraction agent sometimes calls enrich_record before extract_metadata, which breaks the pipeline because enrichment needs the metadata. A prompt instruction requiring metadata first is already in place, and the failures continue at about 3% of runs. What is the correct fix?",
+   "options": [
+    "Force extract_metadata with tool_choice on the first request, then let the later steps run in follow-up turns",
+    "Remove the enrichment tool from the agent and have an operator perform enrichment by hand after extraction",
+    "Add a validation step after each run that checks whether metadata exists and retries the run if it is missing",
+    "Restate the ordering rule more prominently and with stronger emphasis near the top of the system prompt"
+   ],
+   "answer": 0,
+   "explanation": "The guide names forcing a specific tool when one extraction must run before an enrichment step: the order is enforced by structure, not wording (P1). A stronger instruction keeps a non-zero failure rate, retry-on-detection patches after the fact, and removing the tool over-reacts."
+  },
+  {
+   "id": "C04-043",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "An extraction service asks for 'valid JSON only, no other text' in its system prompt. About 4% of responses still break the downstream parser: a sentence of preamble, a markdown fence, or a trailing comma. The downstream contract requires every response to parse. What is the best approach?",
+   "options": [
+    "Lower the temperature to zero so that the model's formatting choices stay stable between requests",
+    "Define an extraction tool whose input_schema is the record shape and force the model to call it",
+    "Strengthen the prompt with several examples of bare JSON and a warning never to add other text",
+    "Add a JSON-repair step that strips fences and trailing commas before the parser receives the text"
+   ],
+   "answer": 1,
+   "explanation": "The requirement is a guarantee, so the fix is structural (P1): tool_use with a schema returns an already-parsed object with no syntax to get wrong. Stronger prompting still has a failure rate, a repair step patches downstream (D13), and temperature controls randomness, not format compliance."
+  },
+  {
+   "id": "C04-044",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "An engineer proposes guaranteeing schema-compliant output by prefilling the assistant turn with an opening JSON code fence and setting a stop sequence on the closing fence, avoiding the need to define a tool. What is the best assessment?",
+   "options": [
+    "It reliably removes preamble but validates nothing, so tool_use with a JSON schema is the stronger choice",
+    "It is preferable, because the stop sequence also enforces the required fields and their declared types",
+    "It is equivalent to tool_use, because both techniques constrain the response to the JSON format",
+    "It is preferable, because a tool_use response must be executed before its arguments can be read"
+   ],
+   "answer": 0,
+   "explanation": "Prefill plus stop sequences is a real technique but is not the one TS 4.3 names: a trailing comma, missing brace, or wrong field set still reaches the parser (D15). Stop sequences enforce nothing about fields, and tool_use input is read directly without execution."
+  },
+  {
+   "id": "C04-045",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "An invoice schema marks purchase_order_number as required. About 12% of invoices carry no PO number, and audits show that on these the model fills the field with other identifiers from the page, such as a delivery note number. The prompt already says 'do not fabricate values'. What is the best fix?",
+   "options": [
+    "Strengthen the prompt warning against fabrication and put it at the very top of the system prompt",
+    "Validate that the field matches the PO number format and retry the extraction when it does not",
+    "Make the field nullable, with a description saying to return null when no PO number is printed",
+    "Add few-shot examples that show the places where PO numbers usually appear on supplier invoices"
+   ],
+   "answer": 2,
+   "explanation": "A required field is an instruction to produce a value; when the honest answer is 'absent', the prompt is arguing with the schema and the schema wins. Make absence representable (P1). Stronger wording loses that argument again, and retrying or adding finding-examples increases fabrication pressure."
+  },
+  {
+   "id": "C04-046",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "An event-extraction schema declares attendee_count as type [\"integer\", \"null\"], but neither the field description nor the prompt mentions null. For events whose source text never mentions attendance, the model consistently returns 500. What is the most appropriate fix?",
+   "options": [
+    "State in the field description and the prompt to return null when attendance is not stated, and add a null example",
+    "Remove attendee_count from the schema entirely, since the source does not reliably include attendance",
+    "Add a post-processing rule that discards any attendee_count above 1,000 before records are stored",
+    "Set the temperature to zero so the model stops producing a default value for missing attendance figures"
+   ],
+   "answer": 0,
+   "explanation": "The schema already permits null, but nothing tells the model that null is the expected answer for absent information; prompt-side language and an absent-value example should pull in the same direction as the schema. Temperature does not govern fabrication, removing the field loses real data, and the cap patches downstream."
+  },
+  {
+   "id": "C04-047",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "A clause in a lease is worded so ambiguously that the renewal term cannot be determined, and the downstream system expects renewal_term to be populated. The schema's enum includes an 'unclear' value. What should the pipeline do?",
+   "options": [
+    "Leave the field empty and let the downstream system decide what to do",
+    "Retry the extraction until the model returns a determinate renewal term",
+    "Return the most likely renewal term along with a note on the ambiguity",
+    "Return 'unclear' for renewal_term and flag the record for human review"
+   ],
+   "answer": 3,
+   "explanation": "'unclear' exists to record exactly this fact, and the downstream action for it is human review. A most-likely value fabricates under pressure, leaving the field empty discards information, and retrying until determinate pushes the model to invent."
+  },
+  {
+   "id": "C04-048",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "A contract schema includes governing_law, renewal_term, and liability_cap, and about a quarter of contracts genuinely omit at least one of them. Which approach is LEAST appropriate?",
+   "options": [
+    "Add an 'unclear' value for clauses that are present but too ambiguous to interpret",
+    "Keep all three fields required so every record reaches the downstream system complete",
+    "Flag records that contain nulls so a reviewer can confirm the clause is really missing",
+    "Declare the fields nullable, with an instruction to return null when a clause is absent"
+   ],
+   "answer": 1,
+   "explanation": "Required fields for information that is often absent force the model to fabricate values to satisfy the schema. Nullable fields, an 'unclear' value, and review of nulls are all sound design."
+  },
+  {
+   "id": "C04-049",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "Your invoice schema requires invoice_date as a YYYY-MM-DD string, and validation always passes. However, for European suppliers, dates such as 03/04/2025 are sometimes recorded with the day and month swapped. What is the best change?",
+   "options": [
+    "State date-normalization rules in the prompt, e.g. the supplier's country convention",
+    "Shorten the prompt, since a strict schema already defines the required date format",
+    "Retry the extraction with validation feedback whenever a date field fails validation",
+    "Add a regex pattern to the schema so only well-formed YYYY-MM-DD strings are accepted"
+   ],
+   "answer": 0,
+   "explanation": "The schema states the target shape; the prompt has to state the mapping, such as how to read ambiguous dates. A pattern check accepts a swapped date just as readily, there is no validation failure to retry on, and 'strict schema means minimal prompt' is the misconception the guide warns against."
+  },
+  {
+   "id": "C04-050",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "Your extraction uses tool_use with a strict schema, and JSON syntax errors have disappeared. Operations reports that 7% of records have the PO number in the invoice_number field and 4% have line items that do not sum to the total. Which statement best explains why both problems pass validation?",
+   "options": [
+    "Schema enforcement checks structure and types, not whether the values are correct",
+    "The schema was not marked strict, so type checking was skipped for these particular fields",
+    "The model fabricated values the documents did not contain",
+    "tool_choice was left at auto, so some responses arrived as text and bypassed the validator"
+   ],
+   "answer": 0,
+   "explanation": "Both are semantic errors, a mis-mapped value and a cross-field arithmetic mismatch, and JSON Schema cannot express either. Fabrication does not fit, since both values are present in the documents, and an auto text reply would fail to parse rather than pass validation."
+  },
+  {
+   "id": "C04-051",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "Which statements about tool_choice are correct?\nI. \"any\" requires a tool call while leaving the choice of tool to the model.\nII. \"auto\" guarantees at least one tool call per response.\nIII. Forcing a named tool returns that tool's call even when the document is a different type.\nIV. Forcing one tool when document types are unknown risks applying the wrong schema.",
+   "options": [
+    "I and III only",
+    "I, III and IV only",
+    "II, III and IV only",
+    "I and II only"
+   ],
+   "answer": 1,
+   "explanation": "\"auto\" permits a text reply, so II is false. Forced selection guarantees the named tool regardless of fit, which is why it is wrong when the type is unknown and \"any\" is the right setting."
+  },
+  {
+   "id": "C04-052",
+   "level": "advanced",
+   "section": "4.3 Enforce structured output using tool use and JSON schemas",
+   "question": "Your pipeline forces extract_invoice on every document. An upstream misroute sends a purchase order through it. What is the most likely result?",
+   "options": [
+    "A tool_use block with an empty input object, since no fields can match",
+    "An API error, since the content does not match",
+    "A schema-valid invoice record for a document that is not an invoice",
+    "A text reply explaining the mismatch, with no tool_use block returned"
+   ],
+   "answer": 2,
+   "explanation": "Forced selection guarantees the named tool's schema, not whether it fits: the model fills it, and validation passes. This silent failure is why \"any\" with several schemas, or an 'other'/'unclear' type, is preferred when the type is uncertain."
+  },
+  {
+   "id": "C04-053",
+   "level": "intermediate",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "According to the guide, what should a retry request carry after an extraction fails validation?",
+   "options": [
+    "The original document together with a note saying the last attempt was rejected",
+    "The failed extraction together with a general request to try the extraction again",
+    "The original document, the failed extraction, and the specific validation errors",
+    "The validation errors together with a higher temperature for more varied output"
+   ],
+   "answer": 2,
+   "explanation": "All three parts matter: without the document the model edits the record to satisfy the error, without the failed extraction it cannot see what it did, and without specific errors the retry is just another roll of the dice."
+  },
+  {
+   "id": "C04-054",
+   "level": "intermediate",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "Which validation failure will a retry with error feedback NOT fix?",
+   "options": [
+    "A required field whose value is absent from the source",
+    "A numeric amount returned as a string such as \"1,200.00\"",
+    "An enum value returned with incorrect capitalization",
+    "A date returned as 03/04/2025 where the schema requires YYYY-MM-DD"
+   ],
+   "answer": 0,
+   "explanation": "Retries fix format and structural errors when the information is present. When the value is absent from the source, every attempt costs the same tokens and moves toward fabrication."
+  },
+  {
+   "id": "C04-055",
+   "level": "intermediate",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "Which of the following is a semantic validation error rather than a syntax or schema error?",
+   "options": [
+    "A missing closing brace at the end of the JSON object",
+    "A trailing comma after the last property in the object",
+    "A string value where the schema declares a number",
+    "Line items that do not add up to the extracted total"
+   ],
+   "answer": 3,
+   "explanation": "Semantic errors, such as values that do not sum or values in the wrong field, pass schema validation and need application-level checks. Syntax errors are eliminated by tool_use, and type mismatches are caught by the schema."
+  },
+  {
+   "id": "C04-056",
+   "level": "intermediate",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "Why does an extraction schema include a calculated_total field alongside stated_total?",
+   "options": [
+    "So that JSON Schema itself can enforce that the line items add up to the invoice total",
+    "To record the model's own line-item sum so a mismatch with the printed total shows",
+    "So that line items can be dropped from the record",
+    "So that calculated_total can replace stated_total automatically whenever the two values disagree"
+   ],
+   "answer": 1,
+   "explanation": "Recording both readings independently turns a disagreement into a value the pipeline can route on, such as holding the record for review. Silent replacement hides the conflict, and JSON Schema has no cross-field arithmetic."
+  },
+  {
+   "id": "C04-057",
+   "level": "intermediate",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "What is the purpose of adding a detected_pattern field to each review finding?",
+   "options": [
+    "To give the API a key it uses to deduplicate identical findings across pull requests",
+    "To let the model suppress patterns it remembers being dismissed in earlier review sessions",
+    "To record which construct triggered each finding, so dismissals can be grouped",
+    "To store the regular expression that the validator uses to check the finding's format"
+   ],
+   "answer": 2,
+   "explanation": "detected_pattern turns a bare dismissal rate into analyzable data: grouping dismissals by pattern shows which construct produces the noise, which makes the 4.1 criteria fix targeted. The model has no memory of past dismissals."
+  },
+  {
+   "id": "C04-058",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "Your order-form pipeline retries any extraction that fails validation, sending the document, the failed extraction, and the specific errors. Retries fix 90% of failures on the first attempt. A residual 5% of documents fail all three attempts on customer_account_number. Sampling 30 of them shows the account number is not printed on the form; it lives in the CRM, keyed by customer email. What should you change?",
+   "options": [
+    "Raise the retry limit to five and reword the error so the model understands that the field is mandatory",
+    "Add few-shot examples showing the places on order forms where account numbers are usually printed",
+    "Make customer_account_number optional, stop retrying on that field, and look it up from the CRM after extraction",
+    "Raise the temperature on retry attempts so the model explores alternative readings of the document"
+   ],
+   "answer": 2,
+   "explanation": "The sampling establishes absence, which takes this out of the retry loop: make the honest answer legal, then resolve the value from the system that holds it. More retries increase fabrication pressure, examples that 'find' absent values teach inference (D16), and temperature is not a search strategy (D3)."
+  },
+  {
+   "id": "C04-059",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "Your invoice extraction uses tool_use with a strict schema, and schema validation passes on every record. Finance reports that on about 3% of invoices the line items do not sum to the extracted total, usually because the pre-tax subtotal was read as the total, and several reached payment. Which change catches this class of error before payment?",
+   "options": [
+    "Add a prompt instruction telling the model to verify that the line items sum to the total before answering",
+    "Extract calculated_total alongside stated_total, flag records where they differ, and hold flagged records for review",
+    "Tighten the JSON schema so that the line item amounts are required to sum exactly to total_amount",
+    "Switch the extraction to a more capable model so that the totals are read correctly in the first place"
+   ],
+   "answer": 1,
+   "explanation": "Schemas are silent about semantics, so a subtotal in the total field validates. Recording both readings makes the discrepancy testable and routable. JSON Schema has no cross-field arithmetic (D5), a bigger model gives no signal when it is still wrong (D10), and a verify instruction gives no signal either (D1)."
+  },
+  {
+   "id": "C04-060",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "An agent extracts author lists from papers. One paper lists 'Okafor et al. (full author list in Supplement C)', and Supplement C was not provided. The system retries the extraction seven times; by the fifth attempt the model returns invented author names that pass validation. What should the system have done?",
+   "options": [
+    "Raised the retry limit further so the model had more attempts to locate the author list",
+    "Added an instruction asking the model to be especially careful about author accuracy",
+    "Switched to a larger model with a bigger context window for papers that fail repeatedly",
+    "Classified it as missing information, stopped retrying, and routed it to human review"
+   ],
+   "answer": 3,
+   "explanation": "Retry works for format errors but not for information that exists only in a document that was not provided; repeated retries converge on fabrication. Classify before retrying. More attempts, a bigger model, or a 'be careful' instruction cannot conjure the missing supplement."
+  },
+  {
+   "id": "C04-061",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "Validation fails for two groups of contracts. In one, effective_date comes back as 04/05/2026 where ISO 8601 is required. In the other, counterparty_registration is empty because it appears only in an annex that is not part of the input. The team raises the retry limit and attaches the validation errors. What will this achieve?",
+   "options": [
+    "It fixes both groups, since retrying with specific error feedback is the standard remedy for each",
+    "It fixes the registration group by prompting a closer reading, and leaves the dates unchanged",
+    "It fixes neither, since retries only help transient API failures",
+    "It fixes the dates and pushes the model to fabricate registration numbers"
+   ],
+   "answer": 3,
+   "explanation": "The date is present and only mis-rendered, which a retry with the expected format fixes. The registration number is absent from the input, so retries can only push the model to invent one; that group needs a nullable field and resolution from the annex."
+  },
+  {
+   "id": "C04-062",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "To retry failed extractions, an engineer builds a new request whose messages array begins with the assistant's failed tool_use block, followed by a user turn listing the validation errors. The API rejects the request. What is the correct fix?",
+   "options": [
+    "Set tool_choice to auto on retries so the model can open the conversation in text",
+    "Raise max_tokens so the failed tool_use block and the errors fit in a single request",
+    "Open with a user turn holding the document, then the failed attempt and the errors",
+    "Move the validation errors into the system prompt and drop the assistant turn entirely"
+   ],
+   "answer": 2,
+   "explanation": "The Messages API expects the conversation to begin with a user turn. Compose the retry as a user turn with all three parts, or as a proper continuation that opens with the document. Dropping the document or the failed attempt degrades the correction."
+  },
+  {
+   "id": "C04-063",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "To save tokens, a retry loop sends only the failed extraction and the validation errors, not the original document. After the change, retried records pass validation more often, but audits find their values are wrong in new ways. What is the most likely cause?",
+   "options": [
+    "Retries need a higher temperature so the model explores readings different from its first attempt",
+    "The schema's types are too loose, so wrong values now pass the checks that would have caught them",
+    "The validation errors were too specific and over-constrained the model's choice of field values",
+    "Without the document, the model edits the record to satisfy the errors rather than re-reading the source"
+   ],
+   "answer": 3,
+   "explanation": "A model that cannot re-read the source can only adjust the record until the error goes away, which turns a wrong value into a differently wrong value that validates. The guide's three-part retry payload exists to prevent this."
+  },
+  {
+   "id": "C04-064",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "A scanned invoice's OCR text reads a line item of 1,400 as 400. Extraction records calculated_total 2,100 and stated_total 3,100. A teammate proposes retrying with the instruction 'the totals do not match, fix the line items so they sum correctly'. What is the best response?",
+   "options": [
+    "Retry as proposed, since the instruction gives the model the exact discrepancy it needs to correct",
+    "Relax the downstream validation for scanned documents, since OCR errors are expected at some rate",
+    "Flag the conflict and route the record to a human with both totals and the original image, or re-OCR the scan",
+    "Make stated_total nullable so that the reconciliation check no longer blocks the record from loading"
+   ],
+   "answer": 2,
+   "explanation": "The true value is not in the corrupted text, so a retry reproduces it, and 'make it sum' pressures the model to alter a value to force reconciliation, which is fabrication. Detect, flag, route, or fix the source; never relax the check or hide the conflict."
+  },
+  {
+   "id": "C04-065",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "A validator finds that a record's calculated_total does not equal the sum of the line items the model itself recorded. The source document is clean and its printed figures are consistent. What is the best response?",
+   "options": [
+    "Discard calculated_total and keep stated_total, since the printed figure is always the authoritative one",
+    "Route the record straight to human review, since any arithmetic mismatch means the source is unreliable",
+    "Retry with the discrepancy fed back; it is a self-consistency slip the model can fix",
+    "Make calculated_total nullable so it can be left blank"
+   ],
+   "answer": 2,
+   "explanation": "A mismatch between the model's own recorded items and its own sum is a correctable model slip: the information is present and legible, so a retry with the error succeeds. Source-level mismatches such as OCR corruption are the ones that go to humans."
+  },
+  {
+   "id": "C04-066",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "Some invoices state the total twice, in a summary box and in the footer, with different values. Audits show the model silently picks one, and downstream never learns there was a conflict. What is the best change?",
+   "options": [
+    "Retry the extraction several times and keep whichever total value appears in the majority of the attempts",
+    "Add a conflict_detected boolean and a conflict_detail field naming both values, and route flagged records to review",
+    "Instruct the model to always prefer the footer total, since footers are usually printed after the final edits",
+    "Record the larger of the two totals so that the payable amount is never understated in the ledger"
+   ],
+   "answer": 1,
+   "explanation": "When the truthful answer ('the document disagrees with itself') has no legal representation, the model produces an untruthful one; adding the field makes the conflict a routable fact. A fixed preference or larger-value rule resolves it silently, and majority voting on retries cannot fix a source conflict."
+  },
+  {
+   "id": "C04-067",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "The 'naming' review category has a 64% dismissal rate, and the team cannot tell whether one construct or many cause the noise. They want the next criteria rewrite to be targeted rather than guesswork. What should they add first?",
+   "options": [
+    "A self-rating from the model on how useful it expects each naming finding to be to the developer",
+    "A prompt instruction asking the model to be more precise and selective when it raises naming issues",
+    "A weekly report of the overall naming dismissal rate, broken down by repository and reviewer",
+    "A detected_pattern field per finding, so dismissals can be grouped by construct"
+   ],
+   "answer": 3,
+   "explanation": "Structured metadata on each finding makes the feedback loop analyzable, for example showing that most dismissals come from single-letter loop variables. A bare rate shows only that a problem exists, and model self-ratings are an unreliable proxy (P8)."
+  },
+  {
+   "id": "C04-068",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "A validation-retry loop has no attempt limit, and some documents cycle ten or more times before an operator notices, at full cost each time. What is the best redesign?",
+   "options": [
+    "Keep retrying without a limit but add exponential backoff so repeated attempts cost less in aggregate",
+    "Raise the default limit to ten attempts so documents that are hard to read get every chance to pass",
+    "Classify each error first, retry only format errors up to about two times, and send the rest to human review",
+    "Retry each failing document with a higher temperature so that each attempt tries a different reading"
+   ],
+   "answer": 2,
+   "explanation": "The loop needs a classification branch, a bound, and an exit: retry what retrying can fix, a small number of times, then route to a human. Backoff changes timing, not cost or outcome, and higher limits or temperature spend more without addressing absent or conflicting information."
+  },
+  {
+   "id": "C04-069",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "An extraction validator raises when calculated_total differs from stated_total. All of the following are appropriate responses EXCEPT:",
+   "options": [
+    "Holding the record back from the payment run",
+    "Retrying with an instruction to change line items until they match the total",
+    "Sending the record to human review with both totals and the source document attached",
+    "Re-acquiring a better scan when OCR quality on the source document is known to be low"
+   ],
+   "answer": 1,
+   "explanation": "Telling the model to make the numbers sum pressures it to alter values, which fabricates data to satisfy a constraint. Holding, routing with evidence, and fixing the source are the detect-flag-route responses."
+  },
+  {
+   "id": "C04-070",
+   "level": "advanced",
+   "section": "4.4 Implement validation, retry, and feedback loops for extraction quality",
+   "question": "Which statements about validating structured extraction are correct?\nI. tool_use with a JSON schema eliminates JSON syntax errors.\nII. JSON Schema can require that line item amounts sum to the total.\nIII. A value placed in the wrong field can still pass schema validation.\nIV. Semantic checks run in application code after schema validation passes.",
+   "options": [
+    "II, III and IV only",
+    "I and IV only",
+    "I and II only",
+    "I, III and IV only"
+   ],
+   "answer": 3,
+   "explanation": "JSON Schema validates structure and types and has no vocabulary for cross-field arithmetic, so II is false. Wrong-field values are structurally indistinguishable from correct ones, which is why semantic checks live in your code after validation."
+  },
+  {
+   "id": "C04-071",
+   "level": "intermediate",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "What cost saving does the Message Batches API offer compared with standard synchronous requests?",
+   "options": [
+    "50%",
+    "75%",
+    "None; it only raises throughput limits",
+    "25%"
+   ],
+   "answer": 0,
+   "explanation": "Batch requests are priced at half the standard rate. That saving is what makes batch attractive, not what makes a workload eligible."
+  },
+  {
+   "id": "C04-072",
+   "level": "intermediate",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "Which statement describes the Message Batches API processing window?",
+   "options": [
+    "Up to 24 hours, with no guaranteed latency SLA",
+    "Up to 24 hours, but at most 2 hours for small batches",
+    "Up to 1 hour, with a guaranteed completion SLA",
+    "Exactly 24 hours after the batch is submitted"
+   ],
+   "answer": 0,
+   "explanation": "'Up to 24 hours' is a ceiling, not an estimate, and there is no latency SLA, so you cannot design around typical completion times. Small batches are not exempt."
+  },
+  {
+   "id": "C04-073",
+   "level": "intermediate",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "What is the custom_id field used for in the Message Batches API?",
+   "options": [
+    "Setting the processing priority of each request",
+    "Matching each result to its request",
+    "Choosing the model",
+    "Deduplicating identical requests to save cost"
+   ],
+   "answer": 1,
+   "explanation": "You attach custom_id to each request, and results come back carrying it, which solves correlation and ordering and is the handle for resubmitting failures."
+  },
+  {
+   "id": "C04-074",
+   "level": "intermediate",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "Which limitation applies to a single request inside a message batch?",
+   "options": [
+    "It cannot include tool definitions or a tool_choice setting at all",
+    "Its result cannot be matched back to the request that produced it",
+    "It cannot include a system prompt alongside the user messages",
+    "It cannot run a tool mid-request and continue with the result"
+   ],
+   "answer": 3,
+   "explanation": "A batch request is a single model turn: the model can emit tool_use, but nothing executes it and no tool_result returns. Tools and tool_choice can still be used for single-turn structured extraction, and custom_id handles correlation."
+  },
+  {
+   "id": "C04-075",
+   "level": "intermediate",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "Which workload is the best fit for the Message Batches API?",
+   "options": [
+    "A pre-merge check that holds the merge button until done",
+    "An extraction preview a user watches load in the web UI",
+    "A weekly dependency audit read on Monday mornings",
+    "A live reply to a waiting customer"
+   ],
+   "answer": 2,
+   "explanation": "Batch suits non-blocking, latency-tolerant work such as weekly audits. Anything a human or a gate is waiting on belongs on the synchronous API."
+  },
+  {
+   "id": "C04-076",
+   "level": "advanced",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "Your team wants to cut API costs on two workflows: a pre-merge check that blocks developers from merging until it completes, and a technical-debt report generated overnight for review the next morning. Which approach is correct?",
+   "options": [
+    "Move both workflows to the batch API and poll frequently, since batches usually finish quickly",
+    "Move both workflows to the batch API with a fallback to synchronous calls if a batch runs too long",
+    "Run the pre-merge check synchronously and move the overnight report to the Message Batches API",
+    "Keep both workflows synchronous, because batch results can return out of order and break correlation"
+   ],
+   "answer": 2,
+   "explanation": "The deciding property is who is waiting: a blocked developer cannot wait up to 24 hours, while a report read tomorrow can. 'Usually finishes quickly' is not a guarantee, custom_id solves correlation, and a timeout fallback builds two pipelines to avoid one routing decision."
+  },
+  {
+   "id": "C04-077",
+   "level": "advanced",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "Your contract commits to returning extracted data within 36 hours of a document's arrival. Documents arrive continuously. You want the Message Batches API for its cost saving; its processing window is up to 24 hours with no latency SLA. Which submission cadence reliably meets the commitment?",
+   "options": [
+    "Stay synchronous; the saving is not worth the scheduling work",
+    "Submit a batch every 16 hours: batches typically finish within 4 hours, so the worst case is about 20",
+    "Submit one batch a day: processing takes at most 24 hours, which is inside the 36-hour commitment",
+    "Submit a batch every 8 hours: worst case is 8 waiting plus 24 processing, 4 hours spare"
+   ],
+   "answer": 3,
+   "explanation": "Worst case is the submission interval plus the full 24-hour ceiling, so the interval must be under 12 hours. A daily batch ignores the waiting term (up to 24 + 24 = 48 hours), and reasoning from typical completion time is what 'no latency SLA' forbids (D3)."
+  },
+  {
+   "id": "C04-078",
+   "level": "advanced",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "A nightly job processes 5,000 supplier records. For each, the model extracts fields, calls a check_sanctions_list tool mid-request, and continues using the result. Nothing reads the output before morning. A proof-of-concept on the Message Batches API returned results where the tool calls were never executed and the model's output referred to sanctions data it never received. What is the correct conclusion?",
+   "options": [
+    "Batch requests cannot run multi-turn tool calls; do the sanctions check outside the model call, then batch the extraction",
+    "The job is not latency-tolerant enough for batch processing, so it should stay on the synchronous API",
+    "The batch API only executes tools when tool_choice is set to any; set it on each request and resubmit the job",
+    "The tool results were lost in response correlation; add custom_id values so each response maps to its request"
+   ],
+   "answer": 0,
+   "explanation": "A batch request is one model turn, so tool_use blocks are never executed. That disqualifier is independent of latency, and restructuring keeps the saving. tool_choice controls whether a tool is called, never whether one is executed, and custom_id addresses a problem that did not occur (D16)."
+  },
+  {
+   "id": "C04-079",
+   "level": "advanced",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "A product requirement says every uploaded document must be processed within 18 hours. The team wants the batch API's cost saving. What is the correct conclusion?",
+   "options": [
+    "Submit many small batches, since small batches are processed within the commitment by design",
+    "Batch cannot guarantee 18 hours at any cadence, since processing may take 24; stay synchronous",
+    "Use batch and poll every ten minutes, so results are collected as soon as each batch finishes",
+    "Submit a batch every hour, so the worst case becomes one hour of waiting plus typical processing time"
+   ],
+   "answer": 1,
+   "explanation": "If the commitment is under 24 hours, the processing ceiling alone can exceed it, so no cadence works. The other options assume typical completion times or invent a small-batch guarantee (D5)."
+  },
+  {
+   "id": "C04-080",
+   "level": "advanced",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "A batch of 15,000 documents returns with 350 failures, all caused by documents exceeding the context limit. The remaining results are fine. What should you do?",
+   "options": [
+    "Resubmit the 350 failed requests unchanged, since batch failures are usually transient",
+    "Chunk the 350 oversized documents and resubmit only those, identified by custom_id",
+    "Move the whole workload to the synchronous API",
+    "Resubmit the entire batch with chunking applied so every document is handled the same way"
+   ],
+   "answer": 1,
+   "explanation": "Resubmit only the failed subset, with a modification that addresses the cause. An identical resubmission fails deterministically again, and resubmitting the whole batch pays for 14,650 documents twice."
+  },
+  {
+   "id": "C04-081",
+   "level": "advanced",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "You plan to submit 120,000 contracts to the Message Batches API next week using a prompt that has only been tried on a handful of documents. What is the best step before submission?",
+   "options": [
+    "Refine the prompt synchronously on a chosen sample that includes edge-case documents",
+    "Submit everything now and fix any systematic prompt defects in a second batch once results return",
+    "Submit a random 1% of the contracts as a batch and wait for its results before sending the rest",
+    "Split the run into twelve batches of 10,000 and submit them all at once to spread out the risk"
+   ],
+   "answer": 0,
+   "explanation": "A batch feedback loop is measured in days, so cheap iteration should happen synchronously, on a sample that includes the known edge cases, before committing volume. A pilot batch costs a full window per iteration, and splitting the run does not find prompt defects."
+  },
+  {
+   "id": "C04-082",
+   "level": "advanced",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "A team lead rejects the Message Batches API for a nightly extraction job because 'results can come back in any order, so we cannot tell which output belongs to which document.' What is the best response?",
+   "options": [
+    "Submit each document as its own single-request batch so that ordering can never be an issue",
+    "Sort the returned results by submission timestamp to restore the original document order",
+    "The concern is valid, so the job must stay on the synchronous API to keep results aligned",
+    "Ordering is not an obstacle: attach a custom_id to each request and match results using it"
+   ],
+   "answer": 3,
+   "explanation": "custom_id exists precisely so correlation is solved; an option resting on the ordering misconception tests whether you know the mechanism exists. Single-request batches lose the efficiency, and results carry no ordering guarantee to sort on."
+  },
+  {
+   "id": "C04-083",
+   "level": "advanced",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "An engineer proposes using a 'batch_tool' helper, a tool whose input is a list of tool invocations the model can fan out in one turn, so that a nightly report earns the Message Batches API's 50% discount. What is the best assessment?",
+   "options": [
+    "The proposal works, provided each invocation in the helper's list carries its own custom_id value",
+    "The proposal works, because any tool named batch_tool is billed at the Message Batches API rate",
+    "batch_tool is client-side parallel tool calling and is unrelated to batch pricing",
+    "It works only with the CLI's --batch flag enabled"
+   ],
+   "answer": 2,
+   "explanation": "The batch_tool helper is a prompt-side parallelism technique and has nothing to do with the Message Batches API: no 50% saving, no 24-hour window, no custom_id. A --batch CLI flag is an invented feature (D5)."
+  },
+  {
+   "id": "C04-084",
+   "level": "advanced",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "Your synchronous extraction path uses a validation-retry loop that feeds errors back to the model. You are moving the overnight volume to the Message Batches API. How should retries work on the batch path?",
+   "options": [
+    "Rely on the batch API to run the validation-retry loop inside each request before it returns the final result",
+    "Validate results locally after the batch ends, then resubmit failing documents with their errors in a follow-up batch",
+    "Encode the validation errors in each custom_id so the batch service can retry the request automatically",
+    "Set tool_choice to any on each request so the model can self-correct within the same batch request"
+   ],
+   "answer": 1,
+   "explanation": "A batch request cannot run a multi-turn loop, so validation happens locally and failures go out as a second batch. The other options attribute retry behavior to tool_choice, custom_id, or the batch service that none of them have."
+  },
+  {
+   "id": "C04-085",
+   "level": "advanced",
+   "section": "4.5 Design efficient batch processing strategies",
+   "question": "Which conditions disqualify a workload from the Message Batches API?\nI. A developer is blocked waiting for the result.\nII. The model must call a tool mid-request and continue with its result.\nIII. The job runs nightly and is read the next morning.\nIV. The product commits to results within 12 hours of arrival.",
+   "options": [
+    "II, III and IV only",
+    "I, III and IV only",
+    "I and II only",
+    "I, II and IV only"
+   ],
+   "answer": 3,
+   "explanation": "The three independent disqualifiers are a blocking consumer, multi-turn tool calling, and a commitment tighter than the processing ceiling. A nightly job read in the morning is the textbook batch workload."
+  },
+  {
+   "id": "C04-086",
+   "level": "intermediate",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "Why is same-session self-review less effective at catching subtle defects?",
+   "options": [
+    "Self-review automatically disables extended thinking for the reviewing turn",
+    "The model retains its generation reasoning, so it rarely questions its own choices",
+    "The model cannot read code that it generated earlier within the same session",
+    "Self-review runs on a smaller model by default to keep the review step cheap"
+   ],
+   "answer": 1,
+   "explanation": "The guide's mechanism is retained reasoning context: the reviewer is conditioned on the argument that made the bug seem correct. The other options invent constraints."
+  },
+  {
+   "id": "C04-087",
+   "level": "intermediate",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "What should an independent review instance receive?",
+   "options": [
+    "Only the diff, without the requirements",
+    "The artifact plus the generator's summary of its design decisions",
+    "The complete generation session history, including all tool calls",
+    "The artifact and requirements, without the generation history"
+   ],
+   "answer": 3,
+   "explanation": "Independence comes from removing the generating context; passing the rationale or history reintroduces the conditioning. The reviewer still needs the requirements in order to judge the code."
+  },
+  {
+   "id": "C04-088",
+   "level": "intermediate",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "Which structure does the guide recommend for reviewing a large multi-file change?",
+   "options": [
+    "Per-file passes only, with each pass also reading all imported files",
+    "Per-file local passes plus a separate cross-file integration pass",
+    "Three identical passes, keeping only findings that appear at least twice",
+    "One pass over all files with a larger context window"
+   ],
+   "answer": 1,
+   "explanation": "Per-file passes give consistent depth and avoid contradictions, and the integration pass covers relationships between files. A larger window does not fix attention, and consensus filtering discards real findings."
+  },
+  {
+   "id": "C04-089",
+   "level": "intermediate",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "How may per-finding self-reported confidence legitimately be used in a review architecture?",
+   "options": [
+    "In no way at all, because self-reported scores are uncalibrated",
+    "To order the review queue, without discarding any findings",
+    "Only when the same model instance also generated the code",
+    "To discard findings whose confidence falls below a threshold"
+   ],
+   "answer": 1,
+   "explanation": "P8 is two-sided: confidence used for routing is legitimate because a miscalibration only reorders a queue, while confidence used for suppression destroys real findings."
+  },
+  {
+   "id": "C04-090",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "Your pipeline has a Claude Code session generate a payment-reconciliation module across five files and then review its own output in the same session. Across 35 runs, the self-review caught 15% of the defects later found by humans; the identical review prompt in a fresh session caught 58%. A teammate suggests enabling extended thinking on the self-review step instead. What should you do?",
+   "options": [
+    "Have the generating session write a summary of its design decisions and pass that summary to the review",
+    "Enable extended thinking on the self-review step so the model reasons more thoroughly before reporting",
+    "Run the review in an independent instance that receives the code and requirements but not the generation history",
+    "Add explicit review criteria and severity definitions to the self-review prompt and keep the same session"
+   ],
+   "answer": 2,
+   "explanation": "The gap is the retained-reasoning mechanism, measured. Extended thinking reasons more thoroughly from the same premises (D10), passing the design summary reintroduces the conditioning (D16), and better criteria would help any review without addressing what the numbers isolate."
+  },
+  {
+   "id": "C04-091",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "A review pipeline gives each changed file its own pass, and each pass sees only that file. Depth is now consistent and contradictions are gone. But most defects reaching production last quarter were interface mismatches, such as a field renamed in the writer but not the reader, and every affected file passed its own review cleanly. What should you add?",
+   "options": [
+    "A return to a single pass over the whole change set so that one reviewer sees every file at the same time",
+    "An instruction in each per-file pass to flag anything in the file that might affect behavior in other files",
+    "A separate cross-file pass that receives the per-file findings and the changed interfaces, and owns cross-file consistency",
+    "An expansion of each per-file pass so that it also reads every file the file under review imports from"
+   ],
+   "answer": 2,
+   "explanation": "A per-file pass cannot see a defect whose two halves are in different files, so the guide pairs per-file passes with an integration pass. Widening passes reintroduces attention dilution, a single pass brings back the solved problems, and an instruction cannot reach what the pass cannot see (P1)."
+  },
+  {
+   "id": "C04-092",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "A single-pass review of a 16-file pull request gives detailed comments on the first few files and shallow ones later, and in two places flags a pattern in one file while approving identical code in another. All 16 files fit comfortably in the context window. What is the best way to restructure the review?",
+   "options": [
+    "Run per-file passes for local issues plus a separate integration pass for cross-file flow",
+    "Switch to a higher-tier model with a larger context window so every file gets full attention",
+    "Run three full passes and report only the issues that at least two of the three passes flag",
+    "Require developers to split large changes into pull requests of four files or fewer before review"
+   ],
+   "answer": 0,
+   "explanation": "This is attention dilution, not a capacity problem, as the 'fits comfortably' clause makes clear. A bigger model or window does not fix attention (D10), consensus suppresses intermittently caught real bugs, and smaller PRs push the cost onto people (D17)."
+  },
+  {
+   "id": "C04-093",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "To reduce noise, a team runs each review three times and posts only findings that appear in at least two runs. Months later, a post-mortem shows that several subtle production bugs had been flagged in exactly one of the three runs. What is the best diagnosis?",
+   "options": [
+    "The runs used too high a temperature; at zero all three would have caught the bugs",
+    "High-severity findings should need all three runs to agree",
+    "Three runs are too few; five runs with a three-of-five rule would be more reliable",
+    "The consensus filter discards real defects that are only caught intermittently"
+   ],
+   "answer": 3,
+   "explanation": "Consensus filtering acts as a recall filter: the findings that survive are the obvious ones, and the intermittent ones are often the subtle bugs the review exists for. More runs or stricter agreement make it worse; keep the union and route, or fix the cause of the variance."
+  },
+  {
+   "id": "C04-094",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "A CI pipeline wants to catch subtle defects in code that the same pipeline generated earlier in the run. Which approach is LEAST effective?",
+   "options": [
+    "Splitting the review into per-file passes plus a separate cross-file integration pass",
+    "Having the generating session review its own output with extended thinking enabled",
+    "Running the review in a separate instance that does not carry the generation context",
+    "Having the reviewer report confidence per finding so maintainers can triage the queue"
+   ],
+   "answer": 1,
+   "explanation": "The guide ranks independent instances above both self-review instructions and extended thinking, because extended thinking reasons more thoroughly from the same conditioned context. The other three are endorsed review practices."
+  },
+  {
+   "id": "C04-095",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "A team starts passing the generator's design rationale to the independent reviewer 'so it understands the intent'. Afterwards, the reviewer's defect-detection rate drops noticeably. What best explains the drop?",
+   "options": [
+    "The reviewer needs extended thinking enabled before it can make proper use of the added rationale",
+    "The rationale reintroduces the generator's reasoning and conditions the reviewer to agree",
+    "The rationale belonged in the system prompt, not the user turn",
+    "The reviewer now has too little context to judge the code, so it reports fewer defects overall"
+   ],
+   "answer": 1,
+   "explanation": "Passing context forward is right almost everywhere else in the exam, but review independence is the exception: the rationale carries the argument for the bug. This is the guide's most instructive D16 case."
+  },
+  {
+   "id": "C04-096",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "A content pipeline must score thousands of generated product descriptions a week for tone and brand fit. Reviewing every output by hand is not feasible. Which evaluation architecture is most appropriate?",
+   "options": [
+    "Exact matching of each new description against a library of previously approved brand copy",
+    "A separate LLM judge applies the rubric, and its scores are trusted as-is because the rubric is explicit",
+    "A separate LLM judge applies a written rubric, and its scores are checked regularly against human expert ratings",
+    "The generating instance scores its own output against the rubric immediately after it finishes writing"
+   ],
+   "answer": 2,
+   "explanation": "An independent judge scales, and periodic calibration against human ratings is what earns its scores trust. Self-scoring inherits the generator's conditioning, an uncalibrated judge is an unverified proxy (P8), and string matching cannot score novel copy."
+  },
+  {
+   "id": "C04-097",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "Your review step emits a self-reported confidence score for each finding. Which design uses that score appropriately?",
+   "options": [
+    "Post only the findings the model rates as highly confident, and log the rest for a monthly reviewer audit",
+    "Post only findings with confidence above 0.8, and silently drop the rest to keep the comment volume low",
+    "Drop any finding that is both low-confidence and low-severity before posting, and keep all of the others",
+    "Post every finding, use confidence to order the human queue, and compare scores with what reviewers confirm"
+   ],
+   "answer": 3,
+   "explanation": "The discriminator is whether anything is discarded: routing by confidence is legitimate, and checking scores against reviewer outcomes is what makes them calibrated. Every other option uses confidence to suppress or delay findings."
+  },
+  {
+   "id": "C04-098",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "A review pipeline adds a cross-file integration pass to its per-file passes. The first version feeds it the full text of all 22 changed files, and its findings come back shallow and repetitive. What should the integration pass receive instead?",
+   "options": [
+    "The per-file findings only, so that it can summarize and deduplicate what the local passes reported",
+    "The full text of all 22 files, but through a higher-tier model with a larger context window",
+    "The public signatures and call relationships among the changed files, not every line of every file",
+    "The generation transcript, so that it can reconstruct why each module was designed the way it was"
+   ],
+   "answer": 2,
+   "explanation": "The integration pass's subject is relationships; feeding it every line recreates the wide-input condition the split was meant to remove. It needs interface information, not just local findings, and a generation transcript breaks independence."
+  },
+  {
+   "id": "C04-099",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "Running an independent review instance on every change doubles the cost of a generation pipeline, and the budget cannot absorb that. Defects that matter cluster in the authentication and billing modules. What is the best design?",
+   "options": [
+    "Review only when the generator reports low confidence",
+    "Replace independent review everywhere with an instruction for the generator to re-check its own work",
+    "Keep independent review on every change, but pass it the generator's summary so it finishes faster",
+    "Scope independent review to changes in the authentication and billing paths"
+   ],
+   "answer": 3,
+   "explanation": "Independent review has a real cost, which argues for scoping it to high-value areas rather than abandoning it. Self-checking loses the independence, gating on the generator's own confidence trusts a self-report (P8), and passing its summary reintroduces conditioning."
+  },
+  {
+   "id": "C04-100",
+   "level": "advanced",
+   "section": "4.6 Design multi-instance and multi-pass review architectures",
+   "question": "A 20-file review shows uneven depth and contradictory findings, though every file fits in the context window. Which changes address the cause?\nI. Split the review into per-file local passes.\nII. Add a separate cross-file integration pass.\nIII. Move to a model with a larger context window.\nIV. Instruct the model to review every file with equal thoroughness.",
+   "options": [
+    "I and II only",
+    "I, II and III only",
+    "I and IV only",
+    "II, III and IV only"
+   ],
+   "answer": 0,
+   "explanation": "Attention dilution is fixed by restructuring into focused per-file passes plus an integration pass. A larger window adds capacity that was not lacking, and an instruction asks the model to compensate for a limitation it cannot observe."
+  }
+ ]
+}

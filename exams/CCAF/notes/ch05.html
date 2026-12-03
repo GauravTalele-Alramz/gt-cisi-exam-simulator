@@ -1,0 +1,299 @@
+<div class="numgrid">
+  <div class="n"><b>15% · ~9</b><span>exam weight · items out of 60 (smallest domain, most judgment-heavy)</span></div>
+  <div class="n"><b>6</b><span>task statements, 5.1 to 5.6</span></div>
+  <div class="n"><b>40+ → 5</b><span>order-lookup fields returned vs fields actually relevant</span></div>
+  <div class="n"><b>3</b><span>legitimate escalation triggers: human asked, policy gap, no progress</span></div>
+  <div class="n"><b>80%+</b><span>first-contact resolution target (Scenario 1)</span></div>
+  <div class="n"><b>4</b><span>error-context fields: type, attempted, partials, alternatives</span></div>
+  <div class="n"><b>2</b><span>named error anti-patterns: empty-as-success, terminate-on-one-failure</span></div>
+  <div class="n"><b>97% vs 40%</b><span>aggregate accuracy can hide a 4%-of-volume class failing badly</span></div>
+  <div class="n"><b>2 dates</b><span>publication date + data-collection date on every claim</span></div>
+  <div class="n"><b>P4 · P8</b><span>preserve info for the next decision-maker · distrust self-report and proxies</span></div>
+</div>
+
+<section class="ns">
+  <h3>Domain 5 at a glance</h3>
+  <ul class="hy">
+    <li>Domain 5 centres on <b>quiet failure modes</b> (vague summaries, empty-as-success errors, 97% hiding which 3%); pick the mechanism that <b>prevents</b> them, not one that detects them later.</li>
+    <li><b>P4, preserve information for whoever makes the next decision</b>, decides 5.1, 5.3, 5.4, 5.6 and contributes to 5.5. Test each option: <b>after this change, does the next component know more or less?</b></li>
+    <li><b>P8, distrust self-report and proxies</b>, decides 5.2 and 5.5 and supplies the sharpest distractor in 5.6. Four proxies recur: <b>sentiment</b> (for complexity), <b>self-reported confidence</b> (for correctness), <b>aggregate accuracy</b> (for segment accuracy), <b>source credibility</b> (for which figure is right).</li>
+    <li><b>P1 applies to context too</b>: if a fact must survive, don't instruct the summariser, move the fact out of its reach. Case-facts block (5.1), claim-source mapping (5.6) and scratchpad file (5.4) are the same move.</li>
+    <li><b>Numbers in stems are eliminations</b>: "38,000 tokens against a 200,000 window" kills the capacity option; "4% of volume" is the whole case for segmentation; "the other subagents completed normally" kills terminate-the-run.</li>
+  </ul>
+  <div class="mnemonic"><div class="mn-word">S-C-A-C</div><p>The four fake signals of P8: <b>S</b>entiment, self-reported <b>C</b>onfidence, <b>A</b>ggregate accuracy, source <b>C</b>redibility. Cheap, numeric, right on average, wrong on exactly the cases that matter. If the key option rests on one of them, re-read.</p></div>
+</section>
+
+<section class="ns">
+  <h3>5.1 Manage conversation context to preserve critical information across long interactions</h3>
+  <ul class="hy">
+    <li><b>The Messages API is stateless</b>: each request carries the full message list; continuity exists only because you resend it. Pass complete conversation history in later requests. Roles must <b>alternate</b> (never two user or two assistant turns in a row).</li>
+    <li><b>Progressive summarisation risk</b>: condensing <b>numbers, percentages, dates and customer-stated expectations</b> into vague summaries ("$148.50" becomes "the disputed amount", "before I travel on the 22nd" becomes "in a hurry"). These are the first casualties and the facts that decide the next action.</li>
+    <li><b>Fix, architectural not instructional</b>: extract transactional facts (order number, amounts, dates, statuses, stated expectations) into a persistent <b>"case facts" block</b> included in <b>every</b> prompt <b>outside the summarised history</b>.</li>
+    <li>The facts block is <b>rebuilt from authoritative state</b> (order and case records) each turn, <b>never parsed back out of the transcript</b>, which would inherit the same degradation.</li>
+    <li>An injected summary sits in a user turn, followed by a short synthetic assistant turn ("Acknowledged…") because roles must alternate. Omitting it is a request error.</li>
+    <li><b>Lost in the middle</b>: models process the <b>beginning and end</b> of long inputs reliably but may omit findings from the middle. Fix: <b>key-findings summary first</b>, detail under <b>explicit section headers</b>, so every section has a representative in a high-attention region. Reordering only moves something else into the dead zone.</li>
+    <li><b>Tool-result accumulation</b>: tool results consume tokens out of proportion to relevance (<span class="kn">40+ fields</span> per order lookup when <span class="kn">5</span> matter). <b>Trim before the payload enters context</b> (inside the tool); trimming later saves nothing on the fetching turn.</li>
+    <li>Trim <b>functionally, not aesthetically</b>: keep any field that can inform a decision this agent makes (if return policy depends on <code>purchase_channel</code>, keep it). A rarely needed field calls for a <b>second, narrower tool</b>, not a wider one.</li>
+    <li><b>Tight downstream budgets</b>: upstream agents return <b>structured data</b> (key facts, citations, relevance scores, dates), not verbose reasoning chains.</li>
+  </ul>
+  <figure class="dg"><figcaption>Context preservation: progressive summarisation vs case-facts block</figcaption>
+    <div class="compare">
+      <div class="cc"><h4>Summary-only (lossy)</h4><ul><li>Every 15 turns, older turns condensed</li><li>"$148.50 on March 14" → "the amount in question"</li><li>Return deadline drifts by days</li><li>40-field tool payloads pile up and push turns out sooner</li><li>Failure is <b>silent</b>: found when a wrong refund is quoted</li></ul></div>
+      <div class="cc"><h4>Case facts + trimmed tools (robust)</h4><ul><li><b>system</b>: instructions + <code>&lt;case_facts&gt;</code> rebuilt from backend each turn</li><li><b>messages</b>: summary of old turns + ack turn + recent turns verbatim</li><li>Tools return only decision-relevant fields</li><li>Summary may be vague: nothing load-bearing lives in it</li></ul></div>
+    </div>
+  </figure>
+  <figure class="dg"><figcaption>Position-aware assembly against "lost in the middle"</figcaption>
+    <div class="flow nonum">
+      <div class="step"><b>Start: high attention</b><br>&lt;key_findings&gt;, one line from every subagent</div>
+      <div class="step"><b>Middle: indexed</b><br>## Detailed findings, one header per source</div>
+      <div class="step"><b>End: high attention</b><br>&lt;coverage&gt;: well-supported vs gaps</div>
+    </div>
+  </figure>
+  <p><b>How it's tested → pick</b> structure (case-facts block, findings summary with headers, trim at source). <b>Not</b> an instruction ("preserve exact figures", D1), a threshold (summarise every 40 turns, D17), capacity (bigger window, D10), reordering (D4), or <code>/compact</code> when compaction is what destroys the detail (D16).</p>
+  <div class="trap"><p><b>"Instruct the summariser to reproduce all numbers and dates exactly"</b> is the most tempting wrong answer: it targets the right content but has a non-zero, silent failure rate. And when the stem says the transcript fits the window, "use a larger context window" was eliminated for you.</p></div>
+  <div class="mnemonic"><div class="mn-word">PULL, DON'T PLEAD</div><p><b>Pull</b> the facts out of the summariser's reach (case-facts block, rebuilt from backend state); don't <b>plead</b> with the summariser in the prompt. Same reflex for 5.4 (scratchpad) and 5.6 (claim-source mapping).</p></div>
+</section>
+
+<section class="ns">
+  <h3>5.2 Design effective escalation and ambiguity resolution patterns</h3>
+  <ul class="hy">
+    <li>Escalation is triggered by a <b>category of situation</b>, not by a property of the model or of the customer's mood.</li>
+    <li>Exactly <span class="kn">3</span> triggers: (1) <b>customer explicitly asks for a human</b>: honour <b>immediately, without investigating first</b>, even if the agent could resolve it faster; (2) <b>policy exception or gap</b>, meaning policy is silent or ambiguous on <b>this specific</b> request ("not just complex cases"); guide example: policy covers <b>own-site price adjustments</b>, customer asks for <b>competitor price matching</b>; (3) <b>inability to make meaningful progress</b> (tools failing repeatedly, record absent, action outside permissions).</li>
+    <li><b>Not triggers</b>: <b>case difficulty</b>, <b>negative sentiment</b>, <b>low self-reported confidence</b> (miscalibrated).</li>
+    <li><b>Frustration within capability</b>: acknowledge the frustration, offer the resolution; escalate <b>only if the customer reiterates</b> a wish for a human. Discriminator: did they <b>ask for a person</b> or <b>express a feeling</b>?</li>
+    <li><b>Multiple matches</b> (two "J. Alvarez", four vendors sharing a trade name): <b>request an additional identifier</b> (order number, postal code, tax ID), never select heuristically ("most recent activity", "highest value"). Asking is <b>not escalation</b>: the agent can progress. In a document pipeline, "ask" means <b>read the identifier the document already carries</b>; human review only for residual cases with none.</li>
+    <li><b>Mechanism</b>: explicit escalation criteria + <b>few-shot examples</b> in the system prompt showing when to escalate vs resolve. Power is in <b>contrastive near-miss pairs</b> (competitor price match = gap → escalate; discount code mystery = hard but covered → resolve).</li>
+    <li>Why a prompt and not a hook? Escalation is a <b>judgment boundary</b> with no programmatic predicate. A hard invariant ("never refund above $500") belongs in a <b>hook / app-layer intercept</b>. Both are right for their kind of requirement.</li>
+    <li>Escalation is a <b>handoff</b>: the human queue <b>cannot see the transcript</b>, so pass a structured payload (customer ID, root cause, amounts, what was attempted, recommended action), never a raw transcript dump.</li>
+    
+  </ul>
+  <figure class="dg"><figcaption>Escalation decision tree (TS 5.2)</figcaption>
+    <svg viewBox="0 0 720 480" role="img" aria-label="Escalation decision tree: explicit request, policy gap and no progress escalate; multiple matches ask; frustration acknowledge; otherwise resolve">
+      <defs><marker id="c05-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="s-line"/></marker></defs>
+      <rect x="20" y="16" width="330" height="46" rx="8" class="s-box"/>
+      <text x="185" y="44" text-anchor="middle" class="s-text">Explicit request for a human?</text>
+      <rect x="420" y="16" width="280" height="46" rx="8" class="s-box2"/>
+      <text x="560" y="36" text-anchor="middle" class="s-text inv">ESCALATE NOW</text>
+      <text x="560" y="53" text-anchor="middle" class="s-text inv">no investigation first</text>
+      <rect x="20" y="88" width="330" height="46" rx="8" class="s-box"/>
+      <text x="185" y="116" text-anchor="middle" class="s-text">Policy silent / ambiguous on THIS request?</text>
+      <rect x="420" y="88" width="280" height="46" rx="8" class="s-box2"/>
+      <text x="560" y="116" text-anchor="middle" class="s-text inv">ESCALATE (policy gap)</text>
+      <rect x="20" y="160" width="330" height="46" rx="8" class="s-box"/>
+      <text x="185" y="180" text-anchor="middle" class="s-text">No meaningful progress possible?</text>
+      <text x="185" y="197" text-anchor="middle" class="s-text">tools fail · record absent · no permission</text>
+      <rect x="420" y="160" width="280" height="46" rx="8" class="s-box2"/>
+      <text x="560" y="188" text-anchor="middle" class="s-text inv">ESCALATE + structured handoff</text>
+      <rect x="20" y="232" width="330" height="46" rx="8" class="s-box"/>
+      <text x="185" y="260" text-anchor="middle" class="s-text">Lookup returned multiple matches?</text>
+      <rect x="420" y="232" width="280" height="46" rx="8" class="s-accent"/>
+      <text x="560" y="252" text-anchor="middle" class="s-text">ASK for another identifier</text>
+      <text x="560" y="269" text-anchor="middle" class="s-text">(not an escalation)</text>
+      <rect x="20" y="304" width="330" height="46" rx="8" class="s-box"/>
+      <text x="185" y="332" text-anchor="middle" class="s-text">Frustrated, but issue within capability?</text>
+      <rect x="420" y="304" width="280" height="46" rx="8" class="s-accent"/>
+      <text x="560" y="324" text-anchor="middle" class="s-text">ACKNOWLEDGE + offer resolution</text>
+      <text x="560" y="341" text-anchor="middle" class="s-text">escalate only if they reiterate</text>
+      <rect x="20" y="376" width="330" height="46" rx="8" class="s-accent"/>
+      <text x="185" y="404" text-anchor="middle" class="s-text">Otherwise → RESOLVE autonomously</text>
+      <line x1="350" y1="39" x2="416" y2="39" class="s-line" marker-end="url(#c05-arr)"/>
+      <line x1="350" y1="111" x2="416" y2="111" class="s-line" marker-end="url(#c05-arr)"/>
+      <line x1="350" y1="183" x2="416" y2="183" class="s-line" marker-end="url(#c05-arr)"/>
+      <line x1="350" y1="255" x2="416" y2="255" class="s-line" marker-end="url(#c05-arr)"/>
+      <line x1="350" y1="327" x2="416" y2="327" class="s-line" marker-end="url(#c05-arr)"/>
+      <text x="383" y="32" text-anchor="middle" class="s-text">yes</text>
+      <text x="383" y="104" text-anchor="middle" class="s-text">yes</text>
+      <text x="383" y="176" text-anchor="middle" class="s-text">yes</text>
+      <text x="383" y="248" text-anchor="middle" class="s-text">yes</text>
+      <text x="383" y="320" text-anchor="middle" class="s-text">yes</text>
+      <line x1="185" y1="62" x2="185" y2="85" class="s-line" marker-end="url(#c05-arr)"/>
+      <line x1="185" y1="134" x2="185" y2="157" class="s-line" marker-end="url(#c05-arr)"/>
+      <line x1="185" y1="206" x2="185" y2="229" class="s-line" marker-end="url(#c05-arr)"/>
+      <line x1="185" y1="278" x2="185" y2="301" class="s-line" marker-end="url(#c05-arr)"/>
+      <line x1="185" y1="350" x2="185" y2="373" class="s-line" marker-end="url(#c05-arr)"/>
+      <text x="198" y="79" class="s-text">no</text>
+      <text x="198" y="151" class="s-text">no</text>
+      <text x="198" y="223" class="s-text">no</text>
+      <text x="198" y="295" class="s-text">no</text>
+      <text x="198" y="367" class="s-text">no</text>
+      <text x="360" y="458" text-anchor="middle" class="s-text">NOT on the chart: case difficulty · sentiment score · self-reported confidence</text>
+    </svg>
+  </figure>
+  <p><b>How it's tested → pick</b> explicit categorical criteria + contrastive few-shot examples; escalate immediately on explicit request; ask for an identifier on multiple matches. <b>Not</b> tuning a sentiment threshold (D17), a self-confidence cutoff (D3), a classifier/supervisor model for routing (D2), a "better heuristic" for match selection (D3), or escalating every ambiguous case (D9).</p>
+  <div class="trap"><p><b>Explicit request vs frustration look alike but have opposite handling.</b> "Attempt resolution first, then escalate if the customer insists" is right for frustration and <b>wrong</b> for "just get me a person". Also: a bare prompt rule "never guess when multiple customers match" is D1 (forbids without giving the alternative); criteria + examples saying what to do instead is the key.</p></div>
+  <div class="mnemonic"><div class="mn-word">HUMAN · GAP · STUCK</div><p>The only three triggers: the customer asked for a <b>Human</b>, policy has a <b>Gap</b>, the agent is <b>Stuck</b>. Not triggers: <b>Mad, Hard, Unsure</b> (sentiment, difficulty, self-confidence). Many matches? <b>Ask</b>, don't pick and don't escalate.</p></div>
+</section>
+
+<section class="ns">
+  <h3>5.3 Implement error propagation strategies across multi-agent systems</h3>
+  <ul class="hy">
+    <li>Ask: <b>what does the coordinator need to decide what happens next?</b> Coordinator proceeds on partial results; nothing terminates, nothing is silently dropped.</li>
+    <li><b>Structured error context</b> (<span class="kn">4 fields</span>): <b>failure type</b> (retryable? timeout vs permission denied), <b>attempted query</b> (retry same, vary, or reroute), <b>partial results</b> (3 of 4 pages ≠ zero), <b>alternative approaches</b> (secondary provider, narrower window, other corpus).</li>
+    <li><b>Access failure ≠ valid empty result</b>: a timeout needs a retry decision; a successful query with <b>zero matches is a finding</b> ("corpus has nothing on this"). Retrying it is waste and hides a real result. The envelope must make the two distinguishable.</li>
+    <li><b>Anti-pattern 1, silent suppression</b>: return <code>{"results": [], "status": "ok"}</code> on failure. It <b>lies</b>; the report gets a silently missing section. The more dangerous one because it is invisible.</li>
+    <li><b>Anti-pattern 2, terminate on a single failure</b>: let one timeout kill the run and discard five healthy subagents' work. Over-reaction.</li>
+    <li><b>Local recovery first</b>: retry transient failures (timeout, rate limit, 503) <b>inside the subagent</b>; propagate only what it can't resolve, with what was attempted (including retries) and partials. Don't burn retries on non-retryable types (access denied).</li>
+    <li><b>Coverage annotations</b> in synthesis: which findings are well-supported vs which topics have gaps from unavailable sources. An omitted gap is a false claim of completeness.</li>
+  </ul>
+  <figure class="dg"><figcaption>Error propagation flow: subagent → coordinator → report</figcaption>
+    <div class="flow">
+      <div class="step"><b>Subagent fails</b><br>transient? retry locally (2–3 attempts)</div>
+      <div class="step"><b>Still failing / non-transient</b><br>return {status, failure_type, attempted, partial_results, alternatives}</div>
+      <div class="step"><b>Coordinator</b><br>informed retry · reassign · annotate gap · continue other legs</div>
+      <div class="step"><b>Synthesis</b><br>findings + coverage annotations</div>
+      <div class="step"><b>Report</b><br>"APAC pricing not covered: 3 of 4 sources unavailable"</div>
+    </div>
+  </figure>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Subagent returns</th><th>Failure vs empty distinguishable?</th><th>Verdict</th></tr></thead>
+    <tbody>
+      <tr><td><code>{"results": [], "status": "ok"}</code></td><td>No, and told the wrong thing</td><td>Anti-pattern: <b>lies</b> (D8)</td></tr>
+      <tr><td>raises → run terminates</td><td>n/a</td><td>Anti-pattern: <b>dies</b> (D9)</td></tr>
+      <tr><td><code>{"status": "search unavailable"}</code></td><td>Yes, but nothing else</td><td>Honest, <b>blind</b>: destroys context (D8)</td></tr>
+      <tr><td>type + attempted + partials + alternatives</td><td>Yes</td><td><b>Key</b>: informed recovery</td></tr>
+    </tbody>
+  </table>
+  <p><b>How it's tested → pick</b> structured error context plus coordinator-side recovery and coverage annotations. <b>Not</b> retry-then-generic-status, propagate-and-terminate, a report-stage check comparing sections produced vs requested (D13 symptom-patching), a dedicated error-handling agent or failure queue (D2), or more retries for a non-retryable failure (D4).</p>
+  <div class="trap"><p><b>"Retry 3 times then return 'fetch unavailable'"</b> looks like a full fix (it stops the lie and keeps local retry) but still collapses everything into one generic status. And zero matches treated as an error and retried: the near-recall point here is that <b>a successful empty result is a finding</b>.</p></div>
+  <div class="mnemonic"><div class="mn-word">TAPA · LIE, DIE, BLIND</div><p>The envelope is <b>TAPA</b>: <b>T</b>ype, <b>A</b>ttempted, <b>P</b>artials, <b>A</b>lternatives. The three wrong returns: empty-as-ok <b>lies</b>, raise-and-abort <b>dies</b>, "unavailable" leaves the coordinator <b>blind</b>.</p></div>
+</section>
+
+<section class="ns">
+  <h3>5.4 Manage context effectively in large codebase exploration</h3>
+  <ul class="hy">
+    <li><b>Symptom of context degradation</b> in extended sessions: <b>inconsistent answers</b> and references to <b>"typical patterns"</b> instead of the specific classes found earlier (not <code>LegacySettlementAdapter.retry_with_backoff</code>). It is degradation, not model quality.</li>
+    <li>Core idea: <b>findings that matter must live outside the conversation</b> (scarce, lossy, unbacked).</li>
+    <li><b>Scratchpad files</b>: persist key findings across context boundaries: specific identifiers with <b>file:line</b>, confirmed relationships, open questions and <b>"ruled out"</b> negatives. Must be <b>re-read</b>, not just written.</li>
+    <li><b>Subagent delegation</b> isolates verbose exploration: the main agent gets the finding, not the search. Tell the subagent to return only findings, "do not include your search process".</li>
+    <li><b>Phase summaries injected forward</b>: summarise phase 1 before spawning phase 2 subagents and put the summary in their <b>initial context</b>. Subagents inherit nothing.</li>
+    <li><b>Crash recovery</b>: each agent <b>exports structured state to a known location</b>; the coordinator keeps a <b>manifest</b>, <b>loads it on resume</b>, skips completed agents and injects summaries plus partial state into prompts. The recoverable unit is <b>state on disk</b>, not a conversation, so <code>--resume</code> does not substitute.</li>
+    <li><b>/compact</b> reduces context use when it fills with <b>verbose discovery output</b>. It manages <b>volume</b>; it is wrong when the loss is of <b>specific findings</b> (what compaction condenses away). Scheduled blind compaction accelerates drift.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Mechanism</th><th>Axis</th><th>Use when</th></tr></thead>
+    <tbody>
+      <tr><td><code>/compact</code></td><td>within session: condense</td><td>session continues, transcript full of verbose discovery output (TS 5.4)</td></tr>
+      <tr><td><code>/clear</code></td><td>within session: discard</td><td>genuine switch to an unrelated task (not in the guide's scope lists)</td></tr>
+      <tr><td><code>--resume &lt;name&gt;</code></td><td>across sessions: continue</td><td>prior context still mostly valid; name changed files (TS 1.7)</td></tr>
+      <tr><td><code>fork_session</code></td><td>across sessions: branch</td><td>compare divergent approaches from one baseline (TS 1.7)</td></tr>
+      <tr><td>state export + manifest</td><td>across a crash</td><td>multi-agent work lives in isolated subagent contexts</td></tr>
+    </tbody>
+  </table>
+  <figure class="dg"><figcaption>Phased exploration with manifest-based crash recovery</figcaption>
+    <ol class="timeline">
+      <li><span class="t">Phase 1</span> subagents map module structure; verbose output stays in their contexts</li>
+      <li><span class="t">Summarise</span> write <code>state/phase-1-module-map.md</code></li>
+      <li><span class="t">Phase 2</span> spawn data-flow subagents with the phase-1 summary <b>injected</b> into initial context</li>
+      <li><span class="t">Checkpoint</span> each agent exports <code>state/*.json</code>; coordinator updates <code>manifest.json</code></li>
+      <li><span class="t">Crash</span> process dies about two hours in</li>
+      <li><span class="t">Resume</span> load manifest → skip "complete" → re-inject summaries + partial state → continue phase 2</li>
+    </ol>
+  </figure>
+  <p><b>How it's tested → pick</b> scratchpad + delegation for drift; delegation for a context full of grep/file reads; state export + manifest for crashes. <b>Not</b> <code>/clear</code> mid-investigation, scheduled <code>/compact</code>, <code>--resume</code> for multi-agent crash recovery (all D16), bigger window at 78% utilisation (D10), shorter sessions or automatic full re-runs (D17/D9), vector store / knowledge graph (D2; embeddings are out of scope).</p>
+  <div class="trap"><p><b>/compact is a guide-named skill and also the signature distractor.</b> Decide the framing first: problem is <b>volume</b> of transient output → compact is right; problem is <b>loss of specific findings</b> (drift to "typical patterns") → scratchpad is right. Likewise <code>--resume</code> restores a coordinator conversation, but subagent findings never lived there.</p></div>
+  <div class="mnemonic"><div class="mn-word">4 S</div><p>Moving findings out of the conversation: <b>S</b>cratchpad files, <b>S</b>ubagent delegation, phase <b>S</b>ummaries injected forward, <b>S</b>tate export + manifest. <code>/compact</code> is the odd one out: it shrinks, it does not save.</p></div>
+</section>
+
+<section class="ns">
+  <h3>5.5 Design human review workflows and confidence calibration</h3>
+  <ul class="hy">
+    <li><b>Aggregate accuracy masks segment failure</b> (e.g. <span class="kn">97%</span> overall). Arithmetic: a class at <span class="kn">4%</span> of volume running at <span class="kn">40%</span> adds only 0.04 × 0.60 = 2.4 points of error; the rest at 99.4% still reads 97%.</li>
+    <li><b>Precondition</b>: analyse accuracy <b>by document type AND by field</b> to confirm every segment performs before reducing human review. Not after. A field (e.g. <code>po_reference</code>) can be weak inside an otherwise strong document type.</li>
+    <li><b>Stratified random sampling</b>: fixed number per stratum, <b>not proportional</b>, so small classes stay observable. Jobs: measure <b>error rates in high-confidence extractions</b>; detect <b>novel error patterns</b> (so it is <b>ongoing</b>). Simple 10% random gives a 4% class only 0.4% of capacity.</li>
+    <li><b>Field-level confidence scores calibrated on a labeled validation set</b>: bucket predictions by reported confidence, measure actual accuracy per bucket. Uncalibrated, 0.9 might mean 99% or 70%; calibrated, it is a claim with a measured error rate.</li>
+    <li><b>Two-sided rule</b>: confidence as a <b>suppression / auto-approve gate</b> with nothing else looking = <b>illegitimate</b>; confidence as a <b>routing / ordering signal</b> = <b>legitimate</b>. Discriminator: <b>does anything get thrown away?</b></li>
+    <li>Route to humans: <b>low calibrated confidence</b> and <b>ambiguous or contradictory source documents</b> (a property of the source, the sturdier signal). Goal: <b>prioritise limited reviewer capacity</b>, not maximise review.</li>
+    <li>Scenario 5 (code review): hiding low-confidence findings or requiring 2-of-3 pass agreement are suppression gates; <b>order</b> by confidence and <b>label</b> single-pass findings instead.</li>
+  </ul>
+  <figure class="dg"><figcaption>Human-review routing with calibration and stratified sampling</figcaption>
+    <div class="tree">
+      <div class="node root">Extraction (field-level, calibrated confidence)</div>
+      <div class="children">
+        <div class="tree"><div class="node">Source ambiguous / contradictory?</div><div class="children"><div class="node">Human review: priority</div></div></div>
+        <div class="tree"><div class="node">Calibrated confidence below threshold?</div><div class="children"><div class="node">Human review: queue ordered by score</div></div></div>
+        <div class="tree"><div class="node">High confidence</div><div class="children"><div class="node">Auto-accept</div><div class="node">Stratified random sample → human review, forever (error rates + novel patterns)</div></div></div>
+      </div>
+    </div>
+  </figure>
+  <p><b>How it's tested → pick</b> segment by type and field before reducing review, then calibrated routing + stratified sampling. <b>Not</b> enlarging the validation set (same uninformative aggregate, D10), auto-approving above an uncalibrated 0.9 (D3), a schema-validation retry loop then cutting review (schema-valid ≠ correct: a handwritten 7 read as 1 passes, D4), staying at 100% until the aggregate rises (D9), or a separate quality-scoring model / ensemble (D2).</p>
+  <div class="trap"><p><b>Same mechanism, opposite keys.</b> "Order the review queue by confidence" is correct; "discard / auto-approve by confidence" is wrong. Memorise the discriminator (does anything get thrown away?), not a verdict on confidence. And "simple random 10% sample" sounds fine until the stem names a small class.</p></div>
+  <div class="mnemonic"><div class="mn-word">QUEUE, NOT BIN</div><p>Confidence picks the <b>queue</b>, never the <b>bin</b>. Plus <b>"Slice before you slash"</b>: slice accuracy by type × field before you slash human review.</p></div>
+</section>
+
+<section class="ns">
+  <h3>5.6 Preserve information provenance and handle uncertainty in multi-source synthesis</h3>
+  <ul class="hy">
+    <li><b>Attribution dies at summarisation</b>: "according to Wrenfield Analytics, Nov 2023" becomes "share reached 24.5%". The finding survives, the <b>claim-source mapping</b> does not, and it cannot be rebuilt downstream.</li>
+    <li>Fix (same move as case facts): subagents emit <b>structured claim-source mappings</b> (document name, URL, relevant excerpt, dates, methodology note, source's own characterisation) that downstream agents <b>preserve and merge</b>, never regenerate. Make the fields <b>required</b> in the schema.</li>
+    <li><b>Conflicting statistics from credible sources</b>: <b>annotate the conflict with source attribution</b>; do not arbitrarily select one value. Document analysis completes with both values included and annotated; the <b>coordinator decides</b> reconciliation before synthesis.</li>
+    <li><b>Credibility (or recency) as tiebreaker</b> is still selection: it discards, and swaps a publisher's general reputation for the specific question (P8).</li>
+    <li><b>Temporal data</b>: require <b>publication and data-collection dates</b> in structured output so temporal differences aren't read as contradictions. 22% (2021) and 24.5% (2023) describe <b>growth</b>, not conflict. Collection period decides what a number describes (2023 report, 2021 data).</li>
+    <li><b>Merge correctly</b>: same claim from two documents = <b>one claim, union of sources</b> (corroboration is a finding). Different values for one metric are <b>not</b> the same claim; collapsing them is selection by another route.</li>
+    <li>Report sections: <b>well-established</b> vs <b>contested</b> findings (plus coverage, from 5.3), preserving <b>original characterisations and methodological context</b> ("preliminary, 40-firm survey" must not become "industry data shows").</li>
+    <li><b>Render by content type</b>: financial data → <b>tables</b>, news → <b>prose</b>, technical findings → <b>structured lists</b>; not one uniform format.</li>
+  </ul>
+  <figure class="dg"><figcaption>Provenance chain: claim → source → date, carried as one object</figcaption>
+    <div class="flow">
+      <div class="step"><b>Claim</b><br>"EU share 24.5%" + value, unit, region</div>
+      <div class="step"><b>Source</b><br>document, URL, verbatim excerpt</div>
+      <div class="step"><b>Dates</b><br>publication date + data-collection period</div>
+      <div class="step"><b>Warrant</b><br>methodology note, source's own characterisation</div>
+      <div class="step"><b>Synthesis merges</b><br>never regenerates, never drops</div>
+    </div>
+  </figure>
+  <figure class="dg"><figcaption>Merge outcomes: conflicts kept and labelled</figcaption>
+    <div class="tree">
+      <div class="node root">Two findings on one metric</div>
+      <div class="children">
+        <div class="tree"><div class="node">Values agree</div><div class="children"><div class="node">One claim, all sources listed → well-established</div></div></div>
+        <div class="tree"><div class="node">Values differ, dates differ</div><div class="children"><div class="node">Trend: both retained with dates</div></div></div>
+        <div class="tree"><div class="node">Values differ, dates align</div><div class="children"><div class="node">Annotated conflict, both attributed → contested; resolution deferred to coordinator</div></div></div>
+      </div>
+    </div>
+  </figure>
+  <p><b>How it's tested → pick</b> structured claim-source mappings with dates, both values retained and attributed, established/contested sections, content-appropriate rendering. <b>Not</b> pick by credibility or recency (D3/D8), "instruct the synthesiser to note disagreements" (D1, and without dates it flags a conflict that doesn't exist), re-query until values agree (D2), a citation-checking pass at the end (D13, mapping already destroyed upstream), dropping excerpts to save tokens (D8).</p>
+  <div class="trap"><p><b>"Prefer the more recently published value"</b> looks smarter than credibility ranking and may even pick the better number, but it still discards the older data point and the trend. If the stem gives dates (or lets you infer different periods), the "conflict" is not a conflict.</p></div>
+  <div class="mnemonic"><div class="mn-word">KEEP · LABEL · DATE</div><p>On conflicting figures: <b>Keep</b> both, <b>Label</b> each with its source, <b>Date</b> each (publication + collection). Then let the coordinator decide. Picking a winner is never the key.</p></div>
+</section>
+
+<section class="ns">
+  <h3>Decision cheat-table</h3>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>If the scenario says…</th><th>Pick…</th><th>Not…</th></tr></thead>
+    <tbody>
+      <tr><td>Agent quotes amounts/dates vaguely after summarisation; transcript fits window</td><td>Persistent case-facts block from backend state, outside summarised history</td><td>Preserve-numbers instruction; higher threshold; bigger window</td></tr>
+      <tr><td>Middle reports dropped from synthesis; ends fine</td><td>Key-findings summary first + explicit section headers</td><td>Reorder; "read carefully"; more context</td></tr>
+      <tr><td>Budget burns fast; 40-field tool payloads</td><td>Trim to decision-relevant fields before they enter context</td><td>Compact more often; ignore-fields instruction</td></tr>
+      <tr><td>Customer: "put me through to someone"</td><td>Escalate immediately, structured handoff</td><td>Resolve first, then offer a human</td></tr>
+      <tr><td>Angry customer, covered return</td><td>Acknowledge, resolve; escalate only on reiteration</td><td>Sentiment-triggered escalation</td></tr>
+      <tr><td>Competitor price-match request; policy covers own site only</td><td>Escalate: policy gap</td><td>Extend policy by analogy</td></tr>
+      <tr><td>Lookup returns several customers/vendors</td><td>Ask for / read an additional identifier</td><td>Most-recent heuristic; escalate all</td></tr>
+      <tr><td>Escalation rate off target, wrong cases escalated</td><td>Explicit criteria + contrastive few-shot examples</td><td>Confidence cutoff; classifier; tuned sentiment</td></tr>
+      <tr><td>Subagent timeout returns empty "ok"; report silently missing section</td><td>Structured error: type, attempted, partials, alternatives</td><td>Generic "unavailable"; terminate; end-stage check</td></tr>
+      <tr><td>Session drifts to "typical patterns", contradicts itself</td><td>Scratchpad file + subagent delegation</td><td><code>/clear</code>; scheduled <code>/compact</code>; bigger window</td></tr>
+      <tr><td>Multi-agent run crashes, restarts from zero</td><td>State exports + coordinator manifest loaded on resume</td><td><code>--resume</code>; shorter runs; auto full re-run</td></tr>
+      <tr><td>97% overall, proposal to cut review; small class named</td><td>Accuracy by doc type × field first; stratified sampling</td><td>Bigger validation set; auto-approve on raw confidence</td></tr>
+      <tr><td>Two credible sources, different figures</td><td>Keep both, attributed, with publication + collection dates</td><td>Pick by credibility or recency; re-query</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="ns">
+  <h3>Last-minute checklist</h3>
+  <ul class="hy">
+    <li>Messages API is stateless: resend full history; roles alternate.</li>
+    <li>Case facts live <b>outside</b> the summary and are rebuilt from authoritative state each turn.</li>
+    <li>Lost in the middle → findings summary at the top + section headers, not reordering.</li>
+    <li>Trim tool output before it becomes tokens; keep any decision-relevant field.</li>
+    <li>Escalate on <b>Human asked · Policy gap · Stuck</b>; never on sentiment, difficulty or self-confidence.</li>
+    <li>Explicit human request: escalate before investigating. Frustration: resolve, escalate on reiteration.</li>
+    <li>Multiple matches → additional identifier; it is not an escalation.</li>
+    <li>Error envelope = type, attempted, partials, alternatives; retry transient errors locally first.</li>
+    <li>Empty-as-success lies, terminate-on-one dies, generic status blinds. Annotate coverage gaps.</li>
+    <li>Valid empty result is a finding; don't retry it.</li>
+    <li>Drift to "typical patterns" → scratchpad + delegation; crash → state export + manifest.</li>
+    <li><code>/compact</code> manages volume, not findings.</li>
+    <li>Slice accuracy by type × field before cutting review; stratified sampling forever; calibrate confidence on labeled data.</li>
+    <li>Confidence orders the queue, never discards. Conflicts: keep, label, date; render by content type.</li>
+  </ul>
+</section>

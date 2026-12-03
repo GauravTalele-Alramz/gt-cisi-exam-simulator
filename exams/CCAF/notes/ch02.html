@@ -1,0 +1,341 @@
+<div class="numgrid">
+  <div class="n"><b>18%</b><span>exam weight, about 11 of 60 items</span></div>
+  <div class="n"><b>5</b><span>task statements (2.1 – 2.5)</span></div>
+  <div class="n"><b>18 vs 4–5</b><span>too many tools vs the right-sized tool set</span></div>
+  <div class="n"><b>3</b><span>tool_choice modes: auto, any, forced tool</span></div>
+  <div class="n"><b>4</b><span>error categories: transient, validation, business, permission</span></div>
+  <div class="n"><b>isError</b><span>MCP flag that marks a tool result as a failure</span></div>
+  <div class="n"><b>2 scopes</b><span>.mcp.json (project) vs ~/.claude.json (user)</span></div>
+  <div class="n"><b>${VAR}</b><span>env-variable expansion keeps secrets out of .mcp.json</span></div>
+  <div class="n"><b>3</b><span>MCP primitives: tools, resources, prompts</span></div>
+  <div class="n"><b>6</b><span>built-in tools: Read, Write, Edit, Bash, Grep, Glob</span></div>
+</div>
+
+<section class="ns">
+  <h3>2.1 Design effective tool interfaces with clear descriptions and boundaries</h3>
+  <ul class="hy">
+    <li><b>Tool descriptions are THE primary mechanism</b> the model uses to pick a tool (not just one mechanism). Minimal descriptions give <b>unreliable selection among similar tools</b>.</li>
+    <li>A tool object has <b>3 parts</b>: <b>name</b> (an identifier that carries meaning), <b>description</b> (prose, NOT part of the schema) and <b>input_schema</b> (the only JSON Schema part). Schema converters give you types and required fields, never descriptions.</li>
+    <li>What a description must carry, per the guide: <b>input formats, example queries, edge cases, boundary explanations</b> ("use this rather than X when…").</li>
+    <li>Working heuristic (common practice, not guide text): <span class="kn">3–4 sentences</span> covering what it does, when to use it and what it returns, <b>and the same for each argument</b>. The skipped per-argument half causes "right tool, wrong values".</li>
+    <li>Descriptions are judged <b>relative to each other</b>. Each can be fine alone and the pair still fails. Guide example: <b>analyze_content vs analyze_document</b> with near-identical descriptions.</li>
+    <li><b>System prompt wording affects selection.</b> Keyword-sensitive instructions create unintended tool associations. "Always start by reviewing the customer's <b>order</b> history" pulls the model toward <b>lookup_order</b>, even when the descriptions are perfect.</li>
+    <li>Rich description example: <b>boundary</b> ("use get_customer instead when you only have an email"), <b>format + example</b> ("ORD-40318827" stops invented IDs), <b>edge case</b> ("returns not_found, not an empty result").</li>
+    <li><b>Split</b> tells: one generic tool, a <b>free-text instruction argument</b> and a <b>single string return</b>. = no output contract. Split analyze_document into <b>extract_data_points</b>, <b>summarize_content</b>, <b>verify_claim_against_source</b>.</li>
+    <li><b>Rename</b> when the name is the source of ambiguity: analyze_content becomes <b>extract_web_results</b>. A self-limiting name outlasts description edits.</li>
+  </ul>
+  <p><b>How it's tested →</b> pick the edit to the artifact the stem points at, and the cheapest one first (describe, then rename/split, then consolidate). Not: few-shot routing examples, a keyword routing layer or classifier, downstream normalisation, or the server silently "fixing" bad input. Clauses like "descriptions confirmed clear" or "96% correct selection" are eliminations done for you.</p>
+
+  <figure class="dg"><figcaption>Figure 2.1: Tool-misrouting diagnosis flowchart</figcaption>
+    <svg viewBox="0 0 720 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tool misrouting diagnosis">
+      <defs><marker id="c02-arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="s-line"/></marker></defs>
+      <rect x="20" y="10" width="330" height="40" rx="8" class="s-box2"/>
+      <text x="185" y="35" text-anchor="middle" class="s-text inv">Symptom: tool misuse at a measured rate</text>
+      <rect x="20" y="75" width="330" height="56" rx="8" class="s-box"/>
+      <text x="32" y="98" class="s-text">1. Wrong tool between similar tools,</text>
+      <text x="32" y="118" class="s-text">descriptions thin or overlapping?</text>
+      <rect x="400" y="75" width="300" height="56" rx="8" class="s-accent"/>
+      <text x="412" y="98" class="s-text">Rewrite descriptions: formats, examples,</text>
+      <text x="412" y="118" class="s-text">edge cases, "use X instead when…"</text>
+      <rect x="20" y="156" width="330" height="56" rx="8" class="s-box"/>
+      <text x="32" y="179" class="s-text">2. Name itself ambiguous, or one generic</text>
+      <text x="32" y="199" class="s-text">tool whose output shape varies?</text>
+      <rect x="400" y="156" width="300" height="56" rx="8" class="s-accent"/>
+      <text x="412" y="179" class="s-text">Rename (→ extract_web_results) or</text>
+      <text x="412" y="199" class="s-text">Split (→ 3 tools with own contracts)</text>
+      <rect x="20" y="237" width="330" height="56" rx="8" class="s-box"/>
+      <text x="32" y="260" class="s-text">3. Descriptions confirmed clear,</text>
+      <text x="32" y="280" class="s-text">routing still skews?</text>
+      <rect x="400" y="237" width="300" height="56" rx="8" class="s-accent"/>
+      <text x="412" y="260" class="s-text">Reword the system-prompt keyword</text>
+      <text x="412" y="280" class="s-text">("order history" pulls lookup_order)</text>
+      <rect x="20" y="318" width="330" height="56" rx="8" class="s-box"/>
+      <text x="32" y="341" class="s-text">4. Right tool picked, but argument</text>
+      <text x="32" y="361" class="s-text">values malformed?</text>
+      <rect x="400" y="318" width="300" height="56" rx="8" class="s-accent"/>
+      <text x="412" y="341" class="s-text">Describe each input_schema property</text>
+      <text x="412" y="361" class="s-text">(accepted form + example value)</text>
+      <rect x="20" y="399" width="330" height="56" rx="8" class="s-box"/>
+      <text x="32" y="422" class="s-text">5. MCP tool ignored, agent keeps</text>
+      <text x="32" y="442" class="s-text">using built-in Grep?</text>
+      <rect x="400" y="399" width="300" height="56" rx="8" class="s-accent"/>
+      <text x="412" y="422" class="s-text">Enrich the MCP tool description</text>
+      <text x="412" y="442" class="s-text">(do NOT remove Grep)</text>
+      <path d="M185,50 L185,73" class="s-line" marker-end="url(#c02-arr1)"/>
+      <path d="M185,131 L185,154" class="s-line" marker-end="url(#c02-arr1)"/>
+      <path d="M185,212 L185,235" class="s-line" marker-end="url(#c02-arr1)"/>
+      <path d="M185,293 L185,316" class="s-line" marker-end="url(#c02-arr1)"/>
+      <path d="M185,374 L185,397" class="s-line" marker-end="url(#c02-arr1)"/>
+      <path d="M350,103 L398,103" class="s-line" marker-end="url(#c02-arr1)"/>
+      <path d="M350,184 L398,184" class="s-line" marker-end="url(#c02-arr1)"/>
+      <path d="M350,265 L398,265" class="s-line" marker-end="url(#c02-arr1)"/>
+      <path d="M350,346 L398,346" class="s-line" marker-end="url(#c02-arr1)"/>
+      <path d="M350,427 L398,427" class="s-line" marker-end="url(#c02-arr1)"/>
+      <text x="360" y="96" class="s-text">yes</text>
+      <text x="192" y="148" class="s-text">no</text>
+    </svg>
+  </figure>
+
+  <div class="mnemonic"><div class="mn-word">D-R-S-S</div><p><b>D</b>escribe → <b>R</b>ename → <b>S</b>plit → <b>S</b>ystem prompt. Start on the lowest rung. Move up only when the stem clears the rung below ("descriptions already clear" sends you to the System prompt).</p></div>
+
+  <div class="trap"><p><b>Few-shot routing examples vs fixing the description.</b> Few-shot is right for many TS 4.2 items, which makes it the most tempting wrong answer here. It teaches the model to work around an artifact that is still faulty. If the description is the faulty artifact, edit the description. Likewise, "expand the tool description" is wrong when 96% selection is already fine and only the argument values fail (D4: fixes a different problem).</p></div>
+</section>
+
+<section class="ns">
+  <h3>2.2 Implement structured error responses for MCP tools</h3>
+  <ul class="hy">
+    <li><b>MCP isError flag</b> marks a tool call as failed (Messages API layer: tool_result with <b>is_error</b>). Category, retryability and message travel <b>inside the content</b>.</li>
+    <li><b>Uniform errors ("Operation failed") stop the agent from choosing the right recovery.</b> An agent makes 3 decisions after a failure: <b>retry? try something else? what do I tell the person?</b> A generic error answers none of them.</li>
+    <li>Results of a generic error: it <b>retries policy failures</b> that can never succeed, <b>gives up on transient</b> failures, and <b>invents customer wording</b> ("please try again later" for a refund-limit refusal, which is actively wrong).</li>
+    <li>Payload fields: <b>errorCategory</b>, <b>isRetryable</b> (a boolean, so retryability is never inferred from prose), a human-readable <b>message</b>, and for business refusals a <b>customer-safe explanation</b> written by you (customerMessage) plus <b>alternatives</b>.</li>
+    <li>Field casing is yours; only <b>isError</b> is protocol-reserved. Returning raw <b>str(e)</b> is the <b>baseline, not the target</b> (unstructured, not customer-safe).</li>
+    <li><b>Local recovery first:</b> a subagent fixes transient failures itself (retry, backoff, alternate endpoint). It passes upward <b>only what it could not resolve</b>, together with <b>partial results</b> and <b>what was attempted</b> (query, retries, alternatives).</li>
+    <li><b>Access failure ≠ valid empty result.</b> Empty result = the query ran and found nothing, which is a <b>success</b>. Access failure = the query never ran and the answer is unknown, which is an <b>error</b> (isError, transient, retryable). Merging them into {"results": []} makes the system <b>claim an absence it never checked</b>, and it re-runs empty searches that are genuinely empty.</li>
+    <li>The coordinator then <b>annotates a coverage gap</b> instead of publishing an incomplete report silently; one 503 does not justify aborting the run (D9).</li>
+    <li>Retry <b>side-effecting calls</b> (process_refund) only with deduplication.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Category</th><th>Examples</th><th>Retryable?</th><th>Agent action</th><th>Customer hears</th></tr></thead>
+    <tbody>
+      <tr><td><b>transient</b></td><td>timeout, 503, connection reset, rate limit</td><td>Yes, with backoff</td><td>Retry locally; escalate only when retries run out</td><td>Nothing (recovery is invisible)</td></tr>
+      <tr><td><b>validation</b></td><td>malformed ID, out-of-range value, missing field</td><td>Yes, after fixing the arguments</td><td>Correct the call, re-issue once</td><td>Nothing, unless the bad value came from them</td></tr>
+      <tr><td><b>business</b></td><td>over refund limit, outside return window</td><td>No</td><td>Stop; explain; offer the alternative path</td><td>Your specific customer-safe explanation</td></tr>
+      <tr><td><b>permission</b></td><td>caller lacks scope, resource not visible</td><td>No</td><td>Stop; route to someone with authority</td><td>Honest "can't do that from here" + escalation</td></tr>
+    </tbody>
+  </table>
+
+  <figure class="dg"><figcaption>Figure 2.2: Error category → agent action map</figcaption>
+    <svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Error category to agent action">
+      <defs><marker id="c02-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="s-line"/></marker></defs>
+      <rect x="110" y="10" width="500" height="52" rx="8" class="s-box2"/>
+      <text x="360" y="32" text-anchor="middle" class="s-text inv">Tool call failed → result isError: true</text>
+      <text x="360" y="52" text-anchor="middle" class="s-text inv">{ errorCategory, isRetryable, message, customerMessage }</text>
+      <path d="M360,62 L360,80 L92,80 L92,98" class="s-line" marker-end="url(#c02-arr2)"/>
+      <path d="M360,80 L270,80 L270,98" class="s-line" marker-end="url(#c02-arr2)"/>
+      <path d="M360,80 L450,80 L450,98" class="s-line" marker-end="url(#c02-arr2)"/>
+      <path d="M360,80 L628,80 L628,98" class="s-line" marker-end="url(#c02-arr2)"/>
+      <rect x="10" y="100" width="165" height="44" rx="8" class="s-box"/>
+      <text x="92" y="127" text-anchor="middle" class="s-text">transient</text>
+      <rect x="188" y="100" width="165" height="44" rx="8" class="s-box"/>
+      <text x="270" y="127" text-anchor="middle" class="s-text">validation</text>
+      <rect x="367" y="100" width="165" height="44" rx="8" class="s-box"/>
+      <text x="450" y="127" text-anchor="middle" class="s-text">business</text>
+      <rect x="545" y="100" width="165" height="44" rx="8" class="s-box"/>
+      <text x="628" y="127" text-anchor="middle" class="s-text">permission</text>
+      <text x="92" y="166" text-anchor="middle" class="s-text">isRetryable: true</text>
+      <text x="270" y="166" text-anchor="middle" class="s-text">retry after fixing args</text>
+      <text x="450" y="166" text-anchor="middle" class="s-text">isRetryable: false</text>
+      <text x="628" y="166" text-anchor="middle" class="s-text">isRetryable: false</text>
+      <rect x="10" y="180" width="165" height="96" rx="8" class="s-accent"/>
+      <text x="20" y="203" class="s-text">Retry locally with</text>
+      <text x="20" y="223" class="s-text">backoff; propagate</text>
+      <text x="20" y="243" class="s-text">only if exhausted</text>
+      <text x="20" y="263" class="s-text">(+ partial results)</text>
+      <rect x="188" y="180" width="165" height="96" rx="8" class="s-accent"/>
+      <text x="198" y="203" class="s-text">Correct the call,</text>
+      <text x="198" y="223" class="s-text">re-issue once;</text>
+      <text x="198" y="243" class="s-text">never retry it</text>
+      <text x="198" y="263" class="s-text">unchanged</text>
+      <rect x="367" y="180" width="165" height="96" rx="8" class="s-accent"/>
+      <text x="377" y="203" class="s-text">Stop; give the</text>
+      <text x="377" y="223" class="s-text">customer-safe reason;</text>
+      <text x="377" y="243" class="s-text">offer alternative</text>
+      <text x="377" y="263" class="s-text">(or escalate)</text>
+      <rect x="545" y="180" width="165" height="96" rx="8" class="s-accent"/>
+      <text x="555" y="203" class="s-text">Stop; route to a</text>
+      <text x="555" y="223" class="s-text">human / agent with</text>
+      <text x="555" y="243" class="s-text">authority; say so</text>
+      <text x="555" y="263" class="s-text">honestly</text>
+      <rect x="10" y="300" width="700" height="66" rx="8" class="s-box"/>
+      <text x="360" y="325" text-anchor="middle" class="s-text">Query RAN and matched nothing → NOT an error: success, results: [], queryExecuted: true</text>
+      <text x="360" y="350" text-anchor="middle" class="s-text">Query DID NOT run (host down, credential expired) → isError, transient, retryable</text>
+    </svg>
+  </figure>
+
+  <p><b>How it's tested →</b> a stem gives a failure mix (e.g. 61% timeouts, 39% policy) and one uniform behaviour (retry everything 3 times). Pick: <b>structured metadata at the tool boundary</b>. Not: raising the retry cap or adding backoff (D17), a diagnostic lookup tool after the failure (D2: the failing call already had the information), a prompt rule "never retry policy failures" (D1: the agent cannot recognise one), or raw backend codes.</p>
+
+  <div class="mnemonic"><div class="mn-word">TV retries, BP stops</div><p><b>T</b>ransient and <b>V</b>alidation can be re-run (TV, watch it again; V only after fixing the arguments). <b>B</b>usiness and <b>P</b>ermission mean stop (BP is high, stop now): explain or escalate.</p></div>
+
+  <div class="trap"><p><b>Empty-as-success for an access failure (D8).</b> Returning {"results": []} marked successful when the archive returned 503 does more than lose information. It states something false: "we looked and there's nothing". In guide sample Q8 this is the worst option. The inverse (retrying genuine zero-matches) is also wrong.</p></div>
+</section>
+
+<section class="ns">
+  <h3>2.3 Distribute tools appropriately across agents and configure tool choice</h3>
+  <ul class="hy">
+    <li><b>Too many tools degrade selection reliability</b> because they raise decision complexity. Guide figure: <span class="kn">18 tools</span> instead of <span class="kn">4–5</span>.</li>
+    <li><b>Agents with tools outside their specialisation tend to misuse them</b>, e.g. a <b>synthesis agent attempting web searches</b>. The reliable way to prevent a behaviour is <b>not to make it available</b>.</li>
+    <li><b>Scoped tool access:</b> only the tools the role needs, plus <b>limited cross-role tools for specific high-frequency needs</b>.</li>
+    <li><b>Scope the common case, route the exception.</b> When a frequency split shows (guide sample Q9: 85% simple, 15% complex), give the agent a <b>narrow tool for the simple majority</b> (e.g. verify_claim_against_source for synthesis) and send the complex minority <b>through the coordinator</b>.</li>
+    <li><b>Constrain rather than remove:</b> replace a generic tool with a constrained one. <b>fetch_url → load_document</b> validates that the URL is an approved document endpoint, rejects everything else with a structured validation error and returns parsed content.</li>
+    <li><b>Forced selection is per request.</b> Force extract_metadata on turn 1, then use <b>"auto"</b> on follow-up turns once its output is in the transcript. This guarantees order <b>without merging tools</b> into one.</li>
+    <li>Forcing a named tool on <b>every</b> request removes the model's ability to give a <b>final text answer</b>. The setting does <b>not persist</b> across the conversation.</li>
+    <li>If the system prompt <b>already mandates the order</b> and it still fails (e.g. 27%, or about 3%), the advisory approach has been tried. Prompt instructions keep a non-zero failure rate, so use tool_choice.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>tool_choice</th><th>Guarantees</th><th>Does NOT guarantee</th><th>Use when</th></tr></thead>
+    <tbody>
+      <tr><td><b>"auto"</b> (default)</td><td>Nothing: the model may call a tool or reply in text</td><td>Any tool call at all</td><td>Tool use is optional; follow-up turns after a forced first call</td></tr>
+      <tr><td><b>"any"</b></td><td>The model calls <b>some</b> tool (no prose-only reply)</td><td>Which tool</td><td>A structured payload is required; several schemas, type unknown until read (sample Q54)</td></tr>
+      <tr><td><b>{"type": "tool", "name": "extract_metadata"}</b></td><td>The model calls <b>that</b> tool</td><td>Anything beyond this request</td><td>A prerequisite must run first (ordering)</td></tr>
+    </tbody>
+  </table>
+  <p>Forced form = an <b>object with two keys</b>, not a bare tool-name string (bare strings are an SDK-wrapper convention).</p>
+
+  <figure class="dg"><figcaption>Figure 2.3: Force first, then release (pipeline ordering)</figcaption>
+    <ol class="timeline">
+      <li><span class="t">Turn 1</span> tool_choice = {"type": "tool", "name": "extract_metadata"}: the prerequisite is guaranteed to run.</li>
+      <li><span class="t">Between</span> Append the assistant message and the tool_result; the vendor ID is now in the transcript.</li>
+      <li><span class="t">Turn 2+</span> tool_choice = "auto": the model chooses enrich_vendor or validate_totals, or skips enrichment (only about 40% of documents need it).</li>
+    </ol>
+  </figure>
+
+  <p><b>How it's tested →</b> Shape 1: a subagent uses a capability outside its role, and its own tools are cleared → <b>restrict the tool set</b>. Shape 2: ordering or "must call a tool" → <b>which tool = forced</b>, <b>any tool at all = "any"</b>. Not: "instruct it not to search" (D1), "any" when the wrong tool is the problem (D16), stripping bad output afterwards (D13), merging into one fixed-order tool (D11), or a routing layer (D2).</p>
+
+  <div class="mnemonic"><div class="mn-word">May · Some · This</div><p><b>auto</b> = it <b>may</b> call a tool. <b>any</b> = it calls <b>some</b> tool. <b>forced</b> = it calls <b>this</b> tool, on this request only. If the problem is "which tool", "any" changes nothing, because calling the wrong tool already satisfies it.</p></div>
+
+  <div class="trap"><p><b>"any" vs forced (D16, right mechanism for the wrong symptom).</b> The option describes tool_choice correctly but aims it at the wrong problem. If enrich_vendor is called before extract_metadata, "any" is still satisfied, so nothing changes. Sample Q7 also has "auto guarantees at least one tool call" (false) and "forced selection applies for the rest of the conversation" (false: it is set per request).</p></div>
+</section>
+
+<section class="ns">
+  <h3>2.4 Integrate MCP servers into Claude Code and agent workflows</h3>
+  <ul class="hy">
+    <li><b>MCP resources</b> expose <b>content catalogs</b> (issue summaries, documentation hierarchies, database schemas) to <b>reduce exploratory tool calls</b>. The content is inserted into the prompt ahead of time, so the model has it without asking.</li>
+    <li>Design rule: <b>one resource per distinct read operation</b>. Canonical pair: <b>direct</b> catalog (services://catalog) + <b>templated</b> detail (services://catalog/{service_name}). The {param} in the URI becomes the handler's argument name.</li>
+    <li><b>MIME types are client hints</b>; <b>direct and templated resources are listed separately</b>.</li>
+    <li>Resource tell: data that is <b>small, stable and needed on almost every request</b>, plus a quantified discovery cost (e.g. 4.2 calls before real work).</li>
+    <li><b>Scoping:</b> <b>project-level .mcp.json</b> (committed) for <b>shared team tooling</b>; every teammate and CI get it through version control. <b>User-level ~/.claude.json</b> (not committed) for <b>personal or experimental</b> servers.</li>
+    <li><b>${VAR} environment-variable expansion</b> in .mcp.json: you commit the shape of the config and each environment supplies its own token. Never embed a personal token.</li>
+    <li><b>Tools from all configured servers are discovered at connection and available at the same time.</b> There is no per-request server selection and no "activate" step. 5 servers × 8 tools = 40 tools, so the TS 2.3 tool-count discipline applies. Only add servers your workflows need.</li>
+    <li><b>Agent keeps preferring built-in Grep over a capable MCP tool</b> → the MCP description is thin. Enrich it (capabilities, inputs, outputs, when it beats built-in search). Do not remove Grep. Do not just add "prefer search_code" to CLAUDE.md.</li>
+    <li><b>Prefer existing community MCP servers for standard integrations</b> (issue tracker, etc.). Keep <b>custom servers for team-specific workflows</b>; a custom server for a standard system is code you now own and maintain.</li>
+    <li>Out of scope: hosting, transports, ports, MCP Inspector. Older CLI-add material is not what the guide tests.</li>
+  </ul>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>Primitive</th><th>Controlled by</th><th>Meaning</th><th>Use it when</th></tr></thead>
+    <tbody>
+      <tr><td><b>Tool</b></td><td>The model</td><td>Model decides to invoke it mid-reasoning</td><td>Adding a capability the model should choose to use</td></tr>
+      <tr><td><b>Resource</b></td><td>The application (host)</td><td>Host includes it before the model reasons</td><td>Data the model should <b>have</b>, not fetch (catalogs, schemas)</td></tr>
+      <tr><td><b>Prompt</b></td><td>The user</td><td>User invokes it deliberately</td><td>A pre-written, pre-tested workflow a person starts</td></tr>
+    </tbody>
+  </table>
+
+  <figure class="dg"><figcaption>Figure 2.4: MCP architecture and configuration scopes</figcaption>
+    <svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MCP architecture and config scopes">
+      <defs><marker id="c02-arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="s-line"/></marker></defs>
+      <rect x="10" y="20" width="220" height="110" rx="8" class="s-accent"/>
+      <text x="20" y="43" class="s-text">PROJECT: .mcp.json</text>
+      <text x="20" y="65" class="s-text">committed to the repo</text>
+      <text x="20" y="87" class="s-text">team + CI get it on clone</text>
+      <text x="20" y="109" class="s-text">secrets as ${TOKEN}</text>
+      <rect x="10" y="160" width="220" height="110" rx="8" class="s-box"/>
+      <text x="20" y="183" class="s-text">USER: ~/.claude.json</text>
+      <text x="20" y="205" class="s-text">one machine, not committed</text>
+      <text x="20" y="227" class="s-text">personal / experimental</text>
+      <text x="20" y="249" class="s-text">nobody else affected</text>
+      <rect x="275" y="95" width="160" height="100" rx="8" class="s-box2"/>
+      <text x="355" y="128" text-anchor="middle" class="s-text inv">Host: Claude Code</text>
+      <text x="355" y="150" text-anchor="middle" class="s-text inv">/ Agent SDK agent</text>
+      <text x="355" y="172" text-anchor="middle" class="s-text inv">(MCP client)</text>
+      <path d="M230,75 L273,125" class="s-line" marker-end="url(#c02-arr3)"/>
+      <path d="M230,215 L273,170" class="s-line" marker-end="url(#c02-arr3)"/>
+      <rect x="480" y="20" width="230" height="120" rx="8" class="s-box"/>
+      <text x="490" y="43" class="s-text">MCP server A (e.g. issues)</text>
+      <text x="490" y="67" class="s-text">Tools → model-controlled</text>
+      <text x="490" y="91" class="s-text">Resources → app-controlled</text>
+      <text x="490" y="115" class="s-text">Prompts → user-controlled</text>
+      <rect x="480" y="160" width="230" height="110" rx="8" class="s-box"/>
+      <text x="490" y="183" class="s-text">MCP server B (e.g. code-intel)</text>
+      <text x="490" y="207" class="s-text">tools + resources</text>
+      <text x="490" y="231" class="s-text">(catalog + {id} template)</text>
+      <path d="M435,125 L478,85" class="s-line" marker-end="url(#c02-arr3)"/>
+      <path d="M435,165 L478,210" class="s-line" marker-end="url(#c02-arr3)"/>
+      <rect x="10" y="290" width="700" height="40" rx="8" class="s-box"/>
+      <text x="360" y="315" text-anchor="middle" class="s-text">All servers connect at startup; ALL their tools are available at once (watch the tool count)</text>
+    </svg>
+  </figure>
+
+  <p><b>How it's tested →</b> (1) Exploratory-call cost on small, stable data → <b>resource</b>; not caching (still pays the first call), not pasting the list into the system prompt (D18: goes stale), not a better description (D4: selection is not the problem). (2) "Works on the lead's machine, 3 of 5 teammates and CI lack it" → <b>move to project .mcp.json with ${VAR}</b>. (3) "Standard" system → <b>community server</b>.</p>
+
+  <div class="mnemonic"><div class="mn-word">Model Takes · App Gives · User Starts</div><p><b>T</b>ools: the model takes the decision to call. <b>R</b>esources: the app gives the content up front. <b>P</b>rompts: the user starts the workflow. Should the model decide whether to fetch it? Use a tool. Should it simply have it? Use a resource.</p></div>
+
+  <div class="trap"><p><b>Invented features (D5).</b> "mcpScope": "team", a "shared" scope value, a propagation flag or a per-request server selector look like real config and do not exist. The only scoping surface the guide names is .mcp.json (project), ~/.claude.json (user) and ${VAR} expansion.</p></div>
+  <div class="trap"><p><b>Built-in Grep preferred over the MCP tool.</b> Tempting fixes: remove or restrict Grep, lower the temperature, or add "prefer search_code" to CLAUDE.md. All are wrong. Make the MCP description clearly richer.</p></div>
+</section>
+
+<section class="ns">
+  <h3>2.5 Select and apply built-in tools (Read, Write, Edit, Bash, Grep, Glob) effectively</h3>
+  <ul class="hy">
+    <li><b>Grep searches file CONTENTS</b>: function callers, error strings, imports. Guide example: <b>finding all callers of a function → Grep</b>.</li>
+    <li><b>Glob matches file PATHS</b> by name or extension pattern. Guide example: <b>**/*.test.tsx → Glob</b>. It returns paths, not contents.</li>
+    <li><b>Read</b> = load one whole file. <b>Write</b> = create a file or replace it wholesale. <b>Edit</b> = targeted change at a <b>unique anchor string</b>. <b>Bash</b> = run things (tests, build, package manager).</li>
+    <li><b>Edit fails on non-unique text</b> (it refuses rather than guessing, which is a feature). The guide's named fallback is <b>Read + Write</b>: read the file, rebuild the full contents with only the target occurrence changed, write it back. It is reliable because it does not depend on any string being unique.</li>
+    <li>Expanding the anchor with surrounding lines often works but is <b>fragile</b>: neighbours may repeat or change. When the stem says "most <b>reliable</b>", that word decides it.</li>
+    <li><b>Bash grep -r / find / sed -i</b> all work, but they are wrong when a purpose-built tool exists. They bypass the tool layer, return unstructured output, and on a write path they are the least recoverable option.</li>
+    <li><b>Build understanding incrementally:</b> Grep for an entry point → Read that file → follow imports → trace the flow. Do <b>not</b> Glob everything and Read it all upfront; that exhausts context and the model drifts to "typical patterns".</li>
+    <li><b>Tracing usage across wrapper modules:</b> first <b>identify all exported names</b> of the wrappers, then <b>Grep each name</b>. Grepping only the original name silently under-reports (e.g. 22 found vs 41 actual).</li>
+    <li>Sharp edge: <b>wildcard re-exports</b> (export * from './formatting') add names that appear nowhere in the wrapper's text. Follow each to its target module and list its exports too. Also catch renames (export { formatCurrency as money }).</li>
+    <li>Cache example: <b>Glob</b> finds artifacts by path (*.pyc, dist/); <b>Grep</b> finds caching logic (cache.get().</li>
+  </ul>
+
+  <figure class="dg"><figcaption>Figure 2.5: Built-in tool picker</figcaption>
+    <div class="tree">
+      <div class="node root">What does the task need?</div>
+      <div class="children">
+        <div class="node"><b>Grep</b><br>find text INSIDE files<br>(callers, error string, import)</div>
+        <div class="node"><b>Glob</b><br>find files by NAME / path<br>(**/*.test.tsx, **/.env*)</div>
+        <div class="node"><b>Read</b><br>one specific file, fully<br>(follow its imports)</div>
+        <div class="node"><b>Edit</b><br>bounded change, UNIQUE anchor<br>non-unique → Read + Write</div>
+        <div class="node"><b>Write</b><br>new file or wholesale replace<br>(boilerplate)</div>
+        <div class="node"><b>Bash</b><br>RUN something<br>(tests, build, package manager)</div>
+      </div>
+    </div>
+  </figure>
+
+  <p><b>How it's tested →</b> content vs path (one word settles it); "Edit failed, now what?" → <b>Read + Write</b>; exploration strategy → <b>search-then-follow</b>. Not: Grep to count occurrences and then retry the same Edit (D16), expanding the anchor (D17), sed -i (D6), Glob-all + Read-all or a bigger context window (D10), or failing the build instead of reporting call sites (D9).</p>
+
+  <div class="mnemonic"><div class="mn-word">gREP reads, gLOB labels</div><p><b>Grep</b> REads inside files (contents). <b>Glob</b> looks at the LABELS on the outside (file names and paths). "Every file named *.test.tsx" = Glob. "Every file containing formatCurrency" = Grep.</p></div>
+  <div class="mnemonic"><div class="mn-word">Not unique? Read + Write</div><p>When Edit's anchor matches 7 places, don't stretch the anchor and don't sed. Read the whole file, change the one spot, Write it back. Aliases hide callers: list the Exports first (including export *), then Grep Each name.</p></div>
+
+  <div class="trap"><p><b>Grep vs Glob reversed</b> is the one recall-tier mistake this objective catches. "Glob for **/*currency*" to find usages is wrong: it matches file names and misses usages in other files.</p></div>
+</section>
+
+<section class="ns">
+  <h3>Decision cheat-table</h3>
+  <table class="table table-sm table-bordered">
+    <thead><tr><th>If the scenario says…</th><th>Pick…</th><th>Not…</th></tr></thead>
+    <tbody>
+      <tr><td>Two similar tools confused, minimal descriptions; "first step"</td><td>Expand and differentiate the descriptions</td><td>Few-shot, routing layer, consolidate tools</td></tr>
+      <tr><td>Descriptions confirmed clear; prompt says "review order history"</td><td>Reword the system-prompt keyword</td><td>Longer description; force get_customer every turn</td></tr>
+      <tr><td>96% right tool, 41% bad query values</td><td>Describe the input_schema property with examples</td><td>8-sentence tool description; server auto-translation</td></tr>
+      <tr><td>Generic tool, free-text instruction, output shape varies</td><td>Split into purpose-specific tools with contracts</td><td>Post-process the prose; better instruction description</td></tr>
+      <tr><td>Uniform "Operation failed"; agent retries policy errors</td><td>errorCategory + isRetryable + customer-safe message</td><td>Raise retries/backoff; diagnostic tool; prompt rule</td></tr>
+      <tr><td>{"results": []} for both 503 and no matches</td><td>Success-empty vs isError transient; propagate with attempted query</td><td>More retries on empties; pre-flight health check</td></tr>
+            <tr><td>Report agent web-searches; has all 19 tools</td><td>Restrict to role tools (4–5)</td><td>"Must not search" instruction; "any"; strip output</td></tr>
+      <tr><td>85% simple verifications, 15% complex</td><td>Scoped cross-role tool + coordinator for complex</td><td>Full toolset; everything via coordinator</td></tr>
+      <tr><td>Enrichment runs before metadata; prompt already says order</td><td>Forced tool on turn 1, then "auto"</td><td>"any"; merge tools; stronger prompt</td></tr>
+      <tr><td>Must return structured output; type unknown until read</td><td>tool_choice "any"</td><td>"auto"; force the most common type</td></tr>
+      <tr><td>Agent spends calls discovering a small, stable catalog</td><td>MCP resource (catalog + templated detail)</td><td>Cache; paste into system prompt; better description</td></tr>
+      <tr><td>Works for the lead; teammates and CI lack the tools</td><td>Project .mcp.json + ${TOKEN}</td><td>~/.claude.json + checklist; "mcpScope": "team"</td></tr>
+                  <tr><td>Edit anchor matches 7 places</td><td>Read + Write</td><td>Expand anchor; sed -i; Grep count + retry</td></tr>
+      <tr><td>All callers incl. through wrapper aliases</td><td>Enumerate exports (incl. export *), Grep each</td><td>Glob + Read all; broaden the regex</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="ns">
+  <h3>Last-minute checklist</h3>
+  <ul class="hy">
+    <li>Descriptions are <b>the</b> selection mechanism, read <b>relative to each other</b> and <b>together with the system prompt</b>.</li>
+    <li>Describe <b>formats, examples, edge cases, boundaries</b> (per property too); ladder <b>describe → rename / split → system prompt</b>.</li>
+    <li><b>isError</b> marks failure; payload = <b>errorCategory + isRetryable + human-readable/customer-safe message</b>.</li>
+    <li>Transient/validation retry (validation after fixing); <b>business/permission never retry</b>.</li>
+    <li><b>Empty result = success; access failure = error.</b> Never merge them.</li>
+    <li>Resolve transient failures locally; propagate <b>unresolved error + partial results + what was attempted</b>.</li>
+    <li><span class="kn">18 vs 4–5</span> tools; out-of-role tools get misused; <b>scope the common case, route the exception</b>.</li>
+    <li>tool_choice: <b>auto</b> may, <b>any</b> some, <b>{"type":"tool","name":…}</b> this one, <b>per request</b>; force first, then "auto".</li>
+    <li><b>Resources</b> (app-controlled) cut exploratory calls; <b>tools</b> = model; <b>prompts</b> = user.</li>
+    <li><b>.mcp.json</b> = project/team/CI (committed, ${VAR}); <b>~/.claude.json</b> = user/personal.</li>
+    <li>All servers' tools are available at once; prefer <b>community servers</b> for standard integrations.</li>
+    <li><b>Grep = contents, Glob = paths</b>; Edit non-unique → <b>Read + Write</b>; explore Grep-first; aliases → list exports, then Grep each.</li>
+  </ul>
+</section>

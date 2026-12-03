@@ -17,10 +17,13 @@ Double-click `index.html`. It works offline, with no install, no server and no i
 | TIM    | Technology in Investment Management (Ed13 v13.1) | 10 | 1,000 (100 per chapter: 30 intermediate, 70 advanced) |
 | UAEFRR | UAE Financial Rules and Regulations (SCA & CISI, Ed4 v4.5) | 8 | 800 (100 per chapter: 30 intermediate, 70 advanced) |
 | OPRISK | Operational Risk (IOC, Ed26 v26.1) | 7 | 700 (100 per chapter: 30 intermediate, 70 advanced) |
+| CCAF   | Claude Certified Architect – Foundations (Anthropic, exam code CCAR-F; one chapter per blueprint domain) | 5 | 500 (100 per chapter: 30 intermediate, 70 advanced) |
 
 Every exam also has a **Book Summary**: chapter-by-chapter high-yield notes written from the workbook.
 
-Mock settings: TIM 50 questions / 30 min, UAEFRR 100 questions / 120 min, OPRISK 50 questions / 60 min, each weighted by the workbook's examination specification. Pass marks default to 70% and can be changed on the exam page.
+Mock settings: TIM 50 questions / 30 min, UAEFRR 100 questions / 120 min, OPRISK 50 questions / 60 min, CCAF 60 questions / 120 min, each weighted by the workbook's examination specification. Pass marks default to 70% (CCAF: 72%, an approximation, since the real exam passes at a scaled 720/1000, which is not a fixed percentage) and can be changed on the exam page.
+
+The CCAF Book Summary PDF also starts with an *Exam Strategy & Blueprint* chapter (`exams/CCAF/notes/intro.html`) covering the decision principles, distractor families, scope and item procedure. That chapter is in the PDF only.
 
 ## Features (per exam)
 
@@ -53,6 +56,7 @@ exams/
     notes/ch01.html …   Book Summary fragment per chapter (optional)
   UAEFRR/  (same layout, 8 chapters)
   OPRISK/  (same layout, 7 chapters)
+  CCAF/    (same layout, 5 chapters = the 5 exam domains; notes/intro.html = optional PDF-only front chapter)
 ```
 
 ### Book Summary format (`notes/chNN.html`)

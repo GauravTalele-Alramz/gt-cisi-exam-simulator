@@ -1,0 +1,17 @@
+{
+  "code": "CCAF",
+  "provider": "Anthropic",
+  "name": "Claude Certified Architect – Foundations",
+  "level": "Foundations",
+  "edition": "Exam code CCAR-F · Exam Guide v1.0 blueprint",
+  "totalQuestions": 60,
+  "passMarkPercent": 72,
+  "mockMinutes": 120,
+  "chapters": [
+    {"chapter": 1, "title": "Agentic Architecture & Orchestration", "examWeight": 16},
+    {"chapter": 2, "title": "Tool Design & MCP Integration", "examWeight": 11},
+    {"chapter": 3, "title": "Claude Code Configuration & Workflows", "examWeight": 12},
+    {"chapter": 4, "title": "Prompt Engineering & Structured Output", "examWeight": 12},
+    {"chapter": 5, "title": "Context Management & Reliability", "examWeight": 9}
+  ]
+}
